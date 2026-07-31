@@ -1,0 +1,2587 @@
+<title>AD Pathway–Target Network</title>
+<style>
+  :root{
+    --ground:#0d1017; --panel:#141922; --panel-2:#1b212c; --raised:#222a37;
+    --line:#28313f; --line-soft:#1e2530;
+    --ink:#e9edf3; --ink-dim:#98a2b2; --ink-faint:#5c6672;
+    --accent:#4c8dff; --accent-dim:#2b4a7a;
+    --mono:ui-monospace,"SF Mono","JetBrains Mono",Menlo,Consolas,monospace;
+    --sans:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  }
+  *{box-sizing:border-box}
+  html,body{height:100%}
+  body{
+    margin:0; background:var(--ground); color:var(--ink);
+    font-family:var(--sans); overflow:hidden;
+    -webkit-font-smoothing:antialiased;
+  }
+  #app{display:flex; height:100vh; width:100vw}
+
+  /* ---- canvas ---- */
+  #stage{position:relative; flex:1 1 auto; min-width:0; background:
+    radial-gradient(1200px 800px at 38% 30%, #12171f 0%, var(--ground) 70%);}
+  #net{width:100%; height:100%; display:block; cursor:grab; touch-action:none}
+  #net.panning{cursor:grabbing}
+  .edge{stroke:#3a4557; stroke-opacity:.5; fill:none}
+  .edge.dim{stroke-opacity:.06}
+  .edge.hot{stroke:var(--accent); stroke-opacity:.85}
+  .node{cursor:pointer}
+  .node circle{stroke:#0d1017; stroke-width:1.5; transition:opacity .18s}
+  .node.bridge circle{stroke:#f2d489; stroke-width:2.2}
+  .node.pathway circle{stroke-width:2}
+  .node .lbl{
+    font-family:var(--mono); fill:var(--ink); pointer-events:none;
+    paint-order:stroke; stroke:#0b0e13; stroke-width:3.4px; stroke-linejoin:round;
+    text-anchor:middle; dominant-baseline:middle;
+  }
+  .node.pathway .lbl{fill:#fff; font-weight:600}
+  .node.dim{opacity:.16}
+  .node.dim .lbl{opacity:0}
+  .node.sel circle{stroke:var(--accent); stroke-width:3}
+  .reduce .node circle{transition:none}
+
+  /* floating controls */
+  #controls{position:absolute; left:16px; bottom:16px; display:flex; flex-direction:column;
+    gap:8px; z-index:5}
+  .ctl-row{display:flex; gap:6px; background:rgba(20,25,34,.82); backdrop-filter:blur(8px);
+    border:1px solid var(--line); border-radius:10px; padding:6px}
+  .btn{
+    font-family:var(--mono); font-size:12px; color:var(--ink-dim);
+    background:var(--panel-2); border:1px solid var(--line); border-radius:7px;
+    padding:6px 9px; cursor:pointer; min-width:32px; line-height:1;
+  }
+  .btn:hover{color:var(--ink); border-color:var(--accent-dim)}
+  .btn.on{color:var(--ground); background:var(--accent); border-color:var(--accent)}
+  .btn:focus-visible{outline:2px solid var(--accent); outline-offset:2px}
+  .slider-wrap{display:flex; align-items:center; gap:8px; background:rgba(20,25,34,.82);
+    backdrop-filter:blur(8px); border:1px solid var(--line); border-radius:10px;
+    padding:7px 11px; font-family:var(--mono); font-size:11px; color:var(--ink-dim)}
+  input[type=range]{accent-color:var(--accent); width:120px}
+
+  /* tooltip */
+  #tip{position:absolute; pointer-events:none; z-index:9; opacity:0; transition:opacity .12s;
+    background:rgba(13,16,23,.96); border:1px solid var(--line); border-radius:9px;
+    padding:9px 11px; font-family:var(--mono); font-size:11.5px; max-width:250px;
+    box-shadow:0 8px 30px rgba(0,0,0,.55)}
+  #tip .t-name{font-size:13px; color:var(--ink); font-weight:600; margin-bottom:3px}
+  #tip .t-row{color:var(--ink-dim); display:flex; justify-content:space-between; gap:14px}
+  #tip .t-row b{color:var(--ink); font-weight:600; font-variant-numeric:tabular-nums}
+
+  /* ---- inspector rail ---- */
+  #rail{flex:0 0 344px; background:var(--panel); border-left:1px solid var(--line);
+    display:flex; flex-direction:column; overflow:hidden}
+  #rail header{padding:20px 20px 16px; border-bottom:1px solid var(--line)}
+  .eyebrow{font-family:var(--mono); font-size:10.5px; letter-spacing:.14em; text-transform:uppercase;
+    color:var(--accent); margin:0 0 7px}
+  #rail h1{font-size:18px; line-height:1.25; margin:0; text-wrap:balance; font-weight:650}
+  #rail h1 .sub{display:block; color:var(--ink-dim); font-size:12.5px; font-weight:400; margin-top:5px}
+  .rail-body{overflow-y:auto; padding:16px 20px 24px; flex:1}
+  .rail-body::-webkit-scrollbar{width:9px}
+  .rail-body::-webkit-scrollbar-thumb{background:var(--line); border-radius:5px}
+
+  .stats{display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-bottom:20px}
+  .stat{background:var(--panel-2); border:1px solid var(--line-soft); border-radius:9px; padding:10px 12px}
+  .stat .n{font-family:var(--mono); font-size:20px; font-weight:600; font-variant-numeric:tabular-nums}
+  .stat .k{font-size:11px; color:var(--ink-faint); margin-top:2px}
+
+  .sec-title{font-family:var(--mono); font-size:10.5px; letter-spacing:.12em; text-transform:uppercase;
+    color:var(--ink-faint); margin:22px 0 10px; display:flex; align-items:center; gap:8px}
+  .sec-title::after{content:""; flex:1; height:1px; background:var(--line-soft)}
+
+  .legend{display:flex; flex-direction:column; gap:5px}
+  .lg-chip{display:flex; align-items:center; gap:9px; padding:6px 8px; border-radius:7px;
+    cursor:pointer; border:1px solid transparent; user-select:none}
+  .lg-chip:hover{background:var(--panel-2)}
+  .lg-chip.off{opacity:.38}
+  .lg-chip .dot{width:12px; height:12px; border-radius:50%; flex:0 0 auto; border:1.5px solid #0d1017}
+  .lg-chip.bridge .dot{border-color:#f2d489}
+  .lg-chip .nm{font-size:12.5px; color:var(--ink)}
+  .lg-chip .ct{margin-left:auto; font-family:var(--mono); font-size:11px; color:var(--ink-faint);
+    font-variant-numeric:tabular-nums}
+
+  .hublist{display:flex; flex-direction:column; gap:2px}
+  .hub{display:grid; grid-template-columns:16px 1fr auto; align-items:center; gap:9px;
+    padding:6px 8px; border-radius:7px; cursor:pointer; border:1px solid transparent}
+  .hub:hover{background:var(--panel-2); border-color:var(--line-soft)}
+  .hub .rk{font-family:var(--mono); font-size:11px; color:var(--ink-faint)}
+  .hub .lb{font-family:var(--mono); font-size:12.5px; color:var(--ink); display:flex; align-items:center; gap:6px}
+  .hub .star{color:#e0b64a; font-size:11px}
+  .hub .bw{font-family:var(--mono); font-size:11px; color:var(--ink-dim); font-variant-numeric:tabular-nums}
+  .hub .bar{grid-column:1/-1; height:3px; border-radius:2px; background:var(--line-soft); overflow:hidden; margin-top:1px}
+  .hub .bar>i{display:block; height:100%; background:linear-gradient(90deg,var(--accent-dim),var(--accent))}
+
+  /* detail pane */
+  #detail{background:var(--panel-2); border:1px solid var(--line); border-radius:11px;
+    padding:15px; margin-top:6px}
+  #detail.empty{color:var(--ink-faint); font-size:12.5px; text-align:center; padding:22px 15px;
+    font-family:var(--mono)}
+  #detail .d-head{display:flex; align-items:center; gap:10px; margin-bottom:12px}
+  #detail .d-dot{width:16px; height:16px; border-radius:50%; flex:0 0 auto}
+  #detail .d-name{font-size:16px; font-weight:650}
+  #detail .d-kind{font-family:var(--mono); font-size:10px; letter-spacing:.1em; text-transform:uppercase;
+    color:var(--ink-faint); margin-top:2px}
+  #detail .d-grid{display:grid; grid-template-columns:auto 1fr; gap:7px 12px; font-size:12.5px}
+  #detail .d-grid .kk{color:var(--ink-faint)}
+  #detail .d-grid .vv{font-family:var(--mono); text-align:right; color:var(--ink); font-variant-numeric:tabular-nums}
+  #detail .d-tag{display:inline-block; font-family:var(--mono); font-size:10.5px; padding:2px 7px;
+    border-radius:5px; background:rgba(224,182,74,.14); color:#e0b64a; border:1px solid rgba(224,182,74,.3)}
+  #detail .conn{margin-top:13px}
+  #detail .conn .cl{font-family:var(--mono); font-size:10px; letter-spacing:.1em; text-transform:uppercase;
+    color:var(--ink-faint); margin-bottom:6px}
+  #detail .pill{display:inline-flex; align-items:center; gap:5px; font-size:11.5px; font-family:var(--mono);
+    background:var(--raised); border:1px solid var(--line); border-radius:6px; padding:3px 7px;
+    margin:0 4px 4px 0; cursor:pointer; color:var(--ink-dim)}
+  #detail .pill:hover{color:var(--ink); border-color:var(--accent-dim)}
+  #detail .pill .pd{width:7px; height:7px; border-radius:50%}
+
+  .foot{font-size:10.5px; color:var(--ink-faint); line-height:1.55; margin-top:22px;
+    padding-top:14px; border-top:1px solid var(--line-soft)}
+  .foot code{font-family:var(--mono); color:var(--ink-dim)}
+
+  @media (max-width:820px){
+    #app{flex-direction:column}
+    #rail{flex:0 0 46vh; border-left:none; border-top:1px solid var(--line)}
+    #stage{flex:1 1 54vh}
+  }
+</style>
+
+<div id="app">
+  <div id="stage">
+    <svg id="net" aria-label="Atopic dermatitis pathway–target network"></svg>
+    <div id="tip" role="status"></div>
+    <div id="controls">
+      <div class="slider-wrap">
+        <span>betweenness&nbsp;≥</span>
+        <input id="thr" type="range" min="0" max="100" value="0" aria-label="Filter targets by betweenness">
+        <span id="thrv" style="min-width:40px">all</span>
+      </div>
+      <div class="ctl-row">
+        <button class="btn" id="zin" title="Zoom in" aria-label="Zoom in">+</button>
+        <button class="btn" id="zout" title="Zoom out" aria-label="Zoom out">−</button>
+        <button class="btn" id="reset" title="Fit to view">fit</button>
+        <button class="btn on" id="tlabels" title="Toggle labels">labels</button>
+      </div>
+    </div>
+  </div>
+
+  <aside id="rail">
+    <header>
+      <p class="eyebrow">KEGG · Open Targets · networkx</p>
+      <h1>異位性皮膚炎 Pathway–Target 網路
+        <span class="sub">16 條核心通路 × AD 靶點的 bipartite 網路,節點大小 = betweenness 中心性(疾病網路樞紐)</span>
+      </h1>
+    </header>
+    <div class="rail-body">
+      <div class="stats" id="stats"></div>
+
+      <div class="sec-title">軸別 / 圖例（點擊篩選）</div>
+      <div class="legend" id="legend"></div>
+
+      <div class="sec-title">Top 樞紐靶點 · betweenness</div>
+      <div class="hublist" id="hubTargets"></div>
+
+      <div class="sec-title">Top 樞紐通路 · betweenness</div>
+      <div class="hublist" id="hubPathways"></div>
+
+      <div class="sec-title">節點詳情</div>
+      <div id="detail" class="empty">點擊任一節點查看詳情</div>
+
+      <p class="foot">
+        <b style="color:var(--ink-dim)">★ 跨軸橋接靶點</b>(金色)同時屬於 ≥2 個生理軸,是連接免疫／癢覺／微生物三軸的關鍵節點。<br>
+        節點大小依 betweenness 中心性縮放,已用 AD 證據分數過濾泛用訊號骨架(MAPK/PIK3/NFKB)。原始資料:<code>data/pathway_network_cytoscape.json</code>、<code>data/network_centrality.json</code>。
+      </p>
+    </div>
+  </aside>
+</div>
+
+<script>
+const VIZ = {
+  "nodes": [
+    {
+      "id": "hsa04621",
+      "label": "NOD-like",
+      "kind": "pathway",
+      "axis": "microbial",
+      "axisLabel": "微生物/先天免疫軸",
+      "color": "#12a594",
+      "x": 750.8,
+      "y": 703.0,
+      "r": 29.4,
+      "btw": 0.0269,
+      "deg": 7,
+      "degCent": 0.1111,
+      "score": null,
+      "nPath": null,
+      "ot": null,
+      "crossAxis": false,
+      "fullName": "NOD-like receptor signaling pathway",
+      "coverage": 0.481
+    },
+    {
+      "id": "hsa04620",
+      "label": "Toll-like",
+      "kind": "pathway",
+      "axis": "microbial",
+      "axisLabel": "微生物/先天免疫軸",
+      "color": "#12a594",
+      "x": 697.6,
+      "y": 649.3,
+      "r": 27.5,
+      "btw": 0.0121,
+      "deg": 6,
+      "degCent": 0.0952,
+      "score": null,
+      "nPath": null,
+      "ot": null,
+      "crossAxis": false,
+      "fullName": "Toll-like receptor signaling pathway",
+      "coverage": 0.624
+    },
+    {
+      "id": "hsa04151",
+      "label": "PI3K-Akt",
+      "kind": "pathway",
+      "axis": "hub",
+      "axisLabel": "訊號樞紐",
+      "color": "#f76b15",
+      "x": 960.6,
+      "y": 514.4,
+      "r": 42.9,
+      "btw": 0.1359,
+      "deg": 15,
+      "degCent": 0.2381,
+      "score": null,
+      "nPath": null,
+      "ot": null,
+      "crossAxis": false,
+      "fullName": "PI3K-Akt signaling pathway",
+      "coverage": 0.436
+    },
+    {
+      "id": "hsa04630",
+      "label": "JAK-STAT",
+      "kind": "pathway",
+      "axis": "immune",
+      "axisLabel": "免疫/發炎軸",
+      "color": "#e5484d",
+      "x": 1011.2,
+      "y": 445.6,
+      "r": 44.8,
+      "btw": 0.1505,
+      "deg": 25,
+      "degCent": 0.3968,
+      "score": null,
+      "nPath": null,
+      "ot": null,
+      "crossAxis": false,
+      "fullName": "JAK-STAT signaling pathway",
+      "coverage": 0.625
+    },
+    {
+      "id": "hsa04060",
+      "label": "Cytokine-receptor",
+      "kind": "pathway",
+      "axis": "immune",
+      "axisLabel": "免疫/發炎軸",
+      "color": "#e5484d",
+      "x": 1019.3,
+      "y": 408.4,
+      "r": 58.0,
+      "btw": 0.2564,
+      "deg": 27,
+      "degCent": 0.4286,
+      "score": null,
+      "nPath": null,
+      "ot": null,
+      "crossAxis": false,
+      "fullName": "Cytokine-cytokine receptor interaction",
+      "coverage": 0.664
+    },
+    {
+      "id": "hsa04658",
+      "label": "Th1/Th2",
+      "kind": "pathway",
+      "axis": "immune",
+      "axisLabel": "免疫/發炎軸",
+      "color": "#e5484d",
+      "x": 956.3,
+      "y": 561.4,
+      "r": 37.5,
+      "btw": 0.0922,
+      "deg": 18,
+      "degCent": 0.2857,
+      "score": null,
+      "nPath": null,
+      "ot": null,
+      "crossAxis": false,
+      "fullName": "Th1 and Th2 cell differentiation",
+      "coverage": 0.667
+    },
+    {
+      "id": "hsa04659",
+      "label": "Th17",
+      "kind": "pathway",
+      "axis": "immune",
+      "axisLabel": "免疫/發炎軸",
+      "color": "#e5484d",
+      "x": 914.8,
+      "y": 538.6,
+      "r": 60.0,
+      "btw": 0.2727,
+      "deg": 25,
+      "degCent": 0.3968,
+      "score": null,
+      "nPath": null,
+      "ot": null,
+      "crossAxis": false,
+      "fullName": "Th17 cell differentiation",
+      "coverage": 0.761
+    },
+    {
+      "id": "hsa04657",
+      "label": "IL-17",
+      "kind": "pathway",
+      "axis": "immune",
+      "axisLabel": "免疫/發炎軸",
+      "color": "#e5484d",
+      "x": 692.2,
+      "y": 461.3,
+      "r": 31.3,
+      "btw": 0.0427,
+      "deg": 9,
+      "degCent": 0.1429,
+      "score": null,
+      "nPath": null,
+      "ot": null,
+      "crossAxis": false,
+      "fullName": "IL-17 signaling pathway",
+      "coverage": 0.734
+    },
+    {
+      "id": "hsa04640",
+      "label": "Hematopoietic lineage",
+      "kind": "pathway",
+      "axis": "immune",
+      "axisLabel": "免疫/發炎軸",
+      "color": "#e5484d",
+      "x": 985.5,
+      "y": 372.4,
+      "r": 30.5,
+      "btw": 0.0359,
+      "deg": 12,
+      "degCent": 0.1905,
+      "score": null,
+      "nPath": null,
+      "ot": null,
+      "crossAxis": false,
+      "fullName": "Hematopoietic cell lineage",
+      "coverage": 0.69
+    },
+    {
+      "id": "hsa04664",
+      "label": "FcεRI (IgE/mast)",
+      "kind": "pathway",
+      "axis": "immune",
+      "axisLabel": "免疫/發炎軸",
+      "color": "#e5484d",
+      "x": 929.1,
+      "y": 280.0,
+      "r": 28.1,
+      "btw": 0.0172,
+      "deg": 6,
+      "degCent": 0.0952,
+      "score": null,
+      "nPath": null,
+      "ot": null,
+      "crossAxis": false,
+      "fullName": "Fc epsilon RI signaling pathway",
+      "coverage": 0.507
+    },
+    {
+      "id": "hsa04062",
+      "label": "Chemokine",
+      "kind": "pathway",
+      "axis": "immune",
+      "axisLabel": "免疫/發炎軸",
+      "color": "#e5484d",
+      "x": 1257.6,
+      "y": 441.5,
+      "r": 27.6,
+      "btw": 0.0128,
+      "deg": 6,
+      "degCent": 0.0952,
+      "score": null,
+      "nPath": null,
+      "ot": null,
+      "crossAxis": false,
+      "fullName": "Chemokine signaling pathway",
+      "coverage": 0.487
+    },
+    {
+      "id": "hsa04915",
+      "label": "Estrogen",
+      "kind": "pathway",
+      "axis": "barrier",
+      "axisLabel": "屏障軸(弱)",
+      "color": "#3e63dd",
+      "x": 252.1,
+      "y": 452.6,
+      "r": 30.4,
+      "btw": 0.0352,
+      "deg": 3,
+      "degCent": 0.0476,
+      "score": null,
+      "nPath": null,
+      "ot": null,
+      "crossAxis": false,
+      "fullName": "Estrogen signaling pathway",
+      "coverage": 0.413
+    },
+    {
+      "id": "hsa04976",
+      "label": "Bile secretion",
+      "kind": "pathway",
+      "axis": "control",
+      "axisLabel": "對照組",
+      "color": "#8b8d98",
+      "x": 867.9,
+      "y": 1020.0,
+      "r": 26.0,
+      "btw": 0.0,
+      "deg": 1,
+      "degCent": 0.0159,
+      "score": null,
+      "nPath": null,
+      "ot": null,
+      "crossAxis": false,
+      "fullName": "Bile secretion",
+      "coverage": 0.2
+    },
+    {
+      "id": "hsa04080",
+      "label": "Neuroactive R",
+      "kind": "pathway",
+      "axis": "itch",
+      "axisLabel": "癢覺/神經軸",
+      "color": "#8e4ec6",
+      "x": 84.7,
+      "y": 718.9,
+      "r": 26.8,
+      "btw": 0.0062,
+      "deg": 3,
+      "degCent": 0.0476,
+      "score": null,
+      "nPath": null,
+      "ot": null,
+      "crossAxis": false,
+      "fullName": "Neuroactive ligand-receptor interaction",
+      "coverage": 0.375
+    },
+    {
+      "id": "hsa04750",
+      "label": "TRP channels",
+      "kind": "pathway",
+      "axis": "itch",
+      "axisLabel": "癢覺/神經軸",
+      "color": "#8e4ec6",
+      "x": 434.3,
+      "y": 672.1,
+      "r": 36.7,
+      "btw": 0.0862,
+      "deg": 5,
+      "degCent": 0.0794,
+      "score": null,
+      "nPath": null,
+      "ot": null,
+      "crossAxis": false,
+      "fullName": "Inflammatory mediator regulation of TRP channels",
+      "coverage": 0.404
+    },
+    {
+      "id": "hsa04613",
+      "label": "NET formation",
+      "kind": "pathway",
+      "axis": "microbial",
+      "axisLabel": "微生物/先天免疫軸",
+      "color": "#12a594",
+      "x": 1383.2,
+      "y": 229.7,
+      "r": 26.0,
+      "btw": 0.0,
+      "deg": 1,
+      "degCent": 0.0159,
+      "score": null,
+      "nPath": null,
+      "ot": null,
+      "crossAxis": false,
+      "fullName": "Neutrophil extracellular trap formation",
+      "coverage": 0.389
+    },
+    {
+      "id": "IL31",
+      "label": "IL31",
+      "kind": "target",
+      "axis": "immune",
+      "axisLabel": "免疫/發炎軸",
+      "color": "#e5484d",
+      "x": 1015.8,
+      "y": 710.3,
+      "r": 14.2,
+      "btw": 0.0005,
+      "deg": 2,
+      "degCent": 0.0317,
+      "score": 0.179,
+      "nPath": 2,
+      "ot": null,
+      "crossAxis": false,
+      "fullName": null,
+      "coverage": null
+    },
+    {
+      "id": "IL6R",
+      "label": "IL6R",
+      "kind": "target",
+      "axis": "immune",
+      "axisLabel": "免疫/發炎軸",
+      "color": "#d4a017",
+      "x": 1089.4,
+      "y": 441.2,
+      "r": 19.8,
+      "btw": 0.014,
+      "deg": 5,
+      "degCent": 0.0794,
+      "score": 0.554,
+      "nPath": 5,
+      "ot": 0.5537,
+      "crossAxis": true,
+      "fullName": null,
+      "coverage": null
+    },
+    {
+      "id": "IL1A",
+      "label": "IL1A",
+      "kind": "target",
+      "axis": "immune",
+      "axisLabel": "免疫/發炎軸",
+      "color": "#e5484d",
+      "x": 834.6,
+      "y": 80.0,
+      "r": 14.2,
+      "btw": 0.0006,
+      "deg": 2,
+      "degCent": 0.0317,
+      "score": 0.114,
+      "nPath": 2,
+      "ot": null,
+      "crossAxis": false,
+      "fullName": null,
+      "coverage": null
+    },
+    {
+      "id": "CREB5",
+      "label": "CREB5",
+      "kind": "target",
+      "axis": "hub",
+      "axisLabel": "訊號樞紐",
+      "color": "#d4a017",
+      "x": 542.0,
+      "y": 467.4,
+      "r": 24.1,
+      "btw": 0.0244,
+      "deg": 2,
+      "degCent": 0.0317,
+      "score": 0.46,
+      "nPath": 2,
+      "ot": 0.4604,
+      "crossAxis": true,
+      "fullName": null,
+      "coverage": null
+    },
+    {
+      "id": "IL1RAP",
+      "label": "IL1RAP",
+      "kind": "target",
+      "axis": "immune",
+      "axisLabel": "免疫/發炎軸",
+      "color": "#d4a017",
+      "x": 448.2,
+      "y": 498.1,
+      "r": 29.9,
+      "btw": 0.0384,
+      "deg": 3,
+      "degCent": 0.0476,
+      "score": 0.101,
+      "nPath": 3,
+      "ot": null,
+      "crossAxis": true,
+      "fullName": null,
+      "coverage": null
+    },
+    {
+      "id": "GATA3",
+      "label": "GATA3",
+      "kind": "target",
+      "axis": "immune",
+      "axisLabel": "免疫/發炎軸",
+      "color": "#e5484d",
+      "x": 765.5,
+      "y": 670.9,
+      "r": 14.2,
+      "btw": 0.0004,
+      "deg": 2,
+      "degCent": 0.0317,
+      "score": 0.342,
+      "nPath": 2,
+      "ot": 0.3415,
+      "crossAxis": false,
+      "fullName": null,
+      "coverage": null
+    },
+    {
+      "id": "TRPV1",
+      "label": "TRPV1",
+      "kind": "target",
+      "axis": "itch",
+      "axisLabel": "癢覺/神經軸",
+      "color": "#8e4ec6",
+      "x": 158.7,
+      "y": 812.2,
+      "r": 19.7,
+      "btw": 0.0139,
+      "deg": 2,
+      "degCent": 0.0317,
+      "score": 0.299,
+      "nPath": 2,
+      "ot": 0.2994,
+      "crossAxis": false,
+      "fullName": null,
+      "coverage": null
+    },
+    {
+      "id": "IL6",
+      "label": "IL6",
+      "kind": "target",
+      "axis": "immune",
+      "axisLabel": "免疫/發炎軸",
+      "color": "#d4a017",
+      "x": 810.4,
+      "y": 518.7,
+      "r": 36.0,
+      "btw": 0.0532,
+      "deg": 8,
+      "degCent": 0.127,
+      "score": 0.257,
+      "nPath": 8,
+      "ot": null,
+      "crossAxis": true,
+      "fullName": null,
+      "coverage": null
+    },
+    {
+      "id": "IL22",
+      "label": "IL22",
+      "kind": "target",
+      "axis": "immune",
+      "axisLabel": "免疫/發炎軸",
+      "color": "#e5484d",
+      "x": 924.3,
+      "y": 363.7,
+      "r": 15.9,
+      "btw": 0.0046,
+      "deg": 3,
+      "degCent": 0.0476,
+      "score": 0.53,
+      "nPath": 3,
+      "ot": 0.5303,
+      "crossAxis": false,
+      "fullName": null,
+      "coverage": null
+    },
+    {
+      "id": "CCR4",
+      "label": "CCR4",
+      "kind": "target",
+      "axis": "immune",
+      "axisLabel": "免疫/發炎軸",
+      "color": "#e5484d",
+      "x": 1520.0,
+      "y": 555.5,
+      "r": 15.2,
+      "btw": 0.0028,
+      "deg": 2,
+      "degCent": 0.0317,
+      "score": 0.136,
+      "nPath": 2,
+      "ot": null,
+      "crossAxis": false,
+      "fullName": null,
+      "coverage": null
+    },
+    {
+      "id": "CD247",
+      "label": "CD247",
+      "kind": "target",
+      "axis": "immune",
+      "axisLabel": "免疫/發炎軸",
+      "color": "#e5484d",
+      "x": 1108.6,
+      "y": 746.6,
+      "r": 14.2,
+      "btw": 0.0004,
+      "deg": 2,
+      "degCent": 0.0317,
+      "score": 0.281,
+      "nPath": 2,
+      "ot": 0.2809,
+      "crossAxis": false,
+      "fullName": null,
+      "coverage": null
+    },
+    {
+      "id": "TBX21",
+      "label": "TBX21",
+      "kind": "target",
+      "axis": "immune",
+      "axisLabel": "免疫/發炎軸",
+      "color": "#e5484d",
+      "x": 1004.3,
+      "y": 779.1,
+      "r": 14.2,
+      "btw": 0.0004,
+      "deg": 2,
+      "degCent": 0.0317,
+      "score": 0.28,
+      "nPath": 2,
+      "ot": 0.2804,
+      "crossAxis": false,
+      "fullName": null,
+      "coverage": null
+    },
+    {
+      "id": "TYK2",
+      "label": "TYK2",
+      "kind": "target",
+      "axis": "immune",
+      "axisLabel": "免疫/發炎軸",
+      "color": "#d4a017",
+      "x": 831.5,
+      "y": 604.7,
+      "r": 20.7,
+      "btw": 0.0161,
+      "deg": 5,
+      "degCent": 0.0794,
+      "score": 0.581,
+      "nPath": 5,
+      "ot": 0.5813,
+      "crossAxis": true,
+      "fullName": null,
+      "coverage": null
+    },
+    {
+      "id": "RARA",
+      "label": "RARA",
+      "kind": "target",
+      "axis": "immune",
+      "axisLabel": "免疫/發炎軸",
+      "color": "#d4a017",
+      "x": 480.5,
+      "y": 437.8,
+      "r": 28.8,
+      "btw": 0.0358,
+      "deg": 2,
+      "degCent": 0.0317,
+      "score": 0.376,
+      "nPath": 2,
+      "ot": 0.3757,
+      "crossAxis": true,
+      "fullName": null,
+      "coverage": null
+    },
+    {
+      "id": "IL15",
+      "label": "IL15",
+      "kind": "target",
+      "axis": "immune",
+      "axisLabel": "免疫/發炎軸",
+      "color": "#e5484d",
+      "x": 1045.9,
+      "y": 174.2,
+      "r": 14.2,
+      "btw": 0.0005,
+      "deg": 2,
+      "degCent": 0.0317,
+      "score": 0.232,
+      "nPath": 2,
+      "ot": null,
+      "crossAxis": false,
+      "fullName": null,
+      "coverage": null
+    },
+    {
+      "id": "IL5",
+      "label": "IL5",
+      "kind": "target",
+      "axis": "immune",
+      "axisLabel": "免疫/發炎軸",
+      "color": "#e5484d",
+      "x": 1006.1,
+      "y": 284.4,
+      "r": 21.9,
+      "btw": 0.0191,
+      "deg": 6,
+      "degCent": 0.0952,
+      "score": 0.156,
+      "nPath": 6,
+      "ot": null,
+      "crossAxis": false,
+      "fullName": null,
+      "coverage": null
+    },
+    {
+      "id": "RXRA",
+      "label": "RXRA",
+      "kind": "target",
+      "axis": "hub",
+      "axisLabel": "訊號樞紐",
+      "color": "#d4a017",
+      "x": 901.1,
+      "y": 782.7,
+      "r": 27.9,
+      "btw": 0.0337,
+      "deg": 3,
+      "degCent": 0.0476,
+      "score": 0.387,
+      "nPath": 3,
+      "ot": 0.387,
+      "crossAxis": true,
+      "fullName": null,
+      "coverage": null
+    },
+    {
+      "id": "TRAF3",
+      "label": "TRAF3",
+      "kind": "target",
+      "axis": "microbial",
+      "axisLabel": "微生物/先天免疫軸",
+      "color": "#d4a017",
+      "x": 559.9,
+      "y": 647.7,
+      "r": 14.5,
+      "btw": 0.0013,
+      "deg": 3,
+      "degCent": 0.0476,
+      "score": 0.442,
+      "nPath": 3,
+      "ot": 0.4416,
+      "crossAxis": true,
+      "fullName": null,
+      "coverage": null
+    },
+    {
+      "id": "SYK",
+      "label": "SYK",
+      "kind": "target",
+      "axis": "hub",
+      "axisLabel": "訊號樞紐",
+      "color": "#d4a017",
+      "x": 1110.0,
+      "y": 608.4,
+      "r": 27.7,
+      "btw": 0.0332,
+      "deg": 3,
+      "degCent": 0.0476,
+      "score": 0.111,
+      "nPath": 3,
+      "ot": null,
+      "crossAxis": true,
+      "fullName": null,
+      "coverage": null
+    },
+    {
+      "id": "IL23A",
+      "label": "IL23A",
+      "kind": "target",
+      "axis": "immune",
+      "axisLabel": "免疫/發炎軸",
+      "color": "#e5484d",
+      "x": 1392.9,
+      "y": 350.2,
+      "r": 15.9,
+      "btw": 0.0046,
+      "deg": 3,
+      "degCent": 0.0476,
+      "score": 0.103,
+      "nPath": 3,
+      "ot": null,
+      "crossAxis": false,
+      "fullName": null,
+      "coverage": null
+    },
+    {
+      "id": "IL31RA",
+      "label": "IL31RA",
+      "kind": "target",
+      "axis": "immune",
+      "axisLabel": "免疫/發炎軸",
+      "color": "#e5484d",
+      "x": 861.2,
+      "y": 312.8,
+      "r": 14.2,
+      "btw": 0.0005,
+      "deg": 2,
+      "degCent": 0.0317,
+      "score": 0.536,
+      "nPath": 2,
+      "ot": 0.5361,
+      "crossAxis": false,
+      "fullName": null,
+      "coverage": null
+    },
+    {
+      "id": "HRH1",
+      "label": "HRH1",
+      "kind": "target",
+      "axis": "itch",
+      "axisLabel": "癢覺/神經軸",
+      "color": "#8e4ec6",
+      "x": 327.7,
+      "y": 737.4,
+      "r": 19.7,
+      "btw": 0.0139,
+      "deg": 2,
+      "degCent": 0.0317,
+      "score": 0.588,
+      "nPath": 2,
+      "ot": 0.5882,
+      "crossAxis": false,
+      "fullName": null,
+      "coverage": null
+    },
+    {
+      "id": "CCR7",
+      "label": "CCR7",
+      "kind": "target",
+      "axis": "immune",
+      "axisLabel": "免疫/發炎軸",
+      "color": "#e5484d",
+      "x": 1275.2,
+      "y": 172.6,
+      "r": 15.2,
+      "btw": 0.0028,
+      "deg": 2,
+      "degCent": 0.0317,
+      "score": 0.189,
+      "nPath": 2,
+      "ot": null,
+      "crossAxis": false,
+      "fullName": null,
+      "coverage": null
+    },
+    {
+      "id": "STAT3",
+      "label": "STAT3",
+      "kind": "target",
+      "axis": "immune",
+      "axisLabel": "免疫/發炎軸",
+      "color": "#e5484d",
+      "x": 1153.3,
+      "y": 207.1,
+      "r": 16.4,
+      "btw": 0.0058,
+      "deg": 3,
+      "degCent": 0.0476,
+      "score": 0.117,
+      "nPath": 3,
+      "ot": null,
+      "crossAxis": false,
+      "fullName": null,
+      "coverage": null
+    },
+    {
+      "id": "CSF2RB",
+      "label": "CSF2RB",
+      "kind": "target",
+      "axis": "immune",
+      "axisLabel": "免疫/發炎軸",
+      "color": "#e5484d",
+      "x": 1295.2,
+      "y": 405.8,
+      "r": 14.2,
+      "btw": 0.0005,
+      "deg": 2,
+      "degCent": 0.0317,
+      "score": 0.411,
+      "nPath": 2,
+      "ot": 0.411,
+      "crossAxis": false,
+      "fullName": null,
+      "coverage": null
+    },
+    {
+      "id": "IL12B",
+      "label": "IL12B",
+      "kind": "target",
+      "axis": "immune",
+      "axisLabel": "免疫/發炎軸",
+      "color": "#d4a017",
+      "x": 630.1,
+      "y": 371.4,
+      "r": 17.6,
+      "btw": 0.0088,
+      "deg": 4,
+      "degCent": 0.0635,
+      "score": 0.105,
+      "nPath": 4,
+      "ot": null,
+      "crossAxis": true,
+      "fullName": null,
+      "coverage": null
+    },
+    {
+      "id": "IL17A",
+      "label": "IL17A",
+      "kind": "target",
+      "axis": "immune",
+      "axisLabel": "免疫/發炎軸",
+      "color": "#e5484d",
+      "x": 731.4,
+      "y": 348.9,
+      "r": 17.3,
+      "btw": 0.0081,
+      "deg": 3,
+      "degCent": 0.0476,
+      "score": 0.3,
+      "nPath": 3,
+      "ot": 0.3002,
+      "crossAxis": false,
+      "fullName": null,
+      "coverage": null
+    },
+    {
+      "id": "IL2RA",
+      "label": "IL2RA",
+      "kind": "target",
+      "axis": "immune",
+      "axisLabel": "免疫/發炎軸",
+      "color": "#d4a017",
+      "x": 1059.4,
+      "y": 489.7,
+      "r": 22.0,
+      "btw": 0.0194,
+      "deg": 6,
+      "degCent": 0.0952,
+      "score": 0.412,
+      "nPath": 6,
+      "ot": 0.4121,
+      "crossAxis": true,
+      "fullName": null,
+      "coverage": null
+    },
+    {
+      "id": "STAT6",
+      "label": "STAT6",
+      "kind": "target",
+      "axis": "immune",
+      "axisLabel": "免疫/發炎軸",
+      "color": "#e5484d",
+      "x": 1271.9,
+      "y": 587.4,
+      "r": 15.1,
+      "btw": 0.0027,
+      "deg": 3,
+      "degCent": 0.0476,
+      "score": 0.203,
+      "nPath": 3,
+      "ot": null,
+      "crossAxis": false,
+      "fullName": null,
+      "coverage": null
+    },
+    {
+      "id": "OPRM1",
+      "label": "OPRM1",
+      "kind": "target",
+      "axis": "barrier",
+      "axisLabel": "屏障軸(弱)",
+      "color": "#d4a017",
+      "x": 80.0,
+      "y": 738.0,
+      "r": 17.3,
+      "btw": 0.008,
+      "deg": 2,
+      "degCent": 0.0317,
+      "score": 0.101,
+      "nPath": 2,
+      "ot": null,
+      "crossAxis": true,
+      "fullName": null,
+      "coverage": null
+    },
+    {
+      "id": "IL3",
+      "label": "IL3",
+      "kind": "target",
+      "axis": "immune",
+      "axisLabel": "免疫/發炎軸",
+      "color": "#d4a017",
+      "x": 1090.0,
+      "y": 316.7,
+      "r": 19.3,
+      "btw": 0.0127,
+      "deg": 5,
+      "degCent": 0.0794,
+      "score": 0.338,
+      "nPath": 5,
+      "ot": 0.3376,
+      "crossAxis": true,
+      "fullName": null,
+      "coverage": null
+    },
+    {
+      "id": "IL18",
+      "label": "IL18",
+      "kind": "target",
+      "axis": "microbial",
+      "axisLabel": "微生物/先天免疫軸",
+      "color": "#d4a017",
+      "x": 1322.1,
+      "y": 687.7,
+      "r": 15.6,
+      "btw": 0.0038,
+      "deg": 2,
+      "degCent": 0.0317,
+      "score": 0.113,
+      "nPath": 2,
+      "ot": null,
+      "crossAxis": true,
+      "fullName": null,
+      "coverage": null
+    },
+    {
+      "id": "IL13",
+      "label": "IL13",
+      "kind": "target",
+      "axis": "immune",
+      "axisLabel": "免疫/發炎軸",
+      "color": "#e5484d",
+      "x": 883.4,
+      "y": 410.3,
+      "r": 20.3,
+      "btw": 0.0152,
+      "deg": 5,
+      "degCent": 0.0794,
+      "score": 0.728,
+      "nPath": 5,
+      "ot": 0.728,
+      "crossAxis": false,
+      "fullName": null,
+      "coverage": null
+    },
+    {
+      "id": "PRKCQ",
+      "label": "PRKCQ",
+      "kind": "target",
+      "axis": "immune",
+      "axisLabel": "免疫/發炎軸",
+      "color": "#d4a017",
+      "x": 668.8,
+      "y": 615.5,
+      "r": 25.4,
+      "btw": 0.0276,
+      "deg": 3,
+      "degCent": 0.0476,
+      "score": 0.49,
+      "nPath": 3,
+      "ot": 0.49,
+      "crossAxis": true,
+      "fullName": null,
+      "coverage": null
+    },
+    {
+      "id": "TNFAIP3",
+      "label": "TNFAIP3",
+      "kind": "target",
+      "axis": "microbial",
+      "axisLabel": "微生物/先天免疫軸",
+      "color": "#d4a017",
+      "x": 376.7,
+      "y": 622.7,
+      "r": 14.2,
+      "btw": 0.0005,
+      "deg": 2,
+      "degCent": 0.0317,
+      "score": 0.186,
+      "nPath": 2,
+      "ot": null,
+      "crossAxis": true,
+      "fullName": null,
+      "coverage": null
+    },
+    {
+      "id": "IL4",
+      "label": "IL4",
+      "kind": "target",
+      "axis": "immune",
+      "axisLabel": "免疫/發炎軸",
+      "color": "#d4a017",
+      "x": 834.4,
+      "y": 404.3,
+      "r": 32.7,
+      "btw": 0.0452,
+      "deg": 8,
+      "degCent": 0.127,
+      "score": 0.272,
+      "nPath": 8,
+      "ot": 0.2718,
+      "crossAxis": true,
+      "fullName": null,
+      "coverage": null
+    },
+    {
+      "id": "HLA-DRB5",
+      "label": "HLA-DRB5",
+      "kind": "target",
+      "axis": "immune",
+      "axisLabel": "免疫/發炎軸",
+      "color": "#e5484d",
+      "x": 1327.5,
+      "y": 508.0,
+      "r": 15.0,
+      "btw": 0.0024,
+      "deg": 3,
+      "degCent": 0.0476,
+      "score": 0.143,
+      "nPath": 3,
+      "ot": null,
+      "crossAxis": false,
+      "fullName": null,
+      "coverage": null
+    },
+    {
+      "id": "JAK2",
+      "label": "JAK2",
+      "kind": "target",
+      "axis": "immune",
+      "axisLabel": "免疫/發炎軸",
+      "color": "#d4a017",
+      "x": 1103.8,
+      "y": 540.7,
+      "r": 20.7,
+      "btw": 0.0162,
+      "deg": 5,
+      "degCent": 0.0794,
+      "score": 0.585,
+      "nPath": 5,
+      "ot": 0.5845,
+      "crossAxis": true,
+      "fullName": null,
+      "coverage": null
+    },
+    {
+      "id": "IL2",
+      "label": "IL2",
+      "kind": "target",
+      "axis": "immune",
+      "axisLabel": "免疫/發炎軸",
+      "color": "#d4a017",
+      "x": 868.1,
+      "y": 469.7,
+      "r": 20.3,
+      "btw": 0.0152,
+      "deg": 5,
+      "degCent": 0.0794,
+      "score": 0.35,
+      "nPath": 5,
+      "ot": 0.3503,
+      "crossAxis": true,
+      "fullName": null,
+      "coverage": null
+    },
+    {
+      "id": "JAK1",
+      "label": "JAK1",
+      "kind": "target",
+      "axis": "immune",
+      "axisLabel": "免疫/發炎軸",
+      "color": "#d4a017",
+      "x": 880.1,
+      "y": 608.8,
+      "r": 25.2,
+      "btw": 0.0272,
+      "deg": 6,
+      "degCent": 0.0952,
+      "score": 0.599,
+      "nPath": 6,
+      "ot": 0.5985,
+      "crossAxis": true,
+      "fullName": null,
+      "coverage": null
+    },
+    {
+      "id": "IL1R1",
+      "label": "IL1R1",
+      "kind": "target",
+      "axis": "immune",
+      "axisLabel": "免疫/發炎軸",
+      "color": "#d4a017",
+      "x": 737.4,
+      "y": 537.8,
+      "r": 34.5,
+      "btw": 0.0496,
+      "deg": 4,
+      "degCent": 0.0635,
+      "score": 0.276,
+      "nPath": 4,
+      "ot": 0.2756,
+      "crossAxis": true,
+      "fullName": null,
+      "coverage": null
+    },
+    {
+      "id": "NFKBIA",
+      "label": "NFKBIA",
+      "kind": "target",
+      "axis": "immune",
+      "axisLabel": "免疫/發炎軸",
+      "color": "#d4a017",
+      "x": 935.7,
+      "y": 660.5,
+      "r": 24.3,
+      "btw": 0.0249,
+      "deg": 6,
+      "degCent": 0.0952,
+      "score": 0.17,
+      "nPath": 6,
+      "ot": null,
+      "crossAxis": true,
+      "fullName": null,
+      "coverage": null
+    },
+    {
+      "id": "CSF2",
+      "label": "CSF2",
+      "kind": "target",
+      "axis": "immune",
+      "axisLabel": "免疫/發炎軸",
+      "color": "#e5484d",
+      "x": 819.7,
+      "y": 267.5,
+      "r": 19.1,
+      "btw": 0.0123,
+      "deg": 5,
+      "degCent": 0.0794,
+      "score": 0.248,
+      "nPath": 5,
+      "ot": null,
+      "crossAxis": false,
+      "fullName": null,
+      "coverage": null
+    },
+    {
+      "id": "IL7R",
+      "label": "IL7R",
+      "kind": "target",
+      "axis": "immune",
+      "axisLabel": "免疫/發炎軸",
+      "color": "#d4a017",
+      "x": 1121.8,
+      "y": 380.3,
+      "r": 16.8,
+      "btw": 0.0068,
+      "deg": 4,
+      "degCent": 0.0635,
+      "score": 0.553,
+      "nPath": 4,
+      "ot": 0.5526,
+      "crossAxis": true,
+      "fullName": null,
+      "coverage": null
+    },
+    {
+      "id": "FASLG",
+      "label": "FASLG",
+      "kind": "target",
+      "axis": "hub",
+      "axisLabel": "訊號樞紐",
+      "color": "#d4a017",
+      "x": 1223.1,
+      "y": 580.8,
+      "r": 15.1,
+      "btw": 0.0026,
+      "deg": 2,
+      "degCent": 0.0317,
+      "score": 0.292,
+      "nPath": 2,
+      "ot": 0.292,
+      "crossAxis": true,
+      "fullName": null,
+      "coverage": null
+    },
+    {
+      "id": "JAK3",
+      "label": "JAK3",
+      "kind": "target",
+      "axis": "immune",
+      "axisLabel": "免疫/發炎軸",
+      "color": "#d4a017",
+      "x": 1122.1,
+      "y": 509.6,
+      "r": 20.7,
+      "btw": 0.0162,
+      "deg": 5,
+      "degCent": 0.0794,
+      "score": 0.578,
+      "nPath": 5,
+      "ot": 0.5782,
+      "crossAxis": true,
+      "fullName": null,
+      "coverage": null
+    },
+    {
+      "id": "IL4R",
+      "label": "IL4R",
+      "kind": "target",
+      "axis": "immune",
+      "axisLabel": "免疫/發炎軸",
+      "color": "#d4a017",
+      "x": 960.3,
+      "y": 463.8,
+      "r": 22.0,
+      "btw": 0.0194,
+      "deg": 6,
+      "degCent": 0.0952,
+      "score": 0.61,
+      "nPath": 6,
+      "ot": 0.6101,
+      "crossAxis": true,
+      "fullName": null,
+      "coverage": null
+    },
+    {
+      "id": "TSLP",
+      "label": "TSLP",
+      "kind": "target",
+      "axis": "immune",
+      "axisLabel": "免疫/發炎軸",
+      "color": "#e5484d",
+      "x": 1347.9,
+      "y": 732.8,
+      "r": 14.2,
+      "btw": 0.0005,
+      "deg": 2,
+      "degCent": 0.0317,
+      "score": 0.103,
+      "nPath": 2,
+      "ot": null,
+      "crossAxis": false,
+      "fullName": null,
+      "coverage": null
+    }
+  ],
+  "edges": [
+    {
+      "s": "hsa04621",
+      "t": "IL6",
+      "w": 0.257
+    },
+    {
+      "s": "hsa04621",
+      "t": "TYK2",
+      "w": 0.581
+    },
+    {
+      "s": "hsa04621",
+      "t": "TRAF3",
+      "w": 0.442
+    },
+    {
+      "s": "hsa04621",
+      "t": "IL18",
+      "w": 0.113
+    },
+    {
+      "s": "hsa04621",
+      "t": "TNFAIP3",
+      "w": 0.186
+    },
+    {
+      "s": "hsa04621",
+      "t": "JAK1",
+      "w": 0.599
+    },
+    {
+      "s": "hsa04621",
+      "t": "NFKBIA",
+      "w": 0.17
+    },
+    {
+      "s": "hsa04620",
+      "t": "IL6",
+      "w": 0.257
+    },
+    {
+      "s": "hsa04620",
+      "t": "TYK2",
+      "w": 0.581
+    },
+    {
+      "s": "hsa04620",
+      "t": "TRAF3",
+      "w": 0.442
+    },
+    {
+      "s": "hsa04620",
+      "t": "IL12B",
+      "w": 0.105
+    },
+    {
+      "s": "hsa04620",
+      "t": "JAK1",
+      "w": 0.599
+    },
+    {
+      "s": "hsa04620",
+      "t": "NFKBIA",
+      "w": 0.17
+    },
+    {
+      "s": "hsa04151",
+      "t": "IL6R",
+      "w": 0.554
+    },
+    {
+      "s": "hsa04151",
+      "t": "CREB5",
+      "w": 0.46
+    },
+    {
+      "s": "hsa04151",
+      "t": "IL6",
+      "w": 0.257
+    },
+    {
+      "s": "hsa04151",
+      "t": "RXRA",
+      "w": 0.387
+    },
+    {
+      "s": "hsa04151",
+      "t": "SYK",
+      "w": 0.111
+    },
+    {
+      "s": "hsa04151",
+      "t": "IL2RA",
+      "w": 0.412
+    },
+    {
+      "s": "hsa04151",
+      "t": "IL3",
+      "w": 0.338
+    },
+    {
+      "s": "hsa04151",
+      "t": "IL4",
+      "w": 0.272
+    },
+    {
+      "s": "hsa04151",
+      "t": "JAK2",
+      "w": 0.585
+    },
+    {
+      "s": "hsa04151",
+      "t": "IL2",
+      "w": 0.35
+    },
+    {
+      "s": "hsa04151",
+      "t": "JAK1",
+      "w": 0.599
+    },
+    {
+      "s": "hsa04151",
+      "t": "IL7R",
+      "w": 0.553
+    },
+    {
+      "s": "hsa04151",
+      "t": "FASLG",
+      "w": 0.292
+    },
+    {
+      "s": "hsa04151",
+      "t": "JAK3",
+      "w": 0.578
+    },
+    {
+      "s": "hsa04151",
+      "t": "IL4R",
+      "w": 0.61
+    },
+    {
+      "s": "hsa04630",
+      "t": "IL31",
+      "w": 0.179
+    },
+    {
+      "s": "hsa04630",
+      "t": "IL6R",
+      "w": 0.554
+    },
+    {
+      "s": "hsa04630",
+      "t": "IL6",
+      "w": 0.257
+    },
+    {
+      "s": "hsa04630",
+      "t": "IL22",
+      "w": 0.53
+    },
+    {
+      "s": "hsa04630",
+      "t": "TYK2",
+      "w": 0.581
+    },
+    {
+      "s": "hsa04630",
+      "t": "IL15",
+      "w": 0.232
+    },
+    {
+      "s": "hsa04630",
+      "t": "IL5",
+      "w": 0.156
+    },
+    {
+      "s": "hsa04630",
+      "t": "IL23A",
+      "w": 0.103
+    },
+    {
+      "s": "hsa04630",
+      "t": "IL31RA",
+      "w": 0.536
+    },
+    {
+      "s": "hsa04630",
+      "t": "STAT3",
+      "w": 0.117
+    },
+    {
+      "s": "hsa04630",
+      "t": "CSF2RB",
+      "w": 0.411
+    },
+    {
+      "s": "hsa04630",
+      "t": "IL12B",
+      "w": 0.105
+    },
+    {
+      "s": "hsa04630",
+      "t": "IL2RA",
+      "w": 0.412
+    },
+    {
+      "s": "hsa04630",
+      "t": "STAT6",
+      "w": 0.203
+    },
+    {
+      "s": "hsa04630",
+      "t": "IL3",
+      "w": 0.338
+    },
+    {
+      "s": "hsa04630",
+      "t": "IL13",
+      "w": 0.728
+    },
+    {
+      "s": "hsa04630",
+      "t": "IL4",
+      "w": 0.272
+    },
+    {
+      "s": "hsa04630",
+      "t": "JAK2",
+      "w": 0.585
+    },
+    {
+      "s": "hsa04630",
+      "t": "IL2",
+      "w": 0.35
+    },
+    {
+      "s": "hsa04630",
+      "t": "JAK1",
+      "w": 0.599
+    },
+    {
+      "s": "hsa04630",
+      "t": "CSF2",
+      "w": 0.248
+    },
+    {
+      "s": "hsa04630",
+      "t": "IL7R",
+      "w": 0.553
+    },
+    {
+      "s": "hsa04630",
+      "t": "JAK3",
+      "w": 0.578
+    },
+    {
+      "s": "hsa04630",
+      "t": "IL4R",
+      "w": 0.61
+    },
+    {
+      "s": "hsa04630",
+      "t": "TSLP",
+      "w": 0.103
+    },
+    {
+      "s": "hsa04060",
+      "t": "IL31",
+      "w": 0.179
+    },
+    {
+      "s": "hsa04060",
+      "t": "IL6R",
+      "w": 0.554
+    },
+    {
+      "s": "hsa04060",
+      "t": "IL1A",
+      "w": 0.114
+    },
+    {
+      "s": "hsa04060",
+      "t": "IL1RAP",
+      "w": 0.101
+    },
+    {
+      "s": "hsa04060",
+      "t": "IL6",
+      "w": 0.257
+    },
+    {
+      "s": "hsa04060",
+      "t": "IL22",
+      "w": 0.53
+    },
+    {
+      "s": "hsa04060",
+      "t": "CCR4",
+      "w": 0.136
+    },
+    {
+      "s": "hsa04060",
+      "t": "IL15",
+      "w": 0.232
+    },
+    {
+      "s": "hsa04060",
+      "t": "IL5",
+      "w": 0.156
+    },
+    {
+      "s": "hsa04060",
+      "t": "IL23A",
+      "w": 0.103
+    },
+    {
+      "s": "hsa04060",
+      "t": "IL31RA",
+      "w": 0.536
+    },
+    {
+      "s": "hsa04060",
+      "t": "CCR7",
+      "w": 0.189
+    },
+    {
+      "s": "hsa04060",
+      "t": "CSF2RB",
+      "w": 0.411
+    },
+    {
+      "s": "hsa04060",
+      "t": "IL12B",
+      "w": 0.105
+    },
+    {
+      "s": "hsa04060",
+      "t": "IL17A",
+      "w": 0.3
+    },
+    {
+      "s": "hsa04060",
+      "t": "IL2RA",
+      "w": 0.412
+    },
+    {
+      "s": "hsa04060",
+      "t": "IL3",
+      "w": 0.338
+    },
+    {
+      "s": "hsa04060",
+      "t": "IL18",
+      "w": 0.113
+    },
+    {
+      "s": "hsa04060",
+      "t": "IL13",
+      "w": 0.728
+    },
+    {
+      "s": "hsa04060",
+      "t": "IL4",
+      "w": 0.272
+    },
+    {
+      "s": "hsa04060",
+      "t": "IL2",
+      "w": 0.35
+    },
+    {
+      "s": "hsa04060",
+      "t": "IL1R1",
+      "w": 0.276
+    },
+    {
+      "s": "hsa04060",
+      "t": "CSF2",
+      "w": 0.248
+    },
+    {
+      "s": "hsa04060",
+      "t": "IL7R",
+      "w": 0.553
+    },
+    {
+      "s": "hsa04060",
+      "t": "FASLG",
+      "w": 0.292
+    },
+    {
+      "s": "hsa04060",
+      "t": "IL4R",
+      "w": 0.61
+    },
+    {
+      "s": "hsa04060",
+      "t": "TSLP",
+      "w": 0.103
+    },
+    {
+      "s": "hsa04658",
+      "t": "GATA3",
+      "w": 0.342
+    },
+    {
+      "s": "hsa04658",
+      "t": "CD247",
+      "w": 0.281
+    },
+    {
+      "s": "hsa04658",
+      "t": "TBX21",
+      "w": 0.28
+    },
+    {
+      "s": "hsa04658",
+      "t": "TYK2",
+      "w": 0.581
+    },
+    {
+      "s": "hsa04658",
+      "t": "IL5",
+      "w": 0.156
+    },
+    {
+      "s": "hsa04658",
+      "t": "IL12B",
+      "w": 0.105
+    },
+    {
+      "s": "hsa04658",
+      "t": "IL2RA",
+      "w": 0.412
+    },
+    {
+      "s": "hsa04658",
+      "t": "STAT6",
+      "w": 0.203
+    },
+    {
+      "s": "hsa04658",
+      "t": "IL13",
+      "w": 0.728
+    },
+    {
+      "s": "hsa04658",
+      "t": "PRKCQ",
+      "w": 0.49
+    },
+    {
+      "s": "hsa04658",
+      "t": "IL4",
+      "w": 0.272
+    },
+    {
+      "s": "hsa04658",
+      "t": "HLA-DRB5",
+      "w": 0.143
+    },
+    {
+      "s": "hsa04658",
+      "t": "JAK2",
+      "w": 0.585
+    },
+    {
+      "s": "hsa04658",
+      "t": "IL2",
+      "w": 0.35
+    },
+    {
+      "s": "hsa04658",
+      "t": "JAK1",
+      "w": 0.599
+    },
+    {
+      "s": "hsa04658",
+      "t": "NFKBIA",
+      "w": 0.17
+    },
+    {
+      "s": "hsa04658",
+      "t": "JAK3",
+      "w": 0.578
+    },
+    {
+      "s": "hsa04658",
+      "t": "IL4R",
+      "w": 0.61
+    },
+    {
+      "s": "hsa04659",
+      "t": "IL6R",
+      "w": 0.554
+    },
+    {
+      "s": "hsa04659",
+      "t": "IL1RAP",
+      "w": 0.101
+    },
+    {
+      "s": "hsa04659",
+      "t": "GATA3",
+      "w": 0.342
+    },
+    {
+      "s": "hsa04659",
+      "t": "IL6",
+      "w": 0.257
+    },
+    {
+      "s": "hsa04659",
+      "t": "IL22",
+      "w": 0.53
+    },
+    {
+      "s": "hsa04659",
+      "t": "CD247",
+      "w": 0.281
+    },
+    {
+      "s": "hsa04659",
+      "t": "TBX21",
+      "w": 0.28
+    },
+    {
+      "s": "hsa04659",
+      "t": "TYK2",
+      "w": 0.581
+    },
+    {
+      "s": "hsa04659",
+      "t": "RARA",
+      "w": 0.376
+    },
+    {
+      "s": "hsa04659",
+      "t": "RXRA",
+      "w": 0.387
+    },
+    {
+      "s": "hsa04659",
+      "t": "IL23A",
+      "w": 0.103
+    },
+    {
+      "s": "hsa04659",
+      "t": "STAT3",
+      "w": 0.117
+    },
+    {
+      "s": "hsa04659",
+      "t": "IL17A",
+      "w": 0.3
+    },
+    {
+      "s": "hsa04659",
+      "t": "IL2RA",
+      "w": 0.412
+    },
+    {
+      "s": "hsa04659",
+      "t": "STAT6",
+      "w": 0.203
+    },
+    {
+      "s": "hsa04659",
+      "t": "PRKCQ",
+      "w": 0.49
+    },
+    {
+      "s": "hsa04659",
+      "t": "IL4",
+      "w": 0.272
+    },
+    {
+      "s": "hsa04659",
+      "t": "HLA-DRB5",
+      "w": 0.143
+    },
+    {
+      "s": "hsa04659",
+      "t": "JAK2",
+      "w": 0.585
+    },
+    {
+      "s": "hsa04659",
+      "t": "IL2",
+      "w": 0.35
+    },
+    {
+      "s": "hsa04659",
+      "t": "JAK1",
+      "w": 0.599
+    },
+    {
+      "s": "hsa04659",
+      "t": "IL1R1",
+      "w": 0.276
+    },
+    {
+      "s": "hsa04659",
+      "t": "NFKBIA",
+      "w": 0.17
+    },
+    {
+      "s": "hsa04659",
+      "t": "JAK3",
+      "w": 0.578
+    },
+    {
+      "s": "hsa04659",
+      "t": "IL4R",
+      "w": 0.61
+    },
+    {
+      "s": "hsa04657",
+      "t": "IL6",
+      "w": 0.257
+    },
+    {
+      "s": "hsa04657",
+      "t": "IL5",
+      "w": 0.156
+    },
+    {
+      "s": "hsa04657",
+      "t": "TRAF3",
+      "w": 0.442
+    },
+    {
+      "s": "hsa04657",
+      "t": "IL17A",
+      "w": 0.3
+    },
+    {
+      "s": "hsa04657",
+      "t": "IL13",
+      "w": 0.728
+    },
+    {
+      "s": "hsa04657",
+      "t": "TNFAIP3",
+      "w": 0.186
+    },
+    {
+      "s": "hsa04657",
+      "t": "IL4",
+      "w": 0.272
+    },
+    {
+      "s": "hsa04657",
+      "t": "NFKBIA",
+      "w": 0.17
+    },
+    {
+      "s": "hsa04657",
+      "t": "CSF2",
+      "w": 0.248
+    },
+    {
+      "s": "hsa04640",
+      "t": "IL6R",
+      "w": 0.554
+    },
+    {
+      "s": "hsa04640",
+      "t": "IL1A",
+      "w": 0.114
+    },
+    {
+      "s": "hsa04640",
+      "t": "IL6",
+      "w": 0.257
+    },
+    {
+      "s": "hsa04640",
+      "t": "IL5",
+      "w": 0.156
+    },
+    {
+      "s": "hsa04640",
+      "t": "IL2RA",
+      "w": 0.412
+    },
+    {
+      "s": "hsa04640",
+      "t": "IL3",
+      "w": 0.338
+    },
+    {
+      "s": "hsa04640",
+      "t": "IL4",
+      "w": 0.272
+    },
+    {
+      "s": "hsa04640",
+      "t": "HLA-DRB5",
+      "w": 0.143
+    },
+    {
+      "s": "hsa04640",
+      "t": "IL1R1",
+      "w": 0.276
+    },
+    {
+      "s": "hsa04640",
+      "t": "CSF2",
+      "w": 0.248
+    },
+    {
+      "s": "hsa04640",
+      "t": "IL7R",
+      "w": 0.553
+    },
+    {
+      "s": "hsa04640",
+      "t": "IL4R",
+      "w": 0.61
+    },
+    {
+      "s": "hsa04664",
+      "t": "IL5",
+      "w": 0.156
+    },
+    {
+      "s": "hsa04664",
+      "t": "SYK",
+      "w": 0.111
+    },
+    {
+      "s": "hsa04664",
+      "t": "IL3",
+      "w": 0.338
+    },
+    {
+      "s": "hsa04664",
+      "t": "IL13",
+      "w": 0.728
+    },
+    {
+      "s": "hsa04664",
+      "t": "IL4",
+      "w": 0.272
+    },
+    {
+      "s": "hsa04664",
+      "t": "CSF2",
+      "w": 0.248
+    },
+    {
+      "s": "hsa04062",
+      "t": "CCR4",
+      "w": 0.136
+    },
+    {
+      "s": "hsa04062",
+      "t": "CCR7",
+      "w": 0.189
+    },
+    {
+      "s": "hsa04062",
+      "t": "STAT3",
+      "w": 0.117
+    },
+    {
+      "s": "hsa04062",
+      "t": "JAK2",
+      "w": 0.585
+    },
+    {
+      "s": "hsa04062",
+      "t": "NFKBIA",
+      "w": 0.17
+    },
+    {
+      "s": "hsa04062",
+      "t": "JAK3",
+      "w": 0.578
+    },
+    {
+      "s": "hsa04915",
+      "t": "CREB5",
+      "w": 0.46
+    },
+    {
+      "s": "hsa04915",
+      "t": "RARA",
+      "w": 0.376
+    },
+    {
+      "s": "hsa04915",
+      "t": "OPRM1",
+      "w": 0.101
+    },
+    {
+      "s": "hsa04976",
+      "t": "RXRA",
+      "w": 0.387
+    },
+    {
+      "s": "hsa04080",
+      "t": "TRPV1",
+      "w": 0.299
+    },
+    {
+      "s": "hsa04080",
+      "t": "HRH1",
+      "w": 0.588
+    },
+    {
+      "s": "hsa04080",
+      "t": "OPRM1",
+      "w": 0.101
+    },
+    {
+      "s": "hsa04750",
+      "t": "IL1RAP",
+      "w": 0.101
+    },
+    {
+      "s": "hsa04750",
+      "t": "TRPV1",
+      "w": 0.299
+    },
+    {
+      "s": "hsa04750",
+      "t": "HRH1",
+      "w": 0.588
+    },
+    {
+      "s": "hsa04750",
+      "t": "PRKCQ",
+      "w": 0.49
+    },
+    {
+      "s": "hsa04750",
+      "t": "IL1R1",
+      "w": 0.276
+    },
+    {
+      "s": "hsa04613",
+      "t": "SYK",
+      "w": 0.111
+    }
+  ],
+  "axisLabel": {
+    "immune": "免疫/發炎軸",
+    "itch": "癢覺/神經軸",
+    "microbial": "微生物/先天免疫軸",
+    "hub": "訊號樞紐",
+    "barrier": "屏障軸(弱)",
+    "control": "對照組"
+  },
+  "axisColor": {
+    "immune": "#e5484d",
+    "itch": "#8e4ec6",
+    "microbial": "#12a594",
+    "hub": "#f76b15",
+    "barrier": "#3e63dd",
+    "control": "#8b8d98"
+  },
+  "W": 1600,
+  "H": 1100
+};
+(function(){
+  "use strict";
+  const NS="http://www.w3.org/2000/svg";
+  const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if(reduce) document.body.classList.add("reduce");
+  const nodes = VIZ.nodes, edges = VIZ.edges;
+  const byId = {}; nodes.forEach(n=>byId[n.id]=n);
+  const group = n => (n.kind==="target" && n.crossAxis) ? "bridge" : n.axis;
+
+  // adjacency
+  const adj = {}; nodes.forEach(n=>adj[n.id]=new Set());
+  edges.forEach(e=>{ adj[e.s].add(e.t); adj[e.t].add(e.s); });
+
+  const svg = document.getElementById("net");
+  const vp = document.createElementNS(NS,"g"); svg.appendChild(vp);
+  const gEdges = document.createElementNS(NS,"g"); vp.appendChild(gEdges);
+  const gNodes = document.createElementNS(NS,"g"); vp.appendChild(gNodes);
+
+  // build edges
+  const edgeEls = edges.map(e=>{
+    const l=document.createElementNS(NS,"line");
+    l.setAttribute("class","edge");
+    l.setAttribute("stroke-width", 0.6+e.w*2.2);
+    gEdges.appendChild(l); return l;
+  });
+  // build nodes
+  const nodeEls={};
+  nodes.forEach(n=>{
+    const g=document.createElementNS(NS,"g");
+    g.setAttribute("class","node "+n.kind+(n.crossAxis?" bridge":""));
+    const c=document.createElementNS(NS,"circle");
+    c.setAttribute("r",n.r); c.setAttribute("fill",n.color);
+    const t=document.createElementNS(NS,"text");
+    t.setAttribute("class","lbl");
+    t.setAttribute("font-size", n.kind==="pathway"?13:11);
+    t.textContent=n.label;
+    g.appendChild(c); g.appendChild(t); gNodes.appendChild(g);
+    nodeEls[n.id]=g;
+    g.addEventListener("mouseenter",()=>onHover(n));
+    g.addEventListener("mouseleave",()=>onHover(null));
+    g.addEventListener("mousedown",ev=>startNodeDrag(ev,n));
+    g.addEventListener("click",ev=>{ev.stopPropagation(); select(n.id);});
+  });
+
+  function paint(){
+    nodes.forEach(n=>{ const g=nodeEls[n.id];
+      g.setAttribute("transform",`translate(${n.x},${n.y})`);
+      const q=g.querySelector(".lbl"); q.setAttribute("y", n.r+11);
+    });
+    edges.forEach((e,i)=>{ const a=byId[e.s],b=byId[e.t];
+      edgeEls[i].setAttribute("x1",a.x); edgeEls[i].setAttribute("y1",a.y);
+      edgeEls[i].setAttribute("x2",b.x); edgeEls[i].setAttribute("y2",b.y);
+    });
+  }
+
+  // ---- view transform ----
+  let view={k:1,tx:0,ty:0};
+  function apply(){ vp.setAttribute("transform",`translate(${view.tx},${view.ty}) scale(${view.k})`); }
+  function fit(){
+    const pad=60, r=svg.getBoundingClientRect();
+    let x0=1e9,y0=1e9,x1=-1e9,y1=-1e9;
+    nodes.forEach(n=>{x0=Math.min(x0,n.x-n.r);y0=Math.min(y0,n.y-n.r);x1=Math.max(x1,n.x+n.r);y1=Math.max(y1,n.y+n.r);});
+    const k=Math.min((r.width-pad*2)/(x1-x0),(r.height-pad*2)/(y1-y0));
+    view.k=Math.min(k,1.6);
+    view.tx=(r.width-(x0+x1)*view.k)/2;
+    view.ty=(r.height-(y0+y1)*view.k)/2;
+    apply();
+  }
+
+  // ---- pan ----
+  let pan=null;
+  svg.addEventListener("mousedown",ev=>{ if(ev.target.closest(".node"))return;
+    pan={x:ev.clientX,y:ev.clientY,tx:view.tx,ty:view.ty}; svg.classList.add("panning");
+    clearSel();
+  });
+  window.addEventListener("mousemove",ev=>{
+    if(pan){ view.tx=pan.tx+(ev.clientX-pan.x); view.ty=pan.ty+(ev.clientY-pan.y); apply(); }
+    else if(drag){ const p=toWorld(ev.clientX,ev.clientY); drag.n.x=p.x-drag.dx; drag.n.y=p.y-drag.dy; paint(); }
+  });
+  window.addEventListener("mouseup",()=>{ pan=null; drag=null; svg.classList.remove("panning"); });
+
+  // ---- node drag ----
+  let drag=null;
+  function toWorld(cx,cy){ const r=svg.getBoundingClientRect();
+    return {x:(cx-r.left-view.tx)/view.k, y:(cy-r.top-view.ty)/view.k}; }
+  function startNodeDrag(ev,n){ ev.stopPropagation(); const p=toWorld(ev.clientX,ev.clientY);
+    drag={n,dx:p.x-n.x,dy:p.y-n.y}; }
+
+  // ---- zoom ----
+  function zoomAt(factor,cx,cy){ const r=svg.getBoundingClientRect();
+    const px=cx-r.left,py=cy-r.top; const wx=(px-view.tx)/view.k, wy=(py-view.ty)/view.k;
+    view.k=Math.max(.2,Math.min(4,view.k*factor));
+    view.tx=px-wx*view.k; view.ty=py-wy*view.k; apply();
+  }
+  svg.addEventListener("wheel",ev=>{ev.preventDefault();
+    const r=svg.getBoundingClientRect();
+    zoomAt(ev.deltaY<0?1.12:1/1.12, ev.clientX, ev.clientY);
+  },{passive:false});
+  document.getElementById("zin").onclick=()=>{const r=svg.getBoundingClientRect();zoomAt(1.25,r.left+r.width/2,r.top+r.height/2);};
+  document.getElementById("zout").onclick=()=>{const r=svg.getBoundingClientRect();zoomAt(.8,r.left+r.width/2,r.top+r.height/2);};
+  document.getElementById("reset").onclick=fit;
+
+  // ---- hover / select highlight ----
+  let selId=null, hoverId=null;
+  const tip=document.getElementById("tip");
+  function onHover(n){ hoverId=n?n.id:null; applyHi();
+    if(n){ showTip(n); } else if(!selId){ tip.style.opacity=0; }
+  }
+  function showTip(n){
+    const rows = n.kind==="pathway"
+      ? [["betweenness",n.btw.toFixed(4)],["連接靶點",n.deg],["覆蓋率",(n.coverage*100).toFixed(0)+"%"]]
+      : [["betweenness",n.btw.toFixed(4)],["跨通路",n.nPath],["AD 分數",(n.score??0).toFixed(3)]];
+    tip.innerHTML=`<div class="t-name">${n.kind==="pathway"?(n.fullName||n.label):n.label}</div>`+
+      `<div class="t-row" style="color:${n.color};margin-bottom:4px">${n.axisLabel}${n.crossAxis?" · ★橋接":""}</div>`+
+      rows.map(r=>`<div class="t-row"><span>${r[0]}</span><b>${r[1]}</b></div>`).join("");
+    tip.style.opacity=1; positionTip();
+  }
+  let lastMouse={x:0,y:0};
+  document.getElementById("stage").addEventListener("mousemove",ev=>{lastMouse={x:ev.clientX,y:ev.clientY}; if(tip.style.opacity==="1")positionTip();});
+  function positionTip(){ const s=document.getElementById("stage").getBoundingClientRect();
+    let x=lastMouse.x-s.left+16, y=lastMouse.y-s.top+16;
+    if(x+260>s.width)x=lastMouse.x-s.left-260; if(y+110>s.height)y=lastMouse.y-s.top-110;
+    tip.style.left=x+"px"; tip.style.top=y+"px";
+  }
+  function applyHi(){
+    const active=selId||hoverId;
+    if(!active){ nodes.forEach(n=>nodeEls[n.id].classList.remove("dim"));
+      edgeEls.forEach(e=>e.classList.remove("dim","hot")); return; }
+    const keep=adj[active]; keep.add(active);
+    nodes.forEach(n=> nodeEls[n.id].classList.toggle("dim", !keep.has(n.id)));
+    edges.forEach((e,i)=>{ const on=(e.s===active||e.t===active);
+      edgeEls[i].classList.toggle("hot",on); edgeEls[i].classList.toggle("dim",!on); });
+  }
+  function select(id){ selId=id; hoverId=null;
+    nodes.forEach(n=>nodeEls[n.id].classList.toggle("sel",n.id===id));
+    applyHi(); showTip(byId[id]); renderDetail(byId[id]);
+  }
+  function clearSel(){ if(!selId)return; selId=null;
+    nodes.forEach(n=>nodeEls[n.id].classList.remove("sel")); applyHi();
+    tip.style.opacity=0; renderDetail(null);
+  }
+  svg.addEventListener("click",ev=>{ if(!ev.target.closest(".node")) clearSel(); });
+
+  // ---- filters: axis + threshold ----
+  const hidden=new Set(); let thr=0;
+  function applyVis(){
+    nodes.forEach(n=>{ const g=group(n);
+      let vis = !hidden.has(g);
+      if(vis && n.kind==="target" && n.btw<thr) vis=false;
+      nodeEls[n.id].style.display = vis?"":"none";
+    });
+    edges.forEach((e,i)=>{ const a=byId[e.s],b=byId[e.t];
+      const av=nodeEls[a.id].style.display!=="none", bv=nodeEls[b.id].style.display!=="none";
+      edgeEls[i].style.display=(av&&bv)?"":"none";
+    });
+  }
+
+  // ---- inspector: stats, legend, hubs, detail ----
+  function renderStats(){
+    const tg=nodes.filter(n=>n.kind==="target").length;
+    const br=nodes.filter(n=>n.crossAxis).length;
+    const s=[["16","核心通路"],[tg,"AD 靶點"],[edges.length,"交互連結"],[br,"跨軸橋接 ★"]];
+    document.getElementById("stats").innerHTML=s.map(x=>
+      `<div class="stat"><div class="n">${x[0]}</div><div class="k">${x[1]}</div></div>`).join("");
+  }
+  const AXORDER=["immune","itch","microbial","hub","barrier","control","bridge"];
+  const AXNAME={...VIZ.axisLabel, bridge:"跨軸橋接 ★"};
+  const AXCOL={...VIZ.axisColor, bridge:"#d4a017"};
+  function renderLegend(){
+    const counts={}; nodes.forEach(n=>{const g=group(n); counts[g]=(counts[g]||0)+1;});
+    const el=document.getElementById("legend");
+    el.innerHTML=AXORDER.filter(g=>counts[g]).map(g=>
+      `<div class="lg-chip${g==="bridge"?" bridge":""}" data-g="${g}">
+        <span class="dot" style="background:${AXCOL[g]}"></span>
+        <span class="nm">${AXNAME[g]}</span><span class="ct">${counts[g]}</span></div>`).join("");
+    el.querySelectorAll(".lg-chip").forEach(chip=>chip.onclick=()=>{
+      const g=chip.dataset.g; if(hidden.has(g)){hidden.delete(g);chip.classList.remove("off");}
+      else{hidden.add(g);chip.classList.add("off");} applyVis();
+    });
+  }
+  function renderHubs(){
+    const mk=(arr,elId)=>{ const max=Math.max(...arr.map(n=>n.btw));
+      document.getElementById(elId).innerHTML=arr.map((n,i)=>
+        `<div class="hub" data-id="${n.id}">
+           <span class="rk">${i+1}</span>
+           <span class="lb" style="color:${n.color}">${n.label}${n.crossAxis?'<span class="star">★</span>':''}</span>
+           <span class="bw">${n.btw.toFixed(3)}</span>
+           <span class="bar"><i style="width:${(n.btw/max*100).toFixed(0)}%"></i></span>
+         </div>`).join("");
+      document.getElementById(elId).querySelectorAll(".hub").forEach(h=>h.onclick=()=>{
+        const n=byId[h.dataset.id]; select(n.id); centerOn(n);
+      });
+    };
+    mk(nodes.filter(n=>n.kind==="target").sort((a,b)=>b.btw-a.btw).slice(0,10),"hubTargets");
+    mk(nodes.filter(n=>n.kind==="pathway").sort((a,b)=>b.btw-a.btw).slice(0,6),"hubPathways");
+  }
+  function centerOn(n){ const r=svg.getBoundingClientRect();
+    view.tx=r.width/2-n.x*view.k; view.ty=r.height/2-n.y*view.k; apply(); }
+  function renderDetail(n){
+    const d=document.getElementById("detail");
+    if(!n){ d.className="empty"; d.textContent="點擊任一節點查看詳情"; return; }
+    d.className="";
+    const rows = n.kind==="pathway"
+      ? [["betweenness 中心性",n.btw.toFixed(4)],["degree 中心性",n.degCent.toFixed(4)],
+         ["連接 AD 靶點",n.deg],["通路覆蓋率",(n.coverage*100).toFixed(0)+"%"],["KEGG ID",n.id]]
+      : [["betweenness 中心性",n.btw.toFixed(4)],["degree 中心性",n.degCent.toFixed(4)],
+         ["跨通路數",n.nPath],["AD 關聯分數",(n.score??0).toFixed(3)],
+         ["OT 分數",n.ot!=null?n.ot.toFixed(3):"—"]];
+    const neigh=[...adj[n.id]].map(id=>byId[id]).sort((a,b)=>b.btw-a.btw);
+    d.innerHTML=`
+      <div class="d-head"><span class="d-dot" style="background:${n.color}"></span>
+        <div><div class="d-name">${n.label}</div>
+        <div class="d-kind">${n.kind==="pathway"?"KEGG PATHWAY":"AD TARGET"} · ${n.axisLabel}</div></div></div>
+      ${n.kind==="pathway"?`<div style="font-size:12.5px;color:var(--ink-dim);margin-bottom:11px">${n.fullName}</div>`:""}
+      ${n.crossAxis?`<div style="margin-bottom:12px"><span class="d-tag">★ 跨軸橋接靶點</span></div>`:""}
+      <div class="d-grid">${rows.map(r=>`<span class="kk">${r[0]}</span><span class="vv">${r[1]}</span>`).join("")}</div>
+      <div class="conn"><div class="cl">連接節點 · ${neigh.length}</div>
+        ${neigh.map(m=>`<span class="pill" data-id="${m.id}"><span class="pd" style="background:${m.color}"></span>${m.label}</span>`).join("")}</div>`;
+    d.querySelectorAll(".pill").forEach(p=>p.onclick=()=>{const m=byId[p.dataset.id];select(m.id);centerOn(m);});
+  }
+
+  // threshold slider
+  const btwMax=Math.max(...nodes.filter(n=>n.kind==="target").map(n=>n.btw));
+  document.getElementById("thr").addEventListener("input",e=>{
+    const pct=+e.target.value; thr=pct/100*btwMax;
+    document.getElementById("thrv").textContent= pct===0?"all":thr.toFixed(3);
+    applyVis();
+  });
+  // labels toggle
+  let labelsOn=true;
+  document.getElementById("tlabels").onclick=function(){ labelsOn=!labelsOn;
+    this.classList.toggle("on",labelsOn);
+    gNodes.querySelectorAll(".lbl").forEach(l=>l.style.display=labelsOn?"":"none");
+  };
+
+  // init
+  renderStats(); renderLegend(); renderHubs(); renderDetail(null);
+  paint(); fit();
+  window.addEventListener("resize",()=>{ apply(); });
+})();
+</script>

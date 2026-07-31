@@ -1,0 +1,47 @@
+# ---- macOS ----
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# ---- Windows ----
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ---- Editors / IDE ----
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ---- Node / 工具鏈（目前純前端無建置，未來若加入 esbuild 等工具會用到）----
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+.npm/
+
+# ---- 環境變數 / 秘密 ----
+.env
+.env.*
+!.env.example
+
+# ---- 建置產物 / 打包輸出 ----
+dist/
+build/
+*.bundle.js
+
+# ---- 日誌 / 暫存 ----
+*.log
+tmp/
+.cache/
+
+# ---- 研究來源資料（大檔；內容已烘焙進 js/mock/moaDocs.js，App 執行不需要） ----
+# 要重跑 tools/build_moadocs.mjs 才需要此資料夾在本機
+/2026*
+
+~$*
