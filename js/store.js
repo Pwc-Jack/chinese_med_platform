@@ -2,12 +2,16 @@
 // 全域狀態 + localStorage 持久化 + 簡易 pub/sub
 // ============================================================
 import { seedState } from './seed.js';
-import { buildDocs, cloneDocSet } from './mock/docTemplates.js';
-import { stageConfig } from './config/pipelineStages.js';
+import { buildDocs, cloneDocSet, DOC_TEMPLATES } from './mock/docTemplates.js';
+import { stageConfig, stagesOfScenario, makeStageInstances, inferScenarioKey } from './config/pipelineStages.js';
 
 // ResearchFlow 通用版：移除外泌體相關（獨立 localStorage KEY）
-const KEY = 'rf_demo_state_v5';
+// v6：導入三種研究情境（scenarioKey），各情境的 stage 陣列長度與順序不同，
+//     v5 的 5 步陣列與任一新情境都對不上位置，故換 KEY 讓舊 state 失效重新 seed。
+const KEY = 'rf_demo_state_v6';
 const subs = new Set();
+
+const DOC_KEYS = ['moa', 'indication', 'compound', 'pathogenesis', 'wetlabProposal', 'rwd', 'clinical'];
 
 function clone(o) { return JSON.parse(JSON.stringify(o)); }
 
@@ -26,16 +30,33 @@ function migrate(s) {
     if (!p.parentId) p.parentId = p.parentId || null;
     if (!p.updatedAt) p.updatedAt = p.createdAt || new Date().toISOString();
     if (!p.name) p.name = `${p.researchName}｜${p.branchName}`;
+    if (p.compoundName === undefined) p.compoundName = null;
+    if (p.indicationName === undefined) p.indicationName = null;
     if (!p.docs) p.docs = {};
-    ['moa', 'indication', 'pathogenesis', 'wetlabProposal', 'rwd', 'clinical'].forEach((k) => { if (!p.docs[k]) p.docs[k] = cloneDocSet(k); });
-    // 適應症由「人工填寫」改為文件式步驟前，docs.indication 是 6 步的 AD landscape 佔位樣板；
-    // 新樣板（七白散反向適應症探索）是 7 步，步數不符就換掉，否則 docstage 會渲染出舊內容。
-    if (!Array.isArray(p.docs.indication.steps) || p.docs.indication.steps.length !== 7) {
-      p.docs.indication = cloneDocSet('indication');
+    DOC_KEYS.forEach((k) => {
+      // 文件模板在開發期會改步數；步數不符就整份換掉，否則 docstage 會渲染出舊內容。
+      const tpl = DOC_TEMPLATES[k];
+      const cur = p.docs[k];
+      const bad = !cur || !Array.isArray(cur.steps)
+        || (tpl && Array.isArray(tpl.steps) && cur.steps.length !== tpl.steps.length);
+      if (bad) p.docs[k] = cloneDocSet(k);
+    });
+
+    // 研究情境：舊資料沒有 scenarioKey，依 stage key 集合反推
+    if (!p.scenarioKey) p.scenarioKey = inferScenarioKey(p);
+    // stage 陣列與情境定義不符（手動搬資料 / SCENARIOS 改版）→ 依 key 重建，保留跑過的狀態
+    const want = stagesOfScenario(p.scenarioKey);
+    if (!Array.isArray(p.stages) || p.stages.length !== want.length
+        || p.stages.some((st, i) => st.key !== want[i].key)) {
+      const byKey = new Map((p.stages || []).map((st) => [st.key, st]));
+      p.stages = makeStageInstances(p.scenarioKey).map((fresh) => ({ ...fresh, ...(byKey.get(fresh.key) || {}) }));
+      p.currentStageIndex = Math.min(p.currentStageIndex || 0, p.stages.length);
     }
-    (p.stages || []).forEach((st) => {
-      if (st.mode === undefined) st.mode = null;
+
+    p.stages.forEach((st) => {
+      delete st.mode; // v5 的適應症「AI 協助 / 自行輸入」模式，已由情境選擇取代
       if (st.indicationPick === undefined) st.indicationPick = null;
+      if (!Array.isArray(st.compoundPicks)) st.compoundPicks = [];
       if (stageConfig(st.key) && stageConfig(st.key).type === 'approval' && !st.approval) {
         st.approval = { status: 'draft', versionNo: 1, chain: [], currentIndex: 0, submittedBy: null, submittedByName: null, submittedAt: null, versions: [] };
       }

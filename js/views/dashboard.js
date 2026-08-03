@@ -1,6 +1,6 @@
 // 儀表板
 import { getState } from '../store.js';
-import { STAGES } from '../config/pipelineStages.js';
+import { stageConfig, scenarioOf, SCENARIO_LIST, STAGE_DISPLAY_ORDER } from '../config/pipelineStages.js';
 import { miniProgress } from '../components/miniProgress.js';
 import { icon, esc, fmtDate } from '../dom.js';
 
@@ -25,18 +25,40 @@ export function render() {
     stat('系統使用者', s.users.length, `${s.roles.length} 種角色`, 'users'),
   ].join('');
 
-  // 各階段分佈
-  const dist = STAGES.map((cfg, i) => {
-    const cnt = s.pipelines.filter((p) => p.currentStageIndex === i).length;
-    return { label: cfg.short, cnt };
+  // 分佈長條共用版型
+  const bars = (rows) => {
+    const max = Math.max(1, ...rows.map((r) => r.cnt));
+    return rows.map((r) => `
+      <div class="flex" style="gap:12px">
+        <div style="width:96px;font-size:var(--fs-sm);color:var(--text-2)">${esc(r.label)}</div>
+        <div class="progress" style="flex:1"><i style="width:${(r.cnt / max) * 100}%"></i></div>
+        <div class="mono" style="width:24px;text-align:right;color:var(--text-3)">${r.cnt}</div>
+      </div>`).join('');
+  };
+
+  // 階段分佈：三種情境的步驟清單不同，索引已無意義 → 依 stage key 分桶，三種「研究標的」合併成一列
+  const stageCounts = new Map();
+  s.pipelines.forEach((p) => {
+    const k = p.currentStageIndex >= p.stages.length
+      ? '__done__'
+      : (p.stages[p.currentStageIndex].key || '').replace(/^scope_.*/, 'scope');
+    stageCounts.set(k, (stageCounts.get(k) || 0) + 1);
   });
-  const maxCnt = Math.max(1, ...dist.map((d) => d.cnt));
-  const distRows = dist.map((d) => `
-    <div class="flex" style="gap:12px">
-      <div style="width:88px;font-size:var(--fs-sm);color:var(--text-2)">${d.label}</div>
-      <div class="progress" style="flex:1"><i style="width:${(d.cnt / maxCnt) * 100}%"></i></div>
-      <div class="mono" style="width:24px;text-align:right;color:var(--text-3)">${d.cnt}</div>
-    </div>`).join('');
+  const stageLabel = (k) => (k === 'scope' ? '研究標的' : ((stageConfig(k) || {}).short || k));
+  const distRows = bars([
+    ...STAGE_DISPLAY_ORDER
+      .map((k) => (k.startsWith('scope_') ? 'scope' : k))
+      .filter((k, i, a) => a.indexOf(k) === i) // scope_* 去重
+      .filter((k) => stageCounts.get(k))
+      .map((k) => ({ label: stageLabel(k), cnt: stageCounts.get(k) })),
+    ...(stageCounts.get('__done__') ? [{ label: '已完成', cnt: stageCounts.get('__done__') }] : []),
+  ]);
+
+  // 情境分佈
+  const scnRows = bars(SCENARIO_LIST.map((sc) => ({
+    label: sc.label,
+    cnt: s.pipelines.filter((p) => scenarioOf(p).key === sc.key).length,
+  })));
 
   const rows = s.pipelines.map((p) => `<tr class="row-link" onclick="location.hash='#/projects/${p.id}'">
       <td><b>${esc(p.name)}</b><div class="muted" style="font-size:var(--fs-xs)">${esc(p.createdBy)}</div></td>
@@ -60,9 +82,15 @@ export function render() {
           <tbody>${rows || '<tr><td colspan="3" class="muted text-c" style="padding:24px">尚無研究專案</td></tr>'}</tbody>
         </table></div></div>
       </div>
-      <div class="card">
-        <div class="card__head"><h3>階段分佈</h3></div>
-        <div class="card__body"><div class="stack" style="gap:10px">${distRows}</div></div>
+      <div class="stack" style="gap:16px">
+        <div class="card">
+          <div class="card__head"><h3>情境分佈</h3><span class="sub">共 ${s.pipelines.length} 條分支</span></div>
+          <div class="card__body"><div class="stack" style="gap:10px">${scnRows}</div></div>
+        </div>
+        <div class="card">
+          <div class="card__head"><h3>階段分佈</h3><span class="sub">跨情境彙總</span></div>
+          <div class="card__body"><div class="stack" style="gap:10px">${distRows}</div></div>
+        </div>
       </div>
     </div>`;
 

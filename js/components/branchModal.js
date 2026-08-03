@@ -2,7 +2,7 @@
 // 共用「開分支」對話框 — 供詳情頁「開分支」按鈕與 docstage「改 Plan → 開分支」共用
 // ============================================================
 import { findPipeline, getState, update } from '../store.js';
-import { STAGES } from '../config/pipelineStages.js';
+import { stagesOf } from '../config/pipelineStages.js';
 import { buildBranch, nextBranchName } from '../config/branch.js';
 import { openModal, closeModal } from './modal.js';
 import { register, icon, esc, val } from '../dom.js';
@@ -15,7 +15,7 @@ export function openBranchModal(pid, defaultIdx, { onlyDone = false, planEdit = 
   if (!p) return;
   branchCtx = { planEdit };
   const maxIdx = Math.min(p.currentStageIndex, p.stages.length - 1);
-  const options = STAGES
+  const options = stagesOf(p)
     .map((cfg, i) => ({ cfg, i, st: p.stages[i] }))
     .filter(({ i, st }) => (onlyDone ? (st.status === 'done' || i === defaultIdx) : i <= maxIdx))
     .map(({ cfg, i }) => `<option value="${i}" ${i === defaultIdx ? 'selected' : ''}>${i + 1}. ${esc(cfg.short)}</option>`)

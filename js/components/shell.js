@@ -1,12 +1,14 @@
 // ERP 外殼：側邊欄導覽 + 頂部列
 import { getState, currentUser, currentRole } from '../store.js';
 import { icon, esc, initials } from '../dom.js';
+import { KB_INDEX } from '../mock/kbIndex.js';
 
 const NAV = [
   { group: '主功能' },
   { key: 'dashboard', label: '儀表板', icon: 'grid', href: '#/' },
   { key: 'new-pipeline', label: '建立研究', icon: 'plus', href: '#/new-project' },
   { key: 'pipelines', label: '研究流程', icon: 'flow', href: '#/projects', badge: 'activePipelines' },
+  { key: 'kb', label: '知識庫', icon: 'book', href: '#/kb', badge: 'kbCards' },
   { group: '系統' },
   { key: 'admin', label: '系統管理', icon: 'shield', href: '#/admin' },
   { key: 'audit', label: '歷史紀錄', icon: 'clock', href: '#/audit' },
@@ -17,6 +19,7 @@ function badgeValue(name) {
   if (name === 'activePipelines') {
     return s.pipelines.filter((p) => p.currentStageIndex < p.stages.length).length;
   }
+  if (name === 'kbCards') return KB_INDEX.cards.length;
   return 0;
 }
 

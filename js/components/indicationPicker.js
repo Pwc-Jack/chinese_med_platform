@@ -10,6 +10,7 @@
 //   純 DOM 操作，比照 pipelineDetail 的 viewState。
 // ============================================================
 import { INDICATION_CANDIDATES, IND_WEIGHTS, IND_VIEW, composite, gradeTag } from '../mock/indicationCandidates.js';
+import { scoreCell, pmidLink, gateTable } from './pickerParts.js';
 import { register, icon, esc } from '../dom.js';
 
 const pickState = {}; // pid → 候選 id（純 UI 狀態，不持久化）
@@ -25,30 +26,6 @@ export function pickedId(pipeline, stage) {
 // 供 pipelineDetail 的 confirm 動作查表
 export function candidateById(id) {
   return INDICATION_CANDIDATES.find((c) => c.id === id) || null;
-}
-
-const scoreCell = (v) => `<div class="flex" style="gap:8px"><div class="progress" style="width:70px"><i style="width:${v * 100}%"></i></div><span class="mono muted" style="font-size:var(--fs-xs)">${v.toFixed(2)}</span></div>`;
-
-const pmidLink = (id) => `<a class="mono" href="https://pubmed.ncbi.nlm.nih.gov/${esc(id)}/" target="_blank" rel="noopener">${esc(id)}</a>`;
-
-// 四道門檻的得分明細（沿用初步假設的 .hyp-score 表格版型）
-function gateTable(c) {
-  const comp = composite(c.scores);
-  const rows = IND_WEIGHTS.map((d) => {
-    const s = c.scores[d.k] ?? 0;
-    return `<tr>
-      <td>${esc(d.gate)}</td>
-      <td>${esc(d.dim)}<div class="muted" style="font-size:var(--fs-xs)">${esc(d.src)}</div></td>
-      <td class="num">${d.w.toFixed(2)}</td>
-      <td class="num">${s.toFixed(2)}</td>
-      <td class="num">${(d.w * s).toFixed(3)}</td>
-    </tr>`;
-  }).join('');
-  return `<div class="table-wrap"><table class="tbl hyp-score">
-    <thead><tr><th>門檻</th><th>判準（來源）</th><th>權重</th><th>該候選得分</th><th>加權貢獻</th></tr></thead>
-    <tbody>${rows}
-      <tr class="hyp-score__sum"><td colspan="2"><b>綜合分數</b></td><td class="num">1.00</td><td class="num">—</td><td class="num"><b>${comp.toFixed(2)}</b></td></tr>
-    </tbody></table></div>`;
 }
 
 // 證據摘要（效價 / 方向 / 跨藥材 / 安全）
@@ -96,7 +73,7 @@ function candidateRow(c, i, pid, { locked, picked }) {
     <div class="hyp__body">
       <section class="hyp__sec"><h4>證據摘要（Step 6 四道門檻）</h4>${evidenceTable(c)}</section>
       <section class="hyp__sec"><h4>判讀與誠實限制</h4><div class="hyp__narr">${narr}</div></section>
-      <section class="hyp__sec"><h4>綜合分數怎麼得出</h4>${gateTable(c)}</section>
+      <section class="hyp__sec"><h4>綜合分數怎麼得出</h4>${gateTable(IND_WEIGHTS, c.scores, comp)}</section>
     </div>
   </details></div>`;
 }

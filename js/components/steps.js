@@ -1,12 +1,13 @@
 // Pipeline 進度條（Steps）— 顯示每個 stage 狀態；已開始的階段可點擊回顧
-import { STAGES } from '../config/pipelineStages.js';
+import { stageCfgAt } from '../config/pipelineStages.js';
 import { icon } from '../dom.js';
 
 const CLS = { done: 'step--done', active: 'step--active', skipped: 'step--skipped' };
 
+// 迭代 pipeline.stages（不是情境定義）：各情境步數不同，用定義陣列迭代會多畫或讀到 undefined
 export function renderSteps(pipeline, viewIndex, pid) {
-  return `<div class="steps">${STAGES.map((cfg, i) => {
-    const st = pipeline.stages[i];
+  return `<div class="steps">${pipeline.stages.map((st, i) => {
+    const cfg = stageCfgAt(pipeline, i);
     const status = st.enabled === false ? 'skipped' : st.status;
     const cls = CLS[status] || '';
     const dot = status === 'done' ? icon('check') : status === 'skipped' ? '—' : String(i + 1);

@@ -180,5 +180,5 @@ export function confTag(conf) {
 
 // filter 步驟的產出設定：可見代表列數 + 名目總數 + 說明
 export const FILTER_VIEW = {
-  hypothesis: { total: 100, showRows: 12, note: '交叉「致病機轉（AD 靶點/通路/機轉圖）× 作用機轉（六味藥化合物 MoA）」生成 AD 可檢驗假說，依綜合分數排序。點各列可展開完整假說與分數計算。' },
+  hypothesis: { total: 100, showRows: 12, note: '交叉「致病機轉（靶點/通路/機轉圖）× 作用機轉（化合物 MoA）」生成可檢驗假說，依綜合分數排序。點各列可展開完整假說與分數計算。' },
 };

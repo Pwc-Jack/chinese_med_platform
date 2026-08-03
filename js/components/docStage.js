@@ -208,9 +208,9 @@ export function renderDocStage(pipeline, idx, cfg, opts = {}) {
   if (stage.status === 'done') {
     parts.push(docCard(pipeline, store, docs.summary));
     const sumAnchor = `doc-${store}-summary`;
-    // 只有作用機轉的 Paper Outline（七味藥各一份）做成可展開資料夾；致病機轉維持單一條目
+    // Paper Outline 有分節者（作用機轉的七味藥各一份、化合物探索的論文章節）做成可展開資料夾
     const sumEntry = { a: sumAnchor, l: docs.summary.title, key: `${pid}:${store}:summary` };
-    if (store === 'moa') {
+    if (store === 'moa' || store === 'compound') {
       sumEntry.children = outlineChildren(docs.summary.md, sumAnchor);
       sumEntry.fold = `${pid}:${store}:summary-fold`;
     }

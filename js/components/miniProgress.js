@@ -3,11 +3,12 @@
 //   完成 / 略過 = 填色；目前階段 = active（外環強調，圓點下方標階段名）；
 //   未開始 = 空心；尾端顯示百分比。
 // ============================================================
-import { STAGES } from '../config/pipelineStages.js';
+import { stageCfgs } from '../config/pipelineStages.js';
 import { esc } from '../dom.js';
 
 export function miniProgress(pipeline) {
   const stages = pipeline.stages;
+  const cfgs = stageCfgs(pipeline);
   const total = stages.length;
   const cur = pipeline.currentStageIndex;
   const finished = cur >= total;
@@ -15,10 +16,10 @@ export function miniProgress(pipeline) {
   const passed = (st) => st.status === 'done' || st.status === 'skipped' || st.enabled === false;
   const pct = Math.round((stages.filter(passed).length / total) * 100);
   const labelIndex = finished ? total - 1 : cur;
-  const labelText = finished ? '已完成' : (STAGES[cur] ? STAGES[cur].short : '');
+  const labelText = finished ? '已完成' : (cfgs[cur] ? cfgs[cur].short : '');
 
-  const dots = STAGES.map((cfg, i) => {
-    const st = stages[i];
+  const dots = stages.map((st, i) => {
+    const cfg = cfgs[i];
     let cls;
     if (st.enabled === false || st.status === 'skipped') cls = 'skipped';
     else if (st.status === 'done' || i < cur) cls = 'done';

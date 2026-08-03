@@ -44,4 +44,8 @@ tmp/
 # 要重跑 tools/build_moadocs.mjs 才需要此資料夾在本機
 /2026*
 
+# ---- 知識庫來源（獨立的 git repo；內容已烘焙進 js/mock/kbIndex.js 與 kbDocs.js）----
+# 要重跑 tools/build_kb.mjs 才需要此資料夾在本機
+/PharmAI_KB/
+
 ~$*

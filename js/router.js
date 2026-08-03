@@ -5,12 +5,18 @@ import * as pipelines from './views/pipelines.js';
 import * as pipelineDetail from './views/pipelineDetail.js';
 import * as admin from './views/admin.js';
 import * as audit from './views/audit.js';
+import * as kb from './views/knowledgeBase.js';
 
 const ROUTES = [
   { re: /^#?\/?$/,                     navKey: 'dashboard',    render: () => dashboard.render() },
   { re: /^#\/new-project$/,           navKey: 'new-pipeline', render: () => newPipeline.render() },
   { re: /^#\/projects\/([^/]+)$/,     navKey: 'pipelines',    render: (m) => pipelineDetail.render(m[1]) },
   { re: /^#\/projects$/,              navKey: 'pipelines',    render: () => pipelines.render() },
+  // 具體路由必須排在參數路由之前
+  { re: /^#\/kb$/,                    navKey: 'kb',           render: () => kb.renderIndex() },
+  { re: /^#\/kb\/graph$/,             navKey: 'kb',           render: () => kb.renderGraphPage() },
+  { re: /^#\/kb\/q\/([^/]+)$/,        navKey: 'kb',           render: (m) => kb.renderSaved(decodeURIComponent(m[1])) },
+  { re: /^#\/kb\/card\/([^/]+)$/,     navKey: 'kb',           render: (m) => kb.renderCard(decodeURIComponent(m[1])) },
   { re: /^#\/admin$/,                 navKey: 'admin',        render: () => admin.render() },
   { re: /^#\/audit$/,                 navKey: 'audit',        render: () => audit.render() },
 ];

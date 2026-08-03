@@ -2,6 +2,7 @@
 import { getState } from '../store.js';
 import { miniProgress } from '../components/miniProgress.js';
 import { branchesOf } from '../config/branch.js';
+import { scenarioOf } from '../config/pipelineStages.js';
 import { register, rerender, icon, esc, fmtDate } from '../dom.js';
 
 const expanded = new Set(); // 已展開的 researchId
@@ -29,13 +30,15 @@ export function render() {
     const open = expanded.has(rid);
     const sorted = branchesOf(s.pipelines, rid); // 依更新日期新→舊
 
+    const sc = scenarioOf(head);
     const researchRow = `<tr class="row-link" data-action="toggle-research" data-rid="${rid}">
       <td><span class="flex" style="gap:8px;align-items:center">
         <span class="doc-toggle" style="transform:rotate(${open ? 90 : 0}deg);transition:transform .15s">${icon('chevron')}</span>
         <span><b>${esc(head.researchName || head.name)}</b>
           <div class="muted" style="font-size:var(--fs-xs)">建立者 ${esc(head.createdBy)}</div></span>
       </span></td>
-      <td><span class="pill">${icon('layers')} ${branches.length} 條分支</span></td>
+      <td><span class="tag tag--info" title="已知${esc(sc.known)}，求${esc(sc.want)}">${icon(sc.icon)}${esc(sc.label)}</span>
+        <span class="pill" style="margin-left:6px">${icon('layers')} ${branches.length} 條分支</span></td>
       <td class="muted" style="font-size:var(--fs-xs)">${open ? '' : '點擊展開分支'}</td>
       <td class="muted">${fmtDate(latest(branches))}</td>
     </tr>`;
@@ -63,7 +66,7 @@ export function render() {
       </div>
     </div>
     <div class="card"><div class="card__body tight"><div class="table-wrap"><table class="tbl">
-      <thead><tr><th>研究 / 分支</th><th>分支數 / 進度</th><th>狀態</th><th>更新日期</th></tr></thead>
+      <thead><tr><th>研究 / 分支</th><th>情境 / 進度</th><th>狀態</th><th>更新日期</th></tr></thead>
       <tbody>${rows || '<tr><td colspan="4" class="empty">尚無研究</td></tr>'}</tbody>
     </table></div></div></div>`;
 

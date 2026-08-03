@@ -51,6 +51,14 @@ document.addEventListener('change', (e) => {
   if (fn) fn({ ...t.dataset }, e);
 });
 
+// 即時輸入（搜尋框邊打邊查）。用不同的屬性名，避免與上面的 change 委派雙重觸發。
+document.addEventListener('input', (e) => {
+  const t = e.target.closest('[data-action-input]');
+  if (!t) return;
+  const fn = actions[t.dataset.actionInput];
+  if (fn) fn({ ...t.dataset }, e);
+});
+
 // ---- 渲染 ----
 function render() {
   const { navKey, view } = currentRoute();

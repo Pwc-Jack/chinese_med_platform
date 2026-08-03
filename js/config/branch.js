@@ -4,7 +4,7 @@
 //   開分支＝在同一研究內、從某環節分出的子分支（parentId＝來源分支）。
 //   選定環節之前繼承為已完成（凍結副本），選定環節帶入來源內容成為進行中，之後清空重跑。
 // ============================================================
-import { STAGES, makeStageInstances } from './pipelineStages.js';
+import { stagesOf, makeStageInstances } from './pipelineStages.js';
 import { cloneDocSet } from '../mock/docTemplates.js';
 import { currentUser } from '../store.js';
 import { uid } from '../dom.js';
@@ -24,6 +24,7 @@ export function nextBranchName(pipelines, researchId) {
 
 // 回傳一條新的分支 pipeline（同研究、不寫入 store，由呼叫端 push）
 export function buildBranch(src, chosenIndex, { name } = {}) {
+  const defs = stagesOf(src); // 分支永遠沿用母研究的情境（fork 已從 clone 繼承 scenarioKey）
   const fork = clone(src); // 深拷貝（含 docs、stage.approval.versions 快照）
   fork.id = uid('pl');
   fork.researchId = src.researchId;
@@ -35,12 +36,12 @@ export function buildBranch(src, chosenIndex, { name } = {}) {
   fork.updatedAt = fork.createdAt;
   fork.parentId = src.id; // 來源分支
   fork.branchFromIndex = chosenIndex;
-  fork.branchFromKey = STAGES[chosenIndex] ? STAGES[chosenIndex].key : null;
-  fork.branchFromLabel = STAGES[chosenIndex] ? STAGES[chosenIndex].short : '';
+  fork.branchFromKey = defs[chosenIndex] ? defs[chosenIndex].key : null;
+  fork.branchFromLabel = defs[chosenIndex] ? defs[chosenIndex].short : '';
   fork.currentStageIndex = chosenIndex;
 
   fork.stages.forEach((st, i) => {
-    const cfg = STAGES[i];
+    const cfg = defs[i];
     if (i < chosenIndex) {
       // 繼承：凍結為已完成
       st.status = 'done';
@@ -48,11 +49,12 @@ export function buildBranch(src, chosenIndex, { name } = {}) {
       if (st.output == null) st.output = true;
     } else {
       // 選定環節與其後：重置執行狀態
-      const fresh = makeStageInstances()[i];
+      // 必須帶 scenarioKey —— 不帶會拿到預設情境的清單，情境 C 的簽核步驟會被塞成 approval:null 而當掉
+      const fresh = makeStageInstances(src.scenarioKey)[i];
       Object.assign(st, {
         thinking: false, output: null, result: null, uploads: [],
         steps: [], activeStep: 0, plan: null, approval: fresh.approval,
-        mode: null, indicationPick: null,
+        indicationPick: null, compoundPicks: [],
       });
       delete st.trace;
       delete st.planTrace;

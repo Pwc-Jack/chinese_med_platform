@@ -1,7 +1,7 @@
 // 單一 Pipeline 詳情：Steps 進度 + 依 stage type 渲染當前 / 檢視中的階段
 import { getState, findPipeline, update } from '../store.js';
 import { can } from '../config/permissions.js';
-import { STAGES, stageConfig } from '../config/pipelineStages.js';
+import { stageCfgAt, stagesOf, stageConfig, scenarioOf } from '../config/pipelineStages.js';
 import { renderSteps } from '../components/steps.js';
 import { advanceBtn, renderBlocks } from '../components/hitlStage.js';
 import { renderDocStage } from '../components/docStage.js';
@@ -11,6 +11,7 @@ import { renderConsole, streamConsole, traceToggle } from '../components/agentCo
 import { traceFor } from '../mock/agentTraces.js';
 import { CANDIDATES, FILTER_VIEW, confTag, HYP_WEIGHTS, composite } from '../mock/candidates.js';
 import { renderIndicationPicker, candidateById, radioName } from '../components/indicationPicker.js';
+import { renderCompoundPicker, candidateById as compoundById, checkboxName } from '../components/compoundPicker.js';
 import { PROPOSALS, clinicalReport } from '../mock/clinical.js';
 import { buildWetlabProposal } from '../mock/proposalDocs.js';
 import { openBranchModal } from '../components/branchModal.js';
@@ -35,7 +36,8 @@ const tblHtml = (headers, rows) => `<div class="table-wrap"><table class="tbl">
 function inputCountFor(pipeline, idx) {
   for (let i = idx - 1; i >= 0; i--) {
     if (pipeline.stages[i].enabled === false) continue;
-    if (STAGES[i].keepTo) return STAGES[i].keepTo;
+    const cfg = stageCfgAt(pipeline, i);
+    if (cfg && cfg.keepTo) return cfg.keepTo;
   }
   return null;
 }
@@ -186,115 +188,112 @@ function renderAnalysis(pipeline, vi, cfg, allowed, uploadAllowed) {
 }
 
 // 下游語料以 AD 為例；若使用者選了其他適應症，誠實標註而不假裝內容會跟著換
+// （不看步驟位置：情境 A 的適應症要到探索步驟跑完才有值，B/C 在第一步就有）
 const AD_LIKE = /異位性皮膚炎|atopic|\bAD\b/i;
-function corpusNote(pipeline, vi) {
+function corpusNote(pipeline) {
   const name = pipeline.indicationName;
-  if (vi < 1 || !name || AD_LIKE.test(name)) return '';
+  if (!name || AD_LIKE.test(name)) return '';
   return `<div class="callout callout--warning mb-2">${icon('warn')}<div>本示範的致病機轉 / 作用機轉語料以<b>異位性皮膚炎</b>為例；本研究專案已選定的適應症為 <b>${esc(name)}</b>。實際執行時 Agent 會以該適應症重跑，此處內容僅供流程演示。</div></div>`;
 }
 
 function renderStagePanel(pipeline, vi, allowed, uploadAllowed) {
-  const cfg = STAGES[vi];
+  const cfg = stagesOf(pipeline)[vi] || stageCfgAt(pipeline, vi);
   const stage = pipeline.stages[vi];
   if (stage.status === 'locked') {
     return `<div class="empty">${icon('clock')}<div>此階段尚未開始，請先完成前面的步驟。</div></div>`;
   }
   switch (cfg.type) {
-    case 'indication': return renderIndicationStage(pipeline, vi, cfg, allowed); // 適應症：先選模式（AI 協助 / 自行輸入）
-    case 'docstage': return corpusNote(pipeline, vi) + renderDocStage(pipeline, vi, cfg); // 致病機轉 / 作用機轉：每條 Pipeline 各自可編輯文件
-    case 'approval': return renderApprovalStage(pipeline, vi, cfg); // Wet Lab / 學術型IRB / 臨床驗證 提案（含審核）
+    case 'scope': return renderScope(pipeline, vi, cfg, allowed); // 研究標的：依情境填 1–2 個欄位
+    case 'discovery': return corpusNote(pipeline) + renderDiscovery(pipeline, vi, cfg, allowed); // 適應症 / 化合物探索
+    case 'docstage': return corpusNote(pipeline) + renderDocStage(pipeline, vi, cfg); // 致病機轉 / 作用機轉：每條 Pipeline 各自可編輯文件
+    case 'approval': return renderApprovalStage(pipeline, vi, cfg); // Wet Lab 提案（含審核）
     case 'analysis': return renderAnalysis(pipeline, vi, cfg, allowed, uploadAllowed); // 結果上傳 → 分析產出
-    case 'filter': return corpusNote(pipeline, vi) + renderFilter(pipeline, vi, cfg, allowed, uploadAllowed);
+    case 'filter': return corpusNote(pipeline) + renderFilter(pipeline, vi, cfg, allowed, uploadAllowed);
     default: return '';
   }
 }
 
-// ---------- 適應症（indication）：模式選擇 → AI 協助（docstage + 候選擇一）或自行輸入 ----------
-// 舊資料 / 種子資料沒有 mode 欄位，用執行痕跡推導：有 docstage 痕跡＝當年不可能發生 → 視為 AI；
-// 已完成但無痕跡＝舊版的「自行輸入」；其餘（尚在進行且無痕跡）＝還沒選。
-function indicationMode(stage) {
-  if (stage.mode === 'ai' || stage.mode === 'manual') return stage.mode;
-  if ((stage.steps && stage.steps.length) || stage.planTrace) return 'ai';
-  if (stage.status === 'done' || stage.status === 'skipped') return 'manual';
-  return null;
-}
+// ---------- 研究標的設定（scope）：依情境填 1–2 個欄位 ----------
+// 「使用者已知什麼」在這一步具體落地：A 只填化合物、B 只填適應症、C 兩個都填。
+const SCOPE_FIELDS = {
+  compound: {
+    prop: 'compoundName',
+    label: '研究配方 / 化合物',
+    def: '七白散（白朮、白芨、白蘞、白茯苓、白附子、白芷、細辛）',
+    placeholder: '輸入已知的配方或化合物，例如：七白散',
+    hint: '後續靶點譜與作用機轉皆以此配方的化合物池為研究範疇。',
+  },
+  indication: {
+    prop: 'indicationName',
+    label: '研究適應症',
+    def: '異位性皮膚炎 (AD)',
+    placeholder: '輸入要研究的適應症，例如：異位性皮膚炎 (AD)',
+    hint: '此適應症會作為後續所有步驟的研究範疇。',
+  },
+};
+const scopeFieldId = (pid, f) => `scope-${pid}-${f}`;
 
-function renderIndicationStage(pipeline, vi, cfg, allowed) {
-  const stage = pipeline.stages[vi];
-  const mode = indicationMode(stage);
-  if (mode === 'manual') return renderIndicationManual(pipeline, vi, cfg, allowed);
-  if (mode === 'ai') return renderIndicationAi(pipeline, vi, cfg, allowed);
-  return renderIndicationModeChoice(pipeline, vi, cfg, allowed);
-}
-
-// 開場：讓使用者決定要不要讓 AI 協助
-function renderIndicationModeChoice(pipeline, vi, cfg, allowed) {
-  const pid = pipeline.id;
-  const dis = allowed ? '' : 'disabled title="需研究員以上權限"';
-  const opt = (mode, ic, title, desc) => `<button class="btn ind-mode-btn" data-action="ind-mode" data-pid="${pid}" data-idx="${vi}" data-mode="${mode}" ${dis}>
-    <span class="ind-mode-btn__ic">${icon(ic)}</span>
-    <span class="ind-mode-btn__txt"><b>${esc(title)}</b><span class="muted">${esc(desc)}</span></span>
-    ${icon('chevron')}
-  </button>`;
-  return `
-    <div class="callout callout--info mb-2">${icon('info')}<div>${esc(cfg.subtitle)}。<br>若還不確定要研究什麼適應症，可讓 Agent 從配方的化合物反推潛能空間；若已有明確目標，直接輸入即可。</div></div>
-    <div class="ind-mode">
-      ${opt('ai', 'cpu', '讓 AI 協助尋找適應症', '跑反向 pipeline：化合物池 → 靶點譜 → 疾病反查 → 泛靶點過濾 → 機轉背書 → 分級總表，最後從候選清單擇一')}
-      ${opt('manual', 'edit', '自行輸入適應症', '已有明確研究目標，直接指定本專案的適應症範疇')}
-    </div>`;
-}
-
-// AI 模式：交給共用的 docstage 渲染；跑完後在 done 視圖尾端插入候選清單取代「進入下一步」
-function renderIndicationAi(pipeline, vi, cfg, allowed) {
-  const stage = pipeline.stages[vi];
-  const pid = pipeline.id;
-  const isCurrent = vi === pipeline.currentStageIndex;
-  // 確認計畫前都還能改主意；一旦開跑就不再提供切換（避免丟掉已產出的內容）
-  const switchRow = ['active', 'plan_review'].includes(stage.status) && !stage.thinking && allowed
-    ? `<div class="ind-switch">改變主意了？<button class="btn btn--ghost btn--sm" data-action="ind-mode" data-pid="${pid}" data-idx="${vi}" data-mode="manual">${icon('edit')}改為自行輸入</button></div>`
-    : '';
-
-  if (stage.status === 'done') {
-    // 唯一的前進路徑是挑選清單裡的「確認此適應症」，所以壓掉 docstage 預設的「進入下一步」
-    return renderDocStage(pipeline, vi, cfg, {
-      hideAdvance: true,
-      doneTail: {
-        html: renderIndicationPicker(pipeline, vi, { locked: !isCurrent, allowed }),
-        entry: { a: 'pick-indication', l: '選定適應症', key: `${pid}:indication:pick` },
-      },
-    });
-  }
-  return renderDocStage(pipeline, vi, cfg) + switchRow;
-}
-
-// 自行輸入：維持原本的表單行為（確認 → done → 另一顆「進入下一步」）
-function renderIndicationManual(pipeline, vi, cfg, allowed) {
+function renderScope(pipeline, vi, cfg, allowed) {
   const stage = pipeline.stages[vi];
   const isCurrent = vi === pipeline.currentStageIndex;
   const pid = pipeline.id;
   const dis = allowed ? '' : 'disabled title="需研究員以上權限"';
-  const value = pipeline.indicationName || '異位性皮膚炎 (AD)';
-  const fieldId = `indication-${pid}`;
+  const sc = scenarioOf(pipeline);
+  const fields = cfg.fields || [];
 
   if (stage.status === 'done') {
+    const items = fields.map((f) => {
+      const fd = SCOPE_FIELDS[f];
+      return `<li><b>${esc(fd.label)}</b>：${esc(pipeline[fd.prop] || '—')}</li>`;
+    }).join('');
     return `
-      <div class="callout callout--success mb-2">${icon('check')}<div>本研究專案的適應症已設定為 <b>${esc(value)}</b>。後續致病機轉、作用機轉、初步假設皆以此適應症為研究範疇。</div></div>
+      <div class="callout callout--success mb-2">${icon('check')}<div>本研究專案的標的已設定：<ul style="margin:6px 0 0;padding-left:18px">${items}</ul></div></div>
       <div class="btn-row">
-        ${isCurrent ? `<button class="btn" data-action="edit-indication" data-pid="${pid}" data-idx="${vi}" ${dis}>${icon('edit')}修改適應症</button>` : ''}
+        ${isCurrent ? `<button class="btn" data-action="edit-scope" data-pid="${pid}" data-idx="${vi}" ${dis}>${icon('edit')}修改研究標的</button>` : ''}
         ${isCurrent ? advanceBtn(pid, allowed) : ''}
       </div>`;
   }
 
+  const inputs = fields.map((f) => {
+    const fd = SCOPE_FIELDS[f];
+    const value = pipeline[fd.prop] || fd.def;
+    return `<div class="field"><label>${esc(fd.label)} *</label>
+      <input class="input" id="${scopeFieldId(pid, f)}" value="${esc(value)}" placeholder="${esc(fd.placeholder)}" />
+      <div class="hint">${esc(fd.hint)}</div>
+    </div>`;
+  }).join('');
+
   return `
-    <div class="callout callout--info mb-2">${icon('info')}<div>${esc(cfg.subtitle)}。</div></div>
-    <div class="field"><label>研究適應症</label>
-      <input class="input" id="${fieldId}" value="${esc(value)}" placeholder="輸入要研究的適應症，例如：異位性皮膚炎 (AD)" />
-      <div class="hint">此適應症會作為後續所有步驟的研究範疇。</div>
-    </div>
+    <div class="callout callout--info mb-2">${icon('info')}<div>
+      本研究採「<b>${esc(sc.label)}</b>」情境：你已知的是<b>${esc(sc.known)}</b>，想得到的是<b>${esc(sc.want)}</b>。<br>${esc(cfg.subtitle)}。
+    </div></div>
+    ${inputs}
     <div class="btn-row">
-      <button class="btn btn--primary" data-action="set-indication" data-pid="${pid}" data-idx="${vi}" ${dis}>${icon('check')}確認適應症</button>
-    </div>
-    <div class="ind-switch">還不確定要研究什麼？<button class="btn btn--ghost btn--sm" data-action="ind-mode" data-pid="${pid}" data-idx="${vi}" data-mode="ai" ${dis}>${icon('cpu')}改用 AI 協助尋找</button></div>`;
+      <button class="btn btn--primary" data-action="set-scope" data-pid="${pid}" data-idx="${vi}" ${dis}>${icon('check')}確認研究標的</button>
+    </div>`;
+}
+
+// ---------- 探索步驟（discovery）：docstage 跑完 → 尾端接分級候選清單 ----------
+// 適應症探索與化合物探索共用同一套流程，只換 picker。
+const PICKERS = {
+  indication: { render: renderIndicationPicker, anchor: 'pick-indication', label: '選定適應症' },
+  compound: { render: renderCompoundPicker, anchor: 'pick-compound', label: '選定候選化合物' },
+};
+
+function renderDiscovery(pipeline, vi, cfg, allowed) {
+  const stage = pipeline.stages[vi];
+  if (stage.status !== 'done') return renderDocStage(pipeline, vi, cfg);
+  const isCurrent = vi === pipeline.currentStageIndex;
+  const pk = PICKERS[cfg.pickerKind];
+  if (!pk) return renderDocStage(pipeline, vi, cfg);
+  // 唯一的前進路徑是候選清單裡的「確認」，所以壓掉 docstage 預設的「進入下一步」
+  return renderDocStage(pipeline, vi, cfg, {
+    hideAdvance: true,
+    doneTail: {
+      html: pk.render(pipeline, vi, { locked: !isCurrent, allowed }),
+      entry: { a: pk.anchor, l: pk.label, key: `${pipeline.id}:${cfg.storeKey}:pick` },
+    },
+  });
 }
 
 // ---------- 主 render ----------
@@ -309,7 +308,8 @@ export function render(pid) {
   let vi = viewState[pid];
   if (vi == null) vi = Math.min(p.currentStageIndex, p.stages.length - 1);
   vi = Math.max(0, Math.min(vi, p.stages.length - 1));
-  const cfg = STAGES[vi];
+  const cfg = stagesOf(p)[vi] || stageCfgAt(p, vi);
+  const sc = scenarioOf(p);
   const stage = p.stages[vi];
   const doneCount = p.stages.filter((s) => s.status === 'done' || s.status === 'skipped').length;
 
@@ -328,7 +328,8 @@ export function render(pid) {
     <div class="page-head">
       <div>
         <h1>${esc(p.researchName)}</h1>
-        <div class="sub flex" style="gap:8px;margin-top:6px;align-items:center">
+        <div class="sub flex" style="gap:8px;margin-top:6px;align-items:center;flex-wrap:wrap">
+          <span class="tag tag--info" title="研究情境：已知${esc(sc.known)}，求${esc(sc.want)}">${icon(sc.icon)}${esc(sc.label)}</span>
           <span class="tag">${icon('layers')}${esc(p.branchName)}</span>
           ${can('pipeline.create') ? `<button class="btn btn--ghost btn--sm" data-action="rename-branch" data-pid="${pid}" title="分支改名">${icon('edit')}</button>` : ''}
           <span class="muted">建立者 ${esc(p.createdBy)} · ${fmtDate(p.createdAt)}</span>
@@ -390,7 +391,7 @@ function advanceFrom(pid, { pass = false } = {}) {
 
 // filter / analysis：串流終端 → 完成後標記 done 並保存 trace 供回看
 function runStage(pid, idx) {
-  const cfg = STAGES[idx];
+  const cfg = stageCfgAt(findPipeline(pid), idx);
   const traceKey = cfg.outputKey || cfg.key; // analysis 沿用 rwd/clinical 的產出紀錄
   const lines = traceFor(traceKey, 'run');
   withStage(pid, idx, (p, st) => { st.thinking = true; });
@@ -409,25 +410,26 @@ register({
     }
   },
 
-  // ---- MOA / 適應症（docstage）的產計畫、逐步核對、編輯、審計動作在 components/docStage.js ----
+  // ---- 探索 / 機轉（docstage）的產計畫、逐步核對、編輯、審計動作在 components/docStage.js ----
 
-  // ---- 適應症：選模式（AI 協助 / 自行輸入），確認計畫前都能改主意 ----
-  'ind-mode': (ds) => {
-    withStage(ds.pid, Number(ds.idx), (p, st) => { st.mode = ds.mode; st.thinking = false; });
+  // ---- 研究標的設定：確認 / 修改 ----
+  'set-scope': (ds) => {
+    const idx = Number(ds.idx);
+    const cfg = stageCfgAt(findPipeline(ds.pid), idx);
+    const entries = (cfg.fields || []).map((f) => [SCOPE_FIELDS[f], (val(scopeFieldId(ds.pid, f)) || '').trim()]);
+    const miss = entries.find(([, v]) => !v);
+    if (miss) { toast(`請輸入${miss[0].label}`, 'error'); return; }
+    withStage(ds.pid, idx, (p, st) => {
+      entries.forEach(([fd, v]) => { p[fd.prop] = v; });
+      st.status = 'done'; st.output = true; st.result = true;
+    });
+    toast('已設定研究標的', 'success');
   },
-
-  // ---- 適應症（自行輸入）：確認 / 修改 ----
-  'set-indication': (ds) => {
-    const name = (val(`indication-${ds.pid}`) || '').trim();
-    if (!name) { toast('請輸入適應症', 'error'); return; }
-    withStage(ds.pid, Number(ds.idx), (p, st) => { p.indicationName = name; st.status = 'done'; st.output = true; st.result = true; });
-    toast('已設定適應症', 'success');
-  },
-  'edit-indication': (ds) => {
+  'edit-scope': (ds) => {
     withStage(ds.pid, Number(ds.idx), (p, st) => { st.status = 'active'; });
   },
 
-  // ---- 適應症（AI 協助）：從分級候選清單擇一 → 寫入專案適應症並前進 ----
+  // ---- 適應症探索：從分級候選清單擇一 → 寫入專案適應症並前進 ----
   'confirm-indication': (ds) => {
     const el = document.querySelector(`input[name="${radioName(ds.pid)}"]:checked`);
     const c = el ? candidateById(el.value) : null;
@@ -436,6 +438,18 @@ register({
     withStage(ds.pid, Number(ds.idx), (p, st) => { p.indicationName = c.name; st.indicationPick = c.id; });
     advanceFrom(ds.pid);
     toast(`已將研究適應症設為「${c.name}」`, 'success');
+    rerender();
+  },
+
+  // ---- 化合物探索：從分級候選清單複選 → 寫入專案化合物標的並前進 ----
+  'confirm-compound': (ds) => {
+    const ids = [...document.querySelectorAll(`input[name="${checkboxName(ds.pid)}"]:checked`)].map((el) => el.value);
+    const picks = ids.map(compoundById).filter(Boolean).filter((c) => !c.culled);
+    if (!picks.length) { toast('請至少勾選一個候選化合物', 'error'); return; }
+    const label = picks.map((c) => c.name).join('、');
+    withStage(ds.pid, Number(ds.idx), (p, st) => { p.compoundName = label; st.compoundPicks = picks.map((c) => c.id); });
+    advanceFrom(ds.pid);
+    toast(`已選定 ${picks.length} 項候選，將於作用機轉步驟驗證`, 'success');
     rerender();
   },
 
