@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>batch2_pathways.md</title>
+<style>:root{--brand:#d04a02;--bg:#f5f4f2;--surface:#fff;--surface-2:#faf9f8;--border:#e8e6e3;
+  --border-strong:#d1cecb;--neutral-bg:#f0efed;--text:#2d2d2d;--text-2:#545454;--text-3:#8c8c8c;
+  --mono:"SF Mono","JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);line-height:1.6;
+  font-family:"Inter","PingFang TC","Microsoft JhengHei","Noto Sans TC",system-ui,sans-serif}
+header{background:var(--surface);border-bottom:1px solid var(--border);padding:14px 24px;
+  display:flex;align-items:center;gap:16px;flex-wrap:wrap;position:sticky;top:0;z-index:5}
+.tag{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--text-3)}
+h1.fname{margin:2px 0 0;font-size:17px;font-weight:650;word-break:break-all}
+.path{font-size:12px;color:var(--text-3);word-break:break-all;margin-top:3px}
+.spacer{margin-left:auto}
+a.btn,button.btn{display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:7px;
+  background:var(--brand);color:#fff;text-decoration:none;font-size:13px;font-weight:550;
+  white-space:nowrap;border:none;cursor:pointer;font-family:inherit}
+.seg{display:flex;border:1px solid var(--border-strong);border-radius:7px;overflow:hidden}
+.seg button{background:var(--surface);color:var(--text-2);border:none;padding:7px 14px;
+  font-size:13px;font-family:inherit;cursor:pointer}
+.seg button+button{border-left:1px solid var(--border)}
+.seg button.on{background:var(--brand);color:#fff}
+main{padding:28px 24px 64px;max-width:960px;margin:0 auto}
+.note{background:#fdf2e0;border:1px solid #f3d9a8;color:#8a5a00;border-radius:8px;
+  padding:11px 15px;font-size:13px;margin-bottom:18px}
+
+/* 原始碼檢視 */
+pre.raw{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:20px;
+  overflow-x:auto;font-size:12.5px;line-height:1.65;white-space:pre-wrap;word-break:break-word;
+  font-family:var(--mono)}
+
+/* 閱讀檢視（比照 app 的 .md-body） */
+.md-body{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:32px 36px}
+.md-body>:first-child{margin-top:0}
+.md-body h1{font-size:23px;margin:22px 0 10px}
+.md-body h2{font-size:18px;margin:22px 0 8px;padding-bottom:6px;border-bottom:1px solid var(--border)}
+.md-body h3{font-size:15.5px;margin:18px 0 6px}
+.md-body h4,.md-body h5,.md-body h6{font-size:14px;margin:14px 0 4px}
+.md-body p{margin:0 0 11px;color:var(--text-2)}
+.md-body ul,.md-body ol{margin:8px 0 12px;padding-left:24px;color:var(--text-2)}
+.md-body li{margin:4px 0}
+.md-body blockquote{border-left:3px solid var(--border-strong);margin:12px 0;padding:8px 16px;
+  color:var(--text-3);background:var(--surface-2);border-radius:0 8px 8px 0}
+.md-body hr{border:none;border-top:1px solid var(--border);margin:22px 0}
+.md-body a{color:var(--brand);text-decoration:underline}
+.md-body code{font-family:var(--mono);font-size:.88em;background:var(--neutral-bg);
+  padding:1px 5px;border-radius:4px}
+.md-body pre.code-block{background:#0f1729;color:#e6edf7;padding:14px 16px;border-radius:8px;
+  overflow:auto;font-family:var(--mono);font-size:12px;margin:12px 0;line-height:1.6}
+.md-body pre.code-block code{background:none;padding:0;color:inherit}
+.md-body .table-wrap{overflow-x:auto;margin:12px 0}
+.md-body table.tbl{width:100%;border-collapse:collapse;font-size:13px}
+.md-body table.tbl th,.md-body table.tbl td{border:1px solid var(--border);padding:7px 11px;
+  text-align:left;vertical-align:top}
+.md-body table.tbl th{background:var(--surface-2);font-weight:600;white-space:nowrap}
+.md-body table.tbl tr:nth-child(even) td{background:#fcfcfb}
+
+/* 兩種檢視切換 */
+body:not(.raw-mode) #raw{display:none}
+body.raw-mode #read{display:none}
+
+ul.files{list-style:none;padding:0;margin:0;background:var(--surface);
+  border:1px solid var(--border);border-radius:10px;overflow:hidden}
+ul.files li{border-bottom:1px solid var(--border)}
+ul.files li:last-child{border-bottom:none}
+ul.files a{display:flex;gap:12px;padding:11px 18px;text-decoration:none;color:var(--text);font-size:13.5px}
+ul.files a:hover{background:var(--bg)}
+ul.files .sz{margin-left:auto;color:var(--text-3);font-size:12px}</style>
+</head>
+<body>
+<header><div>
+      <div class="tag">來源檔案 · 2.9 KB</div>
+      <h1 class="fname">batch2_pathways.md</h1>
+      <div class="path">Research/20260709_chinese_medicine_demo/20260714_ad-pathogenesis-batch</div>
+    </div><div class="spacer"></div><div class="seg">
+      <button id="t-read" class="on" type="button">閱讀</button>
+      <button id="t-raw" type="button">原始碼</button>
+    </div><a class="btn" href="batch2_pathways.md" download>下載原始檔</a></header>
+<main>
+<div id="read" class="md-body"><hr><p>session_id: "20260714_ad-pathogenesis-batch"<br>run: "A"<br>batch: 2<br>date: "2026-07-14"<br>status: "complete"</p><hr><h1>Batch 2 — Pathway 庫(L1:KEGG+Reactome+WikiPathways)</h1><blockquote>Run: <strong>A — 致病機轉 Pathogenesis</strong><br>前一步:<a href="batch1_opentargets.md.html" target="_blank" rel="noreferrer">Batch 1 — Open Targets 骨架</a><br>下一步:Batch 3 — 證據增補(STRING+GWAS+文獻)</blockquote><h2>這個 Batch 做了什麼</h2><p>即時呼叫 KEGG REST API 抓取 16 條 AD 核心通路(H01358 官方關聯 3 條 + 免疫學共識核心通路 13 條)的基因清單,並用 Reactome ContentService REST API 補上 KEGG 未涵蓋的屏障軸通路(cornified envelope formation),與 Batch 1 的 3,207 個 Open Targets 靶點做 join,算出每條通路裡有多少基因是 AD 關聯靶點。</p><h2>資料來源狀態</h2>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>來源</th><th>狀態</th><th>說明</th></tr></thead><tbody><tr><td>KEGG</td><td>✅ 成功</td><td>16 條通路,REST API 即時呼叫</td></tr><tr><td>Reactome</td><td>✅ 成功</td><td>1 條通路(cornified envelope,補屏障軸缺口)</td></tr><tr><td>WikiPathways</td><td>⚠️ 無法使用</td><td>Legacy web API 回傳 404(對方架構已變更)——與上一輪(20260630)及 acne session(20260708)的發現一致,非本次拉取失誤。KEGG+Reactome 已足夠覆蓋 pathway 層,不阻塞後續 Batch</td></tr></tbody></table></div>
+<h2>KEGG 通路(依 AD 靶點覆蓋數排序)</h2>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>Pathway ID</th><th>名稱</th><th>總基因數</th><th>AD 靶點數</th><th>覆蓋率</th></tr></thead><tbody><tr><td>hsa04060</td><td>Cytokine-cytokine receptor interaction</td><td>298</td><td>198</td><td>66.4%</td></tr><tr><td>hsa04151</td><td>PI3K-Akt signaling pathway</td><td>361</td><td>158</td><td>43.8%</td></tr><tr><td>hsa04080</td><td>Neuroactive ligand-receptor interaction</td><td>371</td><td>139</td><td>37.5%</td></tr><tr><td>hsa04630</td><td>JAK-STAT signaling pathway</td><td>168</td><td>105</td><td>62.5%</td></tr><tr><td>hsa04062</td><td>Chemokine signaling pathway</td><td>193</td><td>94</td><td>48.7%</td></tr><tr><td>hsa04621</td><td>NOD-like receptor signaling pathway</td><td>187</td><td>90</td><td>48.1%</td></tr><tr><td>hsa04659</td><td>Th17 cell differentiation</td><td>109</td><td>83</td><td>76.1%</td></tr><tr><td>hsa04613</td><td>Neutrophil extracellular trap formation</td><td>193</td><td>75</td><td>38.9%</td></tr><tr><td>hsa04657</td><td>IL-17 signaling pathway</td><td>94</td><td>69</td><td>73.4%</td></tr><tr><td>hsa04640</td><td>Hematopoietic cell lineage</td><td>99</td><td>69</td><td>69.7%</td></tr><tr><td>hsa04620</td><td>Toll-like receptor signaling pathway</td><td>109</td><td>68</td><td>62.4%</td></tr><tr><td>hsa04658</td><td>Th1 and Th2 cell differentiation</td><td>93</td><td>62</td><td>66.7%</td></tr><tr><td>hsa04915</td><td>Estrogen signaling pathway</td><td>138</td><td>57</td><td>41.3%</td></tr><tr><td>hsa04750</td><td>Inflammatory mediator regulation of TRP channels</td><td>99</td><td>40</td><td>40.4%</td></tr><tr><td>hsa04664</td><td>Fc epsilon RI signaling pathway</td><td>68</td><td>35</td><td>51.5%</td></tr><tr><td>hsa04976</td><td>Bile secretion(對照組,預期低相關)</td><td>90</td><td>18</td><td>20.0%</td></tr></tbody></table></div>
+<h2>Reactome 通路(補屏障軸缺口)</h2>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>Pathway ID</th><th>名稱</th><th>總基因數</th><th>AD 靶點數</th><th>覆蓋率</th></tr></thead><tbody><tr><td>R-HSA-6809371</td><td>Formation of the cornified envelope</td><td>129</td><td>78</td><td>60.5%</td></tr></tbody></table></div>
+<p><strong>驗證</strong>:FLG(Batch 1 排名第 1,score 0.8149)確實出現在此通路的基因清單中,填補了 KEGG 通路圖對屏障軸覆蓋不足的已知盲點。</p><h2>下一步</h2><p>Batch 3 — 用 STRING 蛋白互作網路算中心性(D4)、GWAS Catalog 補遺傳證據(D1)、文獻補最新機轉。</p><hr><p>Files / 檔案: <code>batch2_pathways.md</code>, <code>batch2_pathways.json</code><br>Next / 下一步: Batch 3 — 證據增補</p></div>
+<pre id="raw" class="raw">---
+session_id: &quot;20260714_ad-pathogenesis-batch&quot;
+run: &quot;A&quot;
+batch: 2
+date: &quot;2026-07-14&quot;
+status: &quot;complete&quot;
+---
+
+# Batch 2 — Pathway 庫(L1:KEGG+Reactome+WikiPathways)
+
+&gt; Run: **A — 致病機轉 Pathogenesis**
+&gt; 前一步:[Batch 1 — Open Targets 骨架](./batch1_opentargets.md)
+&gt; 下一步:Batch 3 — 證據增補(STRING+GWAS+文獻)
+
+## 這個 Batch 做了什麼
+
+即時呼叫 KEGG REST API 抓取 16 條 AD 核心通路(H01358 官方關聯 3 條 + 免疫學共識核心通路 13 條)的基因清單,並用 Reactome ContentService REST API 補上 KEGG 未涵蓋的屏障軸通路(cornified envelope formation),與 Batch 1 的 3,207 個 Open Targets 靶點做 join,算出每條通路裡有多少基因是 AD 關聯靶點。
+
+## 資料來源狀態
+
+| 來源 | 狀態 | 說明 |
+|---|---|---|
+| KEGG | ✅ 成功 | 16 條通路,REST API 即時呼叫 |
+| Reactome | ✅ 成功 | 1 條通路(cornified envelope,補屏障軸缺口) |
+| WikiPathways | ⚠️ 無法使用 | Legacy web API 回傳 404(對方架構已變更)——與上一輪(20260630)及 acne session(20260708)的發現一致,非本次拉取失誤。KEGG+Reactome 已足夠覆蓋 pathway 層,不阻塞後續 Batch |
+
+## KEGG 通路(依 AD 靶點覆蓋數排序)
+
+| Pathway ID | 名稱 | 總基因數 | AD 靶點數 | 覆蓋率 |
+|---|---|---|---|---|
+| hsa04060 | Cytokine-cytokine receptor interaction | 298 | 198 | 66.4% |
+| hsa04151 | PI3K-Akt signaling pathway | 361 | 158 | 43.8% |
+| hsa04080 | Neuroactive ligand-receptor interaction | 371 | 139 | 37.5% |
+| hsa04630 | JAK-STAT signaling pathway | 168 | 105 | 62.5% |
+| hsa04062 | Chemokine signaling pathway | 193 | 94 | 48.7% |
+| hsa04621 | NOD-like receptor signaling pathway | 187 | 90 | 48.1% |
+| hsa04659 | Th17 cell differentiation | 109 | 83 | 76.1% |
+| hsa04613 | Neutrophil extracellular trap formation | 193 | 75 | 38.9% |
+| hsa04657 | IL-17 signaling pathway | 94 | 69 | 73.4% |
+| hsa04640 | Hematopoietic cell lineage | 99 | 69 | 69.7% |
+| hsa04620 | Toll-like receptor signaling pathway | 109 | 68 | 62.4% |
+| hsa04658 | Th1 and Th2 cell differentiation | 93 | 62 | 66.7% |
+| hsa04915 | Estrogen signaling pathway | 138 | 57 | 41.3% |
+| hsa04750 | Inflammatory mediator regulation of TRP channels | 99 | 40 | 40.4% |
+| hsa04664 | Fc epsilon RI signaling pathway | 68 | 35 | 51.5% |
+| hsa04976 | Bile secretion(對照組,預期低相關) | 90 | 18 | 20.0% |
+
+## Reactome 通路(補屏障軸缺口)
+
+| Pathway ID | 名稱 | 總基因數 | AD 靶點數 | 覆蓋率 |
+|---|---|---|---|---|
+| R-HSA-6809371 | Formation of the cornified envelope | 129 | 78 | 60.5% |
+
+**驗證**:FLG(Batch 1 排名第 1,score 0.8149)確實出現在此通路的基因清單中,填補了 KEGG 通路圖對屏障軸覆蓋不足的已知盲點。
+
+## 下一步
+
+Batch 3 — 用 STRING 蛋白互作網路算中心性(D4)、GWAS Catalog 補遺傳證據(D1)、文獻補最新機轉。
+
+---
+
+Files / 檔案: `batch2_pathways.md`, `batch2_pathways.json`
+Next / 下一步: Batch 3 — 證據增補
+</pre></main>
+<script>(function(){
+  var b=document.body, r=document.getElementById('t-raw'), d=document.getElementById('t-read');
+  if(!r||!d) return;
+  function set(raw){ b.classList.toggle('raw-mode',raw); r.classList.toggle('on',raw); d.classList.toggle('on',!raw); }
+  r.onclick=function(){set(true)}; d.onclick=function(){set(false)};
+})();</script>
+</body>
+</html>

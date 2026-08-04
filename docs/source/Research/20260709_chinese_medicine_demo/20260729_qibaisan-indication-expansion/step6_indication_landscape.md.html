@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>step6_indication_landscape.md</title>
+<style>:root{--brand:#d04a02;--bg:#f5f4f2;--surface:#fff;--surface-2:#faf9f8;--border:#e8e6e3;
+  --border-strong:#d1cecb;--neutral-bg:#f0efed;--text:#2d2d2d;--text-2:#545454;--text-3:#8c8c8c;
+  --mono:"SF Mono","JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);line-height:1.6;
+  font-family:"Inter","PingFang TC","Microsoft JhengHei","Noto Sans TC",system-ui,sans-serif}
+header{background:var(--surface);border-bottom:1px solid var(--border);padding:14px 24px;
+  display:flex;align-items:center;gap:16px;flex-wrap:wrap;position:sticky;top:0;z-index:5}
+.tag{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--text-3)}
+h1.fname{margin:2px 0 0;font-size:17px;font-weight:650;word-break:break-all}
+.path{font-size:12px;color:var(--text-3);word-break:break-all;margin-top:3px}
+.spacer{margin-left:auto}
+a.btn,button.btn{display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:7px;
+  background:var(--brand);color:#fff;text-decoration:none;font-size:13px;font-weight:550;
+  white-space:nowrap;border:none;cursor:pointer;font-family:inherit}
+.seg{display:flex;border:1px solid var(--border-strong);border-radius:7px;overflow:hidden}
+.seg button{background:var(--surface);color:var(--text-2);border:none;padding:7px 14px;
+  font-size:13px;font-family:inherit;cursor:pointer}
+.seg button+button{border-left:1px solid var(--border)}
+.seg button.on{background:var(--brand);color:#fff}
+main{padding:28px 24px 64px;max-width:960px;margin:0 auto}
+.note{background:#fdf2e0;border:1px solid #f3d9a8;color:#8a5a00;border-radius:8px;
+  padding:11px 15px;font-size:13px;margin-bottom:18px}
+
+/* 原始碼檢視 */
+pre.raw{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:20px;
+  overflow-x:auto;font-size:12.5px;line-height:1.65;white-space:pre-wrap;word-break:break-word;
+  font-family:var(--mono)}
+
+/* 閱讀檢視（比照 app 的 .md-body） */
+.md-body{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:32px 36px}
+.md-body>:first-child{margin-top:0}
+.md-body h1{font-size:23px;margin:22px 0 10px}
+.md-body h2{font-size:18px;margin:22px 0 8px;padding-bottom:6px;border-bottom:1px solid var(--border)}
+.md-body h3{font-size:15.5px;margin:18px 0 6px}
+.md-body h4,.md-body h5,.md-body h6{font-size:14px;margin:14px 0 4px}
+.md-body p{margin:0 0 11px;color:var(--text-2)}
+.md-body ul,.md-body ol{margin:8px 0 12px;padding-left:24px;color:var(--text-2)}
+.md-body li{margin:4px 0}
+.md-body blockquote{border-left:3px solid var(--border-strong);margin:12px 0;padding:8px 16px;
+  color:var(--text-3);background:var(--surface-2);border-radius:0 8px 8px 0}
+.md-body hr{border:none;border-top:1px solid var(--border);margin:22px 0}
+.md-body a{color:var(--brand);text-decoration:underline}
+.md-body code{font-family:var(--mono);font-size:.88em;background:var(--neutral-bg);
+  padding:1px 5px;border-radius:4px}
+.md-body pre.code-block{background:#0f1729;color:#e6edf7;padding:14px 16px;border-radius:8px;
+  overflow:auto;font-family:var(--mono);font-size:12px;margin:12px 0;line-height:1.6}
+.md-body pre.code-block code{background:none;padding:0;color:inherit}
+.md-body .table-wrap{overflow-x:auto;margin:12px 0}
+.md-body table.tbl{width:100%;border-collapse:collapse;font-size:13px}
+.md-body table.tbl th,.md-body table.tbl td{border:1px solid var(--border);padding:7px 11px;
+  text-align:left;vertical-align:top}
+.md-body table.tbl th{background:var(--surface-2);font-weight:600;white-space:nowrap}
+.md-body table.tbl tr:nth-child(even) td{background:#fcfcfb}
+
+/* 兩種檢視切換 */
+body:not(.raw-mode) #raw{display:none}
+body.raw-mode #read{display:none}
+
+ul.files{list-style:none;padding:0;margin:0;background:var(--surface);
+  border:1px solid var(--border);border-radius:10px;overflow:hidden}
+ul.files li{border-bottom:1px solid var(--border)}
+ul.files li:last-child{border-bottom:none}
+ul.files a{display:flex;gap:12px;padding:11px 18px;text-decoration:none;color:var(--text);font-size:13.5px}
+ul.files a:hover{background:var(--bg)}
+ul.files .sz{margin-left:auto;color:var(--text-3);font-size:12px}</style>
+</head>
+<body>
+<header><div>
+      <div class="tag">來源檔案 · 19.2 KB</div>
+      <h1 class="fname">step6_indication_landscape.md</h1>
+      <div class="path">Research/20260709_chinese_medicine_demo/20260729_qibaisan-indication-expansion</div>
+    </div><div class="spacer"></div><div class="seg">
+      <button id="t-read" class="on" type="button">閱讀</button>
+      <button id="t-raw" type="button">原始碼</button>
+    </div><a class="btn" href="step6_indication_landscape.md" download>下載原始檔</a></header>
+<main>
+<div id="read" class="md-body"><hr><p>session_id: "20260729"<br>step: "6 — 適應症分級總表(最終交付物)"<br>date: "2026-07-29"<br>status: "完成"<br>verdict: "A 級 1 條(類花生酸軸);皮膚適應症在分子靶點證據上不成立且帶反推薦訊號"</p><hr><h1>七白散 — 化合物反推適應症預測總表</h1><blockquote><strong>問題</strong>:七白散(白朮、白芨、白蘞、白茯苓、白附子、白芷、細辛)根據其化合物,可能治療什麼適應症?潛能有多少?<br><strong>方法</strong>:六步反向 pipeline —— 化合物池(35)→ 人類蛋白靶點(306)→ Open Targets 疾病反查(3,089 候選)→ 過濾(328)→ (化合物×靶點×疾病)三元組歸因(1,449)→ 分級<br><strong>紀律</strong>:<strong>不預設任何適應症。</strong> 所有候選 —— 包括配方傳統用途 —— 一律套用同一套四道門檻。無豁免、無「已知」標籤。<br><strong>產物</strong>: <a href="PLAN.md.html" target="_blank" rel="noreferrer">PLAN</a> · <a href="step0_design_notes.md.html" target="_blank" rel="noreferrer">Step 0</a> · <a href="step1_compound_pool.md.html" target="_blank" rel="noreferrer">1</a> · <a href="step2_target_space.md.html" target="_blank" rel="noreferrer">2</a> · <a href="step3_candidate_indications.md.html" target="_blank" rel="noreferrer">3</a> · <a href="step4_filtered_shortlist.md.html" target="_blank" rel="noreferrer">4</a> · <a href="step5_moa_disease_crosswalk.md.html" target="_blank" rel="noreferrer">5</a><br>⚠️ 本報告輸出<strong>值得研究的方向</strong>,非臨床建議。劑量、生體可用率、複方交互作用不在射程內。</blockquote><hr><h2>一、分級門檻(所有候選一律適用)</h2>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>級</th><th>條件</th></tr></thead><tbody><tr><td><strong>A</strong></td><td>① 效價 pchembl ≥ 5(E1/E2) ② <strong>方向經文獻查明(PMID)</strong> ③ <strong>≥2 味藥材有效價命中同一軸</strong>(三元組歸因) ④ 驅動成分無毒性/光毒/禁藥旗標</td></tr><tr><td><strong>B</strong></td><td>滿足 ①②④,但僅單一藥材或單一化合物有效價</td></tr><tr><td><strong>C</strong></td><td>有效價訊號,但<strong>方向未查明</strong>,或屬已上市藥的重新發現</td></tr><tr><td><strong>C−</strong></td><td>僅由泛植物成分(Quercetin / Gallic acid / Resveratrol)驅動,無配方特異性</td></tr><tr><td><strong>D</strong></td><td>驅動成分帶毒性/致癌/禁藥/光毒旗標 → 關聯方向為<strong>風險非療效</strong>;或本體傘狀詞;或聚合假象</td></tr></tbody></table></div>
+<p><strong>結果:97 條機制軸中 22 條有效價證據。A 級 1 條、B 級 3 條、C 級 5 條、C− 級 1 條、D 級 12 條。</strong></p><hr><h2>二、A 級 — 唯一通過四道門檻的預測適應症</h2><h3>🎯 類花生酸(5-LOX / eicosanoid)軸</h3>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>適應症</th><th>氣喘、類風濕性關節炎、潰瘍性結腸炎、直腸炎、幼年型特發性關節炎</th></tr></thead><tbody><tr><td><strong>靶點</strong></td><td>ALOX5(5-lipoxygenase)</td></tr><tr><td><strong>① 效價</strong></td><td>✅ <strong>E1</strong>,Quercetin(白蘞)pchembl <strong>6.10</strong></td></tr><tr><td><strong>② 方向</strong></td><td>✅ <strong>抑制</strong> — <a href="https://pubmed.ncbi.nlm.nih.gov/41932410/" target="_blank" rel="noreferrer">41932410</a>(2026)「Quercetin-driven M2 polarization via <strong>ALOX5 inhibition</strong>」;<a href="https://pubmed.ncbi.nlm.nih.gov/41349702/" target="_blank" rel="noreferrer">41349702</a> 雙重 COX/5-LOX 抑制</td></tr><tr><td><strong>③ 跨藥材</strong></td><td>✅ <strong>三味藥收斂同一軸</strong>:白蘞 Quercetin → ALOX5(E1);<strong>白茯苓 Pachymic acid → 抑 LTB4</strong>(LTB4 即 ALOX5 產物);白朮 Atractylenolide → ALOX5</td></tr><tr><td><strong>④ 安全</strong></td><td>✅ 驅動成分無旗標</td></tr></tbody></table></div>
+<blockquote><strong>這是全配方唯一四項全過的軸。</strong> 三味藥從不同化合物獨立收斂到同一條脂質介質軸,方向一致(抑制)。<br><br><strong>值得注意的是,白茯苓 Pachymic acid 是零分子靶點化合物</strong> —— 這條連結在靶點資料庫裡看不到,只能靠文獻建立。若只跑資料庫路徑會漏掉它。<br><br>⚠️ <strong>誠實限制</strong>:① Quercetin 是泛植物成分,其「為白蘞主成分」的成分學證據僅 2 篇(§五);② ALOX5 抑制劑 zileuton 已上市治氣喘,故氣喘部分屬已知藥理;③ <strong>新意在於「此配方含三味收斂到同一軸的藥材」,非 ALOX5 本身。</strong></blockquote><hr><h2>三、B 級 — 方向明確但單一藥材/化合物支撐</h2>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>軸</th><th>預測適應症</th><th>效價</th><th>方向(PMID)</th><th>為何非 A</th></tr></thead><tbody><tr><td><strong>XDH</strong> 尿酸氧化酶</td><td><strong>高尿酸症、痛風</strong></td><td>Quercetin(白蘞)<strong>5.58</strong></td><td>✅ <strong>抑制</strong>,168 篇(<a href="https://pubmed.ncbi.nlm.nih.gov/42305224/" target="_blank" rel="noreferrer">42305224</a> 等)</td><td>單一藥材。<strong>但白蘞另有獨立佐證</strong>:三萜類 XOD 抑制(<a href="https://pubmed.ncbi.nlm.nih.gov/38635344/" target="_blank" rel="noreferrer">38635344</a>)、URAT1/GLUT9 降尿酸(<a href="https://pubmed.ncbi.nlm.nih.gov/41009565/" target="_blank" rel="noreferrer">41009565</a>)→ <strong>成分學支持最強的一條</strong></td></tr><tr><td><strong>F2/F10</strong> 凝血</td><td>血栓、血栓性靜脈炎、肺栓塞、中風(28 疾病)</td><td>β-Sitosterol(白附子)<strong>6.57</strong></td><td>✅ <strong>抗凝/溶栓</strong>(<a href="https://pubmed.ncbi.nlm.nih.gov/41510722/" target="_blank" rel="noreferrer">41510722</a>)</td><td>僅單一化合物有效價;β-sitosterol 為植物固醇普遍成分;<strong>外用難達系統性抗凝濃度</strong></td></tr><tr><td><strong>CYP19A1</strong> 芳香酶</td><td>乳癌(雌激素依賴型)</td><td>Quercetin(白蘞)<strong>7.92</strong> ← 全配方最高效價</td><td>✅ 抑制,34 篇</td><td>單一藥材單一化合物;<strong>且芳香酶抑制對乳癌是治療、對其他組織是內分泌干擾</strong> —— 方向雙面性須留意</td></tr></tbody></table></div>
+<blockquote><strong>XDH(痛風)是本次調查中最被低估的一條</strong>:它在資料庫路徑與文獻路徑<strong>雙重命中</strong>,且是白蘞成分學研究真正分離出主成分活性的方向。與傳統「白蘞清熱解毒」的用途也不衝突。</blockquote><hr><h2>四、C 級 — 有訊號但方向未明,或屬已上市藥的重新發現</h2>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>軸</th><th>相關適應症</th><th>效價</th><th>為何不升級</th></tr></thead><tbody><tr><td><strong>PDE4A</strong></td><td>氣道阻塞、口腔潰瘍、Behcet 症、<strong>乾癬、異位性皮膚炎</strong></td><td>Xanthotoxin(白芷)5.94</td><td><strong>方向未查明</strong>(furanocoumarin × PDE 機轉文獻僅 8 篇);且驅動成分帶<strong>光毒性旗標</strong> → 見 §六</td></tr><tr><td><strong>ACHE</strong> 乙醯膽鹼酯酶</td><td>阿茲海默症、肌無力症、青光眼</td><td>Xanthotoxin(白芷)6.12</td><td>方向明確(抑制)但<strong>驅動成分即已上市藥 methoxsalen</strong>,屬已知藥理;且帶光毒性旗標</td></tr><tr><td><strong>DPP4</strong></td><td>第二型糖尿病</td><td>Gallic acid(白蘞)5.33</td><td>效價偏低;方向文獻僅 18 篇;DPP4 抑制劑已多款上市</td></tr><tr><td><strong>TSHR</strong></td><td>甲狀腺功能異常(Graves 症、甲低)</td><td>Bergapten(白芷)5.4</td><td><strong>方向未查明</strong> —— 且 TSHR 活化與抑制對應<strong>相反疾病</strong>,方向不明則無法判定</td></tr><tr><td><strong>皮膚 T 細胞淋巴瘤 CTCL</strong></td><td>CTCL / mycosis fungoides</td><td>—</td><td>✅ 有真實臨床先例(<a href="https://pubmed.ncbi.nlm.nih.gov/30325389/" target="_blank" rel="noreferrer">30325389</a>、<a href="https://pubmed.ncbi.nlm.nih.gov/34169706/" target="_blank" rel="noreferrer">34169706</a> 口服+外用 methoxsalen 治癒)。但<strong>白芷含 methoxsalen 是成分事實,非新適應症預測</strong></td></tr><tr><td><strong>傷口癒合 / 黏膜修復</strong></td><td>創傷、燙傷、口腔黏膜</td><td>—</td><td>白芨 <strong>118 篇</strong>傷口癒合文獻、白蘞燙傷(<a href="https://pubmed.ncbi.nlm.nih.gov/26152211/" target="_blank" rel="noreferrer">26152211</a>)。<strong>純表現型證據,無分子靶點</strong> —— 與傳統用途一致但無法用本方法驗證</td></tr><tr><td><strong>呼吸道 / 過敏</strong>(鼻炎、鼻塞、咳嗽)</td><td>過敏性鼻炎、氣道阻塞</td><td>—</td><td>細辛精油緩解過敏性鼻炎(<a href="https://pubmed.ncbi.nlm.nih.gov/39521103/" target="_blank" rel="noreferrer">39521103</a>)、氣喘(<a href="https://pubmed.ncbi.nlm.nih.gov/40777200/" target="_blank" rel="noreferrer">40777200</a>)。與傳統用途獨立收斂 ✅,但部分由 <strong>Higenamine(WADA 禁藥 β2 致效劑)</strong> 貢獻 → 須釐清是否僅為已知支氣管擴張作用</td></tr></tbody></table></div>
+<hr><h2>五、C− 級 — 僅泛植物成分驅動,無配方特異性</h2><h3>碳酸酐酶(CA1/2/4/12)軸 → 青光眼、水腫、高山症、癲癇、偏頭痛、酒精依賴(13 個疾病名)</h3><blockquote><strong>這 13 個不是 13 個預測,是 1 條機制的 13 種臨床表現。</strong><br><strong>乙醯唑胺(acetazolamide)是已上市 CA 抑制劑,核准適應症正好就是:青光眼、水腫、高山症、癲癇。</strong><br>驅動者為 Resveratrol / Gallic acid / Quercetin —— 多酚廣泛弱抑制 CA 是已知現象。<strong>任何富含多酚的植物都會命中,與七白散無特異關係。</strong></blockquote><hr><h2>六、D 級 — 關聯方向為風險而非療效,或屬假象</h2>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>項目</th><th>判定</th><th>理由</th></tr></thead><tbody><tr><td><strong>MAPT(tau)軸 → 帕金森症、進行性上眼神經核麻痺、Pick 症(12 疾病)</strong></td><td><strong>毒性關聯,非適應症</strong></td><td>最高效價 E1 <strong>7.15 來自 Safrole(IARC 列管致癌物)</strong>;方向文獻檢索 <strong>0 篇</strong>。<strong>不可宣稱可治 tau 蛋白病</strong></td></tr><tr><td><strong>DRD 多巴胺受體軸 → 憂鬱症、雙極症、精神分裂、Tourette(15 疾病)</strong></td><td><strong>已知禁藥藥理</strong></td><td>由 <strong>Higenamine(WADA 列管 β2 致效劑)</strong> 驅動,活性紀錄源於運動禁藥與安全性研究</td></tr><tr><td><strong>SMN 軸 → 脊髓性肌肉萎縮症(9 疾病)</strong></td><td><strong>毒性關聯</strong></td><td>含 <strong>Aristolochic acid I</strong>(腎毒/致癌,859 篇毒理文獻)</td></tr><tr><td><strong>肝小靜脈阻塞症</strong></td><td><strong>反轉</strong></td><td>幾乎確定是馬兜鈴酸肝毒性關聯,<strong>非可治肝病</strong></td></tr><tr><td><strong>皮膚癌(基底細胞癌、鱗狀細胞癌、黑色素瘤)</strong></td><td><strong>反轉</strong></td><td>Xanthotoxin / Bergapten <strong>光毒性風險</strong>;PUVA 療法已知副作用即為增加皮膚癌風險</td></tr><tr><td><strong>痤瘡 acne</strong></td><td><strong>證據不成立</strong></td><td>全部反向鏈證據 = <strong>2 個三元組、零效價</strong>,且兩者皆帶旗標:MMP1 ← Xanthotoxin(光毒)、MMP1 ← <strong>Safrole(致癌物)</strong></td></tr><tr><td><strong>HSD17B10 / RECQL / PIM / HTT / KDM 等罕病軸</strong></td><td>不可及</td><td>對應單基因罕病(HSD10 症、亨丁頓症)或需極高選擇性的癌症靶點,天然物弱活性無臨床意義</td></tr><tr><td>本體傘狀詞(neurodegenerative disease、cancer、neoplasm、hereditary disease…)</td><td>刷除 153 筆</td><td>疾病本體上層節點(descendants 941–10,995),非可操作適應症</td></tr><tr><td>其餘 2,761 筆</td><td>刷除</td><td>理由碼見 <a href="data/shortlist.json.html" target="_blank" rel="noreferrer">data/shortlist.json</a></td></tr></tbody></table></div>
+<h3>⚠️ 皮膚適應症的反推薦訊號</h3><p><strong>乾癬、異位性皮膚炎、痤瘡的全部分子靶點證據</strong>(全資料集 17 筆皮膚相關三元組的完整內容):</p>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>適應症</th><th>靶點</th><th>化合物(藥材)</th><th>效價</th><th>旗標</th></tr></thead><tbody><tr><td>乾癬</td><td>PDE4A (0.64)</td><td><strong>Xanthotoxin</strong>(白芷)</td><td>E2 / 5.94</td><td>⚠️ 光毒性</td></tr><tr><td></td><td>PDE4A</td><td>Bergapten(白芷)</td><td><strong>無</strong></td><td>⚠️ 光毒性</td></tr><tr><td></td><td>AHR (0.63)</td><td>Resveratrol(白蘞)</td><td><strong>無</strong></td><td>—</td></tr><tr><td>異位性皮膚炎</td><td>同上三筆(0.60 / 0.52)</td><td></td><td></td><td></td></tr><tr><td>痤瘡</td><td>MMP1 (0.61)</td><td>Xanthotoxin(白芷)</td><td><strong>無</strong></td><td>⚠️ 光毒性</td></tr><tr><td></td><td>MMP1</td><td><strong>Safrole</strong>(細辛)</td><td><strong>無</strong></td><td>🔴 致癌物</td></tr></tbody></table></div>
+<p><strong>四條件檢核</strong>:</p>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>適應症</th><th>①效價</th><th>②方向</th><th>③跨藥材</th><th>④安全</th><th>級</th></tr></thead><tbody><tr><td>乾癬</td><td>通過(1 筆)</td><td><strong>未過</strong></td><td><strong>未過</strong>(有效價者僅白芷)</td><td><strong>部分</strong>(2/3 帶旗標)</td><td><strong>C</strong></td></tr><tr><td>異位性皮膚炎</td><td>通過(1 筆)</td><td><strong>未過</strong></td><td><strong>未過</strong></td><td><strong>部分</strong></td><td><strong>C</strong></td></tr><tr><td>痤瘡</td><td><strong>未過(0 筆)</strong></td><td><strong>未過</strong></td><td><strong>未過</strong></td><td><strong>未過(2/2 帶旗標)</strong></td><td><strong>D</strong></td></tr></tbody></table></div>
+<blockquote>🔴 <strong>反推薦的實質理由:風險與適應症同源於同一個成分。</strong><br><br>支持這三個適應症的<strong>唯一有效價成分是 Xanthotoxin(= methoxsalen),一個光敏劑</strong>;唯一無旗標的成分(Resveratrol → AHR)<strong>沒有效價數據</strong>。<br><br>1. <strong>光毒性與適應症不可分離</strong> —— methoxsalen 是 PUVA 光敏劑,PUVA 已知副作用即增加皮膚癌風險。本表 D 級的皮膚癌反轉,<strong>與 C 級乾癬/AD 的支柱是同一個成分</strong>。<br>2. <strong>使用情境放大風險</strong> —— 外用於發炎、屏障受損、經常曝曬的皮膚,主要活性成分是光敏劑,是最不利的組合。<br>3. <strong>劑型無法緩解</strong> —— 不像凝血軸可用「外用達不到系統濃度」降低關注,<strong>光毒性恰恰是外用加曝曬才觸發</strong>。<br>4. <strong>痤瘡另含致癌物支柱</strong> —— MMP1 的第二筆歸因是 Safrole,且無效價。<br><br><strong>實務含意</strong>:① 不應以「打 PDE4A / AHR」作為此配方治療皮膚炎的機轉主張;② 若要開發皮膚適應症,應優先鑑定 coelonin(白芨)、pachymic acid(白茯苓)的分子靶點,而非引用 PDE4/AHR;③ <strong>光毒性應列為配方層級的安全性考量,與適應症無關。</strong></blockquote><hr><h2>七、證據歸因 — 這些預測建立在什麼之上</h2><h3>7.1 22 條有效價軸,誰撐起來的</h3>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>化合物</th><th>撐起軸數</th><th>藥材</th><th>性質</th></tr></thead><tbody><tr><td><strong>Quercetin</strong></td><td><strong>13 / 22 = 59%</strong></td><td>白蘞</td><td>⚠️ 植物界最普遍類黃酮之一</td></tr><tr><td>Gallic acid</td><td>6</td><td>白蘞</td><td>⚠️ 極普遍酚酸</td></tr><tr><td>Resveratrol</td><td>4</td><td>白蘞</td><td>⚠️ 泛研究化合物</td></tr><tr><td>Higenamine</td><td>2</td><td>細辛</td><td>⚠️ WADA 禁藥</td></tr><tr><td>Xanthotoxin</td><td>2</td><td>白芷</td><td>已上市藥 methoxsalen</td></tr><tr><td>Asarinin / Safrole / Bergapten / AA-I / β-Sitosterol</td><td>各 1</td><td>—</td><td>含 2 個毒性成分</td></tr></tbody></table></div>
+<h3>7.2 七味藥的證據極不對稱</h3>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>藥材</th><th>化合物</th><th>人類靶點對</th><th><strong>有效價證據</strong></th><th>表現型文獻</th></tr></thead><tbody><tr><td>白蘞</td><td>5</td><td>216</td><td><strong>94</strong></td><td>✅</td></tr><tr><td>白芷</td><td>7</td><td>145</td><td>有(但帶光毒旗標)</td><td>✅</td></tr><tr><td>細辛</td><td>6</td><td>112</td><td>有(4/7 成分帶安全旗標)</td><td>✅</td></tr><tr><td>白附子</td><td>2</td><td>15</td><td>1</td><td>🟡 稀少</td></tr><tr><td><strong>白朮</strong></td><td>5</td><td>13</td><td><strong>0</strong></td><td>✅</td></tr><tr><td><strong>白芨</strong></td><td>5</td><td>4</td><td><strong>0</strong></td><td>✅ <strong>118 篇傷口癒合</strong></td></tr><tr><td><strong>白茯苓</strong></td><td>5</td><td>1</td><td><strong>0</strong></td><td>✅ 抑 LTB4</td></tr></tbody></table></div>
+<blockquote>🔴 <strong>白朮、白芨、白茯苓在分子靶點路徑上完全無效價證據 —— 但這是資料庫盲區,不是藥材缺陷。</strong><br>白芨 coelonin 抑 IL-1β/IL-6/TNF-α(<a href="https://pubmed.ncbi.nlm.nih.gov/31500401/" target="_blank" rel="noreferrer">31500401</a>、<a href="https://pubmed.ncbi.nlm.nih.gov/41110688/" target="_blank" rel="noreferrer">41110688</a>)、白蘞萃取抑接觸性皮膚炎(<a href="https://pubmed.ncbi.nlm.nih.gov/35907172/" target="_blank" rel="noreferrer">35907172</a>)、白茯苓抑 LTB4 —— 都是真實的表現型證據,只是<strong>沒有分子靶點結合實驗</strong>。<br><strong>A 級的類花生酸軸正是靠文獻路徑才建立起跨藥材連結。</strong></blockquote><h3>7.3 ⚠️ 歸因信心 — 撐起 59% 的那個歸因很薄</h3>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>查詢</th><th>PubMed 命中</th></tr></thead><tbody><tr><td><code>"Ampelopsis japonica" AND quercetin</code></td><td><strong>2</strong></td></tr><tr><td><code>"Ampelopsis japonica" AND resveratrol</code></td><td><strong>1</strong></td></tr><tr><td><code>"Ampelopsis japonica" AND "gallic acid"</code></td><td><strong>1</strong></td></tr></tbody></table></div>
+<p>關鍵文獻 <a href="https://pubmed.ncbi.nlm.nih.gov/35883719/" target="_blank" rel="noreferrer">35883719</a> 是<strong>溶劑萃取物</strong>的抗氧化測定,非單一化合物定量分離。真正的成分分離研究 <a href="https://pubmed.ncbi.nlm.nih.gov/38635344/" target="_blank" rel="noreferrer">38635344</a> 分離出的是<strong>三萜類</strong>,主活性為 xanthine oxidase 抑制(→ 支持 B 級痛風那條)。</p><blockquote><strong>本報告 59% 的結論建立在 2 篇文獻的歸因上。這是最脆弱的一環。</strong></blockquote><hr><h2>八、七個結構性限制</h2><ol><li><strong>方向性大面積未知</strong> —— ChEMBL <code>action_type</code> 對中藥化合物幾乎全空;97 條軸中僅 <strong>6 條</strong>方向查明(ALOX5、XDH、F2、ACHE、CA、CYP19A1)。<strong>不知抑制或活化,可能對應相反疾病</strong>(TSHR 即為此例)。</li><li><strong>80% 三元組無效價</strong> —— 1,449 個三元組僅 288 個有 pchembl ≥ 5。</li><li><strong>證據集中於泛植物成分</strong> —— Quercetin 單獨撐起 59% 的機制軸。</li><li><strong>三味藥分子路徑空白</strong> —— 白朮/白芨/白茯苓有效價證據為 0,須以表現型文獻並列評估。</li><li><strong>歸因信心有限</strong> —— Quercetin 在白蘞的成分學證據僅 2 篇。</li><li><strong>外用劑型 vs 系統性靶點</strong> —— 凝血、代謝、神經類靶點的臨床相關性受劑型嚴重限制;<strong>唯一例外是光毒性,它恰恰因外用而放大</strong>。</li><li><strong>兩條證據路徑可能結論相反</strong> —— 皮膚適應症:表現型文獻支持、分子靶點不支持。<strong>任一路徑單獨引用都會誤導。</strong></li></ol><hr><h2>九、安全性(獨立評估,與適應症無關)</h2><h3>9.1 細辛 — 4/7 成分帶安全旗標</h3>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>議題</th><th>證據</th></tr></thead><tbody><tr><td><strong>確實含馬兜鈴酸類似物</strong></td><td><a href="https://pubmed.ncbi.nlm.nih.gov/38513720/" target="_blank" rel="noreferrer">38513720</a> HRMS 全面篩查與風險評估</td></tr><tr><td>六種馬兜鈴酸可同時定量</td><td><a href="https://pubmed.ncbi.nlm.nih.gov/36124165/" target="_blank" rel="noreferrer">36124165</a></td></tr><tr><td>腎毒性分子機制</td><td><a href="https://pubmed.ncbi.nlm.nih.gov/35342337/" target="_blank" rel="noreferrer">35342337</a></td></tr><tr><td>肝毒性(單細胞解析)</td><td><a href="https://pubmed.ncbi.nlm.nih.gov/36349141/" target="_blank" rel="noreferrer">36349141</a></td></tr><tr><td>與肝癌預後不良相關</td><td><a href="https://pubmed.ncbi.nlm.nih.gov/35237430/" target="_blank" rel="noreferrer">35237430</a></td></tr><tr><td>屬毒理/藥動綜述</td><td><a href="https://pubmed.ncbi.nlm.nih.gov/34537281/" target="_blank" rel="noreferrer">34537281</a></td></tr><tr><td>含馬兜鈴酸中藥之監管</td><td><a href="https://pubmed.ncbi.nlm.nih.gov/35850825/" target="_blank" rel="noreferrer">35850825</a></td></tr></tbody></table></div>
+<ul><li><strong>Safrole、Methyleugenol</strong> — IARC 列管致癌物;活性筆數 598/91 高,但<strong>多為毒理研究</strong></li><li><strong>Higenamine</strong> — WADA 列管 β2 致效劑(<a href="https://pubmed.ncbi.nlm.nih.gov/35161335/" target="_blank" rel="noreferrer">35161335</a>)</li><li><strong>安全性文獻 111 篇 &gt; 療效文獻</strong> —— 此比例本身即為訊號</li></ul><blockquote><strong>細辛的評估必然被安全性主導,而非療效。</strong></blockquote><h3>9.2 白芷 — 光毒性</h3><p>Xanthotoxin(methoxsalen)、Bergapten(5-MOP)為光敏物質。PUVA 已知風險為增加皮膚癌風險 → §六 皮膚癌反轉與皮膚適應症反推薦訊號的來源。</p><h3>9.3 CYP450 廣泛抑制 — 中西藥交互作用</h3><p>66 筆 ADMET 靶點:CYP3A4(10)、CYP1A1(7)、CYP2D6(7)、CYP1A2 / 2C19 / 2C9(各 6)、ABCB1/P-gp(5)。</p><blockquote>白芷呋喃香豆素<strong>廣泛抑制 CYP450</strong>,與葡萄柚汁抑制 CYP3A4 同機制。<strong>CYP3A4 代謝約 50% 臨床用藥</strong> —— 口服併用西藥時的實務警訊。</blockquote><h3>9.4 白附子</h3><p>急性中毒案例(<a href="https://pubmed.ncbi.nlm.nih.gov/38311951/" target="_blank" rel="noreferrer">38311951</a>)、天南星科針晶毒性(<a href="https://pubmed.ncbi.nlm.nih.gov/20707072/" target="_blank" rel="noreferrer">20707072</a>)、生品需炮製減毒(<a href="https://pubmed.ncbi.nlm.nih.gov/30204379/" target="_blank" rel="noreferrer">30204379</a>)。</p><blockquote>🎯 <strong>白附子含促發炎凝集素</strong>(<a href="https://pubmed.ncbi.nlm.nih.gov/28880234/" target="_blank" rel="noreferrer">28880234</a>、<a href="https://pubmed.ncbi.nlm.nih.gov/26617695/" target="_blank" rel="noreferrer">26617695</a>)—— 配方整體假設為抗發炎,這味卻含促發炎成分。<strong>這可能是傳統將白附子視為賦形劑而非活性成分的科學理由。</strong></blockquote><hr><h2>十、下一步建議(按投報比)</h2>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>優先</th><th>行動</th><th>理由</th></tr></thead><tbody><tr><td><strong>1</strong></td><td><strong>驗證白蘞成分學</strong> —— 定量分析是否真以 Quercetin / Resveratrol 為主成分</td><td>59% 的結論建立在 2 篇文獻上(§7.3)。可能推翻或鞏固大半結論</td></tr><tr><td><strong>2</strong></td><td><strong>A 級類花生酸軸做濕實驗</strong> —— 測配方或三味藥組合對 ALOX5 / LTB4 的實際抑制</td><td>唯一四項全過的軸;可檢驗「三味藥收斂」是否真有協同</td></tr><tr><td><strong>3</strong></td><td><strong>追 B 級痛風/高尿酸線索</strong></td><td>資料庫與文獻<strong>雙重命中</strong>,且是白蘞成分學支持最強的方向,目前完全未被開發</td></tr><tr><td><strong>4</strong></td><td><strong>鑑定 coelonin / militarine / pachymic acid 的分子靶點</strong></td><td>三味藥有效價證據為 0 是資料庫盲區;<strong>也是釐清皮膚適應症矛盾的唯一路徑</strong></td></tr><tr><td><strong>5</strong></td><td><strong>評估配方光毒性</strong> —— 定量白芷 Xanthotoxin / Bergapten 含量 + 曝曬情境安全性</td><td>外用加曝曬是最不利組合;此風險與適應症無關,配方層級皆適用</td></tr><tr><td><strong>6</strong></td><td>釐清呼吸道候選中 Higenamine 的貢獻比例</td><td>若主要來自禁藥 β2 致效作用,則非新發現</td></tr><tr><td>—</td><td>❌ <strong>不建議</strong>追神經/精神科方向</td><td>全部由 Safrole(致癌物)、Higenamine(禁藥)驅動,或源於物種混淆</td></tr></tbody></table></div>
+<hr><h2>十一、結論</h2><p><strong>潛能的量</strong>:七白散在分子靶點層面的可辨識潛能為 <strong>A 級 1 條(類花生酸軸 → 氣喘 / 類風濕性關節炎 / 潰瘍性結腸炎)+ B 級 3 條(痛風、凝血、芳香酶)</strong>。3,089 個統計候選經歸因後,其餘多為已上市藥的重新發現、毒性關聯反轉,或資料聚合假象。</p><p><strong>最意外的發現</strong>:<strong>分子靶點證據不支持配方的皮膚科用途</strong>,且支持它的唯一有效價成分同時是光毒性風險來源 —— 這是反推薦訊號,不只是證據不足。相對地,<strong>痛風/高尿酸</strong>這條從未被提及的方向,反而在資料庫與文獻路徑雙重命中。</p><p><strong>限制因素不在配方,在資料</strong>:配方真正的特徵成分(coelonin、militarine、pachymic acid、cerebrosides)在分子靶點資料庫中幾乎空白;資料豐富的成分(Quercetin、Resveratrol、Gallic acid)則是任何多酚植物都有的。<strong>「潛能未知」與「潛能不存在」是兩件事,本報告只能量測前者。</strong></p><p><strong>方法論的價值</strong>:本次調查最大的產出不是適應症清單,而是擋下了四個「驚人但錯誤」的結論 ——</p><ul><li>「可治阿茲海默症」→ α/β-asarone 實為<strong>石菖蒲</strong>成分,非細辛(9 篇文獻污染)</li><li>「可治肝癌/肺癌/乳癌/白血病」→ <strong>909 筆細胞株</strong>毒性篩選被誤讀為靶點</li><li>「可治神經退化性疾病」→ 疾病本體<strong>傘狀節點</strong>,非可操作適應症</li><li>「可治帕金森症」→ MAPT 軸由 <strong>Safrole(致癌物)</strong> 毒理資料驅動,方向文獻 0 篇</li></ul><p>若無這些攔截,同一批資料可輕易生成一份看似豐碩的報告 —— 每條都能追溯到公開資料庫,整體卻完全錯誤。</p></div>
+<pre id="raw" class="raw">---
+session_id: &quot;20260729&quot;
+step: &quot;6 — 適應症分級總表(最終交付物)&quot;
+date: &quot;2026-07-29&quot;
+status: &quot;完成&quot;
+verdict: &quot;A 級 1 條(類花生酸軸);皮膚適應症在分子靶點證據上不成立且帶反推薦訊號&quot;
+---
+
+# 七白散 — 化合物反推適應症預測總表
+
+&gt; **問題**:七白散(白朮、白芨、白蘞、白茯苓、白附子、白芷、細辛)根據其化合物,可能治療什麼適應症?潛能有多少?
+&gt; **方法**:六步反向 pipeline —— 化合物池(35)→ 人類蛋白靶點(306)→ Open Targets 疾病反查(3,089 候選)→ 過濾(328)→ (化合物×靶點×疾病)三元組歸因(1,449)→ 分級
+&gt; **紀律**:**不預設任何適應症。** 所有候選 —— 包括配方傳統用途 —— 一律套用同一套四道門檻。無豁免、無「已知」標籤。
+&gt; **產物**: [PLAN](PLAN.md) · [Step 0](step0_design_notes.md) · [1](step1_compound_pool.md) · [2](step2_target_space.md) · [3](step3_candidate_indications.md) · [4](step4_filtered_shortlist.md) · [5](step5_moa_disease_crosswalk.md)
+&gt; ⚠️ 本報告輸出**值得研究的方向**,非臨床建議。劑量、生體可用率、複方交互作用不在射程內。
+
+---
+
+## 一、分級門檻(所有候選一律適用)
+
+| 級 | 條件 |
+|---|---|
+| **A** | ① 效價 pchembl ≥ 5(E1/E2) ② **方向經文獻查明(PMID)** ③ **≥2 味藥材有效價命中同一軸**(三元組歸因) ④ 驅動成分無毒性/光毒/禁藥旗標 |
+| **B** | 滿足 ①②④,但僅單一藥材或單一化合物有效價 |
+| **C** | 有效價訊號,但**方向未查明**,或屬已上市藥的重新發現 |
+| **C−** | 僅由泛植物成分(Quercetin / Gallic acid / Resveratrol)驅動,無配方特異性 |
+| **D** | 驅動成分帶毒性/致癌/禁藥/光毒旗標 → 關聯方向為**風險非療效**;或本體傘狀詞;或聚合假象 |
+
+**結果:97 條機制軸中 22 條有效價證據。A 級 1 條、B 級 3 條、C 級 5 條、C− 級 1 條、D 級 12 條。**
+
+---
+
+## 二、A 級 — 唯一通過四道門檻的預測適應症
+
+### 🎯 類花生酸(5-LOX / eicosanoid)軸
+
+| 適應症 | 氣喘、類風濕性關節炎、潰瘍性結腸炎、直腸炎、幼年型特發性關節炎 |
+|---|---|
+| **靶點** | ALOX5(5-lipoxygenase) |
+| **① 效價** | ✅ **E1**,Quercetin(白蘞)pchembl **6.10** |
+| **② 方向** | ✅ **抑制** — [41932410](https://pubmed.ncbi.nlm.nih.gov/41932410/)(2026)「Quercetin-driven M2 polarization via **ALOX5 inhibition**」;[41349702](https://pubmed.ncbi.nlm.nih.gov/41349702/) 雙重 COX/5-LOX 抑制 |
+| **③ 跨藥材** | ✅ **三味藥收斂同一軸**:白蘞 Quercetin → ALOX5(E1);**白茯苓 Pachymic acid → 抑 LTB4**(LTB4 即 ALOX5 產物);白朮 Atractylenolide → ALOX5 |
+| **④ 安全** | ✅ 驅動成分無旗標 |
+
+&gt; **這是全配方唯一四項全過的軸。** 三味藥從不同化合物獨立收斂到同一條脂質介質軸,方向一致(抑制)。
+&gt;
+&gt; **值得注意的是,白茯苓 Pachymic acid 是零分子靶點化合物** —— 這條連結在靶點資料庫裡看不到,只能靠文獻建立。若只跑資料庫路徑會漏掉它。
+&gt;
+&gt; ⚠️ **誠實限制**:① Quercetin 是泛植物成分,其「為白蘞主成分」的成分學證據僅 2 篇(§五);② ALOX5 抑制劑 zileuton 已上市治氣喘,故氣喘部分屬已知藥理;③ **新意在於「此配方含三味收斂到同一軸的藥材」,非 ALOX5 本身。**
+
+---
+
+## 三、B 級 — 方向明確但單一藥材/化合物支撐
+
+| 軸 | 預測適應症 | 效價 | 方向(PMID) | 為何非 A |
+|---|---|---|---|---|
+| **XDH** 尿酸氧化酶 | **高尿酸症、痛風** | Quercetin(白蘞)**5.58** | ✅ **抑制**,168 篇([42305224](https://pubmed.ncbi.nlm.nih.gov/42305224/) 等) | 單一藥材。**但白蘞另有獨立佐證**:三萜類 XOD 抑制([38635344](https://pubmed.ncbi.nlm.nih.gov/38635344/))、URAT1/GLUT9 降尿酸([41009565](https://pubmed.ncbi.nlm.nih.gov/41009565/))→ **成分學支持最強的一條** |
+| **F2/F10** 凝血 | 血栓、血栓性靜脈炎、肺栓塞、中風(28 疾病) | β-Sitosterol(白附子)**6.57** | ✅ **抗凝/溶栓**([41510722](https://pubmed.ncbi.nlm.nih.gov/41510722/)) | 僅單一化合物有效價;β-sitosterol 為植物固醇普遍成分;**外用難達系統性抗凝濃度** |
+| **CYP19A1** 芳香酶 | 乳癌(雌激素依賴型) | Quercetin(白蘞)**7.92** ← 全配方最高效價 | ✅ 抑制,34 篇 | 單一藥材單一化合物;**且芳香酶抑制對乳癌是治療、對其他組織是內分泌干擾** —— 方向雙面性須留意 |
+
+&gt; **XDH(痛風)是本次調查中最被低估的一條**:它在資料庫路徑與文獻路徑**雙重命中**,且是白蘞成分學研究真正分離出主成分活性的方向。與傳統「白蘞清熱解毒」的用途也不衝突。
+
+---
+
+## 四、C 級 — 有訊號但方向未明,或屬已上市藥的重新發現
+
+| 軸 | 相關適應症 | 效價 | 為何不升級 |
+|---|---|---|---|
+| **PDE4A** | 氣道阻塞、口腔潰瘍、Behcet 症、**乾癬、異位性皮膚炎** | Xanthotoxin(白芷)5.94 | **方向未查明**(furanocoumarin × PDE 機轉文獻僅 8 篇);且驅動成分帶**光毒性旗標** → 見 §六 |
+| **ACHE** 乙醯膽鹼酯酶 | 阿茲海默症、肌無力症、青光眼 | Xanthotoxin(白芷)6.12 | 方向明確(抑制)但**驅動成分即已上市藥 methoxsalen**,屬已知藥理;且帶光毒性旗標 |
+| **DPP4** | 第二型糖尿病 | Gallic acid(白蘞)5.33 | 效價偏低;方向文獻僅 18 篇;DPP4 抑制劑已多款上市 |
+| **TSHR** | 甲狀腺功能異常(Graves 症、甲低) | Bergapten(白芷)5.4 | **方向未查明** —— 且 TSHR 活化與抑制對應**相反疾病**,方向不明則無法判定 |
+| **皮膚 T 細胞淋巴瘤 CTCL** | CTCL / mycosis fungoides | — | ✅ 有真實臨床先例([30325389](https://pubmed.ncbi.nlm.nih.gov/30325389/)、[34169706](https://pubmed.ncbi.nlm.nih.gov/34169706/) 口服+外用 methoxsalen 治癒)。但**白芷含 methoxsalen 是成分事實,非新適應症預測** |
+| **傷口癒合 / 黏膜修復** | 創傷、燙傷、口腔黏膜 | — | 白芨 **118 篇**傷口癒合文獻、白蘞燙傷([26152211](https://pubmed.ncbi.nlm.nih.gov/26152211/))。**純表現型證據,無分子靶點** —— 與傳統用途一致但無法用本方法驗證 |
+| **呼吸道 / 過敏**(鼻炎、鼻塞、咳嗽) | 過敏性鼻炎、氣道阻塞 | — | 細辛精油緩解過敏性鼻炎([39521103](https://pubmed.ncbi.nlm.nih.gov/39521103/))、氣喘([40777200](https://pubmed.ncbi.nlm.nih.gov/40777200/))。與傳統用途獨立收斂 ✅,但部分由 **Higenamine(WADA 禁藥 β2 致效劑)** 貢獻 → 須釐清是否僅為已知支氣管擴張作用 |
+
+---
+
+## 五、C− 級 — 僅泛植物成分驅動,無配方特異性
+
+### 碳酸酐酶(CA1/2/4/12)軸 → 青光眼、水腫、高山症、癲癇、偏頭痛、酒精依賴(13 個疾病名)
+
+&gt; **這 13 個不是 13 個預測,是 1 條機制的 13 種臨床表現。**
+&gt; **乙醯唑胺(acetazolamide)是已上市 CA 抑制劑,核准適應症正好就是:青光眼、水腫、高山症、癲癇。**
+&gt; 驅動者為 Resveratrol / Gallic acid / Quercetin —— 多酚廣泛弱抑制 CA 是已知現象。**任何富含多酚的植物都會命中,與七白散無特異關係。**
+
+---
+
+## 六、D 級 — 關聯方向為風險而非療效,或屬假象
+
+| 項目 | 判定 | 理由 |
+|---|---|---|
+| **MAPT(tau)軸 → 帕金森症、進行性上眼神經核麻痺、Pick 症(12 疾病)** | **毒性關聯,非適應症** | 最高效價 E1 **7.15 來自 Safrole(IARC 列管致癌物)**;方向文獻檢索 **0 篇**。**不可宣稱可治 tau 蛋白病** |
+| **DRD 多巴胺受體軸 → 憂鬱症、雙極症、精神分裂、Tourette(15 疾病)** | **已知禁藥藥理** | 由 **Higenamine(WADA 列管 β2 致效劑)** 驅動,活性紀錄源於運動禁藥與安全性研究 |
+| **SMN 軸 → 脊髓性肌肉萎縮症(9 疾病)** | **毒性關聯** | 含 **Aristolochic acid I**(腎毒/致癌,859 篇毒理文獻) |
+| **肝小靜脈阻塞症** | **反轉** | 幾乎確定是馬兜鈴酸肝毒性關聯,**非可治肝病** |
+| **皮膚癌(基底細胞癌、鱗狀細胞癌、黑色素瘤)** | **反轉** | Xanthotoxin / Bergapten **光毒性風險**;PUVA 療法已知副作用即為增加皮膚癌風險 |
+| **痤瘡 acne** | **證據不成立** | 全部反向鏈證據 = **2 個三元組、零效價**,且兩者皆帶旗標:MMP1 ← Xanthotoxin(光毒)、MMP1 ← **Safrole(致癌物)** |
+| **HSD17B10 / RECQL / PIM / HTT / KDM 等罕病軸** | 不可及 | 對應單基因罕病(HSD10 症、亨丁頓症)或需極高選擇性的癌症靶點,天然物弱活性無臨床意義 |
+| 本體傘狀詞(neurodegenerative disease、cancer、neoplasm、hereditary disease…) | 刷除 153 筆 | 疾病本體上層節點(descendants 941–10,995),非可操作適應症 |
+| 其餘 2,761 筆 | 刷除 | 理由碼見 [data/shortlist.json](data/shortlist.json) |
+
+### ⚠️ 皮膚適應症的反推薦訊號
+
+**乾癬、異位性皮膚炎、痤瘡的全部分子靶點證據**(全資料集 17 筆皮膚相關三元組的完整內容):
+
+| 適應症 | 靶點 | 化合物(藥材) | 效價 | 旗標 |
+|---|---|---|---|---|
+| 乾癬 | PDE4A (0.64) | **Xanthotoxin**(白芷) | E2 / 5.94 | ⚠️ 光毒性 |
+| | PDE4A | Bergapten(白芷) | **無** | ⚠️ 光毒性 |
+| | AHR (0.63) | Resveratrol(白蘞) | **無** | — |
+| 異位性皮膚炎 | 同上三筆(0.60 / 0.52) | | | |
+| 痤瘡 | MMP1 (0.61) | Xanthotoxin(白芷) | **無** | ⚠️ 光毒性 |
+| | MMP1 | **Safrole**(細辛) | **無** | 🔴 致癌物 |
+
+**四條件檢核**:
+
+| 適應症 | ①效價 | ②方向 | ③跨藥材 | ④安全 | 級 |
+|---|---|---|---|---|---|
+| 乾癬 | 通過(1 筆) | **未過** | **未過**(有效價者僅白芷) | **部分**(2/3 帶旗標) | **C** |
+| 異位性皮膚炎 | 通過(1 筆) | **未過** | **未過** | **部分** | **C** |
+| 痤瘡 | **未過(0 筆)** | **未過** | **未過** | **未過(2/2 帶旗標)** | **D** |
+
+&gt; 🔴 **反推薦的實質理由:風險與適應症同源於同一個成分。**
+&gt;
+&gt; 支持這三個適應症的**唯一有效價成分是 Xanthotoxin(= methoxsalen),一個光敏劑**;唯一無旗標的成分(Resveratrol → AHR)**沒有效價數據**。
+&gt;
+&gt; 1. **光毒性與適應症不可分離** —— methoxsalen 是 PUVA 光敏劑,PUVA 已知副作用即增加皮膚癌風險。本表 D 級的皮膚癌反轉,**與 C 級乾癬/AD 的支柱是同一個成分**。
+&gt; 2. **使用情境放大風險** —— 外用於發炎、屏障受損、經常曝曬的皮膚,主要活性成分是光敏劑,是最不利的組合。
+&gt; 3. **劑型無法緩解** —— 不像凝血軸可用「外用達不到系統濃度」降低關注,**光毒性恰恰是外用加曝曬才觸發**。
+&gt; 4. **痤瘡另含致癌物支柱** —— MMP1 的第二筆歸因是 Safrole,且無效價。
+&gt;
+&gt; **實務含意**:① 不應以「打 PDE4A / AHR」作為此配方治療皮膚炎的機轉主張;② 若要開發皮膚適應症,應優先鑑定 coelonin(白芨)、pachymic acid(白茯苓)的分子靶點,而非引用 PDE4/AHR;③ **光毒性應列為配方層級的安全性考量,與適應症無關。**
+
+---
+
+## 七、證據歸因 — 這些預測建立在什麼之上
+
+### 7.1 22 條有效價軸,誰撐起來的
+
+| 化合物 | 撐起軸數 | 藥材 | 性質 |
+|---|---|---|---|
+| **Quercetin** | **13 / 22 = 59%** | 白蘞 | ⚠️ 植物界最普遍類黃酮之一 |
+| Gallic acid | 6 | 白蘞 | ⚠️ 極普遍酚酸 |
+| Resveratrol | 4 | 白蘞 | ⚠️ 泛研究化合物 |
+| Higenamine | 2 | 細辛 | ⚠️ WADA 禁藥 |
+| Xanthotoxin | 2 | 白芷 | 已上市藥 methoxsalen |
+| Asarinin / Safrole / Bergapten / AA-I / β-Sitosterol | 各 1 | — | 含 2 個毒性成分 |
+
+### 7.2 七味藥的證據極不對稱
+
+| 藥材 | 化合物 | 人類靶點對 | **有效價證據** | 表現型文獻 |
+|---|---|---|---|---|
+| 白蘞 | 5 | 216 | **94** | ✅ |
+| 白芷 | 7 | 145 | 有(但帶光毒旗標) | ✅ |
+| 細辛 | 6 | 112 | 有(4/7 成分帶安全旗標) | ✅ |
+| 白附子 | 2 | 15 | 1 | 🟡 稀少 |
+| **白朮** | 5 | 13 | **0** | ✅ |
+| **白芨** | 5 | 4 | **0** | ✅ **118 篇傷口癒合** |
+| **白茯苓** | 5 | 1 | **0** | ✅ 抑 LTB4 |
+
+&gt; 🔴 **白朮、白芨、白茯苓在分子靶點路徑上完全無效價證據 —— 但這是資料庫盲區,不是藥材缺陷。**
+&gt; 白芨 coelonin 抑 IL-1β/IL-6/TNF-α([31500401](https://pubmed.ncbi.nlm.nih.gov/31500401/)、[41110688](https://pubmed.ncbi.nlm.nih.gov/41110688/))、白蘞萃取抑接觸性皮膚炎([35907172](https://pubmed.ncbi.nlm.nih.gov/35907172/))、白茯苓抑 LTB4 —— 都是真實的表現型證據,只是**沒有分子靶點結合實驗**。
+&gt; **A 級的類花生酸軸正是靠文獻路徑才建立起跨藥材連結。**
+
+### 7.3 ⚠️ 歸因信心 — 撐起 59% 的那個歸因很薄
+
+| 查詢 | PubMed 命中 |
+|---|---|
+| `&quot;Ampelopsis japonica&quot; AND quercetin` | **2** |
+| `&quot;Ampelopsis japonica&quot; AND resveratrol` | **1** |
+| `&quot;Ampelopsis japonica&quot; AND &quot;gallic acid&quot;` | **1** |
+
+關鍵文獻 [35883719](https://pubmed.ncbi.nlm.nih.gov/35883719/) 是**溶劑萃取物**的抗氧化測定,非單一化合物定量分離。真正的成分分離研究 [38635344](https://pubmed.ncbi.nlm.nih.gov/38635344/) 分離出的是**三萜類**,主活性為 xanthine oxidase 抑制(→ 支持 B 級痛風那條)。
+
+&gt; **本報告 59% 的結論建立在 2 篇文獻的歸因上。這是最脆弱的一環。**
+
+---
+
+## 八、七個結構性限制
+
+1. **方向性大面積未知** —— ChEMBL `action_type` 對中藥化合物幾乎全空;97 條軸中僅 **6 條**方向查明(ALOX5、XDH、F2、ACHE、CA、CYP19A1)。**不知抑制或活化,可能對應相反疾病**(TSHR 即為此例)。
+2. **80% 三元組無效價** —— 1,449 個三元組僅 288 個有 pchembl ≥ 5。
+3. **證據集中於泛植物成分** —— Quercetin 單獨撐起 59% 的機制軸。
+4. **三味藥分子路徑空白** —— 白朮/白芨/白茯苓有效價證據為 0,須以表現型文獻並列評估。
+5. **歸因信心有限** —— Quercetin 在白蘞的成分學證據僅 2 篇。
+6. **外用劑型 vs 系統性靶點** —— 凝血、代謝、神經類靶點的臨床相關性受劑型嚴重限制;**唯一例外是光毒性,它恰恰因外用而放大**。
+7. **兩條證據路徑可能結論相反** —— 皮膚適應症:表現型文獻支持、分子靶點不支持。**任一路徑單獨引用都會誤導。**
+
+---
+
+## 九、安全性(獨立評估,與適應症無關)
+
+### 9.1 細辛 — 4/7 成分帶安全旗標
+
+| 議題 | 證據 |
+|---|---|
+| **確實含馬兜鈴酸類似物** | [38513720](https://pubmed.ncbi.nlm.nih.gov/38513720/) HRMS 全面篩查與風險評估 |
+| 六種馬兜鈴酸可同時定量 | [36124165](https://pubmed.ncbi.nlm.nih.gov/36124165/) |
+| 腎毒性分子機制 | [35342337](https://pubmed.ncbi.nlm.nih.gov/35342337/) |
+| 肝毒性(單細胞解析) | [36349141](https://pubmed.ncbi.nlm.nih.gov/36349141/) |
+| 與肝癌預後不良相關 | [35237430](https://pubmed.ncbi.nlm.nih.gov/35237430/) |
+| 屬毒理/藥動綜述 | [34537281](https://pubmed.ncbi.nlm.nih.gov/34537281/) |
+| 含馬兜鈴酸中藥之監管 | [35850825](https://pubmed.ncbi.nlm.nih.gov/35850825/) |
+
+- **Safrole、Methyleugenol** — IARC 列管致癌物;活性筆數 598/91 高,但**多為毒理研究**
+- **Higenamine** — WADA 列管 β2 致效劑([35161335](https://pubmed.ncbi.nlm.nih.gov/35161335/))
+- **安全性文獻 111 篇 &gt; 療效文獻** —— 此比例本身即為訊號
+
+&gt; **細辛的評估必然被安全性主導,而非療效。**
+
+### 9.2 白芷 — 光毒性
+
+Xanthotoxin(methoxsalen)、Bergapten(5-MOP)為光敏物質。PUVA 已知風險為增加皮膚癌風險 → §六 皮膚癌反轉與皮膚適應症反推薦訊號的來源。
+
+### 9.3 CYP450 廣泛抑制 — 中西藥交互作用
+
+66 筆 ADMET 靶點:CYP3A4(10)、CYP1A1(7)、CYP2D6(7)、CYP1A2 / 2C19 / 2C9(各 6)、ABCB1/P-gp(5)。
+
+&gt; 白芷呋喃香豆素**廣泛抑制 CYP450**,與葡萄柚汁抑制 CYP3A4 同機制。**CYP3A4 代謝約 50% 臨床用藥** —— 口服併用西藥時的實務警訊。
+
+### 9.4 白附子
+
+急性中毒案例([38311951](https://pubmed.ncbi.nlm.nih.gov/38311951/))、天南星科針晶毒性([20707072](https://pubmed.ncbi.nlm.nih.gov/20707072/))、生品需炮製減毒([30204379](https://pubmed.ncbi.nlm.nih.gov/30204379/))。
+
+&gt; 🎯 **白附子含促發炎凝集素**([28880234](https://pubmed.ncbi.nlm.nih.gov/28880234/)、[26617695](https://pubmed.ncbi.nlm.nih.gov/26617695/))—— 配方整體假設為抗發炎,這味卻含促發炎成分。**這可能是傳統將白附子視為賦形劑而非活性成分的科學理由。**
+
+---
+
+## 十、下一步建議(按投報比)
+
+| 優先 | 行動 | 理由 |
+|---|---|---|
+| **1** | **驗證白蘞成分學** —— 定量分析是否真以 Quercetin / Resveratrol 為主成分 | 59% 的結論建立在 2 篇文獻上(§7.3)。可能推翻或鞏固大半結論 |
+| **2** | **A 級類花生酸軸做濕實驗** —— 測配方或三味藥組合對 ALOX5 / LTB4 的實際抑制 | 唯一四項全過的軸;可檢驗「三味藥收斂」是否真有協同 |
+| **3** | **追 B 級痛風/高尿酸線索** | 資料庫與文獻**雙重命中**,且是白蘞成分學支持最強的方向,目前完全未被開發 |
+| **4** | **鑑定 coelonin / militarine / pachymic acid 的分子靶點** | 三味藥有效價證據為 0 是資料庫盲區;**也是釐清皮膚適應症矛盾的唯一路徑** |
+| **5** | **評估配方光毒性** —— 定量白芷 Xanthotoxin / Bergapten 含量 + 曝曬情境安全性 | 外用加曝曬是最不利組合;此風險與適應症無關,配方層級皆適用 |
+| **6** | 釐清呼吸道候選中 Higenamine 的貢獻比例 | 若主要來自禁藥 β2 致效作用,則非新發現 |
+| — | ❌ **不建議**追神經/精神科方向 | 全部由 Safrole(致癌物)、Higenamine(禁藥)驅動,或源於物種混淆 |
+
+---
+
+## 十一、結論
+
+**潛能的量**:七白散在分子靶點層面的可辨識潛能為 **A 級 1 條(類花生酸軸 → 氣喘 / 類風濕性關節炎 / 潰瘍性結腸炎)+ B 級 3 條(痛風、凝血、芳香酶)**。3,089 個統計候選經歸因後,其餘多為已上市藥的重新發現、毒性關聯反轉,或資料聚合假象。
+
+**最意外的發現**:**分子靶點證據不支持配方的皮膚科用途**,且支持它的唯一有效價成分同時是光毒性風險來源 —— 這是反推薦訊號,不只是證據不足。相對地,**痛風/高尿酸**這條從未被提及的方向,反而在資料庫與文獻路徑雙重命中。
+
+**限制因素不在配方,在資料**:配方真正的特徵成分(coelonin、militarine、pachymic acid、cerebrosides)在分子靶點資料庫中幾乎空白;資料豐富的成分(Quercetin、Resveratrol、Gallic acid)則是任何多酚植物都有的。**「潛能未知」與「潛能不存在」是兩件事,本報告只能量測前者。**
+
+**方法論的價值**:本次調查最大的產出不是適應症清單,而是擋下了四個「驚人但錯誤」的結論 ——
+- 「可治阿茲海默症」→ α/β-asarone 實為**石菖蒲**成分,非細辛(9 篇文獻污染)
+- 「可治肝癌/肺癌/乳癌/白血病」→ **909 筆細胞株**毒性篩選被誤讀為靶點
+- 「可治神經退化性疾病」→ 疾病本體**傘狀節點**,非可操作適應症
+- 「可治帕金森症」→ MAPT 軸由 **Safrole(致癌物)** 毒理資料驅動,方向文獻 0 篇
+
+若無這些攔截,同一批資料可輕易生成一份看似豐碩的報告 —— 每條都能追溯到公開資料庫,整體卻完全錯誤。
+</pre></main>
+<script>(function(){
+  var b=document.body, r=document.getElementById('t-raw'), d=document.getElementById('t-read');
+  if(!r||!d) return;
+  function set(raw){ b.classList.toggle('raw-mode',raw); r.classList.toggle('on',raw); d.classList.toggle('on',!raw); }
+  r.onclick=function(){set(true)}; d.onclick=function(){set(false)};
+})();</script>
+</body>
+</html>

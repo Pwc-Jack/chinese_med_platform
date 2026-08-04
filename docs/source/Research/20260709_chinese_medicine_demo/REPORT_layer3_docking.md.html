@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>REPORT_layer3_docking.md</title>
+<style>:root{--brand:#d04a02;--bg:#f5f4f2;--surface:#fff;--surface-2:#faf9f8;--border:#e8e6e3;
+  --border-strong:#d1cecb;--neutral-bg:#f0efed;--text:#2d2d2d;--text-2:#545454;--text-3:#8c8c8c;
+  --mono:"SF Mono","JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);line-height:1.6;
+  font-family:"Inter","PingFang TC","Microsoft JhengHei","Noto Sans TC",system-ui,sans-serif}
+header{background:var(--surface);border-bottom:1px solid var(--border);padding:14px 24px;
+  display:flex;align-items:center;gap:16px;flex-wrap:wrap;position:sticky;top:0;z-index:5}
+.tag{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--text-3)}
+h1.fname{margin:2px 0 0;font-size:17px;font-weight:650;word-break:break-all}
+.path{font-size:12px;color:var(--text-3);word-break:break-all;margin-top:3px}
+.spacer{margin-left:auto}
+a.btn,button.btn{display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:7px;
+  background:var(--brand);color:#fff;text-decoration:none;font-size:13px;font-weight:550;
+  white-space:nowrap;border:none;cursor:pointer;font-family:inherit}
+.seg{display:flex;border:1px solid var(--border-strong);border-radius:7px;overflow:hidden}
+.seg button{background:var(--surface);color:var(--text-2);border:none;padding:7px 14px;
+  font-size:13px;font-family:inherit;cursor:pointer}
+.seg button+button{border-left:1px solid var(--border)}
+.seg button.on{background:var(--brand);color:#fff}
+main{padding:28px 24px 64px;max-width:960px;margin:0 auto}
+.note{background:#fdf2e0;border:1px solid #f3d9a8;color:#8a5a00;border-radius:8px;
+  padding:11px 15px;font-size:13px;margin-bottom:18px}
+
+/* 原始碼檢視 */
+pre.raw{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:20px;
+  overflow-x:auto;font-size:12.5px;line-height:1.65;white-space:pre-wrap;word-break:break-word;
+  font-family:var(--mono)}
+
+/* 閱讀檢視（比照 app 的 .md-body） */
+.md-body{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:32px 36px}
+.md-body>:first-child{margin-top:0}
+.md-body h1{font-size:23px;margin:22px 0 10px}
+.md-body h2{font-size:18px;margin:22px 0 8px;padding-bottom:6px;border-bottom:1px solid var(--border)}
+.md-body h3{font-size:15.5px;margin:18px 0 6px}
+.md-body h4,.md-body h5,.md-body h6{font-size:14px;margin:14px 0 4px}
+.md-body p{margin:0 0 11px;color:var(--text-2)}
+.md-body ul,.md-body ol{margin:8px 0 12px;padding-left:24px;color:var(--text-2)}
+.md-body li{margin:4px 0}
+.md-body blockquote{border-left:3px solid var(--border-strong);margin:12px 0;padding:8px 16px;
+  color:var(--text-3);background:var(--surface-2);border-radius:0 8px 8px 0}
+.md-body hr{border:none;border-top:1px solid var(--border);margin:22px 0}
+.md-body a{color:var(--brand);text-decoration:underline}
+.md-body code{font-family:var(--mono);font-size:.88em;background:var(--neutral-bg);
+  padding:1px 5px;border-radius:4px}
+.md-body pre.code-block{background:#0f1729;color:#e6edf7;padding:14px 16px;border-radius:8px;
+  overflow:auto;font-family:var(--mono);font-size:12px;margin:12px 0;line-height:1.6}
+.md-body pre.code-block code{background:none;padding:0;color:inherit}
+.md-body .table-wrap{overflow-x:auto;margin:12px 0}
+.md-body table.tbl{width:100%;border-collapse:collapse;font-size:13px}
+.md-body table.tbl th,.md-body table.tbl td{border:1px solid var(--border);padding:7px 11px;
+  text-align:left;vertical-align:top}
+.md-body table.tbl th{background:var(--surface-2);font-weight:600;white-space:nowrap}
+.md-body table.tbl tr:nth-child(even) td{background:#fcfcfb}
+
+/* 兩種檢視切換 */
+body:not(.raw-mode) #raw{display:none}
+body.raw-mode #read{display:none}
+
+ul.files{list-style:none;padding:0;margin:0;background:var(--surface);
+  border:1px solid var(--border);border-radius:10px;overflow:hidden}
+ul.files li{border-bottom:1px solid var(--border)}
+ul.files li:last-child{border-bottom:none}
+ul.files a{display:flex;gap:12px;padding:11px 18px;text-decoration:none;color:var(--text);font-size:13.5px}
+ul.files a:hover{background:var(--bg)}
+ul.files .sz{margin-left:auto;color:var(--text-3);font-size:12px}</style>
+</head>
+<body>
+<header><div>
+      <div class="tag">來源檔案 · 13.2 KB</div>
+      <h1 class="fname">REPORT_layer3_docking.md</h1>
+      <div class="path">Research/20260709_chinese_medicine_demo</div>
+    </div><div class="spacer"></div><div class="seg">
+      <button id="t-read" class="on" type="button">閱讀</button>
+      <button id="t-raw" type="button">原始碼</button>
+    </div><a class="btn" href="REPORT_layer3_docking.md" download>下載原始檔</a></header>
+<main>
+<div id="read" class="md-body"><h1>第 3 層驗證完整報告 — 分子對接 docking(化合物 × 靶點結合)</h1><blockquote><strong>建立日</strong>: 2026-07-09<br><strong>配套</strong>: 展開 <a href="PLAN_taskAB_execution.md.html" target="_blank" rel="noreferrer">PLAN_taskAB_execution.md</a> §「Task B 的三層 MoA 驗證」第 3 層(原文 201–212 行,標記「理論做法,暫不實作」)<br><strong>定位</strong>: 這是把 PLAN 裡「保留未來啟用」的一節,擴寫成一份可直接照做的執行手冊 + 判讀規範<br><strong>對接案例</strong>: 白芷 <a href="20260708_baizhi-phellopterin-moa/step6_recall_comparison.md.html" target="_blank" rel="noreferrer">step6_recall_comparison.md</a> 的核心 MoA「Phellopterin 抑制 STAT3」(M1/M3, PMID 36179418)<br><strong>狀態</strong>: ⚠️ 設計文件。POC 階段<strong>不執行</strong>;本報告界定「若未來啟用該怎麼跑、能證明什麼、絕不能宣稱什麼」</blockquote><hr><h2>0. 一句話總結</h2><p>Docking(分子對接)是用電腦算「某化合物的 3D 結構能不能物理塞進某靶點蛋白的口袋、塞得多穩」,給出一個 <strong>binding affinity(結合親和力,kcal/mol)</strong> 分數。它在本專案的角色是 <strong>三層 MoA 驗證的第 3 層——產生假設的 in-silico 工具,不是證明</strong>。它補的是第 1 層(文獻)與第 2 層(資料庫)都答不了的一個問題:<strong>「這條 MoA 說的化合物,真的能在物理層面直接結合這個靶點蛋白嗎?」</strong></p><p><strong>關鍵立場(全報告的紅線)</strong>:docking 高分<strong>只代表「幾何上塞得進去、值得進一步驗證」,永遠不等於「細胞內真的抑制」</strong>。任何 docking 產物在本專案一律標記為 <code>in-silico 假設,待實驗</code>,<strong>絕不寫進機制表當已驗證證據</strong>。</p><hr><h2>1. 為什麼三層要有 docking——它補的洞</h2><p>Task B 每一列是一條 MoA:「化合物 → 打在哪個靶點 → 方向 → 下游 cytokine」。三層各自從不同來源獨立驗證同一條陳述:</p>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>層</th><th>證據來源</th><th>回答的問題</th><th>本專案狀態</th></tr></thead><tbody><tr><td><strong>第 1 層 文獻</strong></td><td>論文 Results + PMID</td><td>「有沒有人報告過這條 MoA?」</td><td>✅ 主力(已做,白芷 POC 完成)</td></tr><tr><td><strong>第 2 層 資料庫</strong></td><td>ChEMBL / KEGG / PubChem</td><td>「結構化資料庫是否獨立記錄了化合物-靶點活性與方向?」</td><td>✅ 已納入(fetch_moa_direction.py 雛形)</td></tr><tr><td><strong>第 3 層 docking</strong></td><td>化合物 3D × 靶點蛋白 3D</td><td>「這兩個分子在<strong>物理結構</strong>上到底結不結合、多強?」</td><td>⚠️ 本報告主題,暫不實作</td></tr></tbody></table></div>
+<p><strong>三層互補、不重疊</strong>:</p><ul><li>第 1 層告訴你「有人這樣講」,但論文可能只做到表現型(cytokine 降了),沒證明化合物<strong>直接</strong>碰到靶點。</li><li>第 2 層告訴你「資料庫有這筆活性紀錄」,但<strong>冷門中藥化合物在 ChEMBL 常常查無紀錄</strong>(Phellopterin 這類 furanocoumarin 很可能 <code>⚠️ 查無紀錄</code>)——這時第 1、2 層都給不出結構層面的證據。</li><li>第 3 層是唯一能在<strong>沒有實驗活性紀錄</strong>的情況下,仍給出「這個分子能不能物理結合」獨立訊號的方法。<strong>它正是為白地機制(文獻+資料庫都沒定論)設計的探針。</strong></li></ul><blockquote><strong>三層都指向同一結論 = MoA 訊號穩健</strong>;任何一層打叉,都要在機制表標記,不能只報成功那層。</blockquote><hr><h2>2. Docking 的原理(給非結構生物學背景的判讀者)</h2><p>一句話:<strong>把化合物(小分子, ligand)當一把鑰匙,把靶點蛋白(protein, receptor)當一把鎖,電腦嘗試各種角度把鑰匙插進鎖孔,算哪個姿勢最穩,回報那個姿勢的能量分數。</strong></p><p>三個要件:</p><ol><li><strong>Ligand 3D 結構</strong>——化合物的立體構型(原子座標)。來源:PubChem(下載 SDF/MOL)。</li><li><strong>Receptor 3D 結構</strong>——靶點蛋白的立體構型。來源:實驗解出的結構用 <strong>PDB(Protein Data Bank)</strong>;沒有實驗結構的用 <strong>AlphaFold DB</strong> 的預測結構。</li><li><strong>Search space(box)</strong>——告訴程式「在蛋白哪個區域找口袋」。若已知活性位點(如激酶的 ATP 口袋)就框那裡(targeted docking);不知道就全表面掃(blind docking)。</li></ol><p><strong>輸出</strong>:</p><ul><li><strong>binding affinity(ΔG, kcal/mol)</strong>——<strong>越負越強</strong>。經驗上 &lt; −7 算有意義的結合訊號,&lt; −9 算強;但這些門檻高度依賴系統,<strong>只能相對比較,不能當絕對真值</strong>。</li><li><strong>binding pose</strong>——化合物停在蛋白上的具體 3D 姿勢 + 接觸的關鍵殘基(residues),供人工判讀「這個結合在生物學上合不合理」。</li></ul><hr><h2>3. 工具選型</h2>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>工具</th><th>類型</th><th>特性</th><th>本專案定位</th></tr></thead><tbody><tr><td><strong>AutoDock Vina</strong></td><td>經典物理打分(scoring function)</td><td>開源、桌機可跑、社群最廣、文件最全</td><td><strong>首選</strong>(可重現、門檻低、審稿人熟悉)</td></tr><tr><td><strong>DiffDock</strong></td><td>AI / 擴散模型(diffusion)</td><td>不需預先指定口袋、對 blind docking 強;需 GPU、結果隨機性較高</td><td><strong>輔助</strong>(當口袋位置未知時做初篩)</td></tr><tr><td><strong>Smina / QuickVina2</strong></td><td>Vina 衍生</td><td>打分函數可自訂、批次更快</td><td>大批量掃描時的加速選項</td></tr></tbody></table></div>
+<p><strong>建議策略</strong>:以 <strong>AutoDock Vina 為主</strong>(可重現、易被審稿人接受),必要時用 <strong>DiffDock 做無口袋盲測交叉</strong>。兩者都給出高分才視為較穩的訊號(工具間交叉,呼應「三來源」精神)。</p><p><strong>環境</strong>:全開源、桌機/筆電 CPU 可跑(Vina);DiffDock 建議 GPU。無需付費資料庫。</p><hr><h2>4. 逐步執行流程(以白芷 Phellopterin × STAT3 為範本)</h2><p>以白芷 POC 已確立的核心 MoA 為對接目標:<strong>Phellopterin → 抑制 STAT3 → 壓制 TSLP/IL-33 轉錄</strong>(來源 PMID 36179418,step6 的 M1/M3)。這正是「文獻已報告,想用 docking 給第三層物理佐證」的典型案例。</p><h3>Step D0 — 挑對接對象(不是每條 MoA 都跑)</h3><p><strong>只對下列兩類 MoA 跑 docking,其餘不跑</strong>(避免假陽性淹沒訊號):</p><ol><li><strong>核心機制型 MoA</strong>:文獻明說化合物直接打某蛋白(如 Phellopterin→STAT3)→ 跑,給物理佐證。</li><li><strong>白地機制</strong>:文獻+資料庫都沒定論、但想探索的潛在靶點(如 SwissTargetPrediction 在第 2 層多跑出的靶點)→ 跑,產生假設。</li></ol><p><strong>不跑</strong>:表現型 MoA(只知道「降了 IL-6」但沒指名靶點)——沒有明確靶點蛋白,docking 無對象。</p><h3>Step D1 — 備 ligand(化合物 3D)</h3><ol><li>PubChem 搜 <code>Phellopterin</code> → 取 <strong>Canonical SMILES / CID</strong> → 下載 3D SDF。</li><li>用 RDKit 或 OpenBabel 產生/優化 3D 構型、加氫、算部分電荷。</li><li>轉成 Vina 需要的 <strong>PDBQT</strong> 格式。</li><li>⚠️ 記錄互變異構/質子化狀態(pH 7.4),不同狀態會顯著改變分數。</li></ol><h3>Step D2 — 備 receptor(靶點蛋白 3D)</h3><ol><li>STAT3 有實驗結構 → 優先查 <strong>PDB</strong>(STAT3 有 DNA 結合域 / SH2 域等多個已解結構)。<ul><li><strong>關鍵決定:對接哪個域?</strong> Phellopterin 若抑制 STAT3 Tyr705 磷酸化(step6 的 M1),機制上最相關的是 <strong>SH2 域</strong>(調控磷酸化二聚的位點)。<strong>框錯域 = 結果無意義</strong>——這一步必須由懂 STAT3 生物學的人指定,不能自動化亂框。</li></ul></li><li>無合適實驗結構時,用 <strong>AlphaFold DB</strong> 的 STAT3 預測結構(注意:AlphaFold 給的是 apo/預測構型,可信度隨區域 pLDDT 分數變化,低信度區域不可用於對接)。</li><li>移除水分子/共結晶配體、補缺失原子、加氫,轉 PDBQT。</li></ol><h3>Step D3 — 定義 search box</h3><ul><li><strong>Targeted(建議)</strong>:框 STAT3 SH2 域的已知配體結合口袋(可參照已知 STAT3 抑制劑的共結晶位點,如 STA-21 / 靜配體類文獻)。</li><li><strong>Blind(輔助)</strong>:不確定時用 DiffDock 盲測,看它是否也把 Phellopterin 收斂到同一區域(收斂 = 加分)。</li></ul><h3>Step D4 — 跑 docking</h3><ul><li>Vina:設 exhaustiveness(搜尋徹底度,建議 ≥ 16 供可重現)、取 top-N poses。</li><li><strong>每個 pose 記錄</strong>:affinity(kcal/mol)、接觸殘基、是否落在正確口袋。</li><li><strong>對照組(必做,否則分數無意義)</strong>:<ul><li><strong>陽性對照</strong>:已知 STAT3 抑制劑(如 STA-21 / Stattic)對同一 receptor 對接,看分數量級。</li><li><strong>陰性對照/誘餌 decoy</strong>:一組已知不結合 STAT3 的隨機分子,建立「非特異背景分數」。</li><li>Phellopterin 分數要<strong>顯著優於 decoy、接近陽性對照</strong>,才算有訊號。</li></ul></li></ul><h3>Step D5 — 判讀 + 標記</h3><p>只有<strong>同時</strong>滿足才算「一條有意義的 in-silico 假設」:</p><ul><li>affinity 明顯優於 decoy 背景(不是隨便一個分子都拿得到的分數);</li><li>pose 落在<strong>生物學正確的口袋</strong>(SH2 域,而非蛋白背面隨機表面);</li><li>接觸殘基與已知功能殘基重疊(加分)。</li></ul><p><strong>產出一律標記</strong>:<code>in-silico docking 假設,ΔG=−X.X kcal/mol,pose 落於 SH2 域,待濕實驗確認</code>。</p><hr><h2>5. Docking 能證明什麼、不能證明什麼(核心紅線)</h2><p>這是本報告最重要的一節,決定 docking 產物在機制表裡的地位。</p><h3>✅ 能做的(合法用途)</h3>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>用途</th><th>說明</th></tr></thead><tbody><tr><td><strong>產生假設</strong></td><td>「Phellopterin 幾何上能結合 STAT3 SH2 域」→ 值得設計濕實驗驗證</td></tr><tr><td><strong>靶點優先排序</strong></td><td>一個化合物對多個候選靶點都對接,分數高者優先做實驗</td></tr><tr><td><strong>白地探索</strong></td><td>文獻沒提的潛在靶點,用 docking 篩「哪些物理上可能」</td></tr><tr><td><strong>第三層交叉</strong></td><td>文獻(L1)+ 資料庫(L2)已支持的 MoA,docking 高分 = 第三個獨立訊號,增強穩健度</td></tr></tbody></table></div>
+<h3>❌ 不能做的(絕對禁止的宣稱)</h3>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>錯誤宣稱</th><th>為什麼錯</th></tr></thead><tbody><tr><td>「docking 高分 = 化合物<strong>確實抑制</strong>該靶點」</td><td>幾何塞得進 ≠ 細胞內真抑制;結合可能無功能後果、可能被代謝/膜通透性擋掉</td></tr><tr><td>「單一 docking 結果<strong>證明</strong>這條 MoA」</td><td>很多化合物對很多蛋白都算得出好分數(<strong>假陽性極多</strong>),單點不足採信</td></tr><tr><td>「docking 可取代濕實驗」</td><td>金標準永遠是細胞/動物實驗(Word 引的那些論文做的);docking 只在其上游產生假設</td></tr><tr><td>把 docking 分數寫進機制表的「機制」欄當已驗證</td><td>機制表的證據等級只認 L1 文獻 + L2 資料庫;L3 只能進「in-silico 假設」附註欄</td></tr></tbody></table></div>
+<h3>三個必須內化的限制(PLAN 原文,此處展開)</h3><ol><li><strong>docking 分數 ≠ 真的有效</strong>:只說幾何塞得進去。高分是「值得 further 驗證」的訊號,非證明。</li><li><strong>假陽性多</strong>:打分函數對很多化合物-蛋白組合都給得出好分數;<strong>沒有 decoy 對照組的 docking 分數等於沒有意義</strong>(這就是 Step D4 強制對照的原因)。</li><li><strong>金標準是濕實驗</strong>:細胞實驗才是確認。docking 只產生假設,永遠站在證據鏈的上游、實驗的前面。</li></ol><hr><h2>6. Docking 在三層驗證中的位置(判讀矩陣)</h2><p>一條 MoA 跑完三層後,依三層各自結果決定機制表標記:</p>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>L1 文獻</th><th>L2 資料庫</th><th>L3 docking</th><th>綜合判定</th><th>機制表如何寫</th></tr></thead><tbody><tr><td>✅</td><td>✅</td><td>✅</td><td><strong>最穩</strong>:三源一致</td><td>已驗證 MoA + 附「in-silico 亦支持」</td></tr><tr><td>✅</td><td>✅</td><td>⚠️/未跑</td><td>穩(L3 非必要)</td><td>已驗證 MoA(白芷 POC 現況)</td></tr><tr><td>✅</td><td>⚠️查無</td><td>✅</td><td>中:文獻有、資料庫空、物理支持</td><td>已報告 MoA + docking 補結構層佐證</td></tr><tr><td>⚠️/白地</td><td>⚠️查無</td><td>✅</td><td><strong>假設級</strong>:僅物理支持</td><td>➕ in-silico 假設,待實驗(不進已驗證列)</td></tr><tr><td>✅</td><td>✅</td><td>❌docking 打叉</td><td><strong>需注意</strong>:物理上結不上</td><td>保留 L1/L2 結論,標「L3 未支持,結合位點待釐清」</td></tr></tbody></table></div>
+<blockquote><strong>對白芷 POC 的具體意義</strong>:GT-B3(Phellopterin→STAT3)目前是 <strong>L1 ✅ + L2 待查</strong> 的狀態,已足以進機制表當已驗證。<strong>若未來啟用 L3</strong>,對 Phellopterin×STAT3-SH2 域跑 targeted docking:高分且落對口袋 → 這條 MoA 升到「三源一致最穩」;若打叉 → 提示「Phellopterin 可能非直接結合 STAT3,而是經上游(如 JAK/IL-4R)間接抑制其磷酸化」——這反而是一個<strong>有價值的機制細化假設</strong>(呼應 M3「抑制 IL-4 誘導的 STAT3 活化」可能是間接的)。</blockquote><hr><h2>7. 若未來啟用——最小可執行清單(POC 不跑,存查)</h2><pre class="code-block"><code>[ ] D0 選對象:僅核心機制型 MoA(Phellopterin→STAT3)+ 白地靶點,不跑表現型
+[ ] D1 ligand:PubChem 下 Phellopterin CID → RDKit 3D/加氫/電荷 → PDBQT
+[ ] D2 receptor:PDB 取 STAT3 SH2 域結構(或 AlphaFold,查 pLDDT)→ 清理 → PDBQT
+    └─ ⚠️ 由懂 STAT3 的人指定對接域,勿自動亂框
+[ ] D3 box:targeted 框 SH2 口袋;DiffDock blind 交叉
+[ ] D4 跑 Vina exhaustiveness≥16 + 陽性對照(STA-21)+ decoy 陰性對照
+[ ] D5 判讀:affinity vs decoy 背景 + pose 落對口袋 + 殘基重疊
+[ ] 產物一律標記 in-silico 假設,待濕實驗;不進機制表已驗證欄</code></pre><p><strong>依賴</strong>:AutoDock Vina(必)、RDKit/OpenBabel(備 ligand)、PDB/AlphaFold DB(receptor)、PubChem(ligand 來源);DiffDock + GPU(選配盲測)。全開源、零付費。</p><hr><h2>8. 結論</h2><ol><li><strong>Docking 是第 3 層,補的是「物理結合」這個文獻與資料庫都答不了的獨立維度</strong>,尤其對冷門中藥化合物(ChEMBL 常查無紀錄)特別有價值。</li><li><strong>它產生假設,不證明機制</strong>。三個限制(分數≠有效、假陽性多、金標準是濕實驗)決定它只能站在證據鏈上游。</li><li><strong>本專案 POC 階段不跑</strong>;本報告界定了「未來啟用時怎麼跑、對照怎麼設、產物怎麼標記、絕不能怎麼宣稱」。</li><li><strong>對白芷案例</strong>:Phellopterin×STAT3 已由 L1 文獻確立;docking 若啟用,要嘛把它升成「三源一致」,要嘛給出「間接抑制」的有價值細化假設——兩種結果對機制表都有用,前提是<strong>永遠標成 in-silico、永遠有 decoy 對照、永遠不越級寫成已驗證</strong>。</li></ol><blockquote><strong>一句話定位</strong>:docking 讓「Phellopterin 抑制 STAT3」這句話,從「有人這樣寫(L1)」多一個「而且兩個分子物理上塞得起來(L3)」的獨立訊號——但它永遠是實驗的<strong>前奏</strong>,不是實驗的<strong>替代</strong>。</blockquote></div>
+<pre id="raw" class="raw"># 第 3 層驗證完整報告 — 分子對接 docking(化合物 × 靶點結合)
+
+&gt; **建立日**: 2026-07-09
+&gt; **配套**: 展開 [PLAN_taskAB_execution.md](PLAN_taskAB_execution.md) §「Task B 的三層 MoA 驗證」第 3 層(原文 201–212 行,標記「理論做法,暫不實作」)
+&gt; **定位**: 這是把 PLAN 裡「保留未來啟用」的一節,擴寫成一份可直接照做的執行手冊 + 判讀規範
+&gt; **對接案例**: 白芷 [step6_recall_comparison.md](20260708_baizhi-phellopterin-moa/step6_recall_comparison.md) 的核心 MoA「Phellopterin 抑制 STAT3」(M1/M3, PMID 36179418)
+&gt; **狀態**: ⚠️ 設計文件。POC 階段**不執行**;本報告界定「若未來啟用該怎麼跑、能證明什麼、絕不能宣稱什麼」
+
+---
+
+## 0. 一句話總結
+
+Docking(分子對接)是用電腦算「某化合物的 3D 結構能不能物理塞進某靶點蛋白的口袋、塞得多穩」,給出一個 **binding affinity(結合親和力,kcal/mol)** 分數。它在本專案的角色是 **三層 MoA 驗證的第 3 層——產生假設的 in-silico 工具,不是證明**。它補的是第 1 層(文獻)與第 2 層(資料庫)都答不了的一個問題:**「這條 MoA 說的化合物,真的能在物理層面直接結合這個靶點蛋白嗎?」**
+
+**關鍵立場(全報告的紅線)**:docking 高分**只代表「幾何上塞得進去、值得進一步驗證」,永遠不等於「細胞內真的抑制」**。任何 docking 產物在本專案一律標記為 `in-silico 假設,待實驗`,**絕不寫進機制表當已驗證證據**。
+
+---
+
+## 1. 為什麼三層要有 docking——它補的洞
+
+Task B 每一列是一條 MoA:「化合物 → 打在哪個靶點 → 方向 → 下游 cytokine」。三層各自從不同來源獨立驗證同一條陳述:
+
+| 層 | 證據來源 | 回答的問題 | 本專案狀態 |
+|---|---|---|---|
+| **第 1 層 文獻** | 論文 Results + PMID | 「有沒有人報告過這條 MoA?」 | ✅ 主力(已做,白芷 POC 完成) |
+| **第 2 層 資料庫** | ChEMBL / KEGG / PubChem | 「結構化資料庫是否獨立記錄了化合物-靶點活性與方向?」 | ✅ 已納入(fetch_moa_direction.py 雛形) |
+| **第 3 層 docking** | 化合物 3D × 靶點蛋白 3D | 「這兩個分子在**物理結構**上到底結不結合、多強?」 | ⚠️ 本報告主題,暫不實作 |
+
+**三層互補、不重疊**:
+- 第 1 層告訴你「有人這樣講」,但論文可能只做到表現型(cytokine 降了),沒證明化合物**直接**碰到靶點。
+- 第 2 層告訴你「資料庫有這筆活性紀錄」,但**冷門中藥化合物在 ChEMBL 常常查無紀錄**(Phellopterin 這類 furanocoumarin 很可能 `⚠️ 查無紀錄`)——這時第 1、2 層都給不出結構層面的證據。
+- 第 3 層是唯一能在**沒有實驗活性紀錄**的情況下,仍給出「這個分子能不能物理結合」獨立訊號的方法。**它正是為白地機制(文獻+資料庫都沒定論)設計的探針。**
+
+&gt; **三層都指向同一結論 = MoA 訊號穩健**;任何一層打叉,都要在機制表標記,不能只報成功那層。
+
+---
+
+## 2. Docking 的原理(給非結構生物學背景的判讀者)
+
+一句話:**把化合物(小分子, ligand)當一把鑰匙,把靶點蛋白(protein, receptor)當一把鎖,電腦嘗試各種角度把鑰匙插進鎖孔,算哪個姿勢最穩,回報那個姿勢的能量分數。**
+
+三個要件:
+1. **Ligand 3D 結構**——化合物的立體構型(原子座標)。來源:PubChem(下載 SDF/MOL)。
+2. **Receptor 3D 結構**——靶點蛋白的立體構型。來源:實驗解出的結構用 **PDB(Protein Data Bank)**;沒有實驗結構的用 **AlphaFold DB** 的預測結構。
+3. **Search space(box)**——告訴程式「在蛋白哪個區域找口袋」。若已知活性位點(如激酶的 ATP 口袋)就框那裡(targeted docking);不知道就全表面掃(blind docking)。
+
+**輸出**:
+- **binding affinity(ΔG, kcal/mol)**——**越負越強**。經驗上 &lt; −7 算有意義的結合訊號,&lt; −9 算強;但這些門檻高度依賴系統,**只能相對比較,不能當絕對真值**。
+- **binding pose**——化合物停在蛋白上的具體 3D 姿勢 + 接觸的關鍵殘基(residues),供人工判讀「這個結合在生物學上合不合理」。
+
+---
+
+## 3. 工具選型
+
+| 工具 | 類型 | 特性 | 本專案定位 |
+|---|---|---|---|
+| **AutoDock Vina** | 經典物理打分(scoring function) | 開源、桌機可跑、社群最廣、文件最全 | **首選**(可重現、門檻低、審稿人熟悉) |
+| **DiffDock** | AI / 擴散模型(diffusion) | 不需預先指定口袋、對 blind docking 強;需 GPU、結果隨機性較高 | **輔助**(當口袋位置未知時做初篩) |
+| **Smina / QuickVina2** | Vina 衍生 | 打分函數可自訂、批次更快 | 大批量掃描時的加速選項 |
+
+**建議策略**:以 **AutoDock Vina 為主**(可重現、易被審稿人接受),必要時用 **DiffDock 做無口袋盲測交叉**。兩者都給出高分才視為較穩的訊號(工具間交叉,呼應「三來源」精神)。
+
+**環境**:全開源、桌機/筆電 CPU 可跑(Vina);DiffDock 建議 GPU。無需付費資料庫。
+
+---
+
+## 4. 逐步執行流程(以白芷 Phellopterin × STAT3 為範本)
+
+以白芷 POC 已確立的核心 MoA 為對接目標:**Phellopterin → 抑制 STAT3 → 壓制 TSLP/IL-33 轉錄**(來源 PMID 36179418,step6 的 M1/M3)。這正是「文獻已報告,想用 docking 給第三層物理佐證」的典型案例。
+
+### Step D0 — 挑對接對象(不是每條 MoA 都跑)
+
+**只對下列兩類 MoA 跑 docking,其餘不跑**(避免假陽性淹沒訊號):
+1. **核心機制型 MoA**:文獻明說化合物直接打某蛋白(如 Phellopterin→STAT3)→ 跑,給物理佐證。
+2. **白地機制**:文獻+資料庫都沒定論、但想探索的潛在靶點(如 SwissTargetPrediction 在第 2 層多跑出的靶點)→ 跑,產生假設。
+
+**不跑**:表現型 MoA(只知道「降了 IL-6」但沒指名靶點)——沒有明確靶點蛋白,docking 無對象。
+
+### Step D1 — 備 ligand(化合物 3D)
+
+1. PubChem 搜 `Phellopterin` → 取 **Canonical SMILES / CID** → 下載 3D SDF。
+2. 用 RDKit 或 OpenBabel 產生/優化 3D 構型、加氫、算部分電荷。
+3. 轉成 Vina 需要的 **PDBQT** 格式。
+4. ⚠️ 記錄互變異構/質子化狀態(pH 7.4),不同狀態會顯著改變分數。
+
+### Step D2 — 備 receptor(靶點蛋白 3D)
+
+1. STAT3 有實驗結構 → 優先查 **PDB**(STAT3 有 DNA 結合域 / SH2 域等多個已解結構)。
+   - **關鍵決定:對接哪個域?** Phellopterin 若抑制 STAT3 Tyr705 磷酸化(step6 的 M1),機制上最相關的是 **SH2 域**(調控磷酸化二聚的位點)。**框錯域 = 結果無意義**——這一步必須由懂 STAT3 生物學的人指定,不能自動化亂框。
+2. 無合適實驗結構時,用 **AlphaFold DB** 的 STAT3 預測結構(注意:AlphaFold 給的是 apo/預測構型,可信度隨區域 pLDDT 分數變化,低信度區域不可用於對接)。
+3. 移除水分子/共結晶配體、補缺失原子、加氫,轉 PDBQT。
+
+### Step D3 — 定義 search box
+
+- **Targeted(建議)**:框 STAT3 SH2 域的已知配體結合口袋(可參照已知 STAT3 抑制劑的共結晶位點,如 STA-21 / 靜配體類文獻)。
+- **Blind(輔助)**:不確定時用 DiffDock 盲測,看它是否也把 Phellopterin 收斂到同一區域(收斂 = 加分)。
+
+### Step D4 — 跑 docking
+
+- Vina:設 exhaustiveness(搜尋徹底度,建議 ≥ 16 供可重現)、取 top-N poses。
+- **每個 pose 記錄**:affinity(kcal/mol)、接觸殘基、是否落在正確口袋。
+- **對照組(必做,否則分數無意義)**:
+  - **陽性對照**:已知 STAT3 抑制劑(如 STA-21 / Stattic)對同一 receptor 對接,看分數量級。
+  - **陰性對照/誘餌 decoy**:一組已知不結合 STAT3 的隨機分子,建立「非特異背景分數」。
+  - Phellopterin 分數要**顯著優於 decoy、接近陽性對照**,才算有訊號。
+
+### Step D5 — 判讀 + 標記
+
+只有**同時**滿足才算「一條有意義的 in-silico 假設」:
+- affinity 明顯優於 decoy 背景(不是隨便一個分子都拿得到的分數);
+- pose 落在**生物學正確的口袋**(SH2 域,而非蛋白背面隨機表面);
+- 接觸殘基與已知功能殘基重疊(加分)。
+
+**產出一律標記**:`in-silico docking 假設,ΔG=−X.X kcal/mol,pose 落於 SH2 域,待濕實驗確認`。
+
+---
+
+## 5. Docking 能證明什麼、不能證明什麼(核心紅線)
+
+這是本報告最重要的一節,決定 docking 產物在機制表裡的地位。
+
+### ✅ 能做的(合法用途)
+
+| 用途 | 說明 |
+|---|---|
+| **產生假設** | 「Phellopterin 幾何上能結合 STAT3 SH2 域」→ 值得設計濕實驗驗證 |
+| **靶點優先排序** | 一個化合物對多個候選靶點都對接,分數高者優先做實驗 |
+| **白地探索** | 文獻沒提的潛在靶點,用 docking 篩「哪些物理上可能」 |
+| **第三層交叉** | 文獻(L1)+ 資料庫(L2)已支持的 MoA,docking 高分 = 第三個獨立訊號,增強穩健度 |
+
+### ❌ 不能做的(絕對禁止的宣稱)
+
+| 錯誤宣稱 | 為什麼錯 |
+|---|---|
+| 「docking 高分 = 化合物**確實抑制**該靶點」 | 幾何塞得進 ≠ 細胞內真抑制;結合可能無功能後果、可能被代謝/膜通透性擋掉 |
+| 「單一 docking 結果**證明**這條 MoA」 | 很多化合物對很多蛋白都算得出好分數(**假陽性極多**),單點不足採信 |
+| 「docking 可取代濕實驗」 | 金標準永遠是細胞/動物實驗(Word 引的那些論文做的);docking 只在其上游產生假設 |
+| 把 docking 分數寫進機制表的「機制」欄當已驗證 | 機制表的證據等級只認 L1 文獻 + L2 資料庫;L3 只能進「in-silico 假設」附註欄 |
+
+### 三個必須內化的限制(PLAN 原文,此處展開)
+
+1. **docking 分數 ≠ 真的有效**:只說幾何塞得進去。高分是「值得 further 驗證」的訊號,非證明。
+2. **假陽性多**:打分函數對很多化合物-蛋白組合都給得出好分數;**沒有 decoy 對照組的 docking 分數等於沒有意義**(這就是 Step D4 強制對照的原因)。
+3. **金標準是濕實驗**:細胞實驗才是確認。docking 只產生假設,永遠站在證據鏈的上游、實驗的前面。
+
+---
+
+## 6. Docking 在三層驗證中的位置(判讀矩陣)
+
+一條 MoA 跑完三層後,依三層各自結果決定機制表標記:
+
+| L1 文獻 | L2 資料庫 | L3 docking | 綜合判定 | 機制表如何寫 |
+|---|---|---|---|---|
+| ✅ | ✅ | ✅ | **最穩**:三源一致 | 已驗證 MoA + 附「in-silico 亦支持」 |
+| ✅ | ✅ | ⚠️/未跑 | 穩(L3 非必要) | 已驗證 MoA(白芷 POC 現況) |
+| ✅ | ⚠️查無 | ✅ | 中:文獻有、資料庫空、物理支持 | 已報告 MoA + docking 補結構層佐證 |
+| ⚠️/白地 | ⚠️查無 | ✅ | **假設級**:僅物理支持 | ➕ in-silico 假設,待實驗(不進已驗證列) |
+| ✅ | ✅ | ❌docking 打叉 | **需注意**:物理上結不上 | 保留 L1/L2 結論,標「L3 未支持,結合位點待釐清」 |
+
+&gt; **對白芷 POC 的具體意義**:GT-B3(Phellopterin→STAT3)目前是 **L1 ✅ + L2 待查** 的狀態,已足以進機制表當已驗證。**若未來啟用 L3**,對 Phellopterin×STAT3-SH2 域跑 targeted docking:高分且落對口袋 → 這條 MoA 升到「三源一致最穩」;若打叉 → 提示「Phellopterin 可能非直接結合 STAT3,而是經上游(如 JAK/IL-4R)間接抑制其磷酸化」——這反而是一個**有價值的機制細化假設**(呼應 M3「抑制 IL-4 誘導的 STAT3 活化」可能是間接的)。
+
+---
+
+## 7. 若未來啟用——最小可執行清單(POC 不跑,存查)
+
+```
+[ ] D0 選對象:僅核心機制型 MoA(Phellopterin→STAT3)+ 白地靶點,不跑表現型
+[ ] D1 ligand:PubChem 下 Phellopterin CID → RDKit 3D/加氫/電荷 → PDBQT
+[ ] D2 receptor:PDB 取 STAT3 SH2 域結構(或 AlphaFold,查 pLDDT)→ 清理 → PDBQT
+    └─ ⚠️ 由懂 STAT3 的人指定對接域,勿自動亂框
+[ ] D3 box:targeted 框 SH2 口袋;DiffDock blind 交叉
+[ ] D4 跑 Vina exhaustiveness≥16 + 陽性對照(STA-21)+ decoy 陰性對照
+[ ] D5 判讀:affinity vs decoy 背景 + pose 落對口袋 + 殘基重疊
+[ ] 產物一律標記 in-silico 假設,待濕實驗;不進機制表已驗證欄
+```
+
+**依賴**:AutoDock Vina(必)、RDKit/OpenBabel(備 ligand)、PDB/AlphaFold DB(receptor)、PubChem(ligand 來源);DiffDock + GPU(選配盲測)。全開源、零付費。
+
+---
+
+## 8. 結論
+
+1. **Docking 是第 3 層,補的是「物理結合」這個文獻與資料庫都答不了的獨立維度**,尤其對冷門中藥化合物(ChEMBL 常查無紀錄)特別有價值。
+2. **它產生假設,不證明機制**。三個限制(分數≠有效、假陽性多、金標準是濕實驗)決定它只能站在證據鏈上游。
+3. **本專案 POC 階段不跑**;本報告界定了「未來啟用時怎麼跑、對照怎麼設、產物怎麼標記、絕不能怎麼宣稱」。
+4. **對白芷案例**:Phellopterin×STAT3 已由 L1 文獻確立;docking 若啟用,要嘛把它升成「三源一致」,要嘛給出「間接抑制」的有價值細化假設——兩種結果對機制表都有用,前提是**永遠標成 in-silico、永遠有 decoy 對照、永遠不越級寫成已驗證**。
+
+&gt; **一句話定位**:docking 讓「Phellopterin 抑制 STAT3」這句話,從「有人這樣寫(L1)」多一個「而且兩個分子物理上塞得起來(L3)」的獨立訊號——但它永遠是實驗的**前奏**,不是實驗的**替代**。
+</pre></main>
+<script>(function(){
+  var b=document.body, r=document.getElementById('t-raw'), d=document.getElementById('t-read');
+  if(!r||!d) return;
+  function set(raw){ b.classList.toggle('raw-mode',raw); r.classList.toggle('on',raw); d.classList.toggle('on',!raw); }
+  r.onclick=function(){set(true)}; d.onclick=function(){set(false)};
+})();</script>
+</body>
+</html>

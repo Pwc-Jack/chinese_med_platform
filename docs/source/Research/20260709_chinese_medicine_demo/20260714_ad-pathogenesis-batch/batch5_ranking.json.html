@@ -1,0 +1,1722 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>batch5_ranking.json</title>
+<style>:root{--brand:#d04a02;--bg:#f5f4f2;--surface:#fff;--surface-2:#faf9f8;--border:#e8e6e3;
+  --border-strong:#d1cecb;--neutral-bg:#f0efed;--text:#2d2d2d;--text-2:#545454;--text-3:#8c8c8c;
+  --mono:"SF Mono","JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);line-height:1.6;
+  font-family:"Inter","PingFang TC","Microsoft JhengHei","Noto Sans TC",system-ui,sans-serif}
+header{background:var(--surface);border-bottom:1px solid var(--border);padding:14px 24px;
+  display:flex;align-items:center;gap:16px;flex-wrap:wrap;position:sticky;top:0;z-index:5}
+.tag{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--text-3)}
+h1.fname{margin:2px 0 0;font-size:17px;font-weight:650;word-break:break-all}
+.path{font-size:12px;color:var(--text-3);word-break:break-all;margin-top:3px}
+.spacer{margin-left:auto}
+a.btn,button.btn{display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:7px;
+  background:var(--brand);color:#fff;text-decoration:none;font-size:13px;font-weight:550;
+  white-space:nowrap;border:none;cursor:pointer;font-family:inherit}
+.seg{display:flex;border:1px solid var(--border-strong);border-radius:7px;overflow:hidden}
+.seg button{background:var(--surface);color:var(--text-2);border:none;padding:7px 14px;
+  font-size:13px;font-family:inherit;cursor:pointer}
+.seg button+button{border-left:1px solid var(--border)}
+.seg button.on{background:var(--brand);color:#fff}
+main{padding:28px 24px 64px;max-width:960px;margin:0 auto}
+.note{background:#fdf2e0;border:1px solid #f3d9a8;color:#8a5a00;border-radius:8px;
+  padding:11px 15px;font-size:13px;margin-bottom:18px}
+
+/* 原始碼檢視 */
+pre.raw{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:20px;
+  overflow-x:auto;font-size:12.5px;line-height:1.65;white-space:pre-wrap;word-break:break-word;
+  font-family:var(--mono)}
+
+/* 閱讀檢視（比照 app 的 .md-body） */
+.md-body{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:32px 36px}
+.md-body>:first-child{margin-top:0}
+.md-body h1{font-size:23px;margin:22px 0 10px}
+.md-body h2{font-size:18px;margin:22px 0 8px;padding-bottom:6px;border-bottom:1px solid var(--border)}
+.md-body h3{font-size:15.5px;margin:18px 0 6px}
+.md-body h4,.md-body h5,.md-body h6{font-size:14px;margin:14px 0 4px}
+.md-body p{margin:0 0 11px;color:var(--text-2)}
+.md-body ul,.md-body ol{margin:8px 0 12px;padding-left:24px;color:var(--text-2)}
+.md-body li{margin:4px 0}
+.md-body blockquote{border-left:3px solid var(--border-strong);margin:12px 0;padding:8px 16px;
+  color:var(--text-3);background:var(--surface-2);border-radius:0 8px 8px 0}
+.md-body hr{border:none;border-top:1px solid var(--border);margin:22px 0}
+.md-body a{color:var(--brand);text-decoration:underline}
+.md-body code{font-family:var(--mono);font-size:.88em;background:var(--neutral-bg);
+  padding:1px 5px;border-radius:4px}
+.md-body pre.code-block{background:#0f1729;color:#e6edf7;padding:14px 16px;border-radius:8px;
+  overflow:auto;font-family:var(--mono);font-size:12px;margin:12px 0;line-height:1.6}
+.md-body pre.code-block code{background:none;padding:0;color:inherit}
+.md-body .table-wrap{overflow-x:auto;margin:12px 0}
+.md-body table.tbl{width:100%;border-collapse:collapse;font-size:13px}
+.md-body table.tbl th,.md-body table.tbl td{border:1px solid var(--border);padding:7px 11px;
+  text-align:left;vertical-align:top}
+.md-body table.tbl th{background:var(--surface-2);font-weight:600;white-space:nowrap}
+.md-body table.tbl tr:nth-child(even) td{background:#fcfcfb}
+
+/* 兩種檢視切換 */
+body:not(.raw-mode) #raw{display:none}
+body.raw-mode #read{display:none}
+
+ul.files{list-style:none;padding:0;margin:0;background:var(--surface);
+  border:1px solid var(--border);border-radius:10px;overflow:hidden}
+ul.files li{border-bottom:1px solid var(--border)}
+ul.files li:last-child{border-bottom:none}
+ul.files a{display:flex;gap:12px;padding:11px 18px;text-decoration:none;color:var(--text);font-size:13.5px}
+ul.files a:hover{background:var(--bg)}
+ul.files .sz{margin-left:auto;color:var(--text-3);font-size:12px}</style>
+</head>
+<body>
+<header><div>
+      <div class="tag">來源檔案 · 35.7 KB</div>
+      <h1 class="fname">batch5_ranking.json</h1>
+      <div class="path">Research/20260709_chinese_medicine_demo/20260714_ad-pathogenesis-batch</div>
+    </div><div class="spacer"></div><a class="btn" href="batch5_ranking.json" download>下載原始檔</a></header>
+<main><pre class="raw">{
+  &quot;batch&quot;: 5,
+  &quot;run&quot;: &quot;A&quot;,
+  &quot;session_id&quot;: &quot;20260714_ad-pathogenesis-batch&quot;,
+  &quot;date&quot;: &quot;2026-07-14&quot;,
+  &quot;weights&quot;: {
+    &quot;D1_causal&quot;: 0.3,
+    &quot;D2_human&quot;: 0.15,
+    &quot;D3_drug&quot;: 0.2,
+    &quot;D4_central&quot;: 0.1,
+    &quot;D5_safety&quot;: 0.1,
+    &quot;D6_compete&quot;: 0.15
+  },
+  &quot;board_a_overall_top25&quot;: [
+    {
+      &quot;symbol&quot;: &quot;IL6R&quot;,
+      &quot;name&quot;: &quot;interleukin 6 receptor&quot;,
+      &quot;ot_score&quot;: 0.5537,
+      &quot;dims&quot;: {
+        &quot;D1_causal&quot;: 0.665,
+        &quot;D2_human&quot;: 0.06,
+        &quot;D3_drug&quot;: 1.0,
+        &quot;D4_central&quot;: 0.526,
+        &quot;D5_safety&quot;: 0.976,
+        &quot;D6_compete&quot;: 1.0
+      },
+      &quot;overall&quot;: 0.709,
+      &quot;validated&quot;: 0.563,
+      &quot;whitespace&quot;: 0.456,
+      &quot;ad_phase&quot;: 0,
+      &quot;n_ad_drugs&quot;: 0,
+      &quot;pathways&quot;: [
+        &quot;hsa04060&quot;,
+        &quot;hsa04151&quot;,
+        &quot;hsa04630&quot;,
+        &quot;hsa04640&quot;,
+        &quot;hsa04659&quot;
+      ]
+    },
+    {
+      &quot;symbol&quot;: &quot;IL2&quot;,
+      &quot;name&quot;: &quot;interleukin 2&quot;,
+      &quot;ot_score&quot;: 0.3503,
+      &quot;dims&quot;: {
+        &quot;D1_causal&quot;: 0.44,
+        &quot;D2_human&quot;: 0.181,
+        &quot;D3_drug&quot;: 1.0,
+        &quot;D4_central&quot;: 1.0,
+        &quot;D5_safety&quot;: 1.0,
+        &quot;D6_compete&quot;: 1.0
+      },
+      &quot;overall&quot;: 0.709,
+      &quot;validated&quot;: 0.655,
+      &quot;whitespace&quot;: 0.475,
+      &quot;ad_phase&quot;: 0,
+      &quot;n_ad_drugs&quot;: 0,
+      &quot;pathways&quot;: [
+        &quot;hsa04060&quot;,
+        &quot;hsa04151&quot;,
+        &quot;hsa04630&quot;,
+        &quot;hsa04658&quot;,
+        &quot;hsa04659&quot;
+      ]
+    },
+    {
+      &quot;symbol&quot;: &quot;FLG&quot;,
+      &quot;name&quot;: &quot;filaggrin&quot;,
+      &quot;ot_score&quot;: 0.8149,
+      &quot;dims&quot;: {
+        &quot;D1_causal&quot;: 0.741,
+        &quot;D2_human&quot;: 0.576,
+        &quot;D3_drug&quot;: 0.6,
+        &quot;D4_central&quot;: 0.053,
+        &quot;D5_safety&quot;: 1.0,
+        &quot;D6_compete&quot;: 1.0
+      },
+      &quot;overall&quot;: 0.684,
+      &quot;validated&quot;: 0.492,
+      &quot;whitespace&quot;: 0.554,
+      &quot;ad_phase&quot;: 0,
+      &quot;n_ad_drugs&quot;: 0,
+      &quot;pathways&quot;: [
+        &quot;R-HSA-6805567&quot;,
+        &quot;R-HSA-6809371&quot;
+      ]
+    },
+    {
+      &quot;symbol&quot;: &quot;IL13&quot;,
+      &quot;name&quot;: &quot;interleukin 13&quot;,
+      &quot;ot_score&quot;: 0.728,
+      &quot;dims&quot;: {
+        &quot;D1_causal&quot;: 0.753,
+        &quot;D2_human&quot;: 0.285,
+        &quot;D3_drug&quot;: 1.0,
+        &quot;D4_central&quot;: 0.842,
+        &quot;D5_safety&quot;: 0.976,
+        &quot;D6_compete&quot;: 0.15
+      },
+      &quot;overall&quot;: 0.673,
+      &quot;validated&quot;: 0.72,
+      &quot;whitespace&quot;: 0.095,
+      &quot;ad_phase&quot;: 4,
+      &quot;n_ad_drugs&quot;: 2,
+      &quot;pathways&quot;: [
+        &quot;hsa04060&quot;,
+        &quot;hsa04630&quot;,
+        &quot;hsa04657&quot;,
+        &quot;hsa04658&quot;,
+        &quot;hsa04664&quot;
+      ]
+    },
+    {
+      &quot;symbol&quot;: &quot;IL7R&quot;,
+      &quot;name&quot;: &quot;interleukin 7 receptor&quot;,
+      &quot;ot_score&quot;: 0.5526,
+      &quot;dims&quot;: {
+        &quot;D1_causal&quot;: 0.71,
+        &quot;D2_human&quot;: 0.076,
+        &quot;D3_drug&quot;: 0.6,
+        &quot;D4_central&quot;: 0.789,
+        &quot;D5_safety&quot;: 1.0,
+        &quot;D6_compete&quot;: 1.0
+      },
+      &quot;overall&quot;: 0.673,
+      &quot;validated&quot;: 0.544,
+      &quot;whitespace&quot;: 0.536,
+      &quot;ad_phase&quot;: 0,
+      &quot;n_ad_drugs&quot;: 0,
+      &quot;pathways&quot;: [
+        &quot;hsa04060&quot;,
+        &quot;hsa04151&quot;,
+        &quot;hsa04630&quot;,
+        &quot;hsa04640&quot;
+      ]
+    },
+    {
+      &quot;symbol&quot;: &quot;IL2RA&quot;,
+      &quot;name&quot;: &quot;interleukin 2 receptor subunit alpha&quot;,
+      &quot;ot_score&quot;: 0.4121,
+      &quot;dims&quot;: {
+        &quot;D1_causal&quot;: 0.646,
+        &quot;D2_human&quot;: 0.061,
+        &quot;D3_drug&quot;: 0.6,
+        &quot;D4_central&quot;: 0.789,
+        &quot;D5_safety&quot;: 1.0,
+        &quot;D6_compete&quot;: 1.0
+      },
+      &quot;overall&quot;: 0.652,
+      &quot;validated&quot;: 0.524,
+      &quot;whitespace&quot;: 0.499,
+      &quot;ad_phase&quot;: 0,
+      &quot;n_ad_drugs&quot;: 0,
+      &quot;pathways&quot;: [
+        &quot;hsa04060&quot;,
+        &quot;hsa04151&quot;,
+        &quot;hsa04630&quot;,
+        &quot;hsa04640&quot;,
+        &quot;hsa04658&quot;,
+        &quot;hsa04659&quot;
+      ]
+    },
+    {
+      &quot;symbol&quot;: &quot;IL22&quot;,
+      &quot;name&quot;: &quot;interleukin 22&quot;,
+      &quot;ot_score&quot;: 0.5303,
+      &quot;dims&quot;: {
+        &quot;D1_causal&quot;: 0.567,
+        &quot;D2_human&quot;: 0.158,
+        &quot;D3_drug&quot;: 1.0,
+        &quot;D4_central&quot;: 0.632,
+        &quot;D5_safety&quot;: 1.0,
+        &quot;D6_compete&quot;: 0.6
+      },
+      &quot;overall&quot;: 0.647,
+      &quot;validated&quot;: 0.589,
+      &quot;whitespace&quot;: 0.274,
+      &quot;ad_phase&quot;: 2,
+      &quot;n_ad_drugs&quot;: 1,
+      &quot;pathways&quot;: [
+        &quot;hsa04060&quot;,
+        &quot;hsa04630&quot;,
+        &quot;hsa04659&quot;
+      ]
+    },
+    {
+      &quot;symbol&quot;: &quot;CSF2RB&quot;,
+      &quot;name&quot;: &quot;colony stimulating factor 2 receptor subunit beta&quot;,
+      &quot;ot_score&quot;: 0.411,
+      &quot;dims&quot;: {
+        &quot;D1_causal&quot;: 0.508,
+        &quot;D2_human&quot;: 0.0,
+        &quot;D3_drug&quot;: 1.0,
+        &quot;D4_central&quot;: 0.421,
+        &quot;D5_safety&quot;: 1.0,
+        &quot;D6_compete&quot;: 1.0
+      },
+      &quot;overall&quot;: 0.644,
+      &quot;validated&quot;: 0.482,
+      &quot;whitespace&quot;: 0.338,
+      &quot;ad_phase&quot;: 0,
+      &quot;n_ad_drugs&quot;: 0,
+      &quot;pathways&quot;: [
+        &quot;hsa04060&quot;,
+        &quot;hsa04630&quot;
+      ]
+    },
+    {
+      &quot;symbol&quot;: &quot;GLB1&quot;,
+      &quot;name&quot;: &quot;galactosidase beta 1&quot;,
+      &quot;ot_score&quot;: 0.4097,
+      &quot;dims&quot;: {
+        &quot;D1_causal&quot;: 0.589,
+        &quot;D2_human&quot;: 0.042,
+        &quot;D3_drug&quot;: 1.0,
+        &quot;D4_central&quot;: 0.0,
+        &quot;D5_safety&quot;: 1.0,
+        &quot;D6_compete&quot;: 1.0
+      },
+      &quot;overall&quot;: 0.633,
+      &quot;validated&quot;: 0.408,
+      &quot;whitespace&quot;: 0.307,
+      &quot;ad_phase&quot;: 0,
+      &quot;n_ad_drugs&quot;: 0,
+      &quot;pathways&quot;: []
+    },
+    {
+      &quot;symbol&quot;: &quot;IL3&quot;,
+      &quot;name&quot;: &quot;interleukin 3&quot;,
+      &quot;ot_score&quot;: 0.3376,
+      &quot;dims&quot;: {
+        &quot;D1_causal&quot;: 0.329,
+        &quot;D2_human&quot;: 0.092,
+        &quot;D3_drug&quot;: 1.0,
+        &quot;D4_central&quot;: 0.579,
+        &quot;D5_safety&quot;: 1.0,
+        &quot;D6_compete&quot;: 1.0
+      },
+      &quot;overall&quot;: 0.62,
+      &quot;validated&quot;: 0.5,
+      &quot;whitespace&quot;: 0.308,
+      &quot;ad_phase&quot;: 0,
+      &quot;n_ad_drugs&quot;: 0,
+      &quot;pathways&quot;: [
+        &quot;hsa04060&quot;,
+        &quot;hsa04151&quot;,
+        &quot;hsa04630&quot;,
+        &quot;hsa04640&quot;,
+        &quot;hsa04664&quot;
+      ]
+    },
+    {
+      &quot;symbol&quot;: &quot;DOK2&quot;,
+      &quot;name&quot;: &quot;docking protein 2&quot;,
+      &quot;ot_score&quot;: 0.5104,
+      &quot;dims&quot;: {
+        &quot;D1_causal&quot;: 0.522,
+        &quot;D2_human&quot;: 0.0,
+        &quot;D3_drug&quot;: 1.0,
+        &quot;D4_central&quot;: 0.105,
+        &quot;D5_safety&quot;: 1.0,
+        &quot;D6_compete&quot;: 1.0
+      },
+      &quot;overall&quot;: 0.617,
+      &quot;validated&quot;: 0.407,
+      &quot;whitespace&quot;: 0.282,
+      &quot;ad_phase&quot;: 0,
+      &quot;n_ad_drugs&quot;: 0,
+      &quot;pathways&quot;: []
+    },
+    {
+      &quot;symbol&quot;: &quot;PRKCQ&quot;,
+      &quot;name&quot;: &quot;protein kinase C theta&quot;,
+      &quot;ot_score&quot;: 0.49,
+      &quot;dims&quot;: {
+        &quot;D1_causal&quot;: 0.501,
+        &quot;D2_human&quot;: 0.025,
+        &quot;D3_drug&quot;: 1.0,
+        &quot;D4_central&quot;: 0.053,
+        &quot;D5_safety&quot;: 0.976,
+        &quot;D6_compete&quot;: 1.0
+      },
+      &quot;overall&quot;: 0.607,
+      &quot;validated&quot;: 0.395,
+      &quot;whitespace&quot;: 0.269,
+      &quot;ad_phase&quot;: 0,
+      &quot;n_ad_drugs&quot;: 0,
+      &quot;pathways&quot;: [
+        &quot;hsa04658&quot;,
+        &quot;hsa04659&quot;,
+        &quot;hsa04750&quot;
+      ]
+    },
+    {
+      &quot;symbol&quot;: &quot;MMP12&quot;,
+      &quot;name&quot;: &quot;matrix metallopeptidase 12&quot;,
+      &quot;ot_score&quot;: 0.4511,
+      &quot;dims&quot;: {
+        &quot;D1_causal&quot;: 0.469,
+        &quot;D2_human&quot;: 0.087,
+        &quot;D3_drug&quot;: 1.0,
+        &quot;D4_central&quot;: 0.0,
+        &quot;D5_safety&quot;: 1.0,
+        &quot;D6_compete&quot;: 1.0
+      },
+      &quot;overall&quot;: 0.604,
+      &quot;validated&quot;: 0.389,
+      &quot;whitespace&quot;: 0.261,
+      &quot;ad_phase&quot;: 0,
+      &quot;n_ad_drugs&quot;: 0,
+      &quot;pathways&quot;: []
+    },
+    {
+      &quot;symbol&quot;: &quot;TNFSF18&quot;,
+      &quot;name&quot;: &quot;TNF superfamily member 18&quot;,
+      &quot;ot_score&quot;: 0.4073,
+      &quot;dims&quot;: {
+        &quot;D1_causal&quot;: 0.397,
+        &quot;D2_human&quot;: 0.122,
+        &quot;D3_drug&quot;: 1.0,
+        &quot;D4_central&quot;: 0.105,
+        &quot;D5_safety&quot;: 1.0,
+        &quot;D6_compete&quot;: 1.0
+      },
+      &quot;overall&quot;: 0.598,
+      &quot;validated&quot;: 0.406,
+      &quot;whitespace&quot;: 0.256,
+      &quot;ad_phase&quot;: 0,
+      &quot;n_ad_drugs&quot;: 0,
+      &quot;pathways&quot;: [
+        &quot;hsa04060&quot;
+      ]
+    },
+    {
+      &quot;symbol&quot;: &quot;PDCD1&quot;,
+      &quot;name&quot;: &quot;programmed cell death 1&quot;,
+      &quot;ot_score&quot;: 0.366,
+      &quot;dims&quot;: {
+        &quot;D1_causal&quot;: 0.377,
+        &quot;D2_human&quot;: 0.06,
+        &quot;D3_drug&quot;: 1.0,
+        &quot;D4_central&quot;: 0.211,
+        &quot;D5_safety&quot;: 1.0,
+        &quot;D6_compete&quot;: 1.0
+      },
+      &quot;overall&quot;: 0.593,
+      &quot;validated&quot;: 0.412,
+      &quot;whitespace&quot;: 0.249,
+      &quot;ad_phase&quot;: 0,
+      &quot;n_ad_drugs&quot;: 0,
+      &quot;pathways&quot;: []
+    },
+    {
+      &quot;symbol&quot;: &quot;IL18R1&quot;,
+      &quot;name&quot;: &quot;interleukin 18 receptor 1&quot;,
+      &quot;ot_score&quot;: 0.425,
+      &quot;dims&quot;: {
+        &quot;D1_causal&quot;: 0.659,
+        &quot;D2_human&quot;: 0.059,
+        &quot;D3_drug&quot;: 0.6,
+        &quot;D4_central&quot;: 0.158,
+        &quot;D5_safety&quot;: 1.0,
+        &quot;D6_compete&quot;: 1.0
+      },
+      &quot;overall&quot;: 0.592,
+      &quot;validated&quot;: 0.369,
+      &quot;whitespace&quot;: 0.379,
+      &quot;ad_phase&quot;: 0,
+      &quot;n_ad_drugs&quot;: 0,
+      &quot;pathways&quot;: [
+        &quot;hsa04060&quot;
+      ]
+    },
+    {
+      &quot;symbol&quot;: &quot;CD207&quot;,
+      &quot;name&quot;: &quot;CD207 molecule&quot;,
+      &quot;ot_score&quot;: 0.3417,
+      &quot;dims&quot;: {
+        &quot;D1_causal&quot;: 0.407,
+        &quot;D2_human&quot;: 0.11,
+        &quot;D3_drug&quot;: 1.0,
+        &quot;D4_central&quot;: 0.0,
+        &quot;D5_safety&quot;: 1.0,
+        &quot;D6_compete&quot;: 1.0
+      },
+      &quot;overall&quot;: 0.589,
+      &quot;validated&quot;: 0.379,
+      &quot;whitespace&quot;: 0.237,
+      &quot;ad_phase&quot;: 0,
+      &quot;n_ad_drugs&quot;: 0,
+      &quot;pathways&quot;: []
+    },
+    {
+      &quot;symbol&quot;: &quot;SLC7A10&quot;,
+      &quot;name&quot;: &quot;solute carrier family 7 member 10&quot;,
+      &quot;ot_score&quot;: 0.3877,
+      &quot;dims&quot;: {
+        &quot;D1_causal&quot;: 0.457,
+        &quot;D2_human&quot;: 0.0,
+        &quot;D3_drug&quot;: 1.0,
+        &quot;D4_central&quot;: 0.0,
+        &quot;D5_safety&quot;: 1.0,
+        &quot;D6_compete&quot;: 1.0
+      },
+      &quot;overall&quot;: 0.587,
+      &quot;validated&quot;: 0.364,
+      &quot;whitespace&quot;: 0.229,
+      &quot;ad_phase&quot;: 0,
+      &quot;n_ad_drugs&quot;: 0,
+      &quot;pathways&quot;: []
+    },
+    {
+      &quot;symbol&quot;: &quot;SMAD3&quot;,
+      &quot;name&quot;: &quot;SMAD family member 3&quot;,
+      &quot;ot_score&quot;: 0.2747,
+      &quot;dims&quot;: {
+        &quot;D1_causal&quot;: 0.417,
+        &quot;D2_human&quot;: 0.06,
+        &quot;D3_drug&quot;: 1.0,
+        &quot;D4_central&quot;: 0.0,
+        &quot;D5_safety&quot;: 1.0,
+        &quot;D6_compete&quot;: 1.0
+      },
+      &quot;overall&quot;: 0.584,
+      &quot;validated&quot;: 0.369,
+      &quot;whitespace&quot;: 0.227,
+      &quot;ad_phase&quot;: 0,
+      &quot;n_ad_drugs&quot;: 0,
+      &quot;pathways&quot;: [
+        &quot;hsa04659&quot;
+      ]
+    },
+    {
+      &quot;symbol&quot;: &quot;PLXNC1&quot;,
+      &quot;name&quot;: &quot;plexin C1&quot;,
+      &quot;ot_score&quot;: 0.4007,
+      &quot;dims&quot;: {
+        &quot;D1_causal&quot;: 0.442,
+        &quot;D2_human&quot;: 0.0,
+        &quot;D3_drug&quot;: 1.0,
+        &quot;D4_central&quot;: 0.0,
+        &quot;D5_safety&quot;: 1.0,
+        &quot;D6_compete&quot;: 1.0
+      },
+      &quot;overall&quot;: 0.583,
+      &quot;validated&quot;: 0.361,
+      &quot;whitespace&quot;: 0.221,
+      &quot;ad_phase&quot;: 0,
+      &quot;n_ad_drugs&quot;: 0,
+      &quot;pathways&quot;: []
+    },
+    {
+      &quot;symbol&quot;: &quot;TLR1&quot;,
+      &quot;name&quot;: &quot;toll like receptor 1&quot;,
+      &quot;ot_score&quot;: 0.32,
+      &quot;dims&quot;: {
+        &quot;D1_causal&quot;: 0.426,
+        &quot;D2_human&quot;: 0.036,
+        &quot;D3_drug&quot;: 1.0,
+        &quot;D4_central&quot;: 0.0,
+        &quot;D5_safety&quot;: 1.0,
+        &quot;D6_compete&quot;: 1.0
+      },
+      &quot;overall&quot;: 0.583,
+      &quot;validated&quot;: 0.365,
+      &quot;whitespace&quot;: 0.224,
+      &quot;ad_phase&quot;: 0,
+      &quot;n_ad_drugs&quot;: 0,
+      &quot;pathways&quot;: [
+        &quot;hsa04620&quot;
+      ]
+    },
+    {
+      &quot;symbol&quot;: &quot;RGS14&quot;,
+      &quot;name&quot;: &quot;regulator of G protein signaling 14&quot;,
+      &quot;ot_score&quot;: 0.352,
+      &quot;dims&quot;: {
+        &quot;D1_causal&quot;: 0.383,
+        &quot;D2_human&quot;: 0.014,
+        &quot;D3_drug&quot;: 1.0,
+        &quot;D4_central&quot;: 0.0,
+        &quot;D5_safety&quot;: 1.0,
+        &quot;D6_compete&quot;: 1.0
+      },
+      &quot;overall&quot;: 0.567,
+      &quot;validated&quot;: 0.349,
+      &quot;whitespace&quot;: 0.196,
+      &quot;ad_phase&quot;: 0,
+      &quot;n_ad_drugs&quot;: 0,
+      &quot;pathways&quot;: []
+    },
+    {
+      &quot;symbol&quot;: &quot;FGF2&quot;,
+      &quot;name&quot;: &quot;fibroblast growth factor 2&quot;,
+      &quot;ot_score&quot;: 0.3422,
+      &quot;dims&quot;: {
+        &quot;D1_causal&quot;: 0.338,
+        &quot;D2_human&quot;: 0.0,
+        &quot;D3_drug&quot;: 1.0,
+        &quot;D4_central&quot;: 0.158,
+        &quot;D5_safety&quot;: 1.0,
+        &quot;D6_compete&quot;: 1.0
+      },
+      &quot;overall&quot;: 0.567,
+      &quot;validated&quot;: 0.374,
+      &quot;whitespace&quot;: 0.2,
+      &quot;ad_phase&quot;: 0,
+      &quot;n_ad_drugs&quot;: 0,
+      &quot;pathways&quot;: [
+        &quot;hsa04151&quot;
+      ]
+    },
+    {
+      &quot;symbol&quot;: &quot;CYP24A1&quot;,
+      &quot;name&quot;: &quot;cytochrome P450 family 24 subfamily A member 1&quot;,
+      &quot;ot_score&quot;: 0.5273,
+      &quot;dims&quot;: {
+        &quot;D1_causal&quot;: 0.6,
+        &quot;D2_human&quot;: 0.102,
+        &quot;D3_drug&quot;: 0.6,
+        &quot;D4_central&quot;: 0.053,
+        &quot;D5_safety&quot;: 0.952,
+        &quot;D6_compete&quot;: 1.0
+      },
+      &quot;overall&quot;: 0.566,
+      &quot;validated&quot;: 0.339,
+      &quot;whitespace&quot;: 0.341,
+      &quot;ad_phase&quot;: 0,
+      &quot;n_ad_drugs&quot;: 0,
+      &quot;pathways&quot;: []
+    },
+    {
+      &quot;symbol&quot;: &quot;CD247&quot;,
+      &quot;name&quot;: &quot;CD247 molecule&quot;,
+      &quot;ot_score&quot;: 0.2809,
+      &quot;dims&quot;: {
+        &quot;D1_causal&quot;: 0.369,
+        &quot;D2_human&quot;: 0.021,
+        &quot;D3_drug&quot;: 1.0,
+        &quot;D4_central&quot;: 0.0,
+        &quot;D5_safety&quot;: 1.0,
+        &quot;D6_compete&quot;: 1.0
+      },
+      &quot;overall&quot;: 0.564,
+      &quot;validated&quot;: 0.348,
+      &quot;whitespace&quot;: 0.191,
+      &quot;ad_phase&quot;: 0,
+      &quot;n_ad_drugs&quot;: 0,
+      &quot;pathways&quot;: [
+        &quot;hsa04658&quot;,
+        &quot;hsa04659&quot;
+      ]
+    }
+  ],
+  &quot;board_b_validated_top15&quot;: [
+    {
+      &quot;symbol&quot;: &quot;IL13&quot;,
+      &quot;name&quot;: &quot;interleukin 13&quot;,
+      &quot;ot_score&quot;: 0.728,
+      &quot;dims&quot;: {
+        &quot;D1_causal&quot;: 0.753,
+        &quot;D2_human&quot;: 0.285,
+        &quot;D3_drug&quot;: 1.0,
+        &quot;D4_central&quot;: 0.842,
+        &quot;D5_safety&quot;: 0.976,
+        &quot;D6_compete&quot;: 0.15
+      },
+      &quot;overall&quot;: 0.673,
+      &quot;validated&quot;: 0.72,
+      &quot;whitespace&quot;: 0.095,
+      &quot;ad_phase&quot;: 4,
+      &quot;n_ad_drugs&quot;: 2,
+      &quot;pathways&quot;: [
+        &quot;hsa04060&quot;,
+        &quot;hsa04630&quot;,
+        &quot;hsa04657&quot;,
+        &quot;hsa04658&quot;,
+        &quot;hsa04664&quot;
+      ]
+    },
+    {
+      &quot;symbol&quot;: &quot;IL2&quot;,
+      &quot;name&quot;: &quot;interleukin 2&quot;,
+      &quot;ot_score&quot;: 0.3503,
+      &quot;dims&quot;: {
+        &quot;D1_causal&quot;: 0.44,
+        &quot;D2_human&quot;: 0.181,
+        &quot;D3_drug&quot;: 1.0,
+        &quot;D4_central&quot;: 1.0,
+        &quot;D5_safety&quot;: 1.0,
+        &quot;D6_compete&quot;: 1.0
+      },
+      &quot;overall&quot;: 0.709,
+      &quot;validated&quot;: 0.655,
+      &quot;whitespace&quot;: 0.475,
+      &quot;ad_phase&quot;: 0,
+      &quot;n_ad_drugs&quot;: 0,
+      &quot;pathways&quot;: [
+        &quot;hsa04060&quot;,
+        &quot;hsa04151&quot;,
+        &quot;hsa04630&quot;,
+        &quot;hsa04658&quot;,
+        &quot;hsa04659&quot;
+      ]
+    },
+    {
+      &quot;symbol&quot;: &quot;IL22&quot;,
+      &quot;name&quot;: &quot;interleukin 22&quot;,
+      &quot;ot_score&quot;: 0.5303,
+      &quot;dims&quot;: {
+        &quot;D1_causal&quot;: 0.567,
+        &quot;D2_human&quot;: 0.158,
+        &quot;D3_drug&quot;: 1.0,
+        &quot;D4_central&quot;: 0.632,
+        &quot;D5_safety&quot;: 1.0,
+        &quot;D6_compete&quot;: 0.6
+      },
+      &quot;overall&quot;: 0.647,
+      &quot;validated&quot;: 0.589,
+      &quot;whitespace&quot;: 0.274,
+      &quot;ad_phase&quot;: 2,
+      &quot;n_ad_drugs&quot;: 1,
+      &quot;pathways&quot;: [
+        &quot;hsa04060&quot;,
+        &quot;hsa04630&quot;,
+        &quot;hsa04659&quot;
+      ]
+    },
+    {
+      &quot;symbol&quot;: &quot;IL6R&quot;,
+      &quot;name&quot;: &quot;interleukin 6 receptor&quot;,
+      &quot;ot_score&quot;: 0.5537,
+      &quot;dims&quot;: {
+        &quot;D1_causal&quot;: 0.665,
+        &quot;D2_human&quot;: 0.06,
+        &quot;D3_drug&quot;: 1.0,
+        &quot;D4_central&quot;: 0.526,
+        &quot;D5_safety&quot;: 0.976,
+        &quot;D6_compete&quot;: 1.0
+      },
+      &quot;overall&quot;: 0.709,
+      &quot;validated&quot;: 0.563,
+      &quot;whitespace&quot;: 0.456,
+      &quot;ad_phase&quot;: 0,
+      &quot;n_ad_drugs&quot;: 0,
+      &quot;pathways&quot;: [
+        &quot;hsa04060&quot;,
+        &quot;hsa04151&quot;,
+        &quot;hsa04630&quot;,
+        &quot;hsa04640&quot;,
+        &quot;hsa04659&quot;
+      ]
+    },
+    {
+      &quot;symbol&quot;: &quot;IL7R&quot;,
+      &quot;name&quot;: &quot;interleukin 7 receptor&quot;,
+      &quot;ot_score&quot;: 0.5526,
+      &quot;dims&quot;: {
+        &quot;D1_causal&quot;: 0.71,
+        &quot;D2_human&quot;: 0.076,
+        &quot;D3_drug&quot;: 0.6,
+        &quot;D4_central&quot;: 0.789,
+        &quot;D5_safety&quot;: 1.0,
+        &quot;D6_compete&quot;: 1.0
+      },
+      &quot;overall&quot;: 0.673,
+      &quot;validated&quot;: 0.544,
+      &quot;whitespace&quot;: 0.536,
+      &quot;ad_phase&quot;: 0,
+      &quot;n_ad_drugs&quot;: 0,
+      &quot;pathways&quot;: [
+        &quot;hsa04060&quot;,
+        &quot;hsa04151&quot;,
+        &quot;hsa04630&quot;,
+        &quot;hsa04640&quot;
+      ]
+    },
+    {
+      &quot;symbol&quot;: &quot;IL2RA&quot;,
+      &quot;name&quot;: &quot;interleukin 2 receptor subunit alpha&quot;,
+      &quot;ot_score&quot;: 0.4121,
+      &quot;dims&quot;: {
+        &quot;D1_causal&quot;: 0.646,
+        &quot;D2_human&quot;: 0.061,
+        &quot;D3_drug&quot;: 0.6,
+        &quot;D4_central&quot;: 0.789,
+        &quot;D5_safety&quot;: 1.0,
+        &quot;D6_compete&quot;: 1.0
+      },
+      &quot;overall&quot;: 0.652,
+      &quot;validated&quot;: 0.524,
+      &quot;whitespace&quot;: 0.499,
+      &quot;ad_phase&quot;: 0,
+      &quot;n_ad_drugs&quot;: 0,
+      &quot;pathways&quot;: [
+        &quot;hsa04060&quot;,
+        &quot;hsa04151&quot;,
+        &quot;hsa04630&quot;,
+        &quot;hsa04640&quot;,
+        &quot;hsa04658&quot;,
+        &quot;hsa04659&quot;
+      ]
+    },
+    {
+      &quot;symbol&quot;: &quot;IL3&quot;,
+      &quot;name&quot;: &quot;interleukin 3&quot;,
+      &quot;ot_score&quot;: 0.3376,
+      &quot;dims&quot;: {
+        &quot;D1_causal&quot;: 0.329,
+        &quot;D2_human&quot;: 0.092,
+        &quot;D3_drug&quot;: 1.0,
+        &quot;D4_central&quot;: 0.579,
+        &quot;D5_safety&quot;: 1.0,
+        &quot;D6_compete&quot;: 1.0
+      },
+      &quot;overall&quot;: 0.62,
+      &quot;validated&quot;: 0.5,
+      &quot;whitespace&quot;: 0.308,
+      &quot;ad_phase&quot;: 0,
+      &quot;n_ad_drugs&quot;: 0,
+      &quot;pathways&quot;: [
+        &quot;hsa04060&quot;,
+        &quot;hsa04151&quot;,
+        &quot;hsa04630&quot;,
+        &quot;hsa04640&quot;,
+        &quot;hsa04664&quot;
+      ]
+    },
+    {
+      &quot;symbol&quot;: &quot;FLG&quot;,
+      &quot;name&quot;: &quot;filaggrin&quot;,
+      &quot;ot_score&quot;: 0.8149,
+      &quot;dims&quot;: {
+        &quot;D1_causal&quot;: 0.741,
+        &quot;D2_human&quot;: 0.576,
+        &quot;D3_drug&quot;: 0.6,
+        &quot;D4_central&quot;: 0.053,
+        &quot;D5_safety&quot;: 1.0,
+        &quot;D6_compete&quot;: 1.0
+      },
+      &quot;overall&quot;: 0.684,
+      &quot;validated&quot;: 0.492,
+      &quot;whitespace&quot;: 0.554,
+      &quot;ad_phase&quot;: 0,
+      &quot;n_ad_drugs&quot;: 0,
+      &quot;pathways&quot;: [
+        &quot;R-HSA-6805567&quot;,
+        &quot;R-HSA-6809371&quot;
+      ]
+    },
+    {
+      &quot;symbol&quot;: &quot;CSF2RB&quot;,
+      &quot;name&quot;: &quot;colony stimulating factor 2 receptor subunit beta&quot;,
+      &quot;ot_score&quot;: 0.411,
+      &quot;dims&quot;: {
+        &quot;D1_causal&quot;: 0.508,
+        &quot;D2_human&quot;: 0.0,
+        &quot;D3_drug&quot;: 1.0,
+        &quot;D4_central&quot;: 0.421,
+        &quot;D5_safety&quot;: 1.0,
+        &quot;D6_compete&quot;: 1.0
+      },
+      &quot;overall&quot;: 0.644,
+      &quot;validated&quot;: 0.482,
+      &quot;whitespace&quot;: 0.338,
+      &quot;ad_phase&quot;: 0,
+      &quot;n_ad_drugs&quot;: 0,
+      &quot;pathways&quot;: [
+        &quot;hsa04060&quot;,
+        &quot;hsa04630&quot;
+      ]
+    },
+    {
+      &quot;symbol&quot;: &quot;JAK1&quot;,
+      &quot;name&quot;: &quot;Janus kinase 1&quot;,
+      &quot;ot_score&quot;: 0.5985,
+      &quot;dims&quot;: {
+        &quot;D1_causal&quot;: 0.009,
+        &quot;D2_human&quot;: 0.156,
+        &quot;D3_drug&quot;: 1.0,
+        &quot;D4_central&quot;: 0.737,
+        &quot;D5_safety&quot;: 1.0,
+        &quot;D6_compete&quot;: 0.15
+      },
+      &quot;overall&quot;: 0.422,
+      &quot;validated&quot;: 0.476,
+      &quot;whitespace&quot;: 0.03,
+      &quot;ad_phase&quot;: 4,
+      &quot;n_ad_drugs&quot;: 4,
+      &quot;pathways&quot;: [
+        &quot;hsa04151&quot;,
+        &quot;hsa04620&quot;,
+        &quot;hsa04621&quot;,
+        &quot;hsa04630&quot;,
+        &quot;hsa04658&quot;,
+        &quot;hsa04659&quot;
+      ]
+    },
+    {
+      &quot;symbol&quot;: &quot;IL17A&quot;,
+      &quot;name&quot;: &quot;interleukin 17A&quot;,
+      &quot;ot_score&quot;: 0.3002,
+      &quot;dims&quot;: {
+        &quot;D1_causal&quot;: 0.0,
+        &quot;D2_human&quot;: 0.23,
+        &quot;D3_drug&quot;: 1.0,
+        &quot;D4_central&quot;: 0.579,
+        &quot;D5_safety&quot;: 1.0,
+        &quot;D6_compete&quot;: 1.0
+      },
+      &quot;overall&quot;: 0.542,
+      &quot;validated&quot;: 0.452,
+      &quot;whitespace&quot;: 0.185,
+      &quot;ad_phase&quot;: 0,
+      &quot;n_ad_drugs&quot;: 0,
+      &quot;pathways&quot;: [
+        &quot;hsa04060&quot;,
+        &quot;hsa04657&quot;,
+        &quot;hsa04659&quot;
+      ]
+    },
+    {
+      &quot;symbol&quot;: &quot;TYK2&quot;,
+      &quot;name&quot;: &quot;tyrosine kinase 2&quot;,
+      &quot;ot_score&quot;: 0.5813,
+      &quot;dims&quot;: {
+        &quot;D1_causal&quot;: 0.019,
+        &quot;D2_human&quot;: 0.14,
+        &quot;D3_drug&quot;: 1.0,
+        &quot;D4_central&quot;: 0.632,
+        &quot;D5_safety&quot;: 1.0,
+        &quot;D6_compete&quot;: 0.35
+      },
+      &quot;overall&quot;: 0.442,
+      &quot;validated&quot;: 0.447,
+      &quot;whitespace&quot;: 0.062,
+      &quot;ad_phase&quot;: 3,
+      &quot;n_ad_drugs&quot;: 1,
+      &quot;pathways&quot;: [
+        &quot;hsa04620&quot;,
+        &quot;hsa04621&quot;,
+        &quot;hsa04630&quot;,
+        &quot;hsa04658&quot;,
+        &quot;hsa04659&quot;
+      ]
+    },
+    {
+      &quot;symbol&quot;: &quot;JAK2&quot;,
+      &quot;name&quot;: &quot;Janus kinase 2&quot;,
+      &quot;ot_score&quot;: 0.5845,
+      &quot;dims&quot;: {
+        &quot;D1_causal&quot;: 0.028,
+        &quot;D2_human&quot;: 0.068,
+        &quot;D3_drug&quot;: 1.0,
+        &quot;D4_central&quot;: 0.632,
+        &quot;D5_safety&quot;: 0.952,
+        &quot;D6_compete&quot;: 0.15
+      },
+      &quot;overall&quot;: 0.399,
+      &quot;validated&quot;: 0.432,
+      &quot;whitespace&quot;: 0.024,
+      &quot;ad_phase&quot;: 4,
+      &quot;n_ad_drugs&quot;: 2,
+      &quot;pathways&quot;: [
+        &quot;hsa04062&quot;,
+        &quot;hsa04151&quot;,
+        &quot;hsa04630&quot;,
+        &quot;hsa04658&quot;,
+        &quot;hsa04659&quot;
+      ]
+    },
+    {
+      &quot;symbol&quot;: &quot;PDCD1&quot;,
+      &quot;name&quot;: &quot;programmed cell death 1&quot;,
+      &quot;ot_score&quot;: 0.366,
+      &quot;dims&quot;: {
+        &quot;D1_causal&quot;: 0.377,
+        &quot;D2_human&quot;: 0.06,
+        &quot;D3_drug&quot;: 1.0,
+        &quot;D4_central&quot;: 0.211,
+        &quot;D5_safety&quot;: 1.0,
+        &quot;D6_compete&quot;: 1.0
+      },
+      &quot;overall&quot;: 0.593,
+      &quot;validated&quot;: 0.412,
+      &quot;whitespace&quot;: 0.249,
+      &quot;ad_phase&quot;: 0,
+      &quot;n_ad_drugs&quot;: 0,
+      &quot;pathways&quot;: []
+    },
+    {
+      &quot;symbol&quot;: &quot;GLB1&quot;,
+      &quot;name&quot;: &quot;galactosidase beta 1&quot;,
+      &quot;ot_score&quot;: 0.4097,
+      &quot;dims&quot;: {
+        &quot;D1_causal&quot;: 0.589,
+        &quot;D2_human&quot;: 0.042,
+        &quot;D3_drug&quot;: 1.0,
+        &quot;D4_central&quot;: 0.0,
+        &quot;D5_safety&quot;: 1.0,
+        &quot;D6_compete&quot;: 1.0
+      },
+      &quot;overall&quot;: 0.633,
+      &quot;validated&quot;: 0.408,
+      &quot;whitespace&quot;: 0.307,
+      &quot;ad_phase&quot;: 0,
+      &quot;n_ad_drugs&quot;: 0,
+      &quot;pathways&quot;: []
+    }
+  ],
+  &quot;board_c_whitespace_top15&quot;: [
+    {
+      &quot;symbol&quot;: &quot;FLG&quot;,
+      &quot;name&quot;: &quot;filaggrin&quot;,
+      &quot;ot_score&quot;: 0.8149,
+      &quot;dims&quot;: {
+        &quot;D1_causal&quot;: 0.741,
+        &quot;D2_human&quot;: 0.576,
+        &quot;D3_drug&quot;: 0.6,
+        &quot;D4_central&quot;: 0.053,
+        &quot;D5_safety&quot;: 1.0,
+        &quot;D6_compete&quot;: 1.0
+      },
+      &quot;overall&quot;: 0.684,
+      &quot;validated&quot;: 0.492,
+      &quot;whitespace&quot;: 0.554,
+      &quot;ad_phase&quot;: 0,
+      &quot;n_ad_drugs&quot;: 0,
+      &quot;pathways&quot;: [
+        &quot;R-HSA-6805567&quot;,
+        &quot;R-HSA-6809371&quot;
+      ]
+    },
+    {
+      &quot;symbol&quot;: &quot;IL7R&quot;,
+      &quot;name&quot;: &quot;interleukin 7 receptor&quot;,
+      &quot;ot_score&quot;: 0.5526,
+      &quot;dims&quot;: {
+        &quot;D1_causal&quot;: 0.71,
+        &quot;D2_human&quot;: 0.076,
+        &quot;D3_drug&quot;: 0.6,
+        &quot;D4_central&quot;: 0.789,
+        &quot;D5_safety&quot;: 1.0,
+        &quot;D6_compete&quot;: 1.0
+      },
+      &quot;overall&quot;: 0.673,
+      &quot;validated&quot;: 0.544,
+      &quot;whitespace&quot;: 0.536,
+      &quot;ad_phase&quot;: 0,
+      &quot;n_ad_drugs&quot;: 0,
+      &quot;pathways&quot;: [
+        &quot;hsa04060&quot;,
+        &quot;hsa04151&quot;,
+        &quot;hsa04630&quot;,
+        &quot;hsa04640&quot;
+      ]
+    },
+    {
+      &quot;symbol&quot;: &quot;IL2RA&quot;,
+      &quot;name&quot;: &quot;interleukin 2 receptor subunit alpha&quot;,
+      &quot;ot_score&quot;: 0.4121,
+      &quot;dims&quot;: {
+        &quot;D1_causal&quot;: 0.646,
+        &quot;D2_human&quot;: 0.061,
+        &quot;D3_drug&quot;: 0.6,
+        &quot;D4_central&quot;: 0.789,
+        &quot;D5_safety&quot;: 1.0,
+        &quot;D6_compete&quot;: 1.0
+      },
+      &quot;overall&quot;: 0.652,
+      &quot;validated&quot;: 0.524,
+      &quot;whitespace&quot;: 0.499,
+      &quot;ad_phase&quot;: 0,
+      &quot;n_ad_drugs&quot;: 0,
+      &quot;pathways&quot;: [
+        &quot;hsa04060&quot;,
+        &quot;hsa04151&quot;,
+        &quot;hsa04630&quot;,
+        &quot;hsa04640&quot;,
+        &quot;hsa04658&quot;,
+        &quot;hsa04659&quot;
+      ]
+    },
+    {
+      &quot;symbol&quot;: &quot;IL2&quot;,
+      &quot;name&quot;: &quot;interleukin 2&quot;,
+      &quot;ot_score&quot;: 0.3503,
+      &quot;dims&quot;: {
+        &quot;D1_causal&quot;: 0.44,
+        &quot;D2_human&quot;: 0.181,
+        &quot;D3_drug&quot;: 1.0,
+        &quot;D4_central&quot;: 1.0,
+        &quot;D5_safety&quot;: 1.0,
+        &quot;D6_compete&quot;: 1.0
+      },
+      &quot;overall&quot;: 0.709,
+      &quot;validated&quot;: 0.655,
+      &quot;whitespace&quot;: 0.475,
+      &quot;ad_phase&quot;: 0,
+      &quot;n_ad_drugs&quot;: 0,
+      &quot;pathways&quot;: [
+        &quot;hsa04060&quot;,
+        &quot;hsa04151&quot;,
+        &quot;hsa04630&quot;,
+        &quot;hsa04658&quot;,
+        &quot;hsa04659&quot;
+      ]
+    },
+    {
+      &quot;symbol&quot;: &quot;IL6R&quot;,
+      &quot;name&quot;: &quot;interleukin 6 receptor&quot;,
+      &quot;ot_score&quot;: 0.5537,
+      &quot;dims&quot;: {
+        &quot;D1_causal&quot;: 0.665,
+        &quot;D2_human&quot;: 0.06,
+        &quot;D3_drug&quot;: 1.0,
+        &quot;D4_central&quot;: 0.526,
+        &quot;D5_safety&quot;: 0.976,
+        &quot;D6_compete&quot;: 1.0
+      },
+      &quot;overall&quot;: 0.709,
+      &quot;validated&quot;: 0.563,
+      &quot;whitespace&quot;: 0.456,
+      &quot;ad_phase&quot;: 0,
+      &quot;n_ad_drugs&quot;: 0,
+      &quot;pathways&quot;: [
+        &quot;hsa04060&quot;,
+        &quot;hsa04151&quot;,
+        &quot;hsa04630&quot;,
+        &quot;hsa04640&quot;,
+        &quot;hsa04659&quot;
+      ]
+    },
+    {
+      &quot;symbol&quot;: &quot;IL18R1&quot;,
+      &quot;name&quot;: &quot;interleukin 18 receptor 1&quot;,
+      &quot;ot_score&quot;: 0.425,
+      &quot;dims&quot;: {
+        &quot;D1_causal&quot;: 0.659,
+        &quot;D2_human&quot;: 0.059,
+        &quot;D3_drug&quot;: 0.6,
+        &quot;D4_central&quot;: 0.158,
+        &quot;D5_safety&quot;: 1.0,
+        &quot;D6_compete&quot;: 1.0
+      },
+      &quot;overall&quot;: 0.592,
+      &quot;validated&quot;: 0.369,
+      &quot;whitespace&quot;: 0.379,
+      &quot;ad_phase&quot;: 0,
+      &quot;n_ad_drugs&quot;: 0,
+      &quot;pathways&quot;: [
+        &quot;hsa04060&quot;
+      ]
+    },
+    {
+      &quot;symbol&quot;: &quot;CYP24A1&quot;,
+      &quot;name&quot;: &quot;cytochrome P450 family 24 subfamily A member 1&quot;,
+      &quot;ot_score&quot;: 0.5273,
+      &quot;dims&quot;: {
+        &quot;D1_causal&quot;: 0.6,
+        &quot;D2_human&quot;: 0.102,
+        &quot;D3_drug&quot;: 0.6,
+        &quot;D4_central&quot;: 0.053,
+        &quot;D5_safety&quot;: 0.952,
+        &quot;D6_compete&quot;: 1.0
+      },
+      &quot;overall&quot;: 0.566,
+      &quot;validated&quot;: 0.339,
+      &quot;whitespace&quot;: 0.341,
+      &quot;ad_phase&quot;: 0,
+      &quot;n_ad_drugs&quot;: 0,
+      &quot;pathways&quot;: []
+    },
+    {
+      &quot;symbol&quot;: &quot;CSF2RB&quot;,
+      &quot;name&quot;: &quot;colony stimulating factor 2 receptor subunit beta&quot;,
+      &quot;ot_score&quot;: 0.411,
+      &quot;dims&quot;: {
+        &quot;D1_causal&quot;: 0.508,
+        &quot;D2_human&quot;: 0.0,
+        &quot;D3_drug&quot;: 1.0,
+        &quot;D4_central&quot;: 0.421,
+        &quot;D5_safety&quot;: 1.0,
+        &quot;D6_compete&quot;: 1.0
+      },
+      &quot;overall&quot;: 0.644,
+      &quot;validated&quot;: 0.482,
+      &quot;whitespace&quot;: 0.338,
+      &quot;ad_phase&quot;: 0,
+      &quot;n_ad_drugs&quot;: 0,
+      &quot;pathways&quot;: [
+        &quot;hsa04060&quot;,
+        &quot;hsa04630&quot;
+      ]
+    },
+    {
+      &quot;symbol&quot;: &quot;ETS1&quot;,
+      &quot;name&quot;: &quot;ETS proto-oncogene 1, transcription factor&quot;,
+      &quot;ot_score&quot;: 0.4281,
+      &quot;dims&quot;: {
+        &quot;D1_causal&quot;: 0.607,
+        &quot;D2_human&quot;: 0.045,
+        &quot;D3_drug&quot;: 0.6,
+        &quot;D4_central&quot;: 0.053,
+        &quot;D5_safety&quot;: 0.976,
+        &quot;D6_compete&quot;: 1.0
+      },
+      &quot;overall&quot;: 0.562,
+      &quot;validated&quot;: 0.326,
+      &quot;whitespace&quot;: 0.327,
+      &quot;ad_phase&quot;: 0,
+      &quot;n_ad_drugs&quot;: 0,
+      &quot;pathways&quot;: []
+    },
+    {
+      &quot;symbol&quot;: &quot;GATA3&quot;,
+      &quot;name&quot;: &quot;GATA binding protein 3&quot;,
+      &quot;ot_score&quot;: 0.3415,
+      &quot;dims&quot;: {
+        &quot;D1_causal&quot;: 0.349,
+        &quot;D2_human&quot;: 0.151,
+        &quot;D3_drug&quot;: 0.1,
+        &quot;D4_central&quot;: 0.526,
+        &quot;D5_safety&quot;: 0.976,
+        &quot;D6_compete&quot;: 1.0
+      },
+      &quot;overall&quot;: 0.448,
+      &quot;validated&quot;: 0.282,
+      &quot;whitespace&quot;: 0.325,
+      &quot;ad_phase&quot;: 0,
+      &quot;n_ad_drugs&quot;: 0,
+      &quot;pathways&quot;: [
+        &quot;hsa04658&quot;,
+        &quot;hsa04659&quot;
+      ]
+    },
+    {
+      &quot;symbol&quot;: &quot;IL3&quot;,
+      &quot;name&quot;: &quot;interleukin 3&quot;,
+      &quot;ot_score&quot;: 0.3376,
+      &quot;dims&quot;: {
+        &quot;D1_causal&quot;: 0.329,
+        &quot;D2_human&quot;: 0.092,
+        &quot;D3_drug&quot;: 1.0,
+        &quot;D4_central&quot;: 0.579,
+        &quot;D5_safety&quot;: 1.0,
+        &quot;D6_compete&quot;: 1.0
+      },
+      &quot;overall&quot;: 0.62,
+      &quot;validated&quot;: 0.5,
+      &quot;whitespace&quot;: 0.308,
+      &quot;ad_phase&quot;: 0,
+      &quot;n_ad_drugs&quot;: 0,
+      &quot;pathways&quot;: [
+        &quot;hsa04060&quot;,
+        &quot;hsa04151&quot;,
+        &quot;hsa04630&quot;,
+        &quot;hsa04640&quot;,
+        &quot;hsa04664&quot;
+      ]
+    },
+    {
+      &quot;symbol&quot;: &quot;GLB1&quot;,
+      &quot;name&quot;: &quot;galactosidase beta 1&quot;,
+      &quot;ot_score&quot;: 0.4097,
+      &quot;dims&quot;: {
+        &quot;D1_causal&quot;: 0.589,
+        &quot;D2_human&quot;: 0.042,
+        &quot;D3_drug&quot;: 1.0,
+        &quot;D4_central&quot;: 0.0,
+        &quot;D5_safety&quot;: 1.0,
+        &quot;D6_compete&quot;: 1.0
+      },
+      &quot;overall&quot;: 0.633,
+      &quot;validated&quot;: 0.408,
+      &quot;whitespace&quot;: 0.307,
+      &quot;ad_phase&quot;: 0,
+      &quot;n_ad_drugs&quot;: 0,
+      &quot;pathways&quot;: []
+    },
+    {
+      &quot;symbol&quot;: &quot;PRR5L&quot;,
+      &quot;name&quot;: &quot;proline rich 5 like&quot;,
+      &quot;ot_score&quot;: 0.4421,
+      &quot;dims&quot;: {
+        &quot;D1_causal&quot;: 0.604,
+        &quot;D2_human&quot;: 0.0,
+        &quot;D3_drug&quot;: 0.1,
+        &quot;D4_central&quot;: 0.0,
+        &quot;D5_safety&quot;: 1.0,
+        &quot;D6_compete&quot;: 1.0
+      },
+      &quot;overall&quot;: 0.451,
+      &quot;validated&quot;: 0.176,
+      &quot;whitespace&quot;: 0.302,
+      &quot;ad_phase&quot;: 0,
+      &quot;n_ad_drugs&quot;: 0,
+      &quot;pathways&quot;: []
+    },
+    {
+      &quot;symbol&quot;: &quot;NLRP10&quot;,
+      &quot;name&quot;: &quot;NLR family pyrin domain containing 10&quot;,
+      &quot;ot_score&quot;: 0.4959,
+      &quot;dims&quot;: {
+        &quot;D1_causal&quot;: 0.571,
+        &quot;D2_human&quot;: 0.043,
+        &quot;D3_drug&quot;: 0.6,
+        &quot;D4_central&quot;: 0.0,
+        &quot;D5_safety&quot;: 1.0,
+        &quot;D6_compete&quot;: 1.0
+      },
+      &quot;overall&quot;: 0.548,
+      &quot;validated&quot;: 0.303,
+      &quot;whitespace&quot;: 0.298,
+      &quot;ad_phase&quot;: 0,
+      &quot;n_ad_drugs&quot;: 0,
+      &quot;pathways&quot;: []
+    },
+    {
+      &quot;symbol&quot;: &quot;BACH2&quot;,
+      &quot;name&quot;: &quot;BACH transcriptional regulator 2&quot;,
+      &quot;ot_score&quot;: 0.4628,
+      &quot;dims&quot;: {
+        &quot;D1_causal&quot;: 0.539,
+        &quot;D2_human&quot;: 0.026,
+        &quot;D3_drug&quot;: 0.6,
+        &quot;D4_central&quot;: 0.105,
+        &quot;D5_safety&quot;: 1.0,
+        &quot;D6_compete&quot;: 1.0
+      },
+      &quot;overall&quot;: 0.546,
+      &quot;validated&quot;: 0.318,
+      &quot;whitespace&quot;: 0.298,
+      &quot;ad_phase&quot;: 0,
+      &quot;n_ad_drugs&quot;: 0,
+      &quot;pathways&quot;: []
+    }
+  ],
+  &quot;zone_detail&quot;: {
+    &quot;red_sea&quot;: [
+      {
+        &quot;symbol&quot;: &quot;IL13&quot;,
+        &quot;overall&quot;: 0.673,
+        &quot;validated&quot;: 0.72,
+        &quot;whitespace_score&quot;: 0.095,
+        &quot;ad_phase&quot;: 4,
+        &quot;in_top150&quot;: true
+      },
+      {
+        &quot;symbol&quot;: &quot;IL4R&quot;,
+        &quot;overall&quot;: 0.359,
+        &quot;validated&quot;: 0.382,
+        &quot;whitespace_score&quot;: 0.034,
+        &quot;ad_phase&quot;: 4,
+        &quot;in_top150&quot;: true
+      },
+      {
+        &quot;symbol&quot;: &quot;IL31RA&quot;,
+        &quot;overall&quot;: 0.258,
+        &quot;validated&quot;: 0.18,
+        &quot;whitespace_score&quot;: 0.005,
+        &quot;ad_phase&quot;: 4,
+        &quot;in_top150&quot;: true
+      },
+      {
+        &quot;symbol&quot;: &quot;JAK1&quot;,
+        &quot;overall&quot;: 0.422,
+        &quot;validated&quot;: 0.476,
+        &quot;whitespace_score&quot;: 0.03,
+        &quot;ad_phase&quot;: 4,
+        &quot;in_top150&quot;: true
+      },
+      {
+        &quot;symbol&quot;: &quot;JAK2&quot;,
+        &quot;overall&quot;: 0.399,
+        &quot;validated&quot;: 0.432,
+        &quot;whitespace_score&quot;: 0.024,
+        &quot;ad_phase&quot;: 4,
+        &quot;in_top150&quot;: true
+      },
+      {
+        &quot;symbol&quot;: &quot;TYK2&quot;,
+        &quot;overall&quot;: 0.442,
+        &quot;validated&quot;: 0.447,
+        &quot;whitespace_score&quot;: 0.062,
+        &quot;ad_phase&quot;: 3,
+        &quot;in_top150&quot;: true
+      }
+    ],
+    &quot;emerging&quot;: [
+      {
+        &quot;symbol&quot;: &quot;TNFSF4&quot;,
+        &quot;overall&quot;: 0.472,
+        &quot;validated&quot;: 0.351,
+        &quot;whitespace_score&quot;: 0.12,
+        &quot;ad_phase&quot;: 3,
+        &quot;in_top150&quot;: true
+      },
+      {
+        &quot;symbol&quot;: &quot;IL1RL1&quot;,
+        &quot;overall&quot;: 0.475,
+        &quot;validated&quot;: 0.344,
+        &quot;whitespace_score&quot;: 0.12,
+        &quot;ad_phase&quot;: 3,
+        &quot;in_top150&quot;: true
+      },
+      {
+        &quot;symbol&quot;: &quot;INPP5D&quot;,
+        &quot;overall&quot;: 0.496,
+        &quot;validated&quot;: 0.378,
+        &quot;whitespace_score&quot;: 0.084,
+        &quot;ad_phase&quot;: 3,
+        &quot;in_top150&quot;: true
+      },
+      {
+        &quot;symbol&quot;: &quot;IL22&quot;,
+        &quot;overall&quot;: 0.647,
+        &quot;validated&quot;: 0.589,
+        &quot;whitespace_score&quot;: 0.274,
+        &quot;ad_phase&quot;: 2,
+        &quot;in_top150&quot;: true
+      }
+    ],
+    &quot;whitespace&quot;: [
+      {
+        &quot;symbol&quot;: &quot;IL7R&quot;,
+        &quot;overall&quot;: 0.673,
+        &quot;validated&quot;: 0.544,
+        &quot;whitespace_score&quot;: 0.536,
+        &quot;ad_phase&quot;: 0,
+        &quot;in_top150&quot;: true
+      },
+      {
+        &quot;symbol&quot;: &quot;IL6R&quot;,
+        &quot;overall&quot;: 0.709,
+        &quot;validated&quot;: 0.563,
+        &quot;whitespace_score&quot;: 0.456,
+        &quot;ad_phase&quot;: 0,
+        &quot;in_top150&quot;: true
+      },
+      {
+        &quot;symbol&quot;: &quot;IL18R1&quot;,
+        &quot;overall&quot;: 0.592,
+        &quot;validated&quot;: 0.369,
+        &quot;whitespace_score&quot;: 0.379,
+        &quot;ad_phase&quot;: 0,
+        &quot;in_top150&quot;: true
+      },
+      {
+        &quot;symbol&quot;: &quot;CYP24A1&quot;,
+        &quot;overall&quot;: 0.566,
+        &quot;validated&quot;: 0.339,
+        &quot;whitespace_score&quot;: 0.341,
+        &quot;ad_phase&quot;: 0,
+        &quot;in_top150&quot;: true
+      }
+    ],
+    &quot;barrier&quot;: [
+      {
+        &quot;symbol&quot;: &quot;FLG&quot;,
+        &quot;overall&quot;: 0.684,
+        &quot;validated&quot;: 0.492,
+        &quot;whitespace_score&quot;: 0.554,
+        &quot;ad_phase&quot;: 0,
+        &quot;in_top150&quot;: true
+      },
+      {
+        &quot;symbol&quot;: &quot;OVOL1&quot;,
+        &quot;in_top150&quot;: false,
+        &quot;note&quot;: &quot;outside Open Targets top-150 window used for 6-dim scoring (see Batch 1 for full rank)&quot;
+      }
+    ]
+  },
+  &quot;network_centrality_top12&quot;: [
+    {
+      &quot;id&quot;: &quot;IL6&quot;,
+      &quot;label&quot;: &quot;IL6&quot;,
+      &quot;axis&quot;: &quot;immune&quot;,
+      &quot;betweenness&quot;: 0.0532,
+      &quot;degree_cent&quot;: 0.127,
+      &quot;degree_raw&quot;: 8,
+      &quot;n_pathways&quot;: 8,
+      &quot;score&quot;: 0.257,
+      &quot;cross_axis&quot;: true
+    },
+    {
+      &quot;id&quot;: &quot;IL1R1&quot;,
+      &quot;label&quot;: &quot;IL1R1&quot;,
+      &quot;axis&quot;: &quot;immune&quot;,
+      &quot;betweenness&quot;: 0.0496,
+      &quot;degree_cent&quot;: 0.0635,
+      &quot;degree_raw&quot;: 4,
+      &quot;n_pathways&quot;: 4,
+      &quot;score&quot;: 0.276,
+      &quot;cross_axis&quot;: true
+    },
+    {
+      &quot;id&quot;: &quot;IL4&quot;,
+      &quot;label&quot;: &quot;IL4&quot;,
+      &quot;axis&quot;: &quot;immune&quot;,
+      &quot;betweenness&quot;: 0.0452,
+      &quot;degree_cent&quot;: 0.127,
+      &quot;degree_raw&quot;: 8,
+      &quot;n_pathways&quot;: 8,
+      &quot;score&quot;: 0.272,
+      &quot;cross_axis&quot;: true
+    },
+    {
+      &quot;id&quot;: &quot;IL1RAP&quot;,
+      &quot;label&quot;: &quot;IL1RAP&quot;,
+      &quot;axis&quot;: &quot;immune&quot;,
+      &quot;betweenness&quot;: 0.0384,
+      &quot;degree_cent&quot;: 0.0476,
+      &quot;degree_raw&quot;: 3,
+      &quot;n_pathways&quot;: 3,
+      &quot;score&quot;: 0.101,
+      &quot;cross_axis&quot;: true
+    },
+    {
+      &quot;id&quot;: &quot;RARA&quot;,
+      &quot;label&quot;: &quot;RARA&quot;,
+      &quot;axis&quot;: &quot;immune&quot;,
+      &quot;betweenness&quot;: 0.0358,
+      &quot;degree_cent&quot;: 0.0317,
+      &quot;degree_raw&quot;: 2,
+      &quot;n_pathways&quot;: 2,
+      &quot;score&quot;: 0.376,
+      &quot;cross_axis&quot;: true
+    },
+    {
+      &quot;id&quot;: &quot;RXRA&quot;,
+      &quot;label&quot;: &quot;RXRA&quot;,
+      &quot;axis&quot;: &quot;hub&quot;,
+      &quot;betweenness&quot;: 0.0337,
+      &quot;degree_cent&quot;: 0.0476,
+      &quot;degree_raw&quot;: 3,
+      &quot;n_pathways&quot;: 3,
+      &quot;score&quot;: 0.387,
+      &quot;cross_axis&quot;: true
+    },
+    {
+      &quot;id&quot;: &quot;SYK&quot;,
+      &quot;label&quot;: &quot;SYK&quot;,
+      &quot;axis&quot;: &quot;hub&quot;,
+      &quot;betweenness&quot;: 0.0332,
+      &quot;degree_cent&quot;: 0.0476,
+      &quot;degree_raw&quot;: 3,
+      &quot;n_pathways&quot;: 3,
+      &quot;score&quot;: 0.111,
+      &quot;cross_axis&quot;: true
+    },
+    {
+      &quot;id&quot;: &quot;PRKCQ&quot;,
+      &quot;label&quot;: &quot;PRKCQ&quot;,
+      &quot;axis&quot;: &quot;immune&quot;,
+      &quot;betweenness&quot;: 0.0276,
+      &quot;degree_cent&quot;: 0.0476,
+      &quot;degree_raw&quot;: 3,
+      &quot;n_pathways&quot;: 3,
+      &quot;score&quot;: 0.49,
+      &quot;cross_axis&quot;: true
+    },
+    {
+      &quot;id&quot;: &quot;JAK1&quot;,
+      &quot;label&quot;: &quot;JAK1&quot;,
+      &quot;axis&quot;: &quot;immune&quot;,
+      &quot;betweenness&quot;: 0.0272,
+      &quot;degree_cent&quot;: 0.0952,
+      &quot;degree_raw&quot;: 6,
+      &quot;n_pathways&quot;: 6,
+      &quot;score&quot;: 0.599,
+      &quot;cross_axis&quot;: true
+    },
+    {
+      &quot;id&quot;: &quot;NFKBIA&quot;,
+      &quot;label&quot;: &quot;NFKBIA&quot;,
+      &quot;axis&quot;: &quot;immune&quot;,
+      &quot;betweenness&quot;: 0.0249,
+      &quot;degree_cent&quot;: 0.0952,
+      &quot;degree_raw&quot;: 6,
+      &quot;n_pathways&quot;: 6,
+      &quot;score&quot;: 0.17,
+      &quot;cross_axis&quot;: true
+    },
+    {
+      &quot;id&quot;: &quot;CREB5&quot;,
+      &quot;label&quot;: &quot;CREB5&quot;,
+      &quot;axis&quot;: &quot;hub&quot;,
+      &quot;betweenness&quot;: 0.0244,
+      &quot;degree_cent&quot;: 0.0317,
+      &quot;degree_raw&quot;: 2,
+      &quot;n_pathways&quot;: 2,
+      &quot;score&quot;: 0.46,
+      &quot;cross_axis&quot;: true
+    },
+    {
+      &quot;id&quot;: &quot;IL4R&quot;,
+      &quot;label&quot;: &quot;IL4R&quot;,
+      &quot;axis&quot;: &quot;immune&quot;,
+      &quot;betweenness&quot;: 0.0194,
+      &quot;degree_cent&quot;: 0.0952,
+      &quot;degree_raw&quot;: 6,
+      &quot;n_pathways&quot;: 6,
+      &quot;score&quot;: 0.61,
+      &quot;cross_axis&quot;: true
+    }
+  ],
+  &quot;known_gap&quot;: &quot;OVOL1 (barrier zone) falls outside the Open Targets top-150 window used for 6-dim scoring (OT rank 174/3207, see Batch 1) — no D1-D6 composite score computed for it in this batch. Consistent with the same gap noted in the 20260713 session.&quot;,
+  &quot;comparison_to_prior_runs&quot;: &quot;Overall-board top symbols (IL6R, IL2, FLG, IL13, IL7R) are consistent in direction with the 20260630 landscape run's finding that red_sea targets score lower on the 'overall opportunity' composite than on raw Open Targets association (Batch 1) because D6 competitive-differentiation heavily penalizes already-crowded targets by design — this is expected ranking behavior, not a data inconsistency.&quot;,
+  &quot;network_centrality_method&quot;: &quot;bipartite pathway↔target,networkx betweenness_centrality (normalized)。top_hub_targets_ad = 證據過濾後的 AD 相關樞紐(建議採用);top_hub_targets_topology = 完整拓撲(含 MAPK/PIK3/NFKB 泛用骨架,betweenness 高但 AD 分數低,勿直接當靶點)&quot;,
+  &quot;network_hub_pathways&quot;: [
+    {
+      &quot;id&quot;: &quot;hsa04659&quot;,
+      &quot;label&quot;: &quot;Th17&quot;,
+      &quot;axis&quot;: &quot;immune&quot;,
+      &quot;betweenness&quot;: 0.2727,
+      &quot;degree_cent&quot;: 0.3968,
+      &quot;degree_raw&quot;: 25
+    },
+    {
+      &quot;id&quot;: &quot;hsa04060&quot;,
+      &quot;label&quot;: &quot;Cytokine-receptor&quot;,
+      &quot;axis&quot;: &quot;immune&quot;,
+      &quot;betweenness&quot;: 0.2564,
+      &quot;degree_cent&quot;: 0.4286,
+      &quot;degree_raw&quot;: 27
+    },
+    {
+      &quot;id&quot;: &quot;hsa04630&quot;,
+      &quot;label&quot;: &quot;JAK-STAT&quot;,
+      &quot;axis&quot;: &quot;immune&quot;,
+      &quot;betweenness&quot;: 0.1505,
+      &quot;degree_cent&quot;: 0.3968,
+      &quot;degree_raw&quot;: 25
+    },
+    {
+      &quot;id&quot;: &quot;hsa04151&quot;,
+      &quot;label&quot;: &quot;PI3K-Akt&quot;,
+      &quot;axis&quot;: &quot;hub&quot;,
+      &quot;betweenness&quot;: 0.1359,
+      &quot;degree_cent&quot;: 0.2381,
+      &quot;degree_raw&quot;: 15
+    },
+    {
+      &quot;id&quot;: &quot;hsa04658&quot;,
+      &quot;label&quot;: &quot;Th1/Th2&quot;,
+      &quot;axis&quot;: &quot;immune&quot;,
+      &quot;betweenness&quot;: 0.0922,
+      &quot;degree_cent&quot;: 0.2857,
+      &quot;degree_raw&quot;: 18
+    },
+    {
+      &quot;id&quot;: &quot;hsa04750&quot;,
+      &quot;label&quot;: &quot;TRP channels&quot;,
+      &quot;axis&quot;: &quot;itch&quot;,
+      &quot;betweenness&quot;: 0.0862,
+      &quot;degree_cent&quot;: 0.0794,
+      &quot;degree_raw&quot;: 5
+    },
+    {
+      &quot;id&quot;: &quot;hsa04657&quot;,
+      &quot;label&quot;: &quot;IL-17&quot;,
+      &quot;axis&quot;: &quot;immune&quot;,
+      &quot;betweenness&quot;: 0.0427,
+      &quot;degree_cent&quot;: 0.1429,
+      &quot;degree_raw&quot;: 9
+    },
+    {
+      &quot;id&quot;: &quot;hsa04640&quot;,
+      &quot;label&quot;: &quot;Hematopoietic lineage&quot;,
+      &quot;axis&quot;: &quot;immune&quot;,
+      &quot;betweenness&quot;: 0.0359,
+      &quot;degree_cent&quot;: 0.1905,
+      &quot;degree_raw&quot;: 12
+    },
+    {
+      &quot;id&quot;: &quot;hsa04915&quot;,
+      &quot;label&quot;: &quot;Estrogen&quot;,
+      &quot;axis&quot;: &quot;barrier&quot;,
+      &quot;betweenness&quot;: 0.0352,
+      &quot;degree_cent&quot;: 0.0476,
+      &quot;degree_raw&quot;: 3
+    },
+    {
+      &quot;id&quot;: &quot;hsa04621&quot;,
+      &quot;label&quot;: &quot;NOD-like&quot;,
+      &quot;axis&quot;: &quot;microbial&quot;,
+      &quot;betweenness&quot;: 0.0269,
+      &quot;degree_cent&quot;: 0.1111,
+      &quot;degree_raw&quot;: 7
+    },
+    {
+      &quot;id&quot;: &quot;hsa04664&quot;,
+      &quot;label&quot;: &quot;FcεRI (IgE/mast)&quot;,
+      &quot;axis&quot;: &quot;immune&quot;,
+      &quot;betweenness&quot;: 0.0172,
+      &quot;degree_cent&quot;: 0.0952,
+      &quot;degree_raw&quot;: 6
+    },
+    {
+      &quot;id&quot;: &quot;hsa04062&quot;,
+      &quot;label&quot;: &quot;Chemokine&quot;,
+      &quot;axis&quot;: &quot;immune&quot;,
+      &quot;betweenness&quot;: 0.0128,
+      &quot;degree_cent&quot;: 0.0952,
+      &quot;degree_raw&quot;: 6
+    },
+    {
+      &quot;id&quot;: &quot;hsa04620&quot;,
+      &quot;label&quot;: &quot;Toll-like&quot;,
+      &quot;axis&quot;: &quot;microbial&quot;,
+      &quot;betweenness&quot;: 0.0121,
+      &quot;degree_cent&quot;: 0.0952,
+      &quot;degree_raw&quot;: 6
+    },
+    {
+      &quot;id&quot;: &quot;hsa04080&quot;,
+      &quot;label&quot;: &quot;Neuroactive R&quot;,
+      &quot;axis&quot;: &quot;itch&quot;,
+      &quot;betweenness&quot;: 0.0062,
+      &quot;degree_cent&quot;: 0.0476,
+      &quot;degree_raw&quot;: 3
+    },
+    {
+      &quot;id&quot;: &quot;hsa04976&quot;,
+      &quot;label&quot;: &quot;Bile secretion&quot;,
+      &quot;axis&quot;: &quot;control&quot;,
+      &quot;betweenness&quot;: 0.0,
+      &quot;degree_cent&quot;: 0.0159,
+      &quot;degree_raw&quot;: 1
+    },
+    {
+      &quot;id&quot;: &quot;hsa04613&quot;,
+      &quot;label&quot;: &quot;NET formation&quot;,
+      &quot;axis&quot;: &quot;microbial&quot;,
+      &quot;betweenness&quot;: 0.0,
+      &quot;degree_cent&quot;: 0.0159,
+      &quot;degree_raw&quot;: 1
+    }
+  ]
+}</pre></main>
+
+</body>
+</html>

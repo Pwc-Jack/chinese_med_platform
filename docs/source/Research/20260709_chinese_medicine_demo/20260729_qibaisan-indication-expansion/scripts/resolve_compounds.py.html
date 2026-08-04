@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>resolve_compounds.py</title>
+<style>:root{--brand:#d04a02;--bg:#f5f4f2;--surface:#fff;--surface-2:#faf9f8;--border:#e8e6e3;
+  --border-strong:#d1cecb;--neutral-bg:#f0efed;--text:#2d2d2d;--text-2:#545454;--text-3:#8c8c8c;
+  --mono:"SF Mono","JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);line-height:1.6;
+  font-family:"Inter","PingFang TC","Microsoft JhengHei","Noto Sans TC",system-ui,sans-serif}
+header{background:var(--surface);border-bottom:1px solid var(--border);padding:14px 24px;
+  display:flex;align-items:center;gap:16px;flex-wrap:wrap;position:sticky;top:0;z-index:5}
+.tag{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--text-3)}
+h1.fname{margin:2px 0 0;font-size:17px;font-weight:650;word-break:break-all}
+.path{font-size:12px;color:var(--text-3);word-break:break-all;margin-top:3px}
+.spacer{margin-left:auto}
+a.btn,button.btn{display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:7px;
+  background:var(--brand);color:#fff;text-decoration:none;font-size:13px;font-weight:550;
+  white-space:nowrap;border:none;cursor:pointer;font-family:inherit}
+.seg{display:flex;border:1px solid var(--border-strong);border-radius:7px;overflow:hidden}
+.seg button{background:var(--surface);color:var(--text-2);border:none;padding:7px 14px;
+  font-size:13px;font-family:inherit;cursor:pointer}
+.seg button+button{border-left:1px solid var(--border)}
+.seg button.on{background:var(--brand);color:#fff}
+main{padding:28px 24px 64px;max-width:960px;margin:0 auto}
+.note{background:#fdf2e0;border:1px solid #f3d9a8;color:#8a5a00;border-radius:8px;
+  padding:11px 15px;font-size:13px;margin-bottom:18px}
+
+/* 原始碼檢視 */
+pre.raw{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:20px;
+  overflow-x:auto;font-size:12.5px;line-height:1.65;white-space:pre-wrap;word-break:break-word;
+  font-family:var(--mono)}
+
+/* 閱讀檢視（比照 app 的 .md-body） */
+.md-body{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:32px 36px}
+.md-body>:first-child{margin-top:0}
+.md-body h1{font-size:23px;margin:22px 0 10px}
+.md-body h2{font-size:18px;margin:22px 0 8px;padding-bottom:6px;border-bottom:1px solid var(--border)}
+.md-body h3{font-size:15.5px;margin:18px 0 6px}
+.md-body h4,.md-body h5,.md-body h6{font-size:14px;margin:14px 0 4px}
+.md-body p{margin:0 0 11px;color:var(--text-2)}
+.md-body ul,.md-body ol{margin:8px 0 12px;padding-left:24px;color:var(--text-2)}
+.md-body li{margin:4px 0}
+.md-body blockquote{border-left:3px solid var(--border-strong);margin:12px 0;padding:8px 16px;
+  color:var(--text-3);background:var(--surface-2);border-radius:0 8px 8px 0}
+.md-body hr{border:none;border-top:1px solid var(--border);margin:22px 0}
+.md-body a{color:var(--brand);text-decoration:underline}
+.md-body code{font-family:var(--mono);font-size:.88em;background:var(--neutral-bg);
+  padding:1px 5px;border-radius:4px}
+.md-body pre.code-block{background:#0f1729;color:#e6edf7;padding:14px 16px;border-radius:8px;
+  overflow:auto;font-family:var(--mono);font-size:12px;margin:12px 0;line-height:1.6}
+.md-body pre.code-block code{background:none;padding:0;color:inherit}
+.md-body .table-wrap{overflow-x:auto;margin:12px 0}
+.md-body table.tbl{width:100%;border-collapse:collapse;font-size:13px}
+.md-body table.tbl th,.md-body table.tbl td{border:1px solid var(--border);padding:7px 11px;
+  text-align:left;vertical-align:top}
+.md-body table.tbl th{background:var(--surface-2);font-weight:600;white-space:nowrap}
+.md-body table.tbl tr:nth-child(even) td{background:#fcfcfb}
+
+/* 兩種檢視切換 */
+body:not(.raw-mode) #raw{display:none}
+body.raw-mode #read{display:none}
+
+ul.files{list-style:none;padding:0;margin:0;background:var(--surface);
+  border:1px solid var(--border);border-radius:10px;overflow:hidden}
+ul.files li{border-bottom:1px solid var(--border)}
+ul.files li:last-child{border-bottom:none}
+ul.files a{display:flex;gap:12px;padding:11px 18px;text-decoration:none;color:var(--text);font-size:13.5px}
+ul.files a:hover{background:var(--bg)}
+ul.files .sz{margin-left:auto;color:var(--text-3);font-size:12px}</style>
+</head>
+<body>
+<header><div>
+      <div class="tag">來源檔案 · 5.8 KB</div>
+      <h1 class="fname">resolve_compounds.py</h1>
+      <div class="path">Research/20260709_chinese_medicine_demo/20260729_qibaisan-indication-expansion/scripts</div>
+    </div><div class="spacer"></div><a class="btn" href="resolve_compounds.py" download>下載原始檔</a></header>
+<main><pre class="raw">#!/usr/bin/env python3
+&quot;&quot;&quot;Step 1-D/1-E — 候選化合物 → PubChem CID + ChEMBL ID + bioactivity count.
+候選名單來自 Step 1-B/1-C 文獻標題人工萃取(見 step1_compound_pool.md 的證據欄)。
+輸出 data/compounds.json。可重跑。&quot;&quot;&quot;
+import requests, json, os, time
+
+OUT = os.path.join(os.path.dirname(__file__), &quot;..&quot;, &quot;data&quot;)
+PC = &quot;https://pubchem.ncbi.nlm.nih.gov/rest/pug&quot;
+CH = &quot;https://www.ebi.ac.uk/chembl/api/data&quot;
+
+# herb -&gt; [(compound, inclusion_route_hint, evidence_pmid, note)]
+CANDIDATES = {
+ &quot;白朮&quot;: [
+   (&quot;Atractylenolide III&quot;,&quot;C3_inherited&quot;,&quot;35114907&quot;,&quot;母 session 已建&quot;),
+   (&quot;Atractylenolide I&quot;,&quot;C1&quot;,&quot;42409589;41599296&quot;,&quot;SIRT1/NAFLD;抗癌綜述&quot;),
+   (&quot;Atractylenolide II&quot;,&quot;C1&quot;,&quot;41992343&quot;,&quot;TNIP2/NF-kB 急性肺損傷&quot;),
+   (&quot;Atractylodin&quot;,&quot;C1&quot;,&quot;40807315&quot;,&quot;抗 H.pylori 倍半萜&quot;),
+   (&quot;Biatractylolide&quot;,&quot;C1&quot;,&quot;41151544&quot;,&quot;二聚體&quot;),
+ ],
+ &quot;白芨&quot;: [
+   (&quot;Coelonin&quot;,&quot;C3_inherited&quot;,&quot;31500401&quot;,&quot;母 session 已建&quot;),
+   (&quot;Militarine&quot;,&quot;C3_inherited&quot;,&quot;38293334&quot;,&quot;母 session 已建&quot;),
+   (&quot;Batatasin III&quot;,&quot;C1&quot;,&quot;&quot;,&quot;Bletilla 二氫菲類代表&quot;),
+   (&quot;Dactylorhin A&quot;,&quot;C1&quot;,&quot;&quot;,&quot;Bletilla 糖苷&quot;),
+   (&quot;Gymnoside&quot;,&quot;C1&quot;,&quot;&quot;,&quot;Bletilla 苷類&quot;),
+ ],
+ &quot;白蘞&quot;: [
+   (&quot;Gallic acid&quot;,&quot;C3_inherited&quot;,&quot;33212373&quot;,&quot;母 session 已建&quot;),
+   (&quot;Sitogluside&quot;,&quot;C1&quot;,&quot;34603597&quot;,&quot;網藥鑑定為美白活性成分&quot;),
+   (&quot;Momordin I&quot;,&quot;C1&quot;,&quot;12168888&quot;,&quot;誘導 HL-60 凋亡&quot;),
+   (&quot;Resveratrol&quot;,&quot;C1&quot;,&quot;34278895&quot;,&quot;Ampelopsis 酚類&quot;),
+   (&quot;Quercetin&quot;,&quot;C1&quot;,&quot;35883719&quot;,&quot;抗氧化/抗醣苷酶&quot;),
+ ],
+ &quot;白茯苓&quot;: [
+   (&quot;Pachymic acid&quot;,&quot;C3_inherited&quot;,&quot;&quot;,&quot;母 session 已建&quot;),
+   (&quot;Dehydropachymic acid&quot;,&quot;C1&quot;,&quot;&quot;,&quot;羊毛甾烷三萜&quot;),
+   (&quot;Poricoic acid A&quot;,&quot;C1&quot;,&quot;&quot;,&quot;三萜,腎相關文獻多&quot;),
+   (&quot;Dehydrotumulosic acid&quot;,&quot;C1&quot;,&quot;&quot;,&quot;三萜&quot;),
+   (&quot;Ergosterol peroxide&quot;,&quot;C1&quot;,&quot;&quot;,&quot;Poria 甾醇&quot;),
+ ],
+ &quot;白芷&quot;: [
+   (&quot;Phellopterin&quot;,&quot;C3_inherited&quot;,&quot;36179418&quot;,&quot;母 session POC 核心&quot;),
+   (&quot;Imperatorin&quot;,&quot;C3_inherited&quot;,&quot;&quot;,&quot;母 session 已建&quot;),
+   (&quot;Isoimperatorin&quot;,&quot;C1&quot;,&quot;&quot;,&quot;呋喃香豆素&quot;),
+   (&quot;Byakangelicin&quot;,&quot;C1&quot;,&quot;&quot;,&quot;白芷特徵香豆素&quot;),
+   (&quot;Oxypeucedanin&quot;,&quot;C1&quot;,&quot;&quot;,&quot;呋喃香豆素&quot;),
+   (&quot;Xanthotoxin&quot;,&quot;C1&quot;,&quot;&quot;,&quot;= methoxsalen,已知光化療藥&quot;),
+   (&quot;Bergapten&quot;,&quot;C1&quot;,&quot;&quot;,&quot;= 5-MOP,光敏&quot;),
+ ],
+ &quot;白附子&quot;: [
+   (&quot;Cerebroside B&quot;,&quot;C1&quot;,&quot;28394604;21190430&quot;,&quot;神經保護 Caspase-3/Bax-Bcl-2;BKCa 通道&quot;),
+   (&quot;beta-Sitosterol&quot;,&quot;C1&quot;,&quot;11783581&quot;,&quot;2001 成分研究&quot;),
+   (&quot;Typhonium giganteum lectin&quot;,&quot;not_single_entity&quot;,&quot;28880234;26617695&quot;,&quot;促發炎凝集素,非小分子&quot;),
+   (&quot;Typhonium mannogalactan&quot;,&quot;not_single_entity&quot;,&quot;40163911&quot;,&quot;多醣,抗發炎&quot;),
+ ],
+ &quot;細辛&quot;: [
+   (&quot;Asarinin&quot;,&quot;C1&quot;,&quot;42069159;37679587;38335913&quot;,&quot;肝纖維化 TRa-STAT3;肺纖維化 PPARg&quot;),
+   (&quot;Methyleugenol&quot;,&quot;C1&quot;,&quot;34537281&quot;,&quot;Asarum 揮發油主成分&quot;),
+   (&quot;Safrole&quot;,&quot;C1&quot;,&quot;34537281&quot;,&quot;Asarum 揮發油&quot;),
+   (&quot;Higenamine&quot;,&quot;C1&quot;,&quot;35161335&quot;,&quot;Asarum 含,運動禁藥 b2 致效&quot;),
+   (&quot;beta-Eudesmol&quot;,&quot;C1&quot;,&quot;33169364&quot;,&quot;Asarum 藥動學共測&quot;),
+   (&quot;Aristolochic acid I&quot;,&quot;C1_SAFETY&quot;,&quot;38513720;35342337&quot;,&quot;⚠️ 毒性成分,非療效&quot;),
+   (&quot;Asarum essential oil&quot;,&quot;not_single_entity&quot;,&quot;37284321&quot;,&quot;揮發油總成分&quot;),
+ ],
+}
+
+# 以下化合物來自 Acorus(石菖蒲)污染,非細辛 —— 明文排除,見 step1 報告 R8
+EXCLUDED_CONTAMINATION = {
+  &quot;alpha-Asarone&quot;: &quot;Acorus tatarinowii(石菖蒲)成分;本次 query 用 'asarone' 誤引入,非 Asarum 細辛核心成分&quot;,
+  &quot;beta-Asarone&quot;: &quot;同上 —— 文獻多為 Acorus 神經藥理,不可歸給細辛&quot;,
+}
+
+def pubchem_cid(name):
+    try:
+        r = requests.get(f&quot;{PC}/compound/name/{requests.utils.quote(name)}/cids/JSON&quot;, timeout=30)
+        if r.status_code == 200:
+            return r.json().get(&quot;IdentifierList&quot;, {}).get(&quot;CID&quot;, [None])[0]
+    except Exception:
+        pass
+    return None
+
+def chembl_lookup(name):
+    try:
+        r = requests.get(f&quot;{CH}/molecule/search&quot;, params={&quot;q&quot;: name, &quot;format&quot;: &quot;json&quot;, &quot;limit&quot;: 1}, timeout=45)
+        if r.status_code == 200:
+            ms = r.json().get(&quot;molecules&quot;, [])
+            if ms: return ms[0].get(&quot;molecule_chembl_id&quot;)
+    except Exception:
+        pass
+    return None
+
+def chembl_activities(cid):
+    try:
+        r = requests.get(f&quot;{CH}/activity&quot;, params={&quot;molecule_chembl_id&quot;: cid, &quot;format&quot;: &quot;json&quot;, &quot;limit&quot;: 1}, timeout=45)
+        if r.status_code == 200:
+            return r.json().get(&quot;page_meta&quot;, {}).get(&quot;total_count&quot;, 0)
+    except Exception:
+        pass
+    return None
+
+def main():
+    out = {&quot;compounds&quot;: [], &quot;excluded_contamination&quot;: EXCLUDED_CONTAMINATION}
+    for herb, items in CANDIDATES.items():
+        for name, route, pmid, note in items:
+            e = {&quot;herb_zh&quot;: herb, &quot;name&quot;: name, &quot;inclusion_route&quot;: route,
+                 &quot;evidence_pmid&quot;: pmid, &quot;notes&quot;: note}
+            if route == &quot;not_single_entity&quot;:
+                e.update({&quot;pubchem_cid&quot;: None, &quot;chembl_id&quot;: None, &quot;chembl_activity_count&quot;: None,
+                          &quot;status&quot;: &quot;not_single_entity&quot;})
+            else:
+                cid = pubchem_cid(name); time.sleep(0.25)
+                ch = chembl_lookup(name); time.sleep(0.25)
+                act = chembl_activities(ch) if ch else None
+                if ch: time.sleep(0.25)
+                e.update({&quot;pubchem_cid&quot;: cid, &quot;chembl_id&quot;: ch, &quot;chembl_activity_count&quot;: act,
+                          &quot;status&quot;: &quot;included&quot; if (cid or pmid) else &quot;no_cid&quot;})
+            out[&quot;compounds&quot;].append(e)
+            print(f&quot;  {herb:5s} {name:32s} CID={str(e.get('pubchem_cid')):&gt;9} &quot;
+                  f&quot;ChEMBL={str(e.get('chembl_id')):&gt;15} act={e.get('chembl_activity_count')}&quot;, flush=True)
+    p = os.path.join(OUT, &quot;compounds.json&quot;)
+    json.dump(out, open(p,&quot;w&quot;), indent=2, ensure_ascii=False)
+    inc=[c for c in out[&quot;compounds&quot;] if c[&quot;status&quot;]==&quot;included&quot;]
+    nse=[c for c in out[&quot;compounds&quot;] if c[&quot;status&quot;]==&quot;not_single_entity&quot;]
+    noc=[c for c in out[&quot;compounds&quot;] if c[&quot;status&quot;]==&quot;no_cid&quot;]
+    print(f&quot;\nSaved -&gt; {p}\n  included={len(inc)} not_single_entity={len(nse)} no_cid={len(noc)}&quot;)
+
+if __name__ == &quot;__main__&quot;:
+    main()
+</pre></main>
+
+</body>
+</html>

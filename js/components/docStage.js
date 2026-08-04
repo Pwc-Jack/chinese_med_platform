@@ -14,6 +14,7 @@ import { battlefieldScatterSvg, networkIframeHtml } from '../mock/moaFigures.js'
 import { advanceBtn } from './hitlStage.js';
 import { renderConsole, streamConsole, traceToggle } from './agentConsole.js';
 import { traceFor } from '../mock/agentTraces.js';
+import { renderStepFiles } from './stepFiles.js';
 import { openBranchModal } from './branchModal.js';
 import { toast } from './toast.js';
 import { register, rerender, icon, esc, uid, val } from '../dom.js';
@@ -82,8 +83,18 @@ function stepBlock(pipeline, store, sd, st, idx, i) {
   const key = `${pipeline.id}:${store}:${sd.id}`;
   if (!seededCollapse.has(key)) { collapseSet.add(key); seededCollapse.add(key); }
   let html = docCard(pipeline, store, sd, false); // 唯讀（不可編輯）
-  html += traceToggle(stepId(pipeline.id, store, i), st.trace || traceFor(store, 'step', i));
+  // 該步驟實際產出的檔案（JSON / 腳本 / 全文論文…）攤在文件卡之後
+  html += renderStepFiles(store, sd.id);
+  html += traceToggle(stepId(pipeline.id, store, i), st.trace || traceOfStep(store, sd, i));
   return `<div class="stack" style="gap:10px">${html}</div>`;
+}
+
+// 步驟從 20 個拆成 29 個之後，手寫的 agentTraces 只蓋得到前 6–7 步。
+// 後面的步驟改用烘焙時依「該步真的產出了什麼」推導出來的 trace，
+// 否則執行動畫會跑一個空黑框。
+function traceOfStep(store, sd, i) {
+  const hand = traceFor(store, 'step', i);
+  return (hand && hand.length) ? hand : (sd.fallbackTrace || []);
 }
 
 // 掃 md 的 level-2 標題 → 目錄子項（id 與 renderMarkdown 的標題流水號一致）
@@ -355,7 +366,9 @@ const STEP_PACE = 1.8;       // 每行間隔倍率（越大越慢）
 const STEP_TAIL = 800;       // 最後一行到黑框收尾的停頓
 const BETWEEN_STEPS = 1100;  // 文件出現後、下一個黑框開跑前的停頓
 function runStep(pid, store, idx, i) {
-  const lines = traceFor(store, 'step', i);
+  const p = findPipeline(pid);
+  const sd = (docsOf(p, store)?.steps || [])[i];
+  const lines = traceOfStep(store, sd || {}, i);
   streamConsole(stepId(pid, store, i), lines, () => {
     let next = -1;
     withStage(pid, idx, (p, st) => {

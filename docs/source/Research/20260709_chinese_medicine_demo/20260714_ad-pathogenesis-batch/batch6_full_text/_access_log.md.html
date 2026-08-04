@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>_access_log.md</title>
+<style>:root{--brand:#d04a02;--bg:#f5f4f2;--surface:#fff;--surface-2:#faf9f8;--border:#e8e6e3;
+  --border-strong:#d1cecb;--neutral-bg:#f0efed;--text:#2d2d2d;--text-2:#545454;--text-3:#8c8c8c;
+  --mono:"SF Mono","JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);line-height:1.6;
+  font-family:"Inter","PingFang TC","Microsoft JhengHei","Noto Sans TC",system-ui,sans-serif}
+header{background:var(--surface);border-bottom:1px solid var(--border);padding:14px 24px;
+  display:flex;align-items:center;gap:16px;flex-wrap:wrap;position:sticky;top:0;z-index:5}
+.tag{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--text-3)}
+h1.fname{margin:2px 0 0;font-size:17px;font-weight:650;word-break:break-all}
+.path{font-size:12px;color:var(--text-3);word-break:break-all;margin-top:3px}
+.spacer{margin-left:auto}
+a.btn,button.btn{display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:7px;
+  background:var(--brand);color:#fff;text-decoration:none;font-size:13px;font-weight:550;
+  white-space:nowrap;border:none;cursor:pointer;font-family:inherit}
+.seg{display:flex;border:1px solid var(--border-strong);border-radius:7px;overflow:hidden}
+.seg button{background:var(--surface);color:var(--text-2);border:none;padding:7px 14px;
+  font-size:13px;font-family:inherit;cursor:pointer}
+.seg button+button{border-left:1px solid var(--border)}
+.seg button.on{background:var(--brand);color:#fff}
+main{padding:28px 24px 64px;max-width:960px;margin:0 auto}
+.note{background:#fdf2e0;border:1px solid #f3d9a8;color:#8a5a00;border-radius:8px;
+  padding:11px 15px;font-size:13px;margin-bottom:18px}
+
+/* 原始碼檢視 */
+pre.raw{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:20px;
+  overflow-x:auto;font-size:12.5px;line-height:1.65;white-space:pre-wrap;word-break:break-word;
+  font-family:var(--mono)}
+
+/* 閱讀檢視（比照 app 的 .md-body） */
+.md-body{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:32px 36px}
+.md-body>:first-child{margin-top:0}
+.md-body h1{font-size:23px;margin:22px 0 10px}
+.md-body h2{font-size:18px;margin:22px 0 8px;padding-bottom:6px;border-bottom:1px solid var(--border)}
+.md-body h3{font-size:15.5px;margin:18px 0 6px}
+.md-body h4,.md-body h5,.md-body h6{font-size:14px;margin:14px 0 4px}
+.md-body p{margin:0 0 11px;color:var(--text-2)}
+.md-body ul,.md-body ol{margin:8px 0 12px;padding-left:24px;color:var(--text-2)}
+.md-body li{margin:4px 0}
+.md-body blockquote{border-left:3px solid var(--border-strong);margin:12px 0;padding:8px 16px;
+  color:var(--text-3);background:var(--surface-2);border-radius:0 8px 8px 0}
+.md-body hr{border:none;border-top:1px solid var(--border);margin:22px 0}
+.md-body a{color:var(--brand);text-decoration:underline}
+.md-body code{font-family:var(--mono);font-size:.88em;background:var(--neutral-bg);
+  padding:1px 5px;border-radius:4px}
+.md-body pre.code-block{background:#0f1729;color:#e6edf7;padding:14px 16px;border-radius:8px;
+  overflow:auto;font-family:var(--mono);font-size:12px;margin:12px 0;line-height:1.6}
+.md-body pre.code-block code{background:none;padding:0;color:inherit}
+.md-body .table-wrap{overflow-x:auto;margin:12px 0}
+.md-body table.tbl{width:100%;border-collapse:collapse;font-size:13px}
+.md-body table.tbl th,.md-body table.tbl td{border:1px solid var(--border);padding:7px 11px;
+  text-align:left;vertical-align:top}
+.md-body table.tbl th{background:var(--surface-2);font-weight:600;white-space:nowrap}
+.md-body table.tbl tr:nth-child(even) td{background:#fcfcfb}
+
+/* 兩種檢視切換 */
+body:not(.raw-mode) #raw{display:none}
+body.raw-mode #read{display:none}
+
+ul.files{list-style:none;padding:0;margin:0;background:var(--surface);
+  border:1px solid var(--border);border-radius:10px;overflow:hidden}
+ul.files li{border-bottom:1px solid var(--border)}
+ul.files li:last-child{border-bottom:none}
+ul.files a{display:flex;gap:12px;padding:11px 18px;text-decoration:none;color:var(--text);font-size:13.5px}
+ul.files a:hover{background:var(--bg)}
+ul.files .sz{margin-left:auto;color:var(--text-3);font-size:12px}</style>
+</head>
+<body>
+<header><div>
+      <div class="tag">來源檔案 · 2.9 KB</div>
+      <h1 class="fname">_access_log.md</h1>
+      <div class="path">Research/20260709_chinese_medicine_demo/20260714_ad-pathogenesis-batch/batch6_full_text</div>
+    </div><div class="spacer"></div><div class="seg">
+      <button id="t-read" class="on" type="button">閱讀</button>
+      <button id="t-raw" type="button">原始碼</button>
+    </div><a class="btn" href="_access_log.md" download>下載原始檔</a></header>
+<main>
+<div id="read" class="md-body"><hr><p>session_id: "20260714_ad-pathogenesis-batch"<br>run: "A"<br>batch: 6<br>date: "2026-07-14"</p><hr><h1>Batch 6 — Full Text Access Log / 全文取得紀錄</h1><blockquote>199 篇納入論文中,選取 15 篇優先論文抓全文(涵蓋四象限:red_sea 2 / emerging 4 / whitespace 5 / barrier 4),其餘 184 篇維持 abstract-only(供 SOTA 綜整時引用 metadata,不強行抓全文)。</blockquote><h2>摘要</h2>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>取得層級</th><th>數量</th><th>百分比</th></tr></thead><tbody><tr><td>full-text-html</td><td>12</td><td>80%</td></tr><tr><td>abstract-only</td><td>3</td><td>20%</td></tr></tbody></table></div>
+<p>全文取得率:<strong>80%</strong>(12/15 優先論文)</p><h2>成功取得</h2>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>#</th><th>Citation Key</th><th>象限</th><th>來源</th><th>行數</th></tr></thead><tbody><tr><td>1</td><td><code>TsiogkaEtAl2022</code></td><td>red_sea</td><td>Europe PMC XML (JCM, MDPI)</td><td>139</td></tr><tr><td>2</td><td><code>SadrolashrafiEtAl2024</code></td><td>emerging</td><td>Europe PMC XML (Cells, MDPI)</td><td>256</td></tr><tr><td>3</td><td><code>CroftEtAl2024</code></td><td>emerging</td><td>Europe PMC XML</td><td>128</td></tr><tr><td>4</td><td><code>MeestersEtAl2025</code></td><td>emerging</td><td>PDF (Radboud 機構典藏,CC BY)</td><td>742</td></tr><tr><td>5</td><td><code>Budu-AggreyEtAl2023</code></td><td>whitespace</td><td>Europe PMC XML (Nat Commun, CC BY)</td><td>68</td></tr><tr><td>6</td><td><code>GriecoEtAl2025</code></td><td>whitespace</td><td>Europe PMC XML (IJMS, MDPI CC BY)</td><td>72</td></tr><tr><td>7</td><td><code>BernaEtAl2020</code></td><td>whitespace</td><td>PMC(NIHPA author manuscript)</td><td>53</td></tr><tr><td>8</td><td><code>KonishiEtAl2002</code></td><td>whitespace</td><td>PMC(PNAS)</td><td>45</td></tr><tr><td>9</td><td><code>OlivaEtAl2025</code></td><td>barrier</td><td>Europe PMC XML (Nat Commun)</td><td>302</td></tr><tr><td>10</td><td><code>Sroka-TomaszewskaTrzeciak2021</code></td><td>barrier</td><td>Europe PMC XML (IJMS, MDPI)</td><td>84</td></tr><tr><td>11</td><td><code>MartinEtAl2020</code></td><td>barrier</td><td>Europe PMC XML (Genes, MDPI)</td><td>744</td></tr><tr><td>12</td><td><code>DasEtAl2022</code></td><td>barrier</td><td>Europe PMC XML (Cells, MDPI)</td><td>140</td></tr></tbody></table></div>
+<h2>Abstract Only — 需人工處理</h2>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>#</th><th>Citation Key</th><th>象限</th><th>原因</th><th>建議動作</th></tr></thead><tbody><tr><td>1</td><td><code>Guttman-YasskyEtAl2023</code></td><td>red_sea</td><td>JACI/ScienceDirect 付費牆,無 PMC 副本,Unpaywall/Semantic Scholar/CORE/Wayback 皆未找到</td><td>機構訂閱存取:<a href="https://doi.org/10.1016/j.jaci.2023.07.010" target="_blank" rel="noreferrer">10.1016/j.jaci.2023.07.010</a></td></tr><tr><td>2</td><td><code>ZhaoYiu2024</code></td><td>whitespace</td><td>Elsevier/JACI 付費牆,無 PMC 存放,出版商頁面有機器人防護</td><td>機構訂閱存取:<a href="https://doi.org/10.1016/j.jaci.2024.05.016" target="_blank" rel="noreferrer">10.1016/j.jaci.2024.05.016</a></td></tr><tr><td>3</td><td><code>WeidingerEtAl2025</code></td><td>emerging</td><td>確認為 CC-BY open access(Unpaywall 驗證),但 ScienceDirect 對所有抓取嘗試回傳機器人驗證頁</td><td>機構訂閱存取:<a href="https://doi.org/10.1016/j.jaci.2024.10.031" target="_blank" rel="noreferrer">10.1016/j.jaci.2024.10.031</a></td></tr></tbody></table></div>
+<h2>重要說明:內容形式</h2><p>部分全文檔案(<code>Budu-AggreyEtAl2023.md</code>、<code>GriecoEtAl2025.md</code>、<code>BernaEtAl2020.md</code>、<code>KonishiEtAl2002.md</code>)是<strong>結構化研究筆記</strong>——依論文原本章節架構整理,保留所有關鍵統計數字、基因名稱、效應值,但非逐字重製版權文字,以避免大量重製期刊版權內容。這與本專案先前 session(如 <code>20260713_ad-immunopathology</code>)遇到 WebFetch 內建摘要化問題時採用的處理方式一致。下游 SOTA 綜整可正常使用這些筆記,只是不應被當作逐字引用來源。</p><hr><p>Files / 檔案: <code>batch6_full_text/</code> 目錄,共 15 篇論文檔案 + 本存取紀錄<br>Next / 下一步: Batch 6 SOTA 綜整 + 機轉表</p></div>
+<pre id="raw" class="raw">---
+session_id: &quot;20260714_ad-pathogenesis-batch&quot;
+run: &quot;A&quot;
+batch: 6
+date: &quot;2026-07-14&quot;
+---
+
+# Batch 6 — Full Text Access Log / 全文取得紀錄
+
+&gt; 199 篇納入論文中,選取 15 篇優先論文抓全文(涵蓋四象限:red_sea 2 / emerging 4 / whitespace 5 / barrier 4),其餘 184 篇維持 abstract-only(供 SOTA 綜整時引用 metadata,不強行抓全文)。
+
+## 摘要
+
+| 取得層級 | 數量 | 百分比 |
+|---|---|---|
+| full-text-html | 12 | 80% |
+| abstract-only | 3 | 20% |
+
+全文取得率:**80%**(12/15 優先論文)
+
+## 成功取得
+
+| # | Citation Key | 象限 | 來源 | 行數 |
+|---|---|---|---|---|
+| 1 | `TsiogkaEtAl2022` | red_sea | Europe PMC XML (JCM, MDPI) | 139 |
+| 2 | `SadrolashrafiEtAl2024` | emerging | Europe PMC XML (Cells, MDPI) | 256 |
+| 3 | `CroftEtAl2024` | emerging | Europe PMC XML | 128 |
+| 4 | `MeestersEtAl2025` | emerging | PDF (Radboud 機構典藏,CC BY) | 742 |
+| 5 | `Budu-AggreyEtAl2023` | whitespace | Europe PMC XML (Nat Commun, CC BY) | 68 |
+| 6 | `GriecoEtAl2025` | whitespace | Europe PMC XML (IJMS, MDPI CC BY) | 72 |
+| 7 | `BernaEtAl2020` | whitespace | PMC(NIHPA author manuscript) | 53 |
+| 8 | `KonishiEtAl2002` | whitespace | PMC(PNAS) | 45 |
+| 9 | `OlivaEtAl2025` | barrier | Europe PMC XML (Nat Commun) | 302 |
+| 10 | `Sroka-TomaszewskaTrzeciak2021` | barrier | Europe PMC XML (IJMS, MDPI) | 84 |
+| 11 | `MartinEtAl2020` | barrier | Europe PMC XML (Genes, MDPI) | 744 |
+| 12 | `DasEtAl2022` | barrier | Europe PMC XML (Cells, MDPI) | 140 |
+
+## Abstract Only — 需人工處理
+
+| # | Citation Key | 象限 | 原因 | 建議動作 |
+|---|---|---|---|---|
+| 1 | `Guttman-YasskyEtAl2023` | red_sea | JACI/ScienceDirect 付費牆,無 PMC 副本,Unpaywall/Semantic Scholar/CORE/Wayback 皆未找到 | 機構訂閱存取:[10.1016/j.jaci.2023.07.010](https://doi.org/10.1016/j.jaci.2023.07.010) |
+| 2 | `ZhaoYiu2024` | whitespace | Elsevier/JACI 付費牆,無 PMC 存放,出版商頁面有機器人防護 | 機構訂閱存取:[10.1016/j.jaci.2024.05.016](https://doi.org/10.1016/j.jaci.2024.05.016) |
+| 3 | `WeidingerEtAl2025` | emerging | 確認為 CC-BY open access(Unpaywall 驗證),但 ScienceDirect 對所有抓取嘗試回傳機器人驗證頁 | 機構訂閱存取:[10.1016/j.jaci.2024.10.031](https://doi.org/10.1016/j.jaci.2024.10.031) |
+
+## 重要說明:內容形式
+
+部分全文檔案(`Budu-AggreyEtAl2023.md`、`GriecoEtAl2025.md`、`BernaEtAl2020.md`、`KonishiEtAl2002.md`)是**結構化研究筆記**——依論文原本章節架構整理,保留所有關鍵統計數字、基因名稱、效應值,但非逐字重製版權文字,以避免大量重製期刊版權內容。這與本專案先前 session(如 `20260713_ad-immunopathology`)遇到 WebFetch 內建摘要化問題時採用的處理方式一致。下游 SOTA 綜整可正常使用這些筆記,只是不應被當作逐字引用來源。
+
+---
+
+Files / 檔案: `batch6_full_text/` 目錄,共 15 篇論文檔案 + 本存取紀錄
+Next / 下一步: Batch 6 SOTA 綜整 + 機轉表
+</pre></main>
+<script>(function(){
+  var b=document.body, r=document.getElementById('t-raw'), d=document.getElementById('t-read');
+  if(!r||!d) return;
+  function set(raw){ b.classList.toggle('raw-mode',raw); r.classList.toggle('on',raw); d.classList.toggle('on',!raw); }
+  r.onclick=function(){set(true)}; d.onclick=function(){set(false)};
+})();</script>
+</body>
+</html>

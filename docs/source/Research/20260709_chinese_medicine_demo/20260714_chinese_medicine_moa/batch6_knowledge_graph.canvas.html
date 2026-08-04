@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>batch6_knowledge_graph.canvas</title>
+<style>:root{--brand:#d04a02;--bg:#f5f4f2;--surface:#fff;--surface-2:#faf9f8;--border:#e8e6e3;
+  --border-strong:#d1cecb;--neutral-bg:#f0efed;--text:#2d2d2d;--text-2:#545454;--text-3:#8c8c8c;
+  --mono:"SF Mono","JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);line-height:1.6;
+  font-family:"Inter","PingFang TC","Microsoft JhengHei","Noto Sans TC",system-ui,sans-serif}
+header{background:var(--surface);border-bottom:1px solid var(--border);padding:14px 24px;
+  display:flex;align-items:center;gap:16px;flex-wrap:wrap;position:sticky;top:0;z-index:5}
+.tag{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--text-3)}
+h1.fname{margin:2px 0 0;font-size:17px;font-weight:650;word-break:break-all}
+.path{font-size:12px;color:var(--text-3);word-break:break-all;margin-top:3px}
+.spacer{margin-left:auto}
+a.btn,button.btn{display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:7px;
+  background:var(--brand);color:#fff;text-decoration:none;font-size:13px;font-weight:550;
+  white-space:nowrap;border:none;cursor:pointer;font-family:inherit}
+.seg{display:flex;border:1px solid var(--border-strong);border-radius:7px;overflow:hidden}
+.seg button{background:var(--surface);color:var(--text-2);border:none;padding:7px 14px;
+  font-size:13px;font-family:inherit;cursor:pointer}
+.seg button+button{border-left:1px solid var(--border)}
+.seg button.on{background:var(--brand);color:#fff}
+main{padding:28px 24px 64px;max-width:960px;margin:0 auto}
+.note{background:#fdf2e0;border:1px solid #f3d9a8;color:#8a5a00;border-radius:8px;
+  padding:11px 15px;font-size:13px;margin-bottom:18px}
+
+/* 原始碼檢視 */
+pre.raw{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:20px;
+  overflow-x:auto;font-size:12.5px;line-height:1.65;white-space:pre-wrap;word-break:break-word;
+  font-family:var(--mono)}
+
+/* 閱讀檢視（比照 app 的 .md-body） */
+.md-body{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:32px 36px}
+.md-body>:first-child{margin-top:0}
+.md-body h1{font-size:23px;margin:22px 0 10px}
+.md-body h2{font-size:18px;margin:22px 0 8px;padding-bottom:6px;border-bottom:1px solid var(--border)}
+.md-body h3{font-size:15.5px;margin:18px 0 6px}
+.md-body h4,.md-body h5,.md-body h6{font-size:14px;margin:14px 0 4px}
+.md-body p{margin:0 0 11px;color:var(--text-2)}
+.md-body ul,.md-body ol{margin:8px 0 12px;padding-left:24px;color:var(--text-2)}
+.md-body li{margin:4px 0}
+.md-body blockquote{border-left:3px solid var(--border-strong);margin:12px 0;padding:8px 16px;
+  color:var(--text-3);background:var(--surface-2);border-radius:0 8px 8px 0}
+.md-body hr{border:none;border-top:1px solid var(--border);margin:22px 0}
+.md-body a{color:var(--brand);text-decoration:underline}
+.md-body code{font-family:var(--mono);font-size:.88em;background:var(--neutral-bg);
+  padding:1px 5px;border-radius:4px}
+.md-body pre.code-block{background:#0f1729;color:#e6edf7;padding:14px 16px;border-radius:8px;
+  overflow:auto;font-family:var(--mono);font-size:12px;margin:12px 0;line-height:1.6}
+.md-body pre.code-block code{background:none;padding:0;color:inherit}
+.md-body .table-wrap{overflow-x:auto;margin:12px 0}
+.md-body table.tbl{width:100%;border-collapse:collapse;font-size:13px}
+.md-body table.tbl th,.md-body table.tbl td{border:1px solid var(--border);padding:7px 11px;
+  text-align:left;vertical-align:top}
+.md-body table.tbl th{background:var(--surface-2);font-weight:600;white-space:nowrap}
+.md-body table.tbl tr:nth-child(even) td{background:#fcfcfb}
+
+/* 兩種檢視切換 */
+body:not(.raw-mode) #raw{display:none}
+body.raw-mode #read{display:none}
+
+ul.files{list-style:none;padding:0;margin:0;background:var(--surface);
+  border:1px solid var(--border);border-radius:10px;overflow:hidden}
+ul.files li{border-bottom:1px solid var(--border)}
+ul.files li:last-child{border-bottom:none}
+ul.files a{display:flex;gap:12px;padding:11px 18px;text-decoration:none;color:var(--text);font-size:13.5px}
+ul.files a:hover{background:var(--bg)}
+ul.files .sz{margin-left:auto;color:var(--text-3);font-size:12px}</style>
+</head>
+<body>
+<header><div>
+      <div class="tag">來源檔案 · 9.0 KB</div>
+      <h1 class="fname">batch6_knowledge_graph.canvas</h1>
+      <div class="path">Research/20260709_chinese_medicine_demo/20260714_chinese_medicine_moa</div>
+    </div><div class="spacer"></div><a class="btn" href="batch6_knowledge_graph.canvas" download>下載原始檔</a></header>
+<main><pre class="raw">{
+  &quot;nodes&quot;: [
+    {&quot;id&quot;: &quot;legend&quot;, &quot;type&quot;: &quot;text&quot;, &quot;x&quot;: 0, &quot;y&quot;: -260, &quot;width&quot;: 1200, &quot;height&quot;: 180,
+     &quot;text&quot;: &quot;# BHLA-18 六味藥 MoA Knowledge Graph — Legend\n\n**Color = evidence tier** (per batch6_sota_review.md Theme 2/3):\n- 🔴 color \&quot;1\&quot; = strong direct AD/skin/keratinocyte/mast-cell model\n- 🟡 color \&quot;3\&quot; = general anti-inflammatory / non-skin / cross-tissue / indirect model\n- 🟣 color \&quot;6\&quot; = toxicity, safety, or pro-inflammatory counter-evidence\n\nGroups = herbs. File nodes = papers actually read in `batch5_full_text/`. Edges = compound → mechanism (M#) → paper.&quot;},
+
+    {&quot;id&quot;: &quot;txt_stat_hypothesis&quot;, &quot;type&quot;: &quot;text&quot;, &quot;x&quot;: 0, &quot;y&quot;: 900, &quot;width&quot;: 1340, &quot;height&quot;: 160, &quot;color&quot;: &quot;1&quot;,
+     &quot;text&quot;: &quot;★ Cross-herb STAT convergence hypothesis (beyond-GT)\n白朮 ATL III → p-STAT3/5/6 (MSEtAl2017, ZEtAl2023) + 白蘞 Ampelopsis extract → STAT3 (BakEtAl2023) + 白蘞 gallic acid → SOCS3↑ (JAK/STAT brake). Extends the prior 2-herb hint (白芷 Phellopterin→STAT3, external session) to a 3rd herb within this session. See batch6_recall_comparison.md §7.&quot;},
+
+    {&quot;id&quot;: &quot;grp_baizhu&quot;, &quot;type&quot;: &quot;group&quot;, &quot;x&quot;: 0, &quot;y&quot;: 0, &quot;width&quot;: 400, &quot;height&quot;: 660, &quot;label&quot;: &quot;白朮 Baizhu (Atractylodes macrocephala)&quot;},
+    {&quot;id&quot;: &quot;hdr_baizhu&quot;, &quot;type&quot;: &quot;text&quot;, &quot;x&quot;: 20, &quot;y&quot;: 40, &quot;width&quot;: 360, &quot;height&quot;: 100, &quot;color&quot;: &quot;1&quot;,
+     &quot;text&quot;: &quot;**Compound: Atractylenolide III (ATL III)**\nKey axis: TSLP → pSTAT6/MDM2 → HMC-1 mast cell (AD-relevant, tier 1)&quot;},
+    {&quot;id&quot;: &quot;file_MSEtAl2017&quot;, &quot;type&quot;: &quot;file&quot;, &quot;file&quot;: &quot;batch5_full_text/MSEtAl2017.md&quot;, &quot;x&quot;: 20, &quot;y&quot;: 160, &quot;width&quot;: 360, &quot;height&quot;: 140, &quot;color&quot;: &quot;1&quot;},
+    {&quot;id&quot;: &quot;file_THEtAl2011&quot;, &quot;type&quot;: &quot;file&quot;, &quot;file&quot;: &quot;batch5_full_text/THEtAl2011.md&quot;, &quot;x&quot;: 20, &quot;y&quot;: 320, &quot;width&quot;: 360, &quot;height&quot;: 140, &quot;color&quot;: &quot;3&quot;},
+    {&quot;id&quot;: &quot;file_ZEtAl2023&quot;, &quot;type&quot;: &quot;file&quot;, &quot;file&quot;: &quot;batch5_full_text/ZEtAl2023.md&quot;, &quot;x&quot;: 20, &quot;y&quot;: 480, &quot;width&quot;: 360, &quot;height&quot;: 140, &quot;color&quot;: &quot;3&quot;},
+
+    {&quot;id&quot;: &quot;grp_baiji&quot;, &quot;type&quot;: &quot;group&quot;, &quot;x&quot;: 460, &quot;y&quot;: 0, &quot;width&quot;: 400, &quot;height&quot;: 660, &quot;label&quot;: &quot;白芨 Baiji (Bletilla striata)&quot;},
+    {&quot;id&quot;: &quot;hdr_baiji&quot;, &quot;type&quot;: &quot;text&quot;, &quot;x&quot;: 480, &quot;y&quot;: 40, &quot;width&quot;: 360, &quot;height&quot;: 100, &quot;color&quot;: &quot;3&quot;,
+     &quot;text&quot;: &quot;**Compound: coelonin / militarine**\nAll evidence tier 3: RAW264.7 / acute lung injury / BV-2 microglia. Hits Word GT but no skin model.&quot;},
+    {&quot;id&quot;: &quot;file_FEtAl2019&quot;, &quot;type&quot;: &quot;file&quot;, &quot;file&quot;: &quot;batch5_full_text/FEtAl2019.md&quot;, &quot;x&quot;: 480, &quot;y&quot;: 160, &quot;width&quot;: 360, &quot;height&quot;: 140, &quot;color&quot;: &quot;3&quot;},
+    {&quot;id&quot;: &quot;file_CEtAl2021&quot;, &quot;type&quot;: &quot;file&quot;, &quot;file&quot;: &quot;batch5_full_text/CEtAl2021.md&quot;, &quot;x&quot;: 480, &quot;y&quot;: 320, &quot;width&quot;: 360, &quot;height&quot;: 140, &quot;color&quot;: &quot;3&quot;},
+    {&quot;id&quot;: &quot;file_XEtAl2024&quot;, &quot;type&quot;: &quot;file&quot;, &quot;file&quot;: &quot;batch5_full_text/XEtAl2024.md&quot;, &quot;x&quot;: 480, &quot;y&quot;: 480, &quot;width&quot;: 360, &quot;height&quot;: 140, &quot;color&quot;: &quot;3&quot;},
+
+    {&quot;id&quot;: &quot;grp_bailian&quot;, &quot;type&quot;: &quot;group&quot;, &quot;x&quot;: 920, &quot;y&quot;: 0, &quot;width&quot;: 400, &quot;height&quot;: 660, &quot;label&quot;: &quot;白蘞 Bailian (Ampelopsis japonica / brevipedunculata)&quot;},
+    {&quot;id&quot;: &quot;hdr_bailian&quot;, &quot;type&quot;: &quot;text&quot;, &quot;x&quot;: 940, &quot;y&quot;: 40, &quot;width&quot;: 360, &quot;height&quot;: 100, &quot;color&quot;: &quot;1&quot;,
+     &quot;text&quot;: &quot;**Compound: gallic acid / EEAJ / ABE-M**\nStrongest-evidenced herb: 3× tier-1 direct skin/AD models, plus STAT3 hit.&quot;},
+    {&quot;id&quot;: &quot;file_HuZhou2021&quot;, &quot;type&quot;: &quot;file&quot;, &quot;file&quot;: &quot;batch5_full_text/HuZhou2021.md&quot;, &quot;x&quot;: 940, &quot;y&quot;: 160, &quot;width&quot;: 360, &quot;height&quot;: 140, &quot;color&quot;: &quot;1&quot;},
+    {&quot;id&quot;: &quot;file_OhEtAl2022&quot;, &quot;type&quot;: &quot;file&quot;, &quot;file&quot;: &quot;batch5_full_text/OhEtAl2022.md&quot;, &quot;x&quot;: 940, &quot;y&quot;: 320, &quot;width&quot;: 360, &quot;height&quot;: 140, &quot;color&quot;: &quot;1&quot;},
+    {&quot;id&quot;: &quot;file_BakEtAl2023&quot;, &quot;type&quot;: &quot;file&quot;, &quot;file&quot;: &quot;batch5_full_text/BakEtAl2023.md&quot;, &quot;x&quot;: 940, &quot;y&quot;: 480, &quot;width&quot;: 360, &quot;height&quot;: 140, &quot;color&quot;: &quot;1&quot;},
+
+    {&quot;id&quot;: &quot;grp_baifuling&quot;, &quot;type&quot;: &quot;group&quot;, &quot;x&quot;: 1380, &quot;y&quot;: 0, &quot;width&quot;: 400, &quot;height&quot;: 820, &quot;label&quot;: &quot;白茯苓 Baifuling (Poria cocos)&quot;},
+    {&quot;id&quot;: &quot;hdr_baifuling&quot;, &quot;type&quot;: &quot;text&quot;, &quot;x&quot;: 1400, &quot;y&quot;: 40, &quot;width&quot;: 360, &quot;height&quot;: 100, &quot;color&quot;: &quot;1&quot;,
+     &quot;text&quot;: &quot;**Compound: Pachymic acid / Poria bark extract**\nMixed tiers: AhR-Treg is direct AD (tier1); LTB4 and SIRT6/ERK-p38 mechanisms are non-skin/cross-tissue (tier3).&quot;},
+    {&quot;id&quot;: &quot;file_PrietoEtAl2003&quot;, &quot;type&quot;: &quot;file&quot;, &quot;file&quot;: &quot;batch5_full_text/PrietoEtAl2003.md&quot;, &quot;x&quot;: 1400, &quot;y&quot;: 160, &quot;width&quot;: 360, &quot;height&quot;: 140, &quot;color&quot;: &quot;3&quot;},
+    {&quot;id&quot;: &quot;file_BaeEtAl2016&quot;, &quot;type&quot;: &quot;file&quot;, &quot;file&quot;: &quot;batch5_full_text/BaeEtAl2016.md&quot;, &quot;x&quot;: 1400, &quot;y&quot;: 320, &quot;width&quot;: 360, &quot;height&quot;: 140, &quot;color&quot;: &quot;1&quot;},
+    {&quot;id&quot;: &quot;file_WuEtAl2023&quot;, &quot;type&quot;: &quot;file&quot;, &quot;file&quot;: &quot;batch5_full_text/WuEtAl2023.md&quot;, &quot;x&quot;: 1400, &quot;y&quot;: 480, &quot;width&quot;: 360, &quot;height&quot;: 140, &quot;color&quot;: &quot;3&quot;},
+    {&quot;id&quot;: &quot;file_LiEtAl2015&quot;, &quot;type&quot;: &quot;text&quot;, &quot;x&quot;: 1400, &quot;y&quot;: 640, &quot;width&quot;: 360, &quot;height&quot;: 140, &quot;color&quot;: &quot;3&quot;,
+     &quot;text&quot;: &quot;**PMID 25936656 (LiEtAl2015)** — NOT fetched to batch5_full_text (not in fulltext_priority_list.json). Cross-tissue caveat sourced from batch3_screening_results.md screening-stage note only: PA↓IL-1/IL-6/TNF-α via ERK/p38 is from an **H9c2 cardiomyocyte** model, not skin.&quot;},
+
+    {&quot;id&quot;: &quot;grp_baifuzi&quot;, &quot;type&quot;: &quot;group&quot;, &quot;x&quot;: 1840, &quot;y&quot;: 0, &quot;width&quot;: 400, &quot;height&quot;: 660, &quot;label&quot;: &quot;白附子 Baifuzi (Typhonium giganteum 禹白附 / Aconitum coreanum 关白附)&quot;},
+    {&quot;id&quot;: &quot;hdr_baifuzi&quot;, &quot;type&quot;: &quot;text&quot;, &quot;x&quot;: 1860, &quot;y&quot;: 40, &quot;width&quot;: 360, &quot;height&quot;: 100, &quot;color&quot;: &quot;6&quot;,
+     &quot;text&quot;: &quot;**Compound: Typhonium lectin (TGL) / KMPS-2E polysaccharide / Aconitum diterpenoid alkaloids**\nTwo-lineage identity problem; toxicity-dominant verdict, no AD/skin data.&quot;},
+    {&quot;id&quot;: &quot;file_WEtAl2017&quot;, &quot;type&quot;: &quot;file&quot;, &quot;file&quot;: &quot;batch5_full_text/WEtAl2017.md&quot;, &quot;x&quot;: 1860, &quot;y&quot;: 160, &quot;width&quot;: 360, &quot;height&quot;: 140, &quot;color&quot;: &quot;6&quot;},
+    {&quot;id&quot;: &quot;file_XEtAl2014&quot;, &quot;type&quot;: &quot;file&quot;, &quot;file&quot;: &quot;batch5_full_text/XEtAl2014.md&quot;, &quot;x&quot;: 1860, &quot;y&quot;: 320, &quot;width&quot;: 360, &quot;height&quot;: 140, &quot;color&quot;: &quot;3&quot;},
+    {&quot;id&quot;: &quot;file_TEtAl2022&quot;, &quot;type&quot;: &quot;file&quot;, &quot;file&quot;: &quot;batch5_full_text/TEtAl2022.md&quot;, &quot;x&quot;: 1860, &quot;y&quot;: 480, &quot;width&quot;: 360, &quot;height&quot;: 140, &quot;color&quot;: &quot;6&quot;},
+
+    {&quot;id&quot;: &quot;grp_xixin&quot;, &quot;type&quot;: &quot;group&quot;, &quot;x&quot;: 2300, &quot;y&quot;: 0, &quot;width&quot;: 400, &quot;height&quot;: 660, &quot;label&quot;: &quot;細辛 Xixin (Asarum sieboldii / heterotropoides)&quot;},
+    {&quot;id&quot;: &quot;hdr_xixin&quot;, &quot;type&quot;: &quot;text&quot;, &quot;x&quot;: 2320, &quot;y&quot;: 40, &quot;width&quot;: 360, &quot;height&quot;: 100, &quot;color&quot;: &quot;6&quot;,
+     &quot;text&quot;: &quot;**Compound: BS012 (combo) / Asarum lignans / essential oil**\nStrongest 'new' AD case (combination) but neuro/hepato/nephrotoxic load; toxicity caveat prominent.&quot;},
+    {&quot;id&quot;: &quot;file_GEtAl2024&quot;, &quot;type&quot;: &quot;file&quot;, &quot;file&quot;: &quot;batch5_full_text/GEtAl2024.md&quot;, &quot;x&quot;: 2320, &quot;y&quot;: 160, &quot;width&quot;: 360, &quot;height&quot;: 140, &quot;color&quot;: &quot;1&quot;},
+    {&quot;id&quot;: &quot;file_Tal2022&quot;, &quot;type&quot;: &quot;file&quot;, &quot;file&quot;: &quot;batch5_full_text/Tal.2022.md&quot;, &quot;x&quot;: 2320, &quot;y&quot;: 320, &quot;width&quot;: 360, &quot;height&quot;: 140, &quot;color&quot;: &quot;3&quot;},
+    {&quot;id&quot;: &quot;file_YEtAl2023&quot;, &quot;type&quot;: &quot;file&quot;, &quot;file&quot;: &quot;batch5_full_text/YEtAl2023.md&quot;, &quot;x&quot;: 2320, &quot;y&quot;: 480, &quot;width&quot;: 360, &quot;height&quot;: 140, &quot;color&quot;: &quot;6&quot;}
+  ],
+  &quot;edges&quot;: [
+    {&quot;id&quot;: &quot;e1&quot;, &quot;fromNode&quot;: &quot;hdr_baizhu&quot;, &quot;toNode&quot;: &quot;file_MSEtAl2017&quot;, &quot;label&quot;: &quot;M1: pSTAT6/MDM2↓→TSLP mast cell&quot;},
+    {&quot;id&quot;: &quot;e2&quot;, &quot;fromNode&quot;: &quot;hdr_baizhu&quot;, &quot;toNode&quot;: &quot;file_THEtAl2011&quot;, &quot;label&quot;: &quot;M2: IL-6↓ via p38/JNK/NF-κB&quot;},
+    {&quot;id&quot;: &quot;e3&quot;, &quot;fromNode&quot;: &quot;hdr_baizhu&quot;, &quot;toNode&quot;: &quot;file_ZEtAl2023&quot;, &quot;label&quot;: &quot;M3/M4: MAPK/NF-κB + STAT3&quot;},
+
+    {&quot;id&quot;: &quot;e4&quot;, &quot;fromNode&quot;: &quot;hdr_baiji&quot;, &quot;toNode&quot;: &quot;file_FEtAl2019&quot;, &quot;label&quot;: &quot;M5/M6: NF-κB p65 + PTEN/AKT&quot;},
+    {&quot;id&quot;: &quot;e5&quot;, &quot;fromNode&quot;: &quot;hdr_baiji&quot;, &quot;toNode&quot;: &quot;file_CEtAl2021&quot;, &quot;label&quot;: &quot;M7: NF-κB, knockout-validated&quot;},
+    {&quot;id&quot;: &quot;e6&quot;, &quot;fromNode&quot;: &quot;hdr_baiji&quot;, &quot;toNode&quot;: &quot;file_XEtAl2024&quot;, &quot;label&quot;: &quot;M8: NF-κB, PM2.5&quot;},
+
+    {&quot;id&quot;: &quot;e7&quot;, &quot;fromNode&quot;: &quot;hdr_bailian&quot;, &quot;toNode&quot;: &quot;file_HuZhou2021&quot;, &quot;label&quot;: &quot;M9: Th17/Treg, SOCS3↑&quot;},
+    {&quot;id&quot;: &quot;e8&quot;, &quot;fromNode&quot;: &quot;hdr_bailian&quot;, &quot;toNode&quot;: &quot;file_OhEtAl2022&quot;, &quot;label&quot;: &quot;M10: TNF-α/IL-6/MCP-1↓&quot;},
+    {&quot;id&quot;: &quot;e9&quot;, &quot;fromNode&quot;: &quot;hdr_bailian&quot;, &quot;toNode&quot;: &quot;file_BakEtAl2023&quot;, &quot;label&quot;: &quot;M11: STAT3, CCL17/22↓&quot;},
+
+    {&quot;id&quot;: &quot;e10&quot;, &quot;fromNode&quot;: &quot;hdr_baifuling&quot;, &quot;toNode&quot;: &quot;file_PrietoEtAl2003&quot;, &quot;label&quot;: &quot;M12: LTB4/5-LOX↓&quot;},
+    {&quot;id&quot;: &quot;e11&quot;, &quot;fromNode&quot;: &quot;hdr_baifuling&quot;, &quot;toNode&quot;: &quot;file_BaeEtAl2016&quot;, &quot;label&quot;: &quot;M14: AhR-Treg&quot;},
+    {&quot;id&quot;: &quot;e12&quot;, &quot;fromNode&quot;: &quot;hdr_baifuling&quot;, &quot;toNode&quot;: &quot;file_WuEtAl2023&quot;, &quot;label&quot;: &quot;M13: SIRT6/NF-κB (chondrocyte)&quot;},
+    {&quot;id&quot;: &quot;e13&quot;, &quot;fromNode&quot;: &quot;hdr_baifuling&quot;, &quot;toNode&quot;: &quot;file_LiEtAl2015&quot;, &quot;label&quot;: &quot;M15: ERK/p38 (H9c2, cross-tissue)&quot;},
+
+    {&quot;id&quot;: &quot;e14&quot;, &quot;fromNode&quot;: &quot;hdr_baifuzi&quot;, &quot;toNode&quot;: &quot;file_WEtAl2017&quot;, &quot;label&quot;: &quot;M16: TGL pro-inflammatory (TOXIC)&quot;},
+    {&quot;id&quot;: &quot;e15&quot;, &quot;fromNode&quot;: &quot;hdr_baifuzi&quot;, &quot;toNode&quot;: &quot;file_XEtAl2014&quot;, &quot;label&quot;: &quot;M17: KMPS-2E NF-κB↓ (关白附)&quot;},
+    {&quot;id&quot;: &quot;e16&quot;, &quot;fromNode&quot;: &quot;hdr_baifuzi&quot;, &quot;toNode&quot;: &quot;file_TEtAl2022&quot;, &quot;label&quot;: &quot;M18: aconitine alkaloid toxicity&quot;},
+
+    {&quot;id&quot;: &quot;e17&quot;, &quot;fromNode&quot;: &quot;hdr_xixin&quot;, &quot;toNode&quot;: &quot;file_GEtAl2024&quot;, &quot;label&quot;: &quot;M19: TSLP/IL-4/IL-17↓ (combo)&quot;},
+    {&quot;id&quot;: &quot;e18&quot;, &quot;fromNode&quot;: &quot;hdr_xixin&quot;, &quot;toNode&quot;: &quot;file_Tal2022&quot;, &quot;label&quot;: &quot;M20: ERK/NF-κB&quot;},
+    {&quot;id&quot;: &quot;e19&quot;, &quot;fromNode&quot;: &quot;hdr_xixin&quot;, &quot;toNode&quot;: &quot;file_YEtAl2023&quot;, &quot;label&quot;: &quot;M21: anti-inflammatory + neurotoxic&quot;},
+
+    {&quot;id&quot;: &quot;e20&quot;, &quot;fromNode&quot;: &quot;txt_stat_hypothesis&quot;, &quot;toNode&quot;: &quot;file_MSEtAl2017&quot;, &quot;label&quot;: &quot;STAT5/6&quot;},
+    {&quot;id&quot;: &quot;e21&quot;, &quot;fromNode&quot;: &quot;txt_stat_hypothesis&quot;, &quot;toNode&quot;: &quot;file_ZEtAl2023&quot;, &quot;label&quot;: &quot;STAT3 (asthma)&quot;},
+    {&quot;id&quot;: &quot;e22&quot;, &quot;fromNode&quot;: &quot;txt_stat_hypothesis&quot;, &quot;toNode&quot;: &quot;file_BakEtAl2023&quot;, &quot;label&quot;: &quot;STAT3&quot;}
+  ]
+}
+</pre></main>
+
+</body>
+</html>

@@ -27,6 +27,33 @@
   color: var(--kbg-ink-2); font-size: var(--fs-sm);
 }
 
+/* 滿版：撐滿剩餘空間，不留圓角與外框，讓圖真的佔滿整個右側。
+   min-height:0 不能省 —— flex 子項預設 min-height:auto，
+   內容會把版面撐破而不是讓舞台自己縮。 */
+.kbg--fill {
+  flex: 1; min-height: 0;
+  border-radius: 0; border-left: 0; border-right: 0; border-bottom: 0;
+}
+
+/* 滿版工具列：標題與搜尋擠成一條，把高度全留給圖 */
+.kb-full { display: flex; flex-direction: column; height: 100%; min-height: 0; }
+.kb-full__bar {
+  flex: none; display: flex; align-items: center; gap: 14px;
+  padding: 10px 20px; background: var(--surface); border-bottom: 1px solid var(--border);
+}
+.kb-full__title { display: flex; align-items: baseline; gap: 10px; flex: none; }
+.kb-full__title h1 { font-size: var(--fs-lg); margin: 0; }
+.kb-full__title .sub { color: var(--text-3); font-size: var(--fs-xs); }
+/* 工具列必須維持單行，否則預存查詢的 chips 一換行就吃掉圖的高度。
+   放不下時讓 chips 自己橫向捲，而不是把整條撐高。 */
+.kb-full__bar .kb-qbar { flex: 1; margin: 0; min-width: 0; flex-wrap: nowrap; }
+.kb-full__bar .kb-saved { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
+.kb-full__bar .kb-saved::-webkit-scrollbar { display: none; }
+.kb-full__bar .kb-qbar .input { min-width: 140px; }
+@media (max-width: 900px) {
+  .kb-full__title .sub { display: none; }
+}
+
 .kbg__stage {
   position: relative;
   flex: 1;
@@ -179,8 +206,14 @@
 .kbg-zbtn svg { width: 14px; height: 14px; }
 
 /* ---------- 側欄 ---------- */
+/* max-height 必須跟舞台一樣高。.kbg 是 flex row，容器高度取兩個子項的最大值 ——
+   側欄一旦比舞台高（關係模式的圖例最長），容器就被撐開，而舞台的高度是寫死的
+   行內樣式，撐開的那一段就變成圖下方一大塊背景色。改成側欄自己捲。
+   高度由 renderGraphHost 以 --kbg-h 傳進來，寫在 CSS 而不是行內樣式，
+   窄螢幕的 media query 才蓋得掉（行內樣式會贏過 media query）。 */
 .kbg__rail {
   width: 268px; flex: none;
+  max-height: var(--kbg-h, 560px);
   background: var(--kbg-bg-2);
   border-left: 1px solid var(--kbg-line);
   padding: 12px;
@@ -227,6 +260,11 @@
 }
 .kbg-detail__title { margin: 0 0 6px; font-size: var(--fs-sm); line-height: 1.5; color: var(--kbg-ink); }
 .kbg-detail__desc { margin: 0 0 9px; font-size: var(--fs-xs); line-height: 1.7; color: var(--kbg-ink-2); }
+/* 只有線 / 面 / 體 會有這一行 —— 「它裝了什麼」正是這三層跟點的差別 */
+.kbg-detail__holds {
+  margin: 0 0 7px; font-size: 11px; font-family: var(--mono);
+  color: #ffb283; letter-spacing: .02em;
+}
 .kbg-detail__tags { display: flex; flex-wrap: wrap; gap: 4px; margin-bottom: 10px; }
 .kbg-detail__tags .pill { background: #232b39; color: #9aa4b6; border-color: #2f394a; }
 .kbg-detail__rels { display: flex; flex-direction: column; gap: 2px; margin-bottom: 11px; max-height: 220px; overflow-y: auto; }
@@ -248,6 +286,186 @@
 .kbg-dim--plane { background: rgba(208,74,2,.3); color: #f0b892; }
 .kbg-dim--line  { background: rgba(194,80,79,.3); color: #e0706e; }
 .kbg-dim--point { background: #2a3140; color: #b9c2d2; }
+
+/* ============================================================
+   群組模式 —— 線 / 面 / 體 從節點改為把點圈起來的容器
+   兩套 rail 都在 HTML 裡，靠 data-kbg-mode 決定顯示哪一套，
+   所以切模式不需要 rerender() 整頁。
+   ============================================================ */
+.kbg .kbg-only-group,
+.kbg .kbg-only-relational { display: none; }
+.kbg[data-kbg-mode="overview"]   .kbg-only-overview,
+.kbg[data-kbg-mode="group"]      .kbg-only-group,
+.kbg[data-kbg-mode="relational"] .kbg-only-relational { display: block; }
+.kbg[data-kbg-mode="group"]      .kbg-only-overview,
+.kbg[data-kbg-mode="relational"] .kbg-only-overview { display: none; }
+
+.kbg-modes {
+  display: flex; gap: 0; margin-bottom: 14px;
+  border: 1px solid var(--kbg-line); border-radius: var(--radius-sm); overflow: hidden;
+}
+.kbg-mode {
+  flex: 1; padding: 7px 0; border: 0; background: transparent; cursor: pointer;
+  color: var(--kbg-ink-2); font-size: var(--fs-xs); font-weight: 600;
+  font-family: inherit; transition: background .14s, color .14s;
+}
+.kbg-mode:hover { color: var(--kbg-ink); background: #232b38; }
+.kbg-mode.on { background: var(--kbg-brand-soft); color: #ffb283; }
+
+/* ---------- 外框 ---------- */
+/* 半透明填色 + screen 混合：兩個外框交疊處會自然變亮，讀起來是「交集」
+   而不是誰蓋住誰。P13 同屬三個面，就落在那片交疊裡。 */
+.kbg-hulls { mix-blend-mode: screen; }
+.kbg-hull {
+  fill: rgba(208, 74, 2, .07);
+  stroke: rgba(239, 130, 68, .5);
+  stroke-width: 1.5;
+  transition: opacity .2s, fill .2s, stroke .2s;
+  pointer-events: none;
+}
+/* 已展開的容器退成外層框：更淡、虛線，讓子層的外框成為主角 */
+.kbg-hull.is-open {
+  fill: rgba(208, 74, 2, .03);
+  stroke: rgba(239, 130, 68, .26);
+  stroke-dasharray: 7 6;
+}
+.kbg-hull--body  { fill: rgba(208, 74, 2, .05); stroke: rgba(255, 154, 92, .42); stroke-width: 2; }
+.kbg-hull--plane { fill: rgba(208, 74, 2, .10); stroke: rgba(239, 130, 68, .62); }
+
+/* 線畫成穿過端點的緞帶而不是區域 —— 它本來就是一條軸，
+   E01 橫跨全部五個面，畫成區域會變成蓋住整張圖的大團塊。 */
+.kbg-hull--ribbon {
+  fill: none;
+  stroke: rgba(224, 112, 110, .40);
+  stroke-width: 22;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.kbg-hull.is-focus {
+  fill: rgba(255, 122, 51, .16);
+  stroke: var(--kbg-brand);
+  stroke-width: 2.5;
+  stroke-dasharray: none;
+}
+.kbg-hull--ribbon.is-focus { fill: none; stroke: rgba(255, 122, 51, .55); stroke-width: 26; }
+.kbg-hull.is-outside { opacity: .25; }
+
+/* 聚焦：不屬於該容器的點與連結淡化，但絕不移除 —— 移除會改變節點集合、
+   觸發重新佈局，把使用者好不容易記住的圖打散。 */
+.kbg-n.is-outside  { opacity: .16; }
+.kbg-e.is-outside  { opacity: .08; }
+.kbg__svg.is-focusing .kbg-n.is-outside .kbg-lbl { display: none; }
+
+/* ---------- 層級樹 ---------- */
+.kbg-tree { margin-bottom: 14px; }
+.kbg-tree__row { display: none; align-items: center; gap: 2px; }
+/* 體的祖先鏈是空的，chain.every() 恆真，所以永遠帶著 is-shown */
+.kbg-tree__row.is-shown { display: flex; }
+
+.kbg-tree__caret {
+  flex: none; width: 18px; height: 22px; padding: 0;
+  border: 0; background: transparent; cursor: pointer;
+  color: var(--kbg-ink-2); font-size: 10px; line-height: 1;
+  transition: transform .16s, color .16s;
+}
+.kbg-tree__caret:hover { color: var(--kbg-ink); }
+.kbg-tree__row.is-open > .kbg-tree__caret { transform: rotate(90deg); color: #ffb283; }
+.kbg-tree__caret--leaf { cursor: default; }
+
+.kbg-tree__btn {
+  flex: 1; min-width: 0; display: flex; align-items: baseline; gap: 6px;
+  padding: 4px 6px; margin-left: calc(var(--d) * 12px);
+  border: 0; border-radius: var(--radius-sm); background: transparent; cursor: pointer;
+  color: var(--kbg-ink); font-family: inherit; font-size: var(--fs-xs); text-align: left;
+  transition: background .14s;
+}
+.kbg-tree__btn:hover { background: #232b38; }
+.kbg-tree__row.is-focus > .kbg-tree__btn { background: var(--kbg-brand-soft); }
+
+.kbg-tree__num { flex: none; font-family: var(--mono); font-size: 10px; color: var(--kbg-ink-2); }
+.kbg-tree__row--body  .kbg-tree__num { color: #ff9a5c; }
+.kbg-tree__row--plane .kbg-tree__num { color: #ef8244; }
+.kbg-tree__row--line  .kbg-tree__num { color: #e0706e; }
+.kbg-tree__lbl { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.kbg-tree__meta { flex: none; font-size: 10px; color: var(--kbg-ink-2); font-family: var(--mono); }
+
+/* ============================================================
+   關係圖模式 —— 每個維度用它天生的圖元素
+   點＝節點、線＝邊、面＝節點填色、體＝視角。畫布上零個額外形狀。
+   ============================================================ */
+
+/* 五個面色相。刻意全部給面用 —— 線邊只多用「對立」一個紅色，
+   其餘靠圖案與箭頭區分，兩套編碼才不會打架。 */
+.kbg {
+  --kbg-f0: #ff8a3d;   /* F01 疾病致病機轉重建 —— 橘，沿用品牌色 */
+  --kbg-f1: #45c08a;   /* F02 藥材 MoA 解析 —— 綠 */
+  --kbg-f2: #4a97e0;   /* F03 反向適應症定位 —— 藍 */
+  --kbg-f3: #e069a8;   /* F04 交叉定位與假說生成 —— 洋紅 */
+  --kbg-f4: #e0b84c;   /* F05 證據分級與誠實揭露 —— 琥珀 */
+}
+
+.kbg-f0 { fill: var(--kbg-f0); }
+.kbg-f1 { fill: var(--kbg-f1); }
+.kbg-f2 { fill: var(--kbg-f2); }
+.kbg-f3 { fill: var(--kbg-f3); }
+.kbg-f4 { fill: var(--kbg-f4); }
+
+/* 扇形分割：分割線用舞台底色描邊，相鄰色塊才不會糊在一起 */
+.kbg-wedge { stroke: var(--kbg-bg); stroke-width: 1.2; }
+.kbg[data-kbg-mode="relational"] .kbg-n--point .kbg-shape { stroke: #0d1016; stroke-width: 1.2; }
+.kbg[data-kbg-mode="relational"] .kbg-n--point.is-wip .kbg-shape {
+  stroke: #d9a441; stroke-dasharray: 3 3;
+}
+
+/* ---------- 線邊 ---------- */
+/* 線是 1D 結構，畫得比單一知識關係醒目一點 */
+.kbg-e--lineedge { stroke: #cfd8e6; stroke-width: 2.2; opacity: .85; fill: none; }
+.kbg-le--evolution { stroke: #d8e4f0; }
+.kbg-le--analogy   { stroke: #cfd8e6; stroke-dasharray: 6 5; }
+.kbg-le--debate    { stroke: #e8746f; stroke-width: 2.6; }
+
+.kbg-seq {
+  fill: #0d1016; font-size: 9px; font-weight: 700; font-family: var(--mono);
+  paint-order: stroke; stroke: #d8e4f0; stroke-width: 8px; stroke-linejoin: round;
+}
+.kbg-seq.is-outside { opacity: .12; }
+
+/* 圖例點選某個面時，它宣告的線邊即使端點跨出該面也留亮 ——
+   那正是「這條線屬於這個面」，是這個模式唯一要靠互動才看得到的層級。 */
+.kbg-e.is-picked { opacity: 1; stroke-width: 3.4; }
+
+/* ---------- 關係圖的圖例 ---------- */
+/* color 必須寫死 —— <button> 不會繼承父層的文字色（UA 樣式表給的是 buttontext，
+   在深色側欄上就是黑字看不見）。側欄裡每一個按鈕都得自己指定。 */
+.kbg-leg__row--btn {
+  width: 100%; border: 0; background: transparent; cursor: pointer;
+  color: var(--kbg-ink);
+  font-family: inherit; text-align: left; border-radius: var(--radius-sm);
+  transition: background .14s;
+}
+.kbg-leg__row--btn:hover { background: #232b38; }
+.kbg-leg__row--btn.on { background: var(--kbg-brand-soft); }
+.kbg-leg__lbl--indent { padding-left: 16px; }
+
+.kbg-leg__sw--f0 { background: var(--kbg-f0); border-radius: 50%; }
+.kbg-leg__sw--f1 { background: var(--kbg-f1); border-radius: 50%; }
+.kbg-leg__sw--f2 { background: var(--kbg-f2); border-radius: 50%; }
+.kbg-leg__sw--f3 { background: var(--kbg-f3); border-radius: 50%; }
+.kbg-leg__sw--f4 { background: var(--kbg-f4); border-radius: 50%; }
+
+/* 圖例裡的線段樣本要跟圖上的邊長得一樣，才對得起來。
+   height:0 + border-top 才畫得出虛線；用 align-self 對齊到列的垂直中線。 */
+.kbg-leg__spec {
+  flex: none; width: 20px; height: 0; align-self: center;
+  border-top: 2px solid #d8e4f0;
+}
+.kbg-leg__spec--analogy { border-top-style: dashed; }
+.kbg-leg__spec--debate  { border-top-color: #e8746f; border-top-width: 3px; }
+
+@media (prefers-reduced-motion: reduce) {
+  .kbg-hull, .kbg-tree__caret, .kbg-tree__btn, .kbg-mode, .kbg-leg__row--btn { transition: none; }
+}
 
 @media (max-width: 980px) {
   .kbg { flex-direction: column; }

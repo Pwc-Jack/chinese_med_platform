@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>step2_plan.md</title>
+<style>:root{--brand:#d04a02;--bg:#f5f4f2;--surface:#fff;--surface-2:#faf9f8;--border:#e8e6e3;
+  --border-strong:#d1cecb;--neutral-bg:#f0efed;--text:#2d2d2d;--text-2:#545454;--text-3:#8c8c8c;
+  --mono:"SF Mono","JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);line-height:1.6;
+  font-family:"Inter","PingFang TC","Microsoft JhengHei","Noto Sans TC",system-ui,sans-serif}
+header{background:var(--surface);border-bottom:1px solid var(--border);padding:14px 24px;
+  display:flex;align-items:center;gap:16px;flex-wrap:wrap;position:sticky;top:0;z-index:5}
+.tag{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--text-3)}
+h1.fname{margin:2px 0 0;font-size:17px;font-weight:650;word-break:break-all}
+.path{font-size:12px;color:var(--text-3);word-break:break-all;margin-top:3px}
+.spacer{margin-left:auto}
+a.btn,button.btn{display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:7px;
+  background:var(--brand);color:#fff;text-decoration:none;font-size:13px;font-weight:550;
+  white-space:nowrap;border:none;cursor:pointer;font-family:inherit}
+.seg{display:flex;border:1px solid var(--border-strong);border-radius:7px;overflow:hidden}
+.seg button{background:var(--surface);color:var(--text-2);border:none;padding:7px 14px;
+  font-size:13px;font-family:inherit;cursor:pointer}
+.seg button+button{border-left:1px solid var(--border)}
+.seg button.on{background:var(--brand);color:#fff}
+main{padding:28px 24px 64px;max-width:960px;margin:0 auto}
+.note{background:#fdf2e0;border:1px solid #f3d9a8;color:#8a5a00;border-radius:8px;
+  padding:11px 15px;font-size:13px;margin-bottom:18px}
+
+/* 原始碼檢視 */
+pre.raw{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:20px;
+  overflow-x:auto;font-size:12.5px;line-height:1.65;white-space:pre-wrap;word-break:break-word;
+  font-family:var(--mono)}
+
+/* 閱讀檢視（比照 app 的 .md-body） */
+.md-body{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:32px 36px}
+.md-body>:first-child{margin-top:0}
+.md-body h1{font-size:23px;margin:22px 0 10px}
+.md-body h2{font-size:18px;margin:22px 0 8px;padding-bottom:6px;border-bottom:1px solid var(--border)}
+.md-body h3{font-size:15.5px;margin:18px 0 6px}
+.md-body h4,.md-body h5,.md-body h6{font-size:14px;margin:14px 0 4px}
+.md-body p{margin:0 0 11px;color:var(--text-2)}
+.md-body ul,.md-body ol{margin:8px 0 12px;padding-left:24px;color:var(--text-2)}
+.md-body li{margin:4px 0}
+.md-body blockquote{border-left:3px solid var(--border-strong);margin:12px 0;padding:8px 16px;
+  color:var(--text-3);background:var(--surface-2);border-radius:0 8px 8px 0}
+.md-body hr{border:none;border-top:1px solid var(--border);margin:22px 0}
+.md-body a{color:var(--brand);text-decoration:underline}
+.md-body code{font-family:var(--mono);font-size:.88em;background:var(--neutral-bg);
+  padding:1px 5px;border-radius:4px}
+.md-body pre.code-block{background:#0f1729;color:#e6edf7;padding:14px 16px;border-radius:8px;
+  overflow:auto;font-family:var(--mono);font-size:12px;margin:12px 0;line-height:1.6}
+.md-body pre.code-block code{background:none;padding:0;color:inherit}
+.md-body .table-wrap{overflow-x:auto;margin:12px 0}
+.md-body table.tbl{width:100%;border-collapse:collapse;font-size:13px}
+.md-body table.tbl th,.md-body table.tbl td{border:1px solid var(--border);padding:7px 11px;
+  text-align:left;vertical-align:top}
+.md-body table.tbl th{background:var(--surface-2);font-weight:600;white-space:nowrap}
+.md-body table.tbl tr:nth-child(even) td{background:#fcfcfb}
+
+/* 兩種檢視切換 */
+body:not(.raw-mode) #raw{display:none}
+body.raw-mode #read{display:none}
+
+ul.files{list-style:none;padding:0;margin:0;background:var(--surface);
+  border:1px solid var(--border);border-radius:10px;overflow:hidden}
+ul.files li{border-bottom:1px solid var(--border)}
+ul.files li:last-child{border-bottom:none}
+ul.files a{display:flex;gap:12px;padding:11px 18px;text-decoration:none;color:var(--text);font-size:13.5px}
+ul.files a:hover{background:var(--bg)}
+ul.files .sz{margin-left:auto;color:var(--text-3);font-size:12px}</style>
+</head>
+<body>
+<header><div>
+      <div class="tag">來源檔案 · 9.8 KB</div>
+      <h1 class="fname">step2_plan.md</h1>
+      <div class="path">Research/20260709_chinese_medicine_demo/20260729_qibaisan-indication-expansion</div>
+    </div><div class="spacer"></div><div class="seg">
+      <button id="t-read" class="on" type="button">閱讀</button>
+      <button id="t-raw" type="button">原始碼</button>
+    </div><a class="btn" href="step2_plan.md" download>下載原始檔</a></header>
+<main>
+<div id="read" class="md-body"><hr><p>session_id: "20260729"<br>step: "2 — 執行前深化規劃(靶點譜)"<br>date: "2026-07-29"<br>status: "規劃完成,待執行"</p><hr><h1>Step 2 執行前深化規劃 — 靶點譜</h1><blockquote><strong>本文件作用</strong>:在抓取靶點前,先實測 ChEMBL 資料的<strong>實際品質</strong>,而非假設它乾淨。<br><strong>前置實測已完成</strong>(§二),結論足以改寫 Step 2 的整個設計 —— <strong>若照 PLAN.md 原訂「逐化合物查 ChEMBL 實測活性」直接做,會產出一份看起來豐富、實際上會讓 Step 3 生出完全錯誤適應症的靶點譜。</strong></blockquote><hr><h2>一、Step 2 在反向鏈的位置 —— 雜訊的放大器</h2><pre class="code-block"><code>化合物池(35) → 【Step 2 靶點譜】 → Open Targets 反查 → 候選適應症
+                      ↑
+        這一步是「一對多」展開:1 個化合物可能吐出數十個靶點
+        雜訊在此被放大,而不是被過濾</code></pre><p>Step 1 的雜訊是<strong>線性</strong>的(多收一個化合物 = 多一筆);<strong>Step 2 的雜訊是乘性的</strong> —— 一個假靶點會在 Step 3 展開成數個假適應症。所以 Step 2 的紀律必須比 Step 1 更嚴。</p><p><strong>與 Step 0/1 失敗模式的關係</strong>:</p>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>Step</th><th>失敗模式</th><th>可見性</th></tr></thead><tbody><tr><td>0</td><td>判準太鬆</td><td>不可見</td></tr><tr><td>1</td><td>池子太窄</td><td>不可見</td></tr><tr><td><strong>2</strong></td><td><strong>把非治療性靶點當治療靶點</strong></td><td><strong>不可見,且會產出「驚人」的假適應症</strong></td></tr></tbody></table></div>
+<hr><h2>二、前置實測 —— 四個發現,全部改寫設計</h2><p><strong>規劃前先看資料長什麼樣,不假設。</strong> 實測 ChEMBL activity 端點:</p><h3>實測 1 — 「活性筆數」大部分不是可用靶點</h3>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>化合物</th><th>總 activity</th><th>人類具名蛋白靶點</th><th>可用率</th></tr></thead><tbody><tr><td>Phellopterin</td><td>59</td><td>35</td><td>59%</td></tr><tr><td>Gallic acid</td><td>632</td><td>168</td><td><strong>26%</strong></td></tr><tr><td>Xanthotoxin</td><td>967</td><td>398</td><td>41%</td></tr><tr><td>Safrole</td><td>598</td><td>189</td><td>31%</td></tr></tbody></table></div>
+<p>其餘是 <code>NON-PROTEIN TARGET</code>、<code>Unchecked</code>、整隻動物(<code>Mus musculus</code>)等。</p><p>→ <strong><a href="step1_compound_pool.md.html" target="_blank" rel="noreferrer">Step 1 §九</a> 交接的 R8「活性筆數 ≠ 療效證據」在此得到量化證實。</strong> 若拿活性筆數當重要性權重,誤差達 2–4 倍。</p><h3>實測 2 — 🔴 最關鍵:具名靶點裡<strong>大量是細胞株,不是蛋白</strong></h3><p>實測各化合物的 top 靶點:</p>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>化合物</th><th>ChEMBL 前幾名「靶點」</th></tr></thead><tbody><tr><td>Gallic acid</td><td><strong>A549</strong>(13)、<strong>NCI-H1975</strong>(10)、<strong>PC-9</strong>(10)、NCI-H1650(7)、CCRF-CEM(6)</td></tr><tr><td>Xanthotoxin</td><td><strong>HeLa</strong>(18)、<strong>HL-60</strong>(17)、CYP2A6(16)、CYP3A4(11)、LoVo(8)</td></tr><tr><td>Resveratrol</td><td><strong>HL-60</strong>(28)、<strong>THP-1</strong>(20)、SIRT1(16)、<strong>MCF7</strong>(15)、<strong>MDA-MB-231</strong>(12)</td></tr><tr><td>Quercetin</td><td>Tau(15)、<strong>BGC-823</strong>(14)、Menin/MLL(9)、PIM1(7)</td></tr></tbody></table></div>
+<p>A549 = 肺癌細胞株;HL-60 = 白血病;MCF7 / MDA-MB-231 = 乳癌;HeLa = 子宮頸癌。</p><p><strong>這些是細胞毒性篩選(cytotoxicity screening),不是靶點結合。</strong></p><blockquote>🚨 <strong>若不處理,後果極嚴重</strong>:Open Targets 反查會把這些映射到肺癌、白血病、乳癌,產出「<strong>七白散可治多種癌症</strong>」—— 一個<strong>看起來驚人、實際完全錯誤</strong>的結論。<br>這與 <a href="step1_compound_pool.md.html" target="_blank" rel="noreferrer">Step 1 §五</a> 擋下的「石菖蒲 → 阿茲海默」是<strong>同一類錯誤</strong>:資料本身沒錯,錯在<strong>語義誤讀</strong>。Step 1 的教訓在 Step 2 以更大規模重演。</blockquote><h3>實測 3 — 🔴 CYP450 / ABCB1 是 ADMET,不是治療靶點</h3><p>Phellopterin 的 top 靶點:<strong>CYP1A1、CYP1A2、CYP1B1、CYP2D6、CYP3A4、CYP2C9、CYP2C19、ABCB1</strong>。</p><p>這些是<strong>藥物代謝酵素與外排幫浦</strong> —— 測的是「這個化合物會不會影響藥物代謝」(藥物交互作用研究),<strong>不是「它治療什麼」</strong>。</p><blockquote>若照收,Open Targets 會把 CYP 相關疾病(藥物代謝異常、某些癌症)算成適應症。<br><strong>附帶價值</strong>:白芷化合物廣泛抑制 CYP,這是<strong>真實的藥物交互作用警訊</strong>,應保留但<strong>歸類為 ADMET 而非適應症</strong>。</blockquote><h3>實測 4 — <code>action_type</code> 幾乎全空,<code>pchembl_value</code> 也稀疏</h3><p>Phellopterin 35 筆人類具名活性中,<strong>pchembl_value 僅 7 筆</strong>,<code>action_type</code> <strong>全部為 None</strong>。</p><p>→ 母 session 的 <a href="../20260630_atopic-dermatitis-pathway-landscape/scripts/fetch_moa_direction.py.html" target="_blank" rel="noreferrer">fetch_moa_direction.py</a> 靠 <code>/mechanism</code> 端點讀 action_type 推方向 —— <strong>那是給「已上市藥物」用的</strong>。中藥化合物沒有 mechanism 紀錄,<strong>方向性(抑制/活化)在 Step 2 大多無法從 ChEMBL 取得</strong>。<br>→ <strong>處置</strong>:方向欄大多會是 <code>unknown</code>,<strong>照母 session 的誠實原則標記,不偽造</strong>。少數化合物(Xanthotoxin 這類已上市藥)可能有,單獨處理。</p><hr><h2>三、設計決策 —— 靶點分類法(本 Step 的核心產出)</h2><p>實測結論:<strong>不能只分「實測 vs 預測」兩欄</strong>(config <code>evidence_separation</code> 原訂)。必須先按<strong>靶點性質</strong>分類,因為「實測」裡混著三種完全不同的東西。</p><h3>新增的靶點分類(config 未涵蓋,此處定義)</h3>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>類別</th><th>定義</th><th>判定規則</th><th>送進 Step 3?</th></tr></thead><tbody><tr><td><strong>T1 治療性靶點</strong></td><td>人類單一蛋白,可作為治療標的</td><td><code>target_type == SINGLE PROTEIN</code> 且 organism = Homo sapiens 且不在 T3 名單</td><td>✅ <strong>是</strong></td></tr><tr><td><strong>T2 細胞株/表現型</strong></td><td>細胞株或整體活性讀出</td><td><code>target_type</code> ∈ {CELL-LINE, ORGANISM, TISSUE} 或 pref_name 為已知細胞株</td><td>❌ <strong>否</strong>(記錄為表現型證據)</td></tr><tr><td><strong>T3 ADMET/代謝</strong></td><td>藥物代謝酵素、轉運蛋白</td><td>pref_name 含 <code>Cytochrome P450</code>, <code>ABCB1/ABCG1</code>, <code>UGT</code>, <code>Sulfotransferase</code> 等</td><td>❌ <strong>否</strong>(記錄為交互作用警訊)</td></tr><tr><td><strong>T4 非蛋白/未確認</strong></td><td>NON-PROTEIN TARGET / Unchecked</td><td>直接排除</td><td>❌ 否</td></tr></tbody></table></div>
+<blockquote><strong>T2 不是垃圾,是「用錯地方會有毒」</strong>。細胞毒性數據對「這化合物有沒有生物活性」是有意義的;對「它治什麼病」是誤導。<strong>分類保留、標記用途,不靜默丟棄</strong>(呼應 config <code>on_rejection</code> 精神)。</blockquote><h3>判定用 ChEMBL <code>/target</code> 端點,不靠字串猜</h3><p>實測顯示 <code>target_pref_name</code> 不可靠(HepG2 也叫「具名靶點」)。<strong>正確做法是查 <code>/target/{id}</code> 拿 <code>target_type</code> 欄位</strong>,這是 ChEMBL 的權威分類。額外 API 呼叫成本可接受(靶點數遠少於活性數,且可快取)。</p><hr><h2>四、證據強度分級(決定 Step 3 的權重)</h2><p>不是所有 T1 靶點都一樣可信。<strong>一筆 IC50=50μM 的弱活性,和 IC50=50nM 的強活性,不該等價送進 Step 3。</strong></p>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>等級</th><th>條件</th><th>意義</th></tr></thead><tbody><tr><td><strong>E1 強</strong></td><td>pchembl_value ≥ 6(≈IC50 ≤ 1μM)</td><td>有藥理意義的效價</td></tr><tr><td><strong>E2 中</strong></td><td>5 ≤ pchembl &lt; 6</td><td>中等</td></tr><tr><td><strong>E3 弱</strong></td><td>pchembl &lt; 5</td><td>天然物常見的弱活性,<strong>Step 4 的 S1 判定須降權</strong></td></tr><tr><td><strong>E4 無效價</strong></td><td>無 pchembl_value</td><td>只知有測、不知多強 —— <strong>誠實標記,不當強證據</strong></td></tr></tbody></table></div>
+<blockquote>⚠️ <strong>這條很重要</strong>:天然物普遍是弱活性化合物。若不分級,Step 3 會把一堆 100μM 才有作用的「靶點」當成真標的。<br>但<strong>也不能因弱就丟</strong> —— 中藥講究複方協同,弱活性多靶點正是其特徵。<strong>分級不排除,讓 Step 4 用權重處理。</strong></blockquote><hr><h2>五、預測靶點(SwissTargetPrediction)的處置</h2><p>config <code>evidence_separation</code> 要求實測/預測分欄。實務問題:<strong>SwissTargetPrediction 無公開 API</strong>(僅網頁介面),程式化取得不可靠。</p><p><strong>決策</strong>:</p><ul><li><strong>主線</strong>:ChEMBL 實測靶點(T1)為 Step 3 唯一輸入</li><li><strong>預測</strong>:改用 <strong>PubChem BioAssay</strong> 的實測資料補充(有 API、且仍是實測而非預測),而非硬接 SwissTarget</li><li>若 Step 3 後發現靶點覆蓋不足(特別是白附子 2 個化合物),再考慮人工補預測靶點,<strong>明確標記 in-silico</strong></li></ul><blockquote>這是<strong>收緊</strong>而非放寬:寧可少一點預測靶點,不要引入無法驗證的來源。符合 R6。<br><strong>白附子的特殊風險</strong>:2 個化合物中 Cerebroside B 僅 3 筆活性 —— 很可能 T1 靶點掛零。<strong>那是誠實的資料缺口(R2 延續),不是「白附子無效」。</strong></blockquote><hr><h2>六、產出設計</h2><p><code>data/targets.json</code> — 每筆靶點-化合物對:</p>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>欄位</th><th>說明</th></tr></thead><tbody><tr><td><code>compound</code> / <code>herb_zh</code> / <code>chembl_id</code></td><td>來源(Step 4 的 S2/S3 判定要用)</td></tr><tr><td><code>target_chembl_id</code> / <code>target_pref_name</code> / <code>uniprot</code></td><td>靶點識別</td></tr><tr><td><code>target_type</code></td><td>ChEMBL 權威分類</td></tr><tr><td><code>tier</code></td><td>T1/T2/T3/T4</td></tr><tr><td><code>evidence_grade</code></td><td>E1–E4</td></tr><tr><td><code>best_pchembl</code> / <code>n_activities</code> / <code>activity_types</code></td><td>效價證據</td></tr><tr><td><code>action_type</code></td><td>方向;大多為 null(實測 4)</td></tr></tbody></table></div>
+<p><code>step2_target_space.md</code> — T1 主表 + <strong>T2 細胞株專節</strong>(標明為何不送 Step 3)+ <strong>T3 ADMET 專節</strong>(藥物交互作用警訊,對七白散是真實臨床資訊)+ 每味藥靶點數統計 + 缺口記錄。</p><hr><h2>七、執行順序</h2><pre class="code-block"><code>2-A  取活性:35 個化合物 → ChEMBL /activity(limit 1000)
+2-B  抽靶點:去重出所有 target_chembl_id
+2-C  分類:查 /target/{id} 拿 target_type → 判定 T1/T2/T3/T4
+2-D  分級:每個(化合物,靶點)對算 best_pchembl → E1–E4
+2-E  UniProt 對應:T1 靶點取 UniProt accession(Step 3 Open Targets 反查的鍵)
+2-F  產出:targets.json + step2_target_space.md</code></pre><p><strong>驗收標準</strong>:</p><ul><li>[ ] 35 個化合物全部有查詢紀錄(含「零 T1 靶點」也要記)</li><li>[ ] 每個靶點有 ChEMBL 權威 <code>target_type</code>,不靠字串猜</li><li>[ ] T2/T3 明文分節記錄,不靜默丟棄</li><li>[ ] T1 靶點有 UniProt(否則 Step 3 無法反查)</li><li>[ ] 證據等級 E1–E4 標記完整</li><li>[ ] 方向性缺失誠實標記為 unknown,不偽造</li></ul><hr><h2>八、對 config 的修訂請求(依 R6 明文記錄)</h2>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>#</th><th>修訂</th><th>理由</th><th>性質</th></tr></thead><tbody><tr><td>M5</td><td><strong>新增靶點分類 T1–T4</strong></td><td>config <code>evidence_separation</code> 只分實測/預測,實測內部混著細胞株與 ADMET,二分不夠</td><td><strong>新增更嚴限制</strong></td></tr><tr><td>M6</td><td><strong>新增證據等級 E1–E4</strong></td><td>天然物弱活性普遍,不分級會讓 Step 3 高估</td><td><strong>新增更嚴限制</strong></td></tr><tr><td>M7</td><td><strong>SwissTargetPrediction 降級為選配</strong></td><td>無公開 API,改以 PubChem BioAssay 實測補充</td><td><strong>收緊</strong>(少引入不可驗證來源)</td></tr><tr><td>M8</td><td><strong>新增 R9「細胞毒性誤讀為抗癌適應症」</strong></td><td>實測 2 發現的重大陷阱,config 未預見</td><td><strong>新增風險</strong></td></tr></tbody></table></div>
+<blockquote>四條全部收緊或增加誠實度,<strong>無一放寬過濾標準</strong>。符合 R6 護欄。</blockquote></div>
+<pre id="raw" class="raw">---
+session_id: &quot;20260729&quot;
+step: &quot;2 — 執行前深化規劃(靶點譜)&quot;
+date: &quot;2026-07-29&quot;
+status: &quot;規劃完成,待執行&quot;
+---
+
+# Step 2 執行前深化規劃 — 靶點譜
+
+&gt; **本文件作用**:在抓取靶點前,先實測 ChEMBL 資料的**實際品質**,而非假設它乾淨。
+&gt; **前置實測已完成**(§二),結論足以改寫 Step 2 的整個設計 —— **若照 PLAN.md 原訂「逐化合物查 ChEMBL 實測活性」直接做,會產出一份看起來豐富、實際上會讓 Step 3 生出完全錯誤適應症的靶點譜。**
+
+---
+
+## 一、Step 2 在反向鏈的位置 —— 雜訊的放大器
+
+```
+化合物池(35) → 【Step 2 靶點譜】 → Open Targets 反查 → 候選適應症
+                      ↑
+        這一步是「一對多」展開:1 個化合物可能吐出數十個靶點
+        雜訊在此被放大,而不是被過濾
+```
+
+Step 1 的雜訊是**線性**的(多收一個化合物 = 多一筆);**Step 2 的雜訊是乘性的** —— 一個假靶點會在 Step 3 展開成數個假適應症。所以 Step 2 的紀律必須比 Step 1 更嚴。
+
+**與 Step 0/1 失敗模式的關係**:
+| Step | 失敗模式 | 可見性 |
+|---|---|---|
+| 0 | 判準太鬆 | 不可見 |
+| 1 | 池子太窄 | 不可見 |
+| **2** | **把非治療性靶點當治療靶點** | **不可見,且會產出「驚人」的假適應症** |
+
+---
+
+## 二、前置實測 —— 四個發現,全部改寫設計
+
+**規劃前先看資料長什麼樣,不假設。** 實測 ChEMBL activity 端點:
+
+### 實測 1 — 「活性筆數」大部分不是可用靶點
+
+| 化合物 | 總 activity | 人類具名蛋白靶點 | 可用率 |
+|---|---|---|---|
+| Phellopterin | 59 | 35 | 59% |
+| Gallic acid | 632 | 168 | **26%** |
+| Xanthotoxin | 967 | 398 | 41% |
+| Safrole | 598 | 189 | 31% |
+
+其餘是 `NON-PROTEIN TARGET`、`Unchecked`、整隻動物(`Mus musculus`)等。
+
+→ **[Step 1 §九](step1_compound_pool.md) 交接的 R8「活性筆數 ≠ 療效證據」在此得到量化證實。** 若拿活性筆數當重要性權重,誤差達 2–4 倍。
+
+### 實測 2 — 🔴 最關鍵:具名靶點裡**大量是細胞株,不是蛋白**
+
+實測各化合物的 top 靶點:
+
+| 化合物 | ChEMBL 前幾名「靶點」 |
+|---|---|
+| Gallic acid | **A549**(13)、**NCI-H1975**(10)、**PC-9**(10)、NCI-H1650(7)、CCRF-CEM(6) |
+| Xanthotoxin | **HeLa**(18)、**HL-60**(17)、CYP2A6(16)、CYP3A4(11)、LoVo(8) |
+| Resveratrol | **HL-60**(28)、**THP-1**(20)、SIRT1(16)、**MCF7**(15)、**MDA-MB-231**(12) |
+| Quercetin | Tau(15)、**BGC-823**(14)、Menin/MLL(9)、PIM1(7) |
+
+A549 = 肺癌細胞株;HL-60 = 白血病;MCF7 / MDA-MB-231 = 乳癌;HeLa = 子宮頸癌。
+
+**這些是細胞毒性篩選(cytotoxicity screening),不是靶點結合。**
+
+&gt; 🚨 **若不處理,後果極嚴重**:Open Targets 反查會把這些映射到肺癌、白血病、乳癌,產出「**七白散可治多種癌症**」—— 一個**看起來驚人、實際完全錯誤**的結論。
+&gt; 這與 [Step 1 §五](step1_compound_pool.md) 擋下的「石菖蒲 → 阿茲海默」是**同一類錯誤**:資料本身沒錯,錯在**語義誤讀**。Step 1 的教訓在 Step 2 以更大規模重演。
+
+### 實測 3 — 🔴 CYP450 / ABCB1 是 ADMET,不是治療靶點
+
+Phellopterin 的 top 靶點:**CYP1A1、CYP1A2、CYP1B1、CYP2D6、CYP3A4、CYP2C9、CYP2C19、ABCB1**。
+
+這些是**藥物代謝酵素與外排幫浦** —— 測的是「這個化合物會不會影響藥物代謝」(藥物交互作用研究),**不是「它治療什麼」**。
+
+&gt; 若照收,Open Targets 會把 CYP 相關疾病(藥物代謝異常、某些癌症)算成適應症。
+&gt; **附帶價值**:白芷化合物廣泛抑制 CYP,這是**真實的藥物交互作用警訊**,應保留但**歸類為 ADMET 而非適應症**。
+
+### 實測 4 — `action_type` 幾乎全空,`pchembl_value` 也稀疏
+
+Phellopterin 35 筆人類具名活性中,**pchembl_value 僅 7 筆**,`action_type` **全部為 None**。
+
+→ 母 session 的 [fetch_moa_direction.py](../20260630_atopic-dermatitis-pathway-landscape/scripts/fetch_moa_direction.py) 靠 `/mechanism` 端點讀 action_type 推方向 —— **那是給「已上市藥物」用的**。中藥化合物沒有 mechanism 紀錄,**方向性(抑制/活化)在 Step 2 大多無法從 ChEMBL 取得**。
+→ **處置**:方向欄大多會是 `unknown`,**照母 session 的誠實原則標記,不偽造**。少數化合物(Xanthotoxin 這類已上市藥)可能有,單獨處理。
+
+---
+
+## 三、設計決策 —— 靶點分類法(本 Step 的核心產出)
+
+實測結論:**不能只分「實測 vs 預測」兩欄**(config `evidence_separation` 原訂)。必須先按**靶點性質**分類,因為「實測」裡混著三種完全不同的東西。
+
+### 新增的靶點分類(config 未涵蓋,此處定義)
+
+| 類別 | 定義 | 判定規則 | 送進 Step 3? |
+|---|---|---|---|
+| **T1 治療性靶點** | 人類單一蛋白,可作為治療標的 | `target_type == SINGLE PROTEIN` 且 organism = Homo sapiens 且不在 T3 名單 | ✅ **是** |
+| **T2 細胞株/表現型** | 細胞株或整體活性讀出 | `target_type` ∈ {CELL-LINE, ORGANISM, TISSUE} 或 pref_name 為已知細胞株 | ❌ **否**(記錄為表現型證據) |
+| **T3 ADMET/代謝** | 藥物代謝酵素、轉運蛋白 | pref_name 含 `Cytochrome P450`, `ABCB1/ABCG1`, `UGT`, `Sulfotransferase` 等 | ❌ **否**(記錄為交互作用警訊) |
+| **T4 非蛋白/未確認** | NON-PROTEIN TARGET / Unchecked | 直接排除 | ❌ 否 |
+
+&gt; **T2 不是垃圾,是「用錯地方會有毒」**。細胞毒性數據對「這化合物有沒有生物活性」是有意義的;對「它治什麼病」是誤導。**分類保留、標記用途,不靜默丟棄**(呼應 config `on_rejection` 精神)。
+
+### 判定用 ChEMBL `/target` 端點,不靠字串猜
+
+實測顯示 `target_pref_name` 不可靠(HepG2 也叫「具名靶點」)。**正確做法是查 `/target/{id}` 拿 `target_type` 欄位**,這是 ChEMBL 的權威分類。額外 API 呼叫成本可接受(靶點數遠少於活性數,且可快取)。
+
+---
+
+## 四、證據強度分級(決定 Step 3 的權重)
+
+不是所有 T1 靶點都一樣可信。**一筆 IC50=50μM 的弱活性,和 IC50=50nM 的強活性,不該等價送進 Step 3。**
+
+| 等級 | 條件 | 意義 |
+|---|---|---|
+| **E1 強** | pchembl_value ≥ 6(≈IC50 ≤ 1μM) | 有藥理意義的效價 |
+| **E2 中** | 5 ≤ pchembl &lt; 6 | 中等 |
+| **E3 弱** | pchembl &lt; 5 | 天然物常見的弱活性,**Step 4 的 S1 判定須降權** |
+| **E4 無效價** | 無 pchembl_value | 只知有測、不知多強 —— **誠實標記,不當強證據** |
+
+&gt; ⚠️ **這條很重要**:天然物普遍是弱活性化合物。若不分級,Step 3 會把一堆 100μM 才有作用的「靶點」當成真標的。
+&gt; 但**也不能因弱就丟** —— 中藥講究複方協同,弱活性多靶點正是其特徵。**分級不排除,讓 Step 4 用權重處理。**
+
+---
+
+## 五、預測靶點(SwissTargetPrediction)的處置
+
+config `evidence_separation` 要求實測/預測分欄。實務問題:**SwissTargetPrediction 無公開 API**(僅網頁介面),程式化取得不可靠。
+
+**決策**:
+- **主線**:ChEMBL 實測靶點(T1)為 Step 3 唯一輸入
+- **預測**:改用 **PubChem BioAssay** 的實測資料補充(有 API、且仍是實測而非預測),而非硬接 SwissTarget
+- 若 Step 3 後發現靶點覆蓋不足(特別是白附子 2 個化合物),再考慮人工補預測靶點,**明確標記 in-silico**
+
+&gt; 這是**收緊**而非放寬:寧可少一點預測靶點,不要引入無法驗證的來源。符合 R6。
+&gt; **白附子的特殊風險**:2 個化合物中 Cerebroside B 僅 3 筆活性 —— 很可能 T1 靶點掛零。**那是誠實的資料缺口(R2 延續),不是「白附子無效」。**
+
+---
+
+## 六、產出設計
+
+`data/targets.json` — 每筆靶點-化合物對:
+
+| 欄位 | 說明 |
+|---|---|
+| `compound` / `herb_zh` / `chembl_id` | 來源(Step 4 的 S2/S3 判定要用) |
+| `target_chembl_id` / `target_pref_name` / `uniprot` | 靶點識別 |
+| `target_type` | ChEMBL 權威分類 |
+| `tier` | T1/T2/T3/T4 |
+| `evidence_grade` | E1–E4 |
+| `best_pchembl` / `n_activities` / `activity_types` | 效價證據 |
+| `action_type` | 方向;大多為 null(實測 4) |
+
+`step2_target_space.md` — T1 主表 + **T2 細胞株專節**(標明為何不送 Step 3)+ **T3 ADMET 專節**(藥物交互作用警訊,對七白散是真實臨床資訊)+ 每味藥靶點數統計 + 缺口記錄。
+
+---
+
+## 七、執行順序
+
+```
+2-A  取活性:35 個化合物 → ChEMBL /activity(limit 1000)
+2-B  抽靶點:去重出所有 target_chembl_id
+2-C  分類:查 /target/{id} 拿 target_type → 判定 T1/T2/T3/T4
+2-D  分級:每個(化合物,靶點)對算 best_pchembl → E1–E4
+2-E  UniProt 對應:T1 靶點取 UniProt accession(Step 3 Open Targets 反查的鍵)
+2-F  產出:targets.json + step2_target_space.md
+```
+
+**驗收標準**:
+- [ ] 35 個化合物全部有查詢紀錄(含「零 T1 靶點」也要記)
+- [ ] 每個靶點有 ChEMBL 權威 `target_type`,不靠字串猜
+- [ ] T2/T3 明文分節記錄,不靜默丟棄
+- [ ] T1 靶點有 UniProt(否則 Step 3 無法反查)
+- [ ] 證據等級 E1–E4 標記完整
+- [ ] 方向性缺失誠實標記為 unknown,不偽造
+
+---
+
+## 八、對 config 的修訂請求(依 R6 明文記錄)
+
+| # | 修訂 | 理由 | 性質 |
+|---|---|---|---|
+| M5 | **新增靶點分類 T1–T4** | config `evidence_separation` 只分實測/預測,實測內部混著細胞株與 ADMET,二分不夠 | **新增更嚴限制** |
+| M6 | **新增證據等級 E1–E4** | 天然物弱活性普遍,不分級會讓 Step 3 高估 | **新增更嚴限制** |
+| M7 | **SwissTargetPrediction 降級為選配** | 無公開 API,改以 PubChem BioAssay 實測補充 | **收緊**(少引入不可驗證來源) |
+| M8 | **新增 R9「細胞毒性誤讀為抗癌適應症」** | 實測 2 發現的重大陷阱,config 未預見 | **新增風險** |
+
+&gt; 四條全部收緊或增加誠實度,**無一放寬過濾標準**。符合 R6 護欄。
+</pre></main>
+<script>(function(){
+  var b=document.body, r=document.getElementById('t-raw'), d=document.getElementById('t-read');
+  if(!r||!d) return;
+  function set(raw){ b.classList.toggle('raw-mode',raw); r.classList.toggle('on',raw); d.classList.toggle('on',!raw); }
+  r.onclick=function(){set(true)}; d.onclick=function(){set(false)};
+})();</script>
+</body>
+</html>

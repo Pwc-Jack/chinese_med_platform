@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MSEtAl2017.md</title>
+<style>:root{--brand:#d04a02;--bg:#f5f4f2;--surface:#fff;--surface-2:#faf9f8;--border:#e8e6e3;
+  --border-strong:#d1cecb;--neutral-bg:#f0efed;--text:#2d2d2d;--text-2:#545454;--text-3:#8c8c8c;
+  --mono:"SF Mono","JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);line-height:1.6;
+  font-family:"Inter","PingFang TC","Microsoft JhengHei","Noto Sans TC",system-ui,sans-serif}
+header{background:var(--surface);border-bottom:1px solid var(--border);padding:14px 24px;
+  display:flex;align-items:center;gap:16px;flex-wrap:wrap;position:sticky;top:0;z-index:5}
+.tag{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--text-3)}
+h1.fname{margin:2px 0 0;font-size:17px;font-weight:650;word-break:break-all}
+.path{font-size:12px;color:var(--text-3);word-break:break-all;margin-top:3px}
+.spacer{margin-left:auto}
+a.btn,button.btn{display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:7px;
+  background:var(--brand);color:#fff;text-decoration:none;font-size:13px;font-weight:550;
+  white-space:nowrap;border:none;cursor:pointer;font-family:inherit}
+.seg{display:flex;border:1px solid var(--border-strong);border-radius:7px;overflow:hidden}
+.seg button{background:var(--surface);color:var(--text-2);border:none;padding:7px 14px;
+  font-size:13px;font-family:inherit;cursor:pointer}
+.seg button+button{border-left:1px solid var(--border)}
+.seg button.on{background:var(--brand);color:#fff}
+main{padding:28px 24px 64px;max-width:960px;margin:0 auto}
+.note{background:#fdf2e0;border:1px solid #f3d9a8;color:#8a5a00;border-radius:8px;
+  padding:11px 15px;font-size:13px;margin-bottom:18px}
+
+/* 原始碼檢視 */
+pre.raw{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:20px;
+  overflow-x:auto;font-size:12.5px;line-height:1.65;white-space:pre-wrap;word-break:break-word;
+  font-family:var(--mono)}
+
+/* 閱讀檢視（比照 app 的 .md-body） */
+.md-body{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:32px 36px}
+.md-body>:first-child{margin-top:0}
+.md-body h1{font-size:23px;margin:22px 0 10px}
+.md-body h2{font-size:18px;margin:22px 0 8px;padding-bottom:6px;border-bottom:1px solid var(--border)}
+.md-body h3{font-size:15.5px;margin:18px 0 6px}
+.md-body h4,.md-body h5,.md-body h6{font-size:14px;margin:14px 0 4px}
+.md-body p{margin:0 0 11px;color:var(--text-2)}
+.md-body ul,.md-body ol{margin:8px 0 12px;padding-left:24px;color:var(--text-2)}
+.md-body li{margin:4px 0}
+.md-body blockquote{border-left:3px solid var(--border-strong);margin:12px 0;padding:8px 16px;
+  color:var(--text-3);background:var(--surface-2);border-radius:0 8px 8px 0}
+.md-body hr{border:none;border-top:1px solid var(--border);margin:22px 0}
+.md-body a{color:var(--brand);text-decoration:underline}
+.md-body code{font-family:var(--mono);font-size:.88em;background:var(--neutral-bg);
+  padding:1px 5px;border-radius:4px}
+.md-body pre.code-block{background:#0f1729;color:#e6edf7;padding:14px 16px;border-radius:8px;
+  overflow:auto;font-family:var(--mono);font-size:12px;margin:12px 0;line-height:1.6}
+.md-body pre.code-block code{background:none;padding:0;color:inherit}
+.md-body .table-wrap{overflow-x:auto;margin:12px 0}
+.md-body table.tbl{width:100%;border-collapse:collapse;font-size:13px}
+.md-body table.tbl th,.md-body table.tbl td{border:1px solid var(--border);padding:7px 11px;
+  text-align:left;vertical-align:top}
+.md-body table.tbl th{background:var(--surface-2);font-weight:600;white-space:nowrap}
+.md-body table.tbl tr:nth-child(even) td{background:#fcfcfb}
+
+/* 兩種檢視切換 */
+body:not(.raw-mode) #raw{display:none}
+body.raw-mode #read{display:none}
+
+ul.files{list-style:none;padding:0;margin:0;background:var(--surface);
+  border:1px solid var(--border);border-radius:10px;overflow:hidden}
+ul.files li{border-bottom:1px solid var(--border)}
+ul.files li:last-child{border-bottom:none}
+ul.files a{display:flex;gap:12px;padding:11px 18px;text-decoration:none;color:var(--text);font-size:13.5px}
+ul.files a:hover{background:var(--bg)}
+ul.files .sz{margin-left:auto;color:var(--text-3);font-size:12px}</style>
+</head>
+<body>
+<header><div>
+      <div class="tag">來源檔案 · 4.6 KB</div>
+      <h1 class="fname">MSEtAl2017.md</h1>
+      <div class="path">Research/20260709_chinese_medicine_demo/20260714_chinese_medicine_moa/batch5_full_text</div>
+    </div><div class="spacer"></div><div class="seg">
+      <button id="t-read" class="on" type="button">閱讀</button>
+      <button id="t-raw" type="button">原始碼</button>
+    </div><a class="btn" href="MSEtAl2017.md" download>下載原始檔</a></header>
+<main>
+<div id="read" class="md-body"><hr><p>citation_key: "MSEtAl2017"<br>title: "Ameliorative effect of atractylenolide III in the mast cell proliferation induced by TSLP"<br>authors: "Moon Sun Yoou, Sun Young Nam, Mi Hyun Jin, Sun Young Lee, Min Sun Kim, Sook Sung Roh, In Ho Choi, Nari Woo, Sungwei Lim, Do Hyun Kim, Jeong Bin Jang, Hyung Min Kim, Hyun Ja Jeong"<br>year: 2017<br>doi: "10.1016/j.fct.2017.05.042"<br>source: "PubMed (PMID 28545868); not in PMC"<br>access_level: "abstract-only"<br>retrieved_date: "2026-07-14"</p><hr><h1>Ameliorative effect of atractylenolide III in the mast cell proliferation induced by TSLP</h1><p><strong>Journal:</strong> Food and Chemical Toxicology, 2017 Aug;106(Pt A):78-85<br><strong>DOI:</strong> https://doi.org/10.1016/j.fct.2017.05.042 (paywalled — Elsevier/ScienceDirect)<br><strong>PMID:</strong> 28545868</p><h2>Access notes — IMPORTANT: this is the corrected true source for a previously-mismatched citation</h2><p>This paper is the corrected, verified source underlying the "atractylenolide III / TSLP / mast cell" mechanism claim in this citation batch. Its findings are independently corroborated by the atractylenolide review fetched in the same batch (ZEtAl2023, <code>batch5_full_text/ZEtAl2023.md</code>), which cites it directly as reference [30] under Section 3.1.3 "Anti-Inflammatory Effects of Atractylenolide III" and again in Table 1 (row "Atopic dermatitis | III | 1–100 μM | TSLP-induced HMC-1 human mast cells | Decreases production of pro-inflammatory cytokines, decreased Bcl2 and proCaspase-3 levels and increased p53, Caspase-3, and cleaved PARP levels by downregulating pSTAT6 and MDM2 levels"). This cross-reference confirms the mechanism (pSTAT6/MDM2 downregulation, Bcl2/proCaspase-3 decrease, p53/Caspase-3/cleaved-PARP increase) attributed to atractylenolide III in downstream synthesis correctly traces back to this Yoou et al. (2017) paper.</p><p>Full text was not retrievable through any available channel despite this paper being flagged as the most important item in the batch:</p><ul><li>Not indexed in PubMed Central (<code>idconv</code> lookup returned "Identifier not found in PMC").</li><li>DOI resolves to an Elsevier <code>linkinghub.elsevier.com</code> redirect to ScienceDirect; direct ScienceDirect fetch returned HTTP 403 (bot-blocked / subscription wall).</li><li>Unpaywall API: <code>is_oa: false</code>, <code>journal_is_oa: false</code>.</li><li>Semantic Scholar API: <code>openAccessPdf.status: "CLOSED"</code> (no OA copy indexed).</li><li>Targeted web search found no legitimate open-access mirror (institutional repository, ResearchGate self-archive, author homepage, etc.) — only the paywalled ScienceDirect abstract page.</li></ul><p>Only the PubMed abstract is reproduced below. For full text, manual retrieval via institutional subscription/library access to Elsevier/ScienceDirect (Food and Chemical Toxicology) is required. Given the importance of this source, full-text retrieval should be retried if/when institutional access becomes available.</p><h2>Abstract</h2><p>Atractylenolide III (ATL-III) is an active compound of <em>Atractylodes lancea</em>, which has been widely used for the treatment of cancer. Cancer is closely connected with inflammation, and many anti-inflammatory agents are also used to treat cancer. We investigated the influence of ATL-III on thymic stromal lymphopoietin (TSLP)-induced inflammatory reactions. Pretreatment with ATL-III suppressed murine double minute 2 levels and promoted p53 levels in TSLP-treated human mast cell, HMC-1 cells. Mast cell proliferation increased by TSLP or IL-3 stimulation was significantly decreased by ATL-III pretreatment. Interleukin (IL)-13 and phosphorylated signal transducer and activator of transcription 3, 5, and 6 levels in TSLP-treated HMC-1 cells were also decreased by ATL-III pretreatment. In addition, ATL-III decreased the TSLP-induced production of proinflammatory cytokines (IL-6, IL-1β, tumor necrosis factor-α, and IL-8). ATL-III decreased the levels of Bcl2 and procaspase-3 and increased caspase-3 activation and cleaved PARP levels. Furthermore, ATL-III decreased TSLP-induced mast cell proliferation and the production of inflammatory cytokine by LAD2 cells. Taken together, these findings suggest that ATL-III plays a useful role as an anti-inflammatory agent and should be viewed as a potential anti-cancer agent.</p><p><strong>Keywords:</strong> Atractylenolide III; Interleukin-13; Mast cell; Murine double minute 2; Signal transducer and activator of transcription 6; Thymic stromal lymphopoietin.</p><p>Copyright © 2017 Elsevier Ltd. All rights reserved.</p><h2>Bibliographic record</h2><p>Yoou MS, Nam SY, Jin MH, Lee SY, Kim MS, Roh SS, Choi IH, Woo N, Lim S, Kim DH, Jang JB, Kim HM, Jeong HJ. Ameliorative effect of atractylenolide III in the mast cell proliferation induced by TSLP. <em>Food Chem Toxicol</em>. 2017 Aug;106(Pt A):78-85. https://doi.org/10.1016/j.fct.2017.05.042</p></div>
+<pre id="raw" class="raw">---
+citation_key: &quot;MSEtAl2017&quot;
+title: &quot;Ameliorative effect of atractylenolide III in the mast cell proliferation induced by TSLP&quot;
+authors: &quot;Moon Sun Yoou, Sun Young Nam, Mi Hyun Jin, Sun Young Lee, Min Sun Kim, Sook Sung Roh, In Ho Choi, Nari Woo, Sungwei Lim, Do Hyun Kim, Jeong Bin Jang, Hyung Min Kim, Hyun Ja Jeong&quot;
+year: 2017
+doi: &quot;10.1016/j.fct.2017.05.042&quot;
+source: &quot;PubMed (PMID 28545868); not in PMC&quot;
+access_level: &quot;abstract-only&quot;
+retrieved_date: &quot;2026-07-14&quot;
+---
+
+# Ameliorative effect of atractylenolide III in the mast cell proliferation induced by TSLP
+
+**Journal:** Food and Chemical Toxicology, 2017 Aug;106(Pt A):78-85
+**DOI:** https://doi.org/10.1016/j.fct.2017.05.042 (paywalled — Elsevier/ScienceDirect)
+**PMID:** 28545868
+
+## Access notes — IMPORTANT: this is the corrected true source for a previously-mismatched citation
+
+This paper is the corrected, verified source underlying the &quot;atractylenolide III / TSLP / mast cell&quot; mechanism claim in this citation batch. Its findings are independently corroborated by the atractylenolide review fetched in the same batch (ZEtAl2023, `batch5_full_text/ZEtAl2023.md`), which cites it directly as reference [30] under Section 3.1.3 &quot;Anti-Inflammatory Effects of Atractylenolide III&quot; and again in Table 1 (row &quot;Atopic dermatitis | III | 1–100 μM | TSLP-induced HMC-1 human mast cells | Decreases production of pro-inflammatory cytokines, decreased Bcl2 and proCaspase-3 levels and increased p53, Caspase-3, and cleaved PARP levels by downregulating pSTAT6 and MDM2 levels&quot;). This cross-reference confirms the mechanism (pSTAT6/MDM2 downregulation, Bcl2/proCaspase-3 decrease, p53/Caspase-3/cleaved-PARP increase) attributed to atractylenolide III in downstream synthesis correctly traces back to this Yoou et al. (2017) paper.
+
+Full text was not retrievable through any available channel despite this paper being flagged as the most important item in the batch:
+- Not indexed in PubMed Central (`idconv` lookup returned &quot;Identifier not found in PMC&quot;).
+- DOI resolves to an Elsevier `linkinghub.elsevier.com` redirect to ScienceDirect; direct ScienceDirect fetch returned HTTP 403 (bot-blocked / subscription wall).
+- Unpaywall API: `is_oa: false`, `journal_is_oa: false`.
+- Semantic Scholar API: `openAccessPdf.status: &quot;CLOSED&quot;` (no OA copy indexed).
+- Targeted web search found no legitimate open-access mirror (institutional repository, ResearchGate self-archive, author homepage, etc.) — only the paywalled ScienceDirect abstract page.
+
+Only the PubMed abstract is reproduced below. For full text, manual retrieval via institutional subscription/library access to Elsevier/ScienceDirect (Food and Chemical Toxicology) is required. Given the importance of this source, full-text retrieval should be retried if/when institutional access becomes available.
+
+## Abstract
+
+Atractylenolide III (ATL-III) is an active compound of *Atractylodes lancea*, which has been widely used for the treatment of cancer. Cancer is closely connected with inflammation, and many anti-inflammatory agents are also used to treat cancer. We investigated the influence of ATL-III on thymic stromal lymphopoietin (TSLP)-induced inflammatory reactions. Pretreatment with ATL-III suppressed murine double minute 2 levels and promoted p53 levels in TSLP-treated human mast cell, HMC-1 cells. Mast cell proliferation increased by TSLP or IL-3 stimulation was significantly decreased by ATL-III pretreatment. Interleukin (IL)-13 and phosphorylated signal transducer and activator of transcription 3, 5, and 6 levels in TSLP-treated HMC-1 cells were also decreased by ATL-III pretreatment. In addition, ATL-III decreased the TSLP-induced production of proinflammatory cytokines (IL-6, IL-1β, tumor necrosis factor-α, and IL-8). ATL-III decreased the levels of Bcl2 and procaspase-3 and increased caspase-3 activation and cleaved PARP levels. Furthermore, ATL-III decreased TSLP-induced mast cell proliferation and the production of inflammatory cytokine by LAD2 cells. Taken together, these findings suggest that ATL-III plays a useful role as an anti-inflammatory agent and should be viewed as a potential anti-cancer agent.
+
+**Keywords:** Atractylenolide III; Interleukin-13; Mast cell; Murine double minute 2; Signal transducer and activator of transcription 6; Thymic stromal lymphopoietin.
+
+Copyright © 2017 Elsevier Ltd. All rights reserved.
+
+## Bibliographic record
+
+Yoou MS, Nam SY, Jin MH, Lee SY, Kim MS, Roh SS, Choi IH, Woo N, Lim S, Kim DH, Jang JB, Kim HM, Jeong HJ. Ameliorative effect of atractylenolide III in the mast cell proliferation induced by TSLP. *Food Chem Toxicol*. 2017 Aug;106(Pt A):78-85. https://doi.org/10.1016/j.fct.2017.05.042
+</pre></main>
+<script>(function(){
+  var b=document.body, r=document.getElementById('t-raw'), d=document.getElementById('t-read');
+  if(!r||!d) return;
+  function set(raw){ b.classList.toggle('raw-mode',raw); r.classList.toggle('on',raw); d.classList.toggle('on',!raw); }
+  r.onclick=function(){set(true)}; d.onclick=function(){set(false)};
+})();</script>
+</body>
+</html>

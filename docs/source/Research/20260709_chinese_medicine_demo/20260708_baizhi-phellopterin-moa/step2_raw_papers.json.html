@@ -1,0 +1,1134 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>step2_raw_papers.json</title>
+<style>:root{--brand:#d04a02;--bg:#f5f4f2;--surface:#fff;--surface-2:#faf9f8;--border:#e8e6e3;
+  --border-strong:#d1cecb;--neutral-bg:#f0efed;--text:#2d2d2d;--text-2:#545454;--text-3:#8c8c8c;
+  --mono:"SF Mono","JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);line-height:1.6;
+  font-family:"Inter","PingFang TC","Microsoft JhengHei","Noto Sans TC",system-ui,sans-serif}
+header{background:var(--surface);border-bottom:1px solid var(--border);padding:14px 24px;
+  display:flex;align-items:center;gap:16px;flex-wrap:wrap;position:sticky;top:0;z-index:5}
+.tag{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--text-3)}
+h1.fname{margin:2px 0 0;font-size:17px;font-weight:650;word-break:break-all}
+.path{font-size:12px;color:var(--text-3);word-break:break-all;margin-top:3px}
+.spacer{margin-left:auto}
+a.btn,button.btn{display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:7px;
+  background:var(--brand);color:#fff;text-decoration:none;font-size:13px;font-weight:550;
+  white-space:nowrap;border:none;cursor:pointer;font-family:inherit}
+.seg{display:flex;border:1px solid var(--border-strong);border-radius:7px;overflow:hidden}
+.seg button{background:var(--surface);color:var(--text-2);border:none;padding:7px 14px;
+  font-size:13px;font-family:inherit;cursor:pointer}
+.seg button+button{border-left:1px solid var(--border)}
+.seg button.on{background:var(--brand);color:#fff}
+main{padding:28px 24px 64px;max-width:960px;margin:0 auto}
+.note{background:#fdf2e0;border:1px solid #f3d9a8;color:#8a5a00;border-radius:8px;
+  padding:11px 15px;font-size:13px;margin-bottom:18px}
+
+/* 原始碼檢視 */
+pre.raw{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:20px;
+  overflow-x:auto;font-size:12.5px;line-height:1.65;white-space:pre-wrap;word-break:break-word;
+  font-family:var(--mono)}
+
+/* 閱讀檢視（比照 app 的 .md-body） */
+.md-body{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:32px 36px}
+.md-body>:first-child{margin-top:0}
+.md-body h1{font-size:23px;margin:22px 0 10px}
+.md-body h2{font-size:18px;margin:22px 0 8px;padding-bottom:6px;border-bottom:1px solid var(--border)}
+.md-body h3{font-size:15.5px;margin:18px 0 6px}
+.md-body h4,.md-body h5,.md-body h6{font-size:14px;margin:14px 0 4px}
+.md-body p{margin:0 0 11px;color:var(--text-2)}
+.md-body ul,.md-body ol{margin:8px 0 12px;padding-left:24px;color:var(--text-2)}
+.md-body li{margin:4px 0}
+.md-body blockquote{border-left:3px solid var(--border-strong);margin:12px 0;padding:8px 16px;
+  color:var(--text-3);background:var(--surface-2);border-radius:0 8px 8px 0}
+.md-body hr{border:none;border-top:1px solid var(--border);margin:22px 0}
+.md-body a{color:var(--brand);text-decoration:underline}
+.md-body code{font-family:var(--mono);font-size:.88em;background:var(--neutral-bg);
+  padding:1px 5px;border-radius:4px}
+.md-body pre.code-block{background:#0f1729;color:#e6edf7;padding:14px 16px;border-radius:8px;
+  overflow:auto;font-family:var(--mono);font-size:12px;margin:12px 0;line-height:1.6}
+.md-body pre.code-block code{background:none;padding:0;color:inherit}
+.md-body .table-wrap{overflow-x:auto;margin:12px 0}
+.md-body table.tbl{width:100%;border-collapse:collapse;font-size:13px}
+.md-body table.tbl th,.md-body table.tbl td{border:1px solid var(--border);padding:7px 11px;
+  text-align:left;vertical-align:top}
+.md-body table.tbl th{background:var(--surface-2);font-weight:600;white-space:nowrap}
+.md-body table.tbl tr:nth-child(even) td{background:#fcfcfb}
+
+/* 兩種檢視切換 */
+body:not(.raw-mode) #raw{display:none}
+body.raw-mode #read{display:none}
+
+ul.files{list-style:none;padding:0;margin:0;background:var(--surface);
+  border:1px solid var(--border);border-radius:10px;overflow:hidden}
+ul.files li{border-bottom:1px solid var(--border)}
+ul.files li:last-child{border-bottom:none}
+ul.files a{display:flex;gap:12px;padding:11px 18px;text-decoration:none;color:var(--text);font-size:13.5px}
+ul.files a:hover{background:var(--bg)}
+ul.files .sz{margin-left:auto;color:var(--text-3);font-size:12px}</style>
+</head>
+<body>
+<header><div>
+      <div class="tag">來源檔案 · 68.6 KB</div>
+      <h1 class="fname">step2_raw_papers.json</h1>
+      <div class="path">Research/20260709_chinese_medicine_demo/20260708_baizhi-phellopterin-moa</div>
+    </div><div class="spacer"></div><a class="btn" href="step2_raw_papers.json" download>下載原始檔</a></header>
+<main><pre class="raw">{
+  &quot;session_id&quot;: &quot;20260708&quot;,
+  &quot;topic&quot;: &quot;Phellopterin and Imperatorin from Angelica dahurica: anti-inflammatory MoA in atopic dermatitis and keratinocytes&quot;,
+  &quot;search_timestamp&quot;: &quot;2026-07-08T00:00:00+08:00&quot;,
+  &quot;search_summary&quot;: {
+    &quot;total_raw_results&quot;: 150,
+    &quot;after_dedup&quot;: 36,
+    &quot;snowball_additions&quot;: 0,
+    &quot;final_count&quot;: 36,
+    &quot;sources&quot;: {
+      &quot;pubmed&quot;: 36,
+      &quot;semantic_scholar&quot;: 2
+    },
+    &quot;queries&quot;: {
+      &quot;Q1&quot;: 7,
+      &quot;Q5&quot;: 9,
+      &quot;Q3&quot;: 11,
+      &quot;Q2&quot;: 9
+    },
+    &quot;doi_coverage&quot;: &quot;36/36 (100%)&quot;,
+    &quot;abstract_coverage&quot;: &quot;32/36&quot;,
+    &quot;hub_papers&quot;: [],
+    &quot;ground_truth_papers&quot;: [
+      &quot;paper for PMID 36179418 (Phellopterin AD/STAT3)&quot;,
+      &quot;PMID 22454682 (ADR dust-mite AD)&quot;
+    ],
+    &quot;clusters&quot;: [
+      {
+        &quot;name&quot;: &quot;phellopterin_AD_keratinocyte&quot;,
+        &quot;theme&quot;: &quot;Phellopterin in atopic dermatitis via STAT3/TSLP/IL-33&quot;
+      },
+      {
+        &quot;name&quot;: &quot;imperatorin_allergic_mastcell&quot;,
+        &quot;theme&quot;: &quot;Imperatorin MoA on mast cells / IgE / MAPK-NF-kB&quot;
+      },
+      {
+        &quot;name&quot;: &quot;ADR_extract_invivo&quot;,
+        &quot;theme&quot;: &quot;Angelica dahurica whole-extract in AD/asthma mouse models&quot;
+      }
+    ]
+  },
+  &quot;papers&quot;: [
+    {
+      &quot;id&quot;: &quot;paper_001&quot;,
+      &quot;title&quot;: &quot;AHR/NRF2 Dual Agonist Prediction and Natural Compound Screening Based on Machine Learning: A New Strategy for the Treatment of Atopic Dermatitis.&quot;,
+      &quot;authors&quot;: [],
+      &quot;year&quot;: 2026,
+      &quot;journal&quot;: &quot;International journal of molecular sciences&quot;,
+      &quot;doi&quot;: &quot;10.1093/nar/gkae1063&quot;,
+      &quot;url&quot;: &quot;https://pubmed.ncbi.nlm.nih.gov/42074173/&quot;,
+      &quot;abstract&quot;: &quot;In the treatment of atopic dermatitis (AD), synergistic activation of the aryl hydrocarbon receptor (AHR)/nuclear factor erythroid 2-related factor 2 (NRF2) pathways represents a promising strategy. However, known dual agonists are limited, and traditional screening methods are inefficient. Therefore, this study developed machine learning models to predict AHR/NRF2 dual agonists using molecular descriptors and fingerprints. All models achieved area under the receiver operating characteristic curve (&quot;,
+      &quot;citation_count&quot;: null,
+      &quot;sources_found_in&quot;: [
+        &quot;pubmed&quot;
+      ],
+      &quot;semantic_scholar_id&quot;: null,
+      &quot;openalex_id&quot;: null,
+      &quot;pubmed_id&quot;: &quot;42074173&quot;,
+      &quot;arxiv_id&quot;: null,
+      &quot;references&quot;: [],
+      &quot;cited_by&quot;: [],
+      &quot;is_seed_paper&quot;: false,
+      &quot;found_via&quot;: &quot;Q1&quot;,
+      &quot;citation_network&quot;: {
+        &quot;in_degree&quot;: 0,
+        &quot;out_degree&quot;: 0,
+        &quot;is_hub&quot;: false,
+        &quot;cluster&quot;: null
+      }
+    },
+    {
+      &quot;id&quot;: &quot;paper_002&quot;,
+      &quot;title&quot;: &quot;Imperatorin Mitigates Rosacea-Like Inflammation by Modulating the Crosstalk Between JNK1 and STAT1.&quot;,
+      &quot;authors&quot;: [],
+      &quot;year&quot;: 2026,
+      &quot;journal&quot;: &quot;FASEB journal : official publication of the Federation of American Societies for Experimental Biology&quot;,
+      &quot;doi&quot;: &quot;10.7759/cureus.82457&quot;,
+      &quot;url&quot;: &quot;https://pubmed.ncbi.nlm.nih.gov/41773812/&quot;,
+      &quot;abstract&quot;: &quot;Rosacea is a chronic inflammatory dermatological disorder involving the activation of various signaling pathways. Imperatorin (IMP), a coumarin compound, has been documented to exhibit anti-inflammatory properties. Nevertheless, its therapeutic efficacy in managing rosacea remains unexplored. Bioinformatics and network pharmacology approaches were utilized to elucidate potential signaling pathways and molecular targets of IMP in the context of rosacea. Subsequently, to assess the in vivo therapeutic efficacy of IMP, murine models exhibiting rosacea-like inflammatory responses were developed. Additionally, in vitro experiments were conducted to elucidate the molecular mechanisms underlying the anti-rosacea effects of IMP. Our findings demonstrated that both intraperitoneal and topical administration of IMP significantly attenuated skin inflammation in mice with LL37-induced rosacea models. Mechanistic investigations, guided by bioinformatics and network pharmacology analyses, revealed an interaction between JNK1 and STAT1. IMP was found to directly bind to JNK1 and STAT1, disrupting their interaction, thereby inhibiting STAT1 phosphorylation and nuclear translocation. This inhibition resulted in decreased production of STAT1-mediated inflammatory mediators in keratinocytes. These results suggest that IMP may serve as a promising therapeutic agent for inflammatory skin diseases by targeting the crosstalk between JNK1 and STAT1.&quot;,
+      &quot;citation_count&quot;: null,
+      &quot;sources_found_in&quot;: [
+        &quot;pubmed&quot;
+      ],
+      &quot;semantic_scholar_id&quot;: null,
+      &quot;openalex_id&quot;: null,
+      &quot;pubmed_id&quot;: &quot;41773812&quot;,
+      &quot;arxiv_id&quot;: null,
+      &quot;references&quot;: [],
+      &quot;cited_by&quot;: [],
+      &quot;is_seed_paper&quot;: false,
+      &quot;found_via&quot;: &quot;Q5&quot;,
+      &quot;citation_network&quot;: {
+        &quot;in_degree&quot;: 0,
+        &quot;out_degree&quot;: 0,
+        &quot;is_hub&quot;: false,
+        &quot;cluster&quot;: null
+      }
+    },
+    {
+      &quot;id&quot;: &quot;paper_003&quot;,
+      &quot;title&quot;: &quot;Glehnia littoralis and imperatorin attenuate allergic airway inflammation via mast cell stabilization and transcriptome-defined suppression of FcεRI/TLR-MAPK/NF-κB signaling.&quot;,
+      &quot;authors&quot;: [],
+      &quot;year&quot;: 2026,
+      &quot;journal&quot;: &quot;Journal of ethnopharmacology&quot;,
+      &quot;doi&quot;: &quot;10.1016/j.jep.2026.121986&quot;,
+      &quot;url&quot;: &quot;https://pubmed.ncbi.nlm.nih.gov/42264445/&quot;,
+      &quot;abstract&quot;: &quot;Allergic airway inflammation is driven by mast cell activation and IgE-FcεRI signaling. Current pharmacological treatments often present limited efficacy or long-term adverse effects. Glehnia littoralis Fr. Schmidt ex Miq. (GL) is a traditional medicinal herb used for respiratory ailments, but its anti-allergic mechanisms remain largely undefined. We aimed to evaluate the anti-allergic potential of GL and its bioactive compound, imperatorin, specifically investigating their ability to stabilize mast cells and modulate inflammatory signaling. This study integrated in vitro mast cell assays, an in vivo ovalbumin (OVA)-induced asthma mouse model, transcriptomic profiling (RNA-seq), and validation in human primary immune cells. Extract screening was performed using RBL-2H3 cells. BALB/c mice were orally administered GL (50-200 mg/kg) during OVA challenge. Mechanistic assays, including RNA-seq, quantitative PCR, and immunoblotting, were conducted in bone marrow-derived mast cells (BMMCs). Human peripheral blood mononuclear cells (PBMCs) were stimulated with house dust mite (HDM) to assess translational relevance. GL dose-dependently inhibited mast cell degranulation and markedly reduced airway inflammation, mucus hypersecretion, and granulocyte infiltration in asthmatic mice. GL lowered serum OVA-specific IgE and partially restored TGF-β1 levels. Imperatorin was identified as the primary bioactive constituent, suppressing FcεRI- and TLR-mediated NF-κB/AP-1 and IRF signaling while reducing MAPK phosphorylation. Transcriptomics demonstrated that imperatorin reversed 186 antigen-induced genes enriched in FcεRI and inflammatory pathways. Finally, GL and imperatorin attenuated TNF-α and IL-6 production in HDM-stimulated human PBMCs. GL and imperatorin exert multi-target anti-allergic effects by stabilizing mast cells and suppressing convergent FcεRI/TLR-MAPK/NF-κB signaling, supporting their development as natural therapeutics for allergic airway diseases.&quot;,
+      &quot;citation_count&quot;: null,
+      &quot;sources_found_in&quot;: [
+        &quot;pubmed&quot;
+      ],
+      &quot;semantic_scholar_id&quot;: null,
+      &quot;openalex_id&quot;: null,
+      &quot;pubmed_id&quot;: &quot;42264445&quot;,
+      &quot;arxiv_id&quot;: null,
+      &quot;references&quot;: [],
+      &quot;cited_by&quot;: [],
+      &quot;is_seed_paper&quot;: false,
+      &quot;found_via&quot;: &quot;Q1&quot;,
+      &quot;citation_network&quot;: {
+        &quot;in_degree&quot;: 0,
+        &quot;out_degree&quot;: 0,
+        &quot;is_hub&quot;: false,
+        &quot;cluster&quot;: null
+      }
+    },
+    {
+      &quot;id&quot;: &quot;paper_004&quot;,
+      &quot;title&quot;: &quot;Furanocoumarin derivatives inhibit MRGPRX2-mediated pseudo-allergy.&quot;,
+      &quot;authors&quot;: [],
+      &quot;year&quot;: 2026,
+      &quot;journal&quot;: &quot;Bioorganic &amp; medicinal chemistry letters&quot;,
+      &quot;doi&quot;: &quot;10.1016/j.bmcl.2026.130589&quot;,
+      &quot;url&quot;: &quot;https://pubmed.ncbi.nlm.nih.gov/41692310/&quot;,
+      &quot;abstract&quot;: &quot;Mas-related G protein-coupled receptor X2 (MRGPRX2) is a novel G protein-coupled receptor (GPCR) that has been identified as a potential therapeutic target for pseudo allergic diseases. The development of novel MRGPRX2 antagonists possesses tremendous therapeutic and social implications. Recent efforts have been invested in finding specific MRGPRX2 inhibitors for potential therapeutic approaches, although none has been approved for clinical use to date. We previously identified Imperatorin (the furanocoumarin compound) as a lead molecule for MRGPRX2 antagonist. In this study, we investigated the anti-pseudo-allergic effect of the fourteen synthesized furanocoumarin derivatives, as well as the relationship between their activity and MRGPRX2 receptor. In vitro and in vivo experimental results showed that compounds XAT-13 and XAT-14 can suppress compound 48/80-induced Mast cells degranulation in a good dose-dependent manner. Molecular docking implied that XAT-13 and XAT 14 may shared the same binding sites with C48/80. Our study revealed that the novel small molecules (XAT-13 and XAT-14) as early-stage lead compounds, which can be further optimized to obtain therapeutic drug candidates to address MRGPRX2 mediated allergic reactions and other inflammatory diseases.&quot;,
+      &quot;citation_count&quot;: null,
+      &quot;sources_found_in&quot;: [
+        &quot;pubmed&quot;
+      ],
+      &quot;semantic_scholar_id&quot;: null,
+      &quot;openalex_id&quot;: null,
+      &quot;pubmed_id&quot;: &quot;41692310&quot;,
+      &quot;arxiv_id&quot;: null,
+      &quot;references&quot;: [],
+      &quot;cited_by&quot;: [],
+      &quot;is_seed_paper&quot;: false,
+      &quot;found_via&quot;: &quot;Q5&quot;,
+      &quot;citation_network&quot;: {
+        &quot;in_degree&quot;: 0,
+        &quot;out_degree&quot;: 0,
+        &quot;is_hub&quot;: false,
+        &quot;cluster&quot;: null
+      }
+    },
+    {
+      &quot;id&quot;: &quot;paper_005&quot;,
+      &quot;title&quot;: &quot;PVA/Gelatin/&quot;,
+      &quot;authors&quot;: [],
+      &quot;year&quot;: 2025,
+      &quot;journal&quot;: &quot;Gels (Basel, Switzerland)&quot;,
+      &quot;doi&quot;: &quot;10.3390/polym15143009&quot;,
+      &quot;url&quot;: &quot;https://pubmed.ncbi.nlm.nih.gov/39996686/&quot;,
+      &quot;abstract&quot;: &quot;Atopic dermatitis (AD) is a chronic inflammatory skin condition characterized by impaired barrier function and persistent inflammation, necessitating advanced therapeutic solutions. This study presents the development of a novel composite hydrogel scaffold composed of polyvinyl alcohol (PVA), gelatin, and&quot;,
+      &quot;citation_count&quot;: null,
+      &quot;sources_found_in&quot;: [
+        &quot;pubmed&quot;
+      ],
+      &quot;semantic_scholar_id&quot;: null,
+      &quot;openalex_id&quot;: null,
+      &quot;pubmed_id&quot;: &quot;39996686&quot;,
+      &quot;arxiv_id&quot;: null,
+      &quot;references&quot;: [],
+      &quot;cited_by&quot;: [],
+      &quot;is_seed_paper&quot;: false,
+      &quot;found_via&quot;: &quot;Q1&quot;,
+      &quot;citation_network&quot;: {
+        &quot;in_degree&quot;: 0,
+        &quot;out_degree&quot;: 0,
+        &quot;is_hub&quot;: false,
+        &quot;cluster&quot;: null
+      }
+    },
+    {
+      &quot;id&quot;: &quot;paper_006&quot;,
+      &quot;title&quot;: &quot;Imperatorin ameliorates renal damage and modulates MAPK, Nrf2, and NF-kB pathways in mercury-chloride-exposed rats: A toxicological study relevant to skin lightening practices.&quot;,
+      &quot;authors&quot;: [],
+      &quot;year&quot;: 2025,
+      &quot;journal&quot;: &quot;Molecular biology reports&quot;,
+      &quot;doi&quot;: &quot;10.3760/cma.j.issn.1001-9391.2020.01.003&quot;,
+      &quot;url&quot;: &quot;https://pubmed.ncbi.nlm.nih.gov/41196420/&quot;,
+      &quot;abstract&quot;: &quot;BACKGROUND: A major global public health concern is the widespread and illegal use of mercury compounds in skin-lightening cosmetics, mainly because of their extreme systemic toxicity, especially to the kidneys. Imperatorin is a promising natural furanocoumarin compound with high antioxidant properties. This study investigates the mechanism of mercury-induced nephrotoxicity and the curative properties of imperatorin, focusing on the NF-κB, MAPKs, and Nrf2 signalling pathways. METHODS: Rats were divided into control, mercury-chloride (HgCl2)-treated (2.5 mg/kg), imperatorin-treated (15 mg/kg), and two co-treated groups receiving HgCl2 (2.5 mg/kg) with either 10 mg/kg or 15 mg/kg of imperatorin. Our study examined tissue histopathology, renal function markers, oxidative stress parameters, inflammatory cytokines, as well as the expression of nephrin, podocin, Kidney Injury Marker-1 (KIM-1), Nrf2, NF-kB, p38, ERK, and JNK mRNA levels. Further, the activated protein levels of p38, ERK and JNK were confirmed using a western blot. RESULTS: Imperatorin decreased the levels of creatinine, urea, and uric acid; increased protein and albumin levels and restored pathological changes in a dose-dependent manner. The antioxidant levels of superoxide dismutase, reduced glutathione, glutathione peroxidase and catalase were also restored by imperatorin treatment while modulating the levels of ROS, MDA, TNF-α, IL-6 and IL-1β. Gene expression analysis showed a significant increase in KIM-1 and a decrease in nephrin and podocin levels in the HgCl2 group, suggesting kidney injury. Imperatorin modulated the gene expression levels of MAPKs (p38, Erk, and Jnk), Nrf2, and NF-κB in the HgCl2 groups. Protein expression levels of MAPKs confirmed that MAPK signal activation in the HgCl2 group decreased by imperatorin treatment. CONCLUSION: These results show that in an in vivo model, imperatorin provides significant protection against HgCl2-induced nephrotoxicity.&quot;,
+      &quot;citation_count&quot;: null,
+      &quot;sources_found_in&quot;: [
+        &quot;pubmed&quot;
+      ],
+      &quot;semantic_scholar_id&quot;: null,
+      &quot;openalex_id&quot;: null,
+      &quot;pubmed_id&quot;: &quot;41196420&quot;,
+      &quot;arxiv_id&quot;: null,
+      &quot;references&quot;: [],
+      &quot;cited_by&quot;: [],
+      &quot;is_seed_paper&quot;: false,
+      &quot;found_via&quot;: &quot;Q5&quot;,
+      &quot;citation_network&quot;: {
+        &quot;in_degree&quot;: 0,
+        &quot;out_degree&quot;: 0,
+        &quot;is_hub&quot;: false,
+        &quot;cluster&quot;: null
+      }
+    },
+    {
+      &quot;id&quot;: &quot;paper_007&quot;,
+      &quot;title&quot;: &quot;Imperatorin Suppresses Aberrant Hedgehog Pathway and Overcomes Smoothened Antagonist Resistance via STAT3 Inhibition.&quot;,
+      &quot;authors&quot;: [],
+      &quot;year&quot;: 2024,
+      &quot;journal&quot;: &quot;Drug design, development and therapy&quot;,
+      &quot;doi&quot;: &quot;10.3390/molecules21121606&quot;,
+      &quot;url&quot;: &quot;https://pubmed.ncbi.nlm.nih.gov/39588392/&quot;,
+      &quot;abstract&quot;: &quot;Hyperactive Hedgehog (Hh) signaling initiates and drives the progression of various tumors. Despite the clinical success of Hh inhibitors targeting Smoothened (SMO), drug resistance, often stemming from SMO mutations, remains a formidable obstacle in cancer therapy. Here, we investigated the potential of imperatorin (IMP), a Chinese herbal medicine, to overcome drug resistance and revealed the potential mechanisms. The effect of IMP on Hh signaling pathway was evaluated via Quantitative reverse transcription-polymerase chain reaction, Dual-luciferase reporter assay and Western blot. Meanwhile, we tested its ani-proliferative potential on Hh-driven tumor cells. Loss/gain-of-function, network pharmacology analysis, RNA-sequence analysis and molecular docking were performed to investigate the potential mechanisms of IMP-mediated functions. Furthermore, we established a subcutaneous Hh-driven medulloblastoma xenograft model using the DAOY cell line and examined the in vivo therapeutic efficacy of IMP. We identified IMP as a novel Hh inhibitor capable of overcoming drug-resistance caused by SMO mutants by inhibiting downstream transcription factor GLI1. IMP suppressed the proliferation of Hh-dependent cancer cells along with Hh activity inhibition. Mechanistically, IMP attenuated the phosphorylation of signal transducer and activator of transcription 3 (STAT3) and its interaction with GLI1 promoter, consequently blocking GLI1 transcription and the target gene expressions. Molecular docking analysis revealed the favorable binding affinity between IMP and STAT3. Importantly, IMP application effectively inhibited the growth of medulloblastoma in vivo, accompanied by the downregulation of GLI1 and phosphorylated STAT3. Our findings revealed IMP as an innovative approach to combat the drug resistance of SMO inhibitors in Hh-driven tumors, highlighting the crucial role of STAT3 as a transcriptional regulator in Hh signaling.&quot;,
+      &quot;citation_count&quot;: null,
+      &quot;sources_found_in&quot;: [
+        &quot;pubmed&quot;
+      ],
+      &quot;semantic_scholar_id&quot;: null,
+      &quot;openalex_id&quot;: null,
+      &quot;pubmed_id&quot;: &quot;39588392&quot;,
+      &quot;arxiv_id&quot;: null,
+      &quot;references&quot;: [],
+      &quot;cited_by&quot;: [],
+      &quot;is_seed_paper&quot;: false,
+      &quot;found_via&quot;: &quot;Q3&quot;,
+      &quot;citation_network&quot;: {
+        &quot;in_degree&quot;: 0,
+        &quot;out_degree&quot;: 0,
+        &quot;is_hub&quot;: false,
+        &quot;cluster&quot;: null
+      }
+    },
+    {
+      &quot;id&quot;: &quot;paper_008&quot;,
+      &quot;title&quot;: &quot;Imperatorin ameliorates kidney injury in diabetic mice by regulating the TGF-β/Smad2/3 signaling axis, epithelial-to-mesenchymal transition, and renal inflammation.&quot;,
+      &quot;authors&quot;: [],
+      &quot;year&quot;: 2024,
+      &quot;journal&quot;: &quot;European journal of pharmacology&quot;,
+      &quot;doi&quot;: &quot;10.1016/j.ejphar.2023.176250&quot;,
+      &quot;url&quot;: &quot;https://pubmed.ncbi.nlm.nih.gov/38092315/&quot;,
+      &quot;abstract&quot;: &quot;Diabetic nephropathy (DN) is a serious concern in patients with diabetes mellitus. Prolonged hyperglycemia induces oxidative damage, chronic inflammation, and build-up of extracellular matrix (ECM) components in the renal cells, leading to kidney structural and functional changes. Imperatorin (IMP) is a naturally occurring furanocoumarin derivative with proven antioxidative and anti-inflammatory properties. We investigated whether IMP could improve DN and employed high glucose (HG)-induced HK-2 cells and high-fat diet-fed streptozotocin (HFD/STZ)-generated DN experimental model in C57BL/6 mice. In vitro, IMP effectively reduced the HG-activated reactive oxygen species generation, disturbance in the mitochondrial membrane potential (MMP) and epithelial-to-mesenchymal transition (EMT)-related markers, and the transforming growth factor (TGF)-β and collagen 1 expression in HK-2 cells. In vivo, we found an elevation of serum creatinine, kidney histology alterations, and collagen build-up in the kidneys of the DN control group. Also, we found an altered expression of EMT-related markers, upregulation of the TGF-β/Smad2/3 axis, and elevated pro-inflammatory molecules, TNF-α, IL-1β, IL-18 and phospho-NF-kB (p65) in the DN control group. IMP treatment did not significantly reduce the blood glucose level compared to the DN control group. However, IMP treatment effectively improved renal damage by ameliorating kidney histological changes and serum renal injury markers. IMP treatment restored renal antioxidants and exhibited anti-inflammatory effects in the kidneys. Moreover, the abnormal manifestation of EMT-related attributes and elevated levels of TGF-β, phospho-Smad2/3, and collagen 1 were also normalized in the IMP treatment group. Our findings highlight that IMP may be a potential candidate for treating DN.&quot;,
+      &quot;citation_count&quot;: null,
+      &quot;sources_found_in&quot;: [
+        &quot;pubmed&quot;
+      ],
+      &quot;semantic_scholar_id&quot;: null,
+      &quot;openalex_id&quot;: null,
+      &quot;pubmed_id&quot;: &quot;38092315&quot;,
+      &quot;arxiv_id&quot;: null,
+      &quot;references&quot;: [],
+      &quot;cited_by&quot;: [],
+      &quot;is_seed_paper&quot;: false,
+      &quot;found_via&quot;: &quot;Q5&quot;,
+      &quot;citation_network&quot;: {
+        &quot;in_degree&quot;: 0,
+        &quot;out_degree&quot;: 0,
+        &quot;is_hub&quot;: false,
+        &quot;cluster&quot;: null
+      }
+    },
+    {
+      &quot;id&quot;: &quot;paper_009&quot;,
+      &quot;title&quot;: &quot;Two-Dimensional High-Performance Thin-Layer Chromatography with Bioautography for Distinguishing Angelicae Dahuricae Radix Varieties: Chemical Fingerprinting and Antioxidant Profiling.&quot;,
+      &quot;authors&quot;: [],
+      &quot;year&quot;: 2024,
+      &quot;journal&quot;: &quot;Plants (Basel, Switzerland)&quot;,
+      &quot;doi&quot;: &quot;10.1097/MD.0000000000031055&quot;,
+      &quot;url&quot;: &quot;https://pubmed.ncbi.nlm.nih.gov/38794421/&quot;,
+      &quot;abstract&quot;: &quot;Angelicae Dahuricae Radix (ADR) holds a prominent place in traditional medicine for its remarkable antioxidative, anti-allergic, and antiproliferative capabilities. Recognized within the&quot;,
+      &quot;citation_count&quot;: null,
+      &quot;sources_found_in&quot;: [
+        &quot;pubmed&quot;
+      ],
+      &quot;semantic_scholar_id&quot;: null,
+      &quot;openalex_id&quot;: null,
+      &quot;pubmed_id&quot;: &quot;38794421&quot;,
+      &quot;arxiv_id&quot;: null,
+      &quot;references&quot;: [],
+      &quot;cited_by&quot;: [],
+      &quot;is_seed_paper&quot;: false,
+      &quot;found_via&quot;: &quot;Q2&quot;,
+      &quot;citation_network&quot;: {
+        &quot;in_degree&quot;: 0,
+        &quot;out_degree&quot;: 0,
+        &quot;is_hub&quot;: false,
+        &quot;cluster&quot;: null
+      }
+    },
+    {
+      &quot;id&quot;: &quot;paper_010&quot;,
+      &quot;title&quot;: &quot;Effect and mechanism of longkui yinxiao soup in treating psoriasis in mice.&quot;,
+      &quot;authors&quot;: [],
+      &quot;year&quot;: 2023,
+      &quot;journal&quot;: &quot;Frontiers in pharmacology&quot;,
+      &quot;doi&quot;: &quot;10.3389/fimmu.2018.00569&quot;,
+      &quot;url&quot;: &quot;https://pubmed.ncbi.nlm.nih.gov/36992832/&quot;,
+      &quot;abstract&quot;: null,
+      &quot;citation_count&quot;: null,
+      &quot;sources_found_in&quot;: [
+        &quot;pubmed&quot;
+      ],
+      &quot;semantic_scholar_id&quot;: null,
+      &quot;openalex_id&quot;: null,
+      &quot;pubmed_id&quot;: &quot;36992832&quot;,
+      &quot;arxiv_id&quot;: null,
+      &quot;references&quot;: [],
+      &quot;cited_by&quot;: [],
+      &quot;is_seed_paper&quot;: false,
+      &quot;found_via&quot;: &quot;Q3&quot;,
+      &quot;citation_network&quot;: {
+        &quot;in_degree&quot;: 0,
+        &quot;out_degree&quot;: 0,
+        &quot;is_hub&quot;: false,
+        &quot;cluster&quot;: null
+      }
+    },
+    {
+      &quot;id&quot;: &quot;paper_011&quot;,
+      &quot;title&quot;: &quot;Effects of imperatorin on airway remodeling in bronchial asthma through S1PR2/STAT3 signaling pathway.&quot;,
+      &quot;authors&quot;: [],
+      &quot;year&quot;: 2023,
+      &quot;journal&quot;: &quot;Cellular and molecular biology (Noisy-le-Grand, France)&quot;,
+      &quot;doi&quot;: &quot;10.14715/cmb/2023.69.15.1&quot;,
+      &quot;url&quot;: &quot;https://pubmed.ncbi.nlm.nih.gov/38279507/&quot;,
+      &quot;abstract&quot;: &quot;In this study, we analyzed the effect of Imperatorin (IMP) on airway remodeling in bronchial asthma (BA) through the S1PR2/STAT3 signaling pathway. First, 30 BALB/c mice were randomized into control, model, and intervention groups. The control group was left untreated; the model and intervention groups were BA modeled and; the intervention group was further intraperitoneally injected with IMP following modeling. Lung tissue pathological changes, inflammatory cell deposition in bronchoalveolar lavage fluid (BALF), expression of inflammatory factors, and oxidative stress (OS) were detected in three groups of mice. We found that the intervention group had reduced macrophage and lymphocyte counts in BALF and ameliorated pathological damage of lung tissue than the control group after intervention. In addition, the post-interventional inflammatory factors and malonaldehyde (MDA) in the intervention group were elevated compared with the control group but reduced versus the model group, while the superoxide dismutase (SOD) and glutathione peroxidase (GSH-Px) were lower than those in the control group and higher compared with the model group (P&lt;0.05). In addition, the expression of S1PR2/STAT3 pathway in three groups of mice showed that S1PR2/STAT3 signaling was activated in the model group, while the expression of S1PR2 and STAT3 in the intervention group was lower than that in the model group (P&lt;0.05). These results demonstrate that IMP reverses pathological injury in BA and alleviates airway remodeling by inhibiting the S1PR2/STAT3 axis.&quot;,
+      &quot;citation_count&quot;: null,
+      &quot;sources_found_in&quot;: [
+        &quot;pubmed&quot;
+      ],
+      &quot;semantic_scholar_id&quot;: null,
+      &quot;openalex_id&quot;: null,
+      &quot;pubmed_id&quot;: &quot;38279507&quot;,
+      &quot;arxiv_id&quot;: null,
+      &quot;references&quot;: [],
+      &quot;cited_by&quot;: [],
+      &quot;is_seed_paper&quot;: false,
+      &quot;found_via&quot;: &quot;Q3&quot;,
+      &quot;citation_network&quot;: {
+        &quot;in_degree&quot;: 0,
+        &quot;out_degree&quot;: 0,
+        &quot;is_hub&quot;: false,
+        &quot;cluster&quot;: null
+      }
+    },
+    {
+      &quot;id&quot;: &quot;paper_012&quot;,
+      &quot;title&quot;: &quot;Imperatorin inhibits LPS-induced bone marrow-derived macrophages activation by decreased NF-κB p65 phosphorylation.&quot;,
+      &quot;authors&quot;: [],
+      &quot;year&quot;: 2023,
+      &quot;journal&quot;: &quot;Immunopharmacology and immunotoxicology&quot;,
+      &quot;doi&quot;: &quot;10.1080/08923973.2023.2196603&quot;,
+      &quot;url&quot;: &quot;https://pubmed.ncbi.nlm.nih.gov/36995149/&quot;,
+      &quot;abstract&quot;: &quot;Imperatorin (IMP) is a secondary metabolite of plants and is the most abundant in Angelica dahurica. Previous studies showed that IMP exhibited anti-inflammatory activity in RAW264.7 cell line. Here, we aim to investigate the roles and mechanisms of IMP in bone marrow-derived macrophages (BMDMs), in view of the difference between primary macrophages and cell lines. BMDMs were stimulated with LPS for the inflammation model. Flow cytometry was performed with BMDMs treated with different doses of IMP (0-20mg/L) within staining Annexin V-APC for 5 min. The cytokines and inflammatory mediators were detected by RT-PCR or ELISA. RNA-seq was performed in IMP-treated BMDMs or control, stimulated with LPS for 6h. Western blotting is carried out to determine the phosphorylation of p65, ERK1/2, JNK1, p38, and Akt. Our results showed that IMP inhibited IL-12p40, IL-6, TNF-α and IL-1β in LPS-stimulated BMDMs. RNA-seq analysis suggested that IMP inhibits Toll-like receptor signaling pathway (KEGG), TNF signaling pathway (KEGG), NF-κB signaling pathway (KEGG), Inflammatory Response (GO). In addition, IMP inhibited  IMP inhibits IL-12p40, IL-6, TNF-α, and IL-1β expression in LPS-stimulated BMDMs. IMP inhibits macrophage activation, which maybe resulted in decreased phosphorylation of NF-κB p65. Furthermore, IMP may protect against the progress of inflammatory-related diseases.&quot;,
+      &quot;citation_count&quot;: null,
+      &quot;sources_found_in&quot;: [
+        &quot;pubmed&quot;
+      ],
+      &quot;semantic_scholar_id&quot;: null,
+      &quot;openalex_id&quot;: null,
+      &quot;pubmed_id&quot;: &quot;36995149&quot;,
+      &quot;arxiv_id&quot;: null,
+      &quot;references&quot;: [],
+      &quot;cited_by&quot;: [],
+      &quot;is_seed_paper&quot;: false,
+      &quot;found_via&quot;: &quot;Q2&quot;,
+      &quot;citation_network&quot;: {
+        &quot;in_degree&quot;: 0,
+        &quot;out_degree&quot;: 0,
+        &quot;is_hub&quot;: false,
+        &quot;cluster&quot;: null
+      }
+    },
+    {
+      &quot;id&quot;: &quot;paper_013&quot;,
+      &quot;title&quot;: &quot;Huoxiang Zhengqi Oral Liquid Attenuates LPS-Induced Acute Lung Injury by Modulating Short-Chain Fatty Acid Levels and TLR4/NF-&quot;,
+      &quot;authors&quot;: [],
+      &quot;year&quot;: 2023,
+      &quot;journal&quot;: &quot;BioMed research international&quot;,
+      &quot;doi&quot;: &quot;10.1016/j.sjbs.2019.09.014&quot;,
+      &quot;url&quot;: &quot;https://pubmed.ncbi.nlm.nih.gov/36845637/&quot;,
+      &quot;abstract&quot;: &quot;Huoxiang Zhengqi Oral Liquid (HZOL) is a classic Chinese patent medicine used in China for more than 1,000 years in treating gastrointestinal and respiratory diseases. Clinically applied HZOL in early respiratory disease stages can reduce the proportion of lung infection patients that progress to severe acute lung injury (ALI). However, few pharmacological studies evaluated its level of protection against ALI. We explored mechanisms of HZOL against ALI by employing network pharmacology, molecular docking, and rat experiments. Firstly, network pharmacology prediction and published biological evaluation of active ingredients of HZOL suggested that HZOL exerted the protective effect in treating ALI mainly in the areas of regulation of cell adhesion, immune response, and inflammatory response and closely related to the NF-&quot;,
+      &quot;citation_count&quot;: null,
+      &quot;sources_found_in&quot;: [
+        &quot;pubmed&quot;
+      ],
+      &quot;semantic_scholar_id&quot;: null,
+      &quot;openalex_id&quot;: null,
+      &quot;pubmed_id&quot;: &quot;36845637&quot;,
+      &quot;arxiv_id&quot;: null,
+      &quot;references&quot;: [],
+      &quot;cited_by&quot;: [],
+      &quot;is_seed_paper&quot;: false,
+      &quot;found_via&quot;: &quot;Q3&quot;,
+      &quot;citation_network&quot;: {
+        &quot;in_degree&quot;: 0,
+        &quot;out_degree&quot;: 0,
+        &quot;is_hub&quot;: false,
+        &quot;cluster&quot;: null
+      }
+    },
+    {
+      &quot;id&quot;: &quot;paper_014&quot;,
+      &quot;title&quot;: &quot;Phellopterin alleviates atopic dermatitis-like inflammation and suppresses IL-4-induced STAT3 activation in keratinocytes.&quot;,
+      &quot;authors&quot;: [],
+      &quot;year&quot;: 2022,
+      &quot;journal&quot;: &quot;International immunopharmacology&quot;,
+      &quot;doi&quot;: &quot;10.1016/j.intimp.2022.109270&quot;,
+      &quot;url&quot;: &quot;https://pubmed.ncbi.nlm.nih.gov/36179418/&quot;,
+      &quot;abstract&quot;: &quot;Anti-inflammation medication is one of the most important treatment for people with atopic dermatitis (AD) which presents persistent type 2 inflammation in skin lesions. Interaction between activated keratinocytes and immune cells in AD skin lesions amplifies inflammatory signaling by augmenting production of cytokines, such as keratinocyte-derived thymic stromal lymphopoietin (TSLP) and interleukin-33 (IL-33). Phellopterin is a bioactive compound isolated from ethanol extract of Angelica dahurica root which has been traditionally used for AD therapy in China. In the present study, we showed that Phellopterin possessed anti-type 2 inflammation activity and alleviated AD-like phenotypes including reduction in serum immunoglobulin E (IgE) levels and infiltration of eosinophils and mast cells in the AD-like skin lesions. Further molecular analysis found that Phellopterin suppressed phosphorylation of signal transducer and activator of transcription 3 (STAT3) at Tyr705, and the expression of TSLP and IL-33 in epidermal keratinocytes of AD-like lesions. In vitro studies in cultured human keratinocytes demonstrated that STAT3 was required for interleukin-4 (IL-4)-induced overexpression of TSLP and IL-33. Phellopterin inhibited IL-4-induced activation of STAT3, which leaded to suppress the STAT3-mediated transcription of TSLP and IL-33. Our study suggested that Phellopterin is an active compound with bioactivities of anti- type 2 inflammation and STAT3 inactivation, thus allowing to be a promising candidate for AD topical therapy.&quot;,
+      &quot;citation_count&quot;: null,
+      &quot;sources_found_in&quot;: [
+        &quot;pubmed&quot;
+      ],
+      &quot;semantic_scholar_id&quot;: null,
+      &quot;openalex_id&quot;: null,
+      &quot;pubmed_id&quot;: &quot;36179418&quot;,
+      &quot;arxiv_id&quot;: null,
+      &quot;references&quot;: [],
+      &quot;cited_by&quot;: [],
+      &quot;is_seed_paper&quot;: true,
+      &quot;found_via&quot;: &quot;Q3&quot;,
+      &quot;citation_network&quot;: {
+        &quot;in_degree&quot;: 0,
+        &quot;out_degree&quot;: 0,
+        &quot;is_hub&quot;: false,
+        &quot;cluster&quot;: null
+      }
+    },
+    {
+      &quot;id&quot;: &quot;paper_015&quot;,
+      &quot;title&quot;: &quot;Phellopterin cream exerts an anti-inflammatory effect that facilitates diabetes-associated cutaneous wound healing via SIRT1.&quot;,
+      &quot;authors&quot;: [],
+      &quot;year&quot;: 2022,
+      &quot;journal&quot;: &quot;Phytomedicine : international journal of phytotherapy and phytopharmacology&quot;,
+      &quot;doi&quot;: &quot;10.1016/j.phymed.2022.154447&quot;,
+      &quot;url&quot;: &quot;https://pubmed.ncbi.nlm.nih.gov/36150345/&quot;,
+      &quot;abstract&quot;: &quot;Diabetic ulcers, which are characterized by chronic nonhealing wounds with a long-lasting inflammatory state, are a typical symptom in individuals with diabetes, and there is still no effective treatment for these lesions. Angelica dahurica plays a critical role in inflammatory diseases. Among numerous monomeric compounds, phellopterin has been shown to have anti-inflammatory properties. To research the bioactive constituents in Angelica dahurica and their mechanism of action in treating diabetic ulcers. Chemical research of Angelica dahurica led to the identification of a new coumarin, dahuricoumarin A (1), along with seven known compounds (2 - 8). All compounds were tested for anti-inflammatory activity, and phellopterin, compound (3), significantly decreased the expression of intercellular cell adhesion molecule-1 (ICAM-1), a representative indicator of inflammation. Phellopterin can also increase SIRT1 protein, a key target for inflammation. In our research, we confirmed the anti-inflammatory effects of phellopterin on diabetic ulcers and explored the underlying mechanism of action. The expression of IFN-γ, SIRT1, and ICAM-1 in human diabetic ulcer tissues was studied using immunohistochemistry. Streptozotocin was used to induce a diabetic model in C57BL/6J mice, and ulcers were surgically introduced. After phellopterin treatment, the skin lesions of diabetic mice were observed over a period of time. The protein and mRNA expression levels of SIRT1 and ICAM-1 were measured using H&amp;E, qRT-PCR and immunohistochemical staining. A HaCaT cell inflammatory model was induced by IFN-γ. Using a lentiviral packaging technique, MTT assay, and Western blotting, the effect of phellopterin on the proliferation of HaCaT cells and the expression of ICAM-1 was evaluated under normal and SIRT1 knockdown conditions. High levels of ICAM-1 and IFN-γ were identified, but low levels of SIRT1 were found in human diabetic ulcer tissues, and phellopterin showed therapeutic benefits in the healing process by attenuating chronic inflammation and promoting re-epithelialization, along with SIRT1 upregulation and ICAM-1 downregulation. However, inhibiting SIRT1 reversed its proliferative and anti-inflammatory effects. In vitro and in vivo, phellopterin exerts anti-inflammatory and proliferative effects that promote diabetic wound healing, and the potential mechanism depends on SIRT1.&quot;,
+      &quot;citation_count&quot;: null,
+      &quot;sources_found_in&quot;: [
+        &quot;pubmed&quot;
+      ],
+      &quot;semantic_scholar_id&quot;: null,
+      &quot;openalex_id&quot;: null,
+      &quot;pubmed_id&quot;: &quot;36150345&quot;,
+      &quot;arxiv_id&quot;: null,
+      &quot;references&quot;: [],
+      &quot;cited_by&quot;: [],
+      &quot;is_seed_paper&quot;: false,
+      &quot;found_via&quot;: &quot;Q5&quot;,
+      &quot;citation_network&quot;: {
+        &quot;in_degree&quot;: 0,
+        &quot;out_degree&quot;: 0,
+        &quot;is_hub&quot;: false,
+        &quot;cluster&quot;: null
+      }
+    },
+    {
+      &quot;id&quot;: &quot;paper_016&quot;,
+      &quot;title&quot;: &quot;The &quot;,
+      &quot;authors&quot;: [],
+      &quot;year&quot;: 2022,
+      &quot;journal&quot;: &quot;Frontiers in pharmacology&quot;,
+      &quot;doi&quot;: &quot;10.3969/j.issn.1006-0111.2013.06.008&quot;,
+      &quot;url&quot;: &quot;https://pubmed.ncbi.nlm.nih.gov/35847034/&quot;,
+      &quot;abstract&quot;: null,
+      &quot;citation_count&quot;: null,
+      &quot;sources_found_in&quot;: [
+        &quot;pubmed&quot;
+      ],
+      &quot;semantic_scholar_id&quot;: null,
+      &quot;openalex_id&quot;: null,
+      &quot;pubmed_id&quot;: &quot;35847034&quot;,
+      &quot;arxiv_id&quot;: null,
+      &quot;references&quot;: [],
+      &quot;cited_by&quot;: [],
+      &quot;is_seed_paper&quot;: false,
+      &quot;found_via&quot;: &quot;Q3&quot;,
+      &quot;citation_network&quot;: {
+        &quot;in_degree&quot;: 0,
+        &quot;out_degree&quot;: 0,
+        &quot;is_hub&quot;: false,
+        &quot;cluster&quot;: null
+      }
+    },
+    {
+      &quot;id&quot;: &quot;paper_017&quot;,
+      &quot;title&quot;: &quot;Ameliorative Effect of Imperatorin on &quot;,
+      &quot;authors&quot;: [],
+      &quot;year&quot;: 2022,
+      &quot;journal&quot;: &quot;Molecules (Basel, Switzerland)&quot;,
+      &quot;doi&quot;: &quot;10.1038/s12276-018-0083-4&quot;,
+      &quot;url&quot;: &quot;https://pubmed.ncbi.nlm.nih.gov/36296620/&quot;,
+      &quot;abstract&quot;: &quot;Imperatorin is a furanocoumarin derivative and an effective ingredient in several Chinese medicinal herbs. It has favorable expectorant, analgesic, and anti-inflammatory effects. In this study, we investigated whether imperatorin has protective effects against&quot;,
+      &quot;citation_count&quot;: null,
+      &quot;sources_found_in&quot;: [
+        &quot;pubmed&quot;
+      ],
+      &quot;semantic_scholar_id&quot;: null,
+      &quot;openalex_id&quot;: null,
+      &quot;pubmed_id&quot;: &quot;36296620&quot;,
+      &quot;arxiv_id&quot;: null,
+      &quot;references&quot;: [],
+      &quot;cited_by&quot;: [],
+      &quot;is_seed_paper&quot;: false,
+      &quot;found_via&quot;: &quot;Q5&quot;,
+      &quot;citation_network&quot;: {
+        &quot;in_degree&quot;: 0,
+        &quot;out_degree&quot;: 0,
+        &quot;is_hub&quot;: false,
+        &quot;cluster&quot;: null
+      }
+    },
+    {
+      &quot;id&quot;: &quot;paper_018&quot;,
+      &quot;title&quot;: &quot;Isoimperatorin down-regulates epithelial mesenchymal transition through modulating NF-κB signaling and CXCR4 expression in colorectal and hepatocellular carcinoma cells.&quot;,
+      &quot;authors&quot;: [],
+      &quot;year&quot;: 2022,
+      &quot;journal&quot;: &quot;Cellular signalling&quot;,
+      &quot;doi&quot;: &quot;10.1016/j.cellsig.2022.110433&quot;,
+      &quot;url&quot;: &quot;https://pubmed.ncbi.nlm.nih.gov/35934221/&quot;,
+      &quot;abstract&quot;: &quot;Worldwide, metastatic spread of tumor is the major cause of cancer-related deaths. There are many anti-metastatic agents that can target metastasis-related pathways, but there are relatively few studies on agents targeting C-X-C chemokine receptor type 4 (CXCR4) signaling axis. Here, we have investigated whether Isoimperatorin (IIPT), derived from Angelica dahurica can modulate CXCR4 signaling axis-related epithelial-to-mesenchymal transition (EMT) and tumor metastasis process. We evaluated the influence of IIPT on CXCR4, HER2, MMPs, EMT markers, and NF-κB signaling pathway by using Western blot analysis. The cellular invasion and migration were observed by Boyden chamber and wound healing assays. IIPT has a down-regulatory effect on CXCR4, HER2, and MMP-9/2. On the contrary, imperatorin (IPT) as compared to IIPT did not alter the expression of CXCR4. IIPT down-regulated the protein levels and RNA levels of mesenchymal markers, twist, snail, and enhanced the levels of different epithelial markers. IIPT also inhibited cell migration, invasion, and proliferation. Furthermore, IIPT negatively regulated constitutive NF-κB activation and inhibited the translocation of phospho-p65 and p65 into the nuclei. IIPT can potentially function as a novel anti-metastatic agent by inhibiting EMT and metastasis process via inhibition of NF-κB activation and CXCR4 expression in colorectal and hepatocellular carcinoma cells.&quot;,
+      &quot;citation_count&quot;: null,
+      &quot;sources_found_in&quot;: [
+        &quot;pubmed&quot;
+      ],
+      &quot;semantic_scholar_id&quot;: null,
+      &quot;openalex_id&quot;: null,
+      &quot;pubmed_id&quot;: &quot;35934221&quot;,
+      &quot;arxiv_id&quot;: null,
+      &quot;references&quot;: [],
+      &quot;cited_by&quot;: [],
+      &quot;is_seed_paper&quot;: false,
+      &quot;found_via&quot;: &quot;Q2&quot;,
+      &quot;citation_network&quot;: {
+        &quot;in_degree&quot;: 0,
+        &quot;out_degree&quot;: 0,
+        &quot;is_hub&quot;: false,
+        &quot;cluster&quot;: null
+      }
+    },
+    {
+      &quot;id&quot;: &quot;paper_019&quot;,
+      &quot;title&quot;: &quot;Synthetic imperatorin derivatives alleviate allergic reactions via mast cells.&quot;,
+      &quot;authors&quot;: [],
+      &quot;year&quot;: 2022,
+      &quot;journal&quot;: &quot;Biomedicine &amp; pharmacotherapy = Biomedecine &amp; pharmacotherapie&quot;,
+      &quot;doi&quot;: &quot;10.1016/j.biopha.2022.112982&quot;,
+      &quot;url&quot;: &quot;https://pubmed.ncbi.nlm.nih.gov/35483187/&quot;,
+      &quot;abstract&quot;: &quot;Anaphylaxis is a severe systemic allergic reaction that exhibits multiple clinical symptoms. The Mas-related G protein-coupled receptor X2 (MRGPRX2) is recognized as a key cell receptor mediating allergic diseases and drug-induced anaphylactoid reactions. Thus, it has been a promising target for preventing and treating these reactions. Based on the potential activity of imperatorin and active structural feature of MRGPRX2, we first demonstrated that the synthetic imperatorin derivatives (IDs) could significantly inhibit MRGPRX2 agonist-induced degranulation and cytokine release in LAD2 cells, as well as alleviate local and systemic anaphylaxis in mice. The IC&quot;,
+      &quot;citation_count&quot;: null,
+      &quot;sources_found_in&quot;: [
+        &quot;pubmed&quot;
+      ],
+      &quot;semantic_scholar_id&quot;: null,
+      &quot;openalex_id&quot;: null,
+      &quot;pubmed_id&quot;: &quot;35483187&quot;,
+      &quot;arxiv_id&quot;: null,
+      &quot;references&quot;: [],
+      &quot;cited_by&quot;: [],
+      &quot;is_seed_paper&quot;: false,
+      &quot;found_via&quot;: &quot;Q3&quot;,
+      &quot;citation_network&quot;: {
+        &quot;in_degree&quot;: 0,
+        &quot;out_degree&quot;: 0,
+        &quot;is_hub&quot;: false,
+        &quot;cluster&quot;: null
+      }
+    },
+    {
+      &quot;id&quot;: &quot;paper_020&quot;,
+      &quot;title&quot;: &quot;Imperatorin inhibits mitogen-activated protein kinase and nuclear factor kappa-B signaling pathways and alleviates neuroinflammation in ischemic stroke.&quot;,
+      &quot;authors&quot;: [],
+      &quot;year&quot;: 2022,
+      &quot;journal&quot;: &quot;CNS neuroscience &amp; therapeutics&quot;,
+      &quot;doi&quot;: &quot;10.1111/cns.13748&quot;,
+      &quot;url&quot;: &quot;https://pubmed.ncbi.nlm.nih.gov/34674376/&quot;,
+      &quot;abstract&quot;: &quot;Microglia-mediated neuroinflammation plays an important role in the pathological process of ischemic stroke, and the effect of imperatorin on post-stroke neuroinflammation is not fully understood. Primary microglia were treated with imperatorin for 2 h followed by LPS (100 ng/ml) for 24 h. The expression of inflammatory cytokines was detected by RT-PCR, ELISA, and Western blot. The activation of MAPK and NF-κB signaling pathways were analyzed by Western blot. The ischemic insult was determined using a transient middle cerebral artery occlusion (tMCAO) model in C57BL/6J mice. Behavior tests were used to assess the neurological deficits of MCAO mice. TTC staining was applied to measure infract volume. Imperatorin suppressed LPS-induced activation of microglia and pro-inflammatory cytokines release and attenuated ischemic injury in MCAO mice. The results of transcriptome sequencing and Western blot revealed that downregulation of MAPK and NF-κB pathways might contribute to the protective effects of imperatorin. Imperatorin downregulated MAPK and NF-κB signaling pathways and exerted anti-inflammatory effects in ischemic stroke, which indicated that imperatorin might be a potential compound for the treatment of stroke.&quot;,
+      &quot;citation_count&quot;: null,
+      &quot;sources_found_in&quot;: [
+        &quot;pubmed&quot;
+      ],
+      &quot;semantic_scholar_id&quot;: null,
+      &quot;openalex_id&quot;: null,
+      &quot;pubmed_id&quot;: &quot;34674376&quot;,
+      &quot;arxiv_id&quot;: null,
+      &quot;references&quot;: [],
+      &quot;cited_by&quot;: [],
+      &quot;is_seed_paper&quot;: false,
+      &quot;found_via&quot;: &quot;Q3&quot;,
+      &quot;citation_network&quot;: {
+        &quot;in_degree&quot;: 0,
+        &quot;out_degree&quot;: 0,
+        &quot;is_hub&quot;: false,
+        &quot;cluster&quot;: null
+      }
+    },
+    {
+      &quot;id&quot;: &quot;paper_021&quot;,
+      &quot;title&quot;: &quot;Imperatorin Alleviates Psoriasiform Dermatitis by Blocking Neutrophil Respiratory Burst, Adhesion, and Chemotaxis Through Selective Phosphodiesterase 4 Inhibition.&quot;,
+      &quot;authors&quot;: [],
+      &quot;year&quot;: 2021,
+      &quot;journal&quot;: &quot;Antioxidants &amp; redox signaling&quot;,
+      &quot;doi&quot;: &quot;10.1089/ars.2019.7835&quot;,
+      &quot;url&quot;: &quot;https://pubmed.ncbi.nlm.nih.gov/33107318/&quot;,
+      &quot;abstract&quot;: null,
+      &quot;citation_count&quot;: null,
+      &quot;sources_found_in&quot;: [
+        &quot;pubmed&quot;
+      ],
+      &quot;semantic_scholar_id&quot;: null,
+      &quot;openalex_id&quot;: null,
+      &quot;pubmed_id&quot;: &quot;33107318&quot;,
+      &quot;arxiv_id&quot;: null,
+      &quot;references&quot;: [],
+      &quot;cited_by&quot;: [],
+      &quot;is_seed_paper&quot;: false,
+      &quot;found_via&quot;: &quot;Q1&quot;,
+      &quot;citation_network&quot;: {
+        &quot;in_degree&quot;: 0,
+        &quot;out_degree&quot;: 0,
+        &quot;is_hub&quot;: false,
+        &quot;cluster&quot;: null
+      }
+    },
+    {
+      &quot;id&quot;: &quot;paper_022&quot;,
+      &quot;title&quot;: &quot;Imperatorin alleviated endometriosis by inhibiting the activation of PI3K/Akt/NF-κB pathway in rats.&quot;,
+      &quot;authors&quot;: [],
+      &quot;year&quot;: 2021,
+      &quot;journal&quot;: &quot;Life sciences&quot;,
+      &quot;doi&quot;: &quot;10.1016/j.lfs.2021.119291&quot;,
+      &quot;url&quot;: &quot;https://pubmed.ncbi.nlm.nih.gov/33667515/&quot;,
+      &quot;abstract&quot;: &quot;Most therapeutic drugs of endometriosis have been contraceptives but symptoms recur in up to 75% of cases, which makes it a presses need to try to find novel and safer therapeutic drugs. Imperatorin is a furanocoumarin existing in many plants, possessing multiple activities, including anti-inflammatory. The purpose of this study was to assess the effects and mechanisms of imperatorin in endometriosis. Ectopic endometrial volume and hematoxylin-eosin staining were used to estimate the effects of imperatorin in experimental endometriosis model rats. Potential mechanisms of imperatorin in endometriosis were systematically analyzed by network pharmacology and molecular docking. Western blotting and enzyme-linked immunosorbent assay were employed to evaluate proteins expression and cytokines levels in PI3K/Akt/NF-κB pathway. Imperatorin could significantly inhibit the growth and ameliorate the histopathological features of ectopic endometrium in experimental endometriosis rats. Network pharmacology approaches showed that imperatorin might regulate inflammatory response and cellular function via primarily affecting PI3K-Akt pathway, Endocrine resistance, Th17 cell differentiation in endometriosis. Moreover, 7 core targets (PIK3CA, AKT1, SRC, MAPK8, MAPK14, ERBB2 and CCND1) resulted from the intersection of KEGG and PPI network topological analysis were used to dock with imperatorin, which indicated that imperatorin could preferably fit in the binding pocket of the above target proteins, except for CCND1. Lastly, imperatorin markedly inhibited the activation of PI3K/Akt/NF-κB pathway via suppressing the phosphorylation levels of PI3K, Akt and p65 in the ectopic endometrium tissue. Our findings revealed that imperatorin is a significant multi-target natural active ingredient for treatment endometriosis.&quot;,
+      &quot;citation_count&quot;: null,
+      &quot;sources_found_in&quot;: [
+        &quot;pubmed&quot;
+      ],
+      &quot;semantic_scholar_id&quot;: null,
+      &quot;openalex_id&quot;: null,
+      &quot;pubmed_id&quot;: &quot;33667515&quot;,
+      &quot;arxiv_id&quot;: null,
+      &quot;references&quot;: [],
+      &quot;cited_by&quot;: [],
+      &quot;is_seed_paper&quot;: false,
+      &quot;found_via&quot;: &quot;Q5&quot;,
+      &quot;citation_network&quot;: {
+        &quot;in_degree&quot;: 0,
+        &quot;out_degree&quot;: 0,
+        &quot;is_hub&quot;: false,
+        &quot;cluster&quot;: null
+      }
+    },
+    {
+      &quot;id&quot;: &quot;paper_023&quot;,
+      &quot;title&quot;: &quot;BaZiBuShen alleviates altered testicular morphology and spermatogenesis and modulates Sirt6/P53 and Sirt6/NF-κB pathways in aging mice induced by D-galactose and NaNO&quot;,
+      &quot;authors&quot;: [],
+      &quot;year&quot;: 2021,
+      &quot;journal&quot;: &quot;Journal of ethnopharmacology&quot;,
+      &quot;doi&quot;: &quot;10.1016/j.jep.2021.113810&quot;,
+      &quot;url&quot;: &quot;https://pubmed.ncbi.nlm.nih.gov/33508368/&quot;,
+      &quot;abstract&quot;: &quot;Sperm infertility and testicular atrophy are symptoms associated with aging. BaZiBuShen formula (BZBS), a patented Chinese herbal prescription composed of Semen Cuscutae, Fructus Lycii, Epimedii Folium, Fructus Schisandrae Sphenantherae, Fructus Cnidii, Fructus Rosae Laevigatae, Semen Allii Tuberosi., Radix Morindae Officinalis, Herba Cistanches, Fructus Rubi, Radix Rehmanniae Recens, Radix Cyathulae, Radix Ginseng, Cervi Cornu Pantotrichum, Hippocampus, and Fuctus Toosendan, has been used as a kidney-tonifying and anti-aging drug as well as for the treatment of impotence and male infertility in traditional Chinese medicine. We aimed at investigating whether BZBS preserves sperm and testes morphology in aging mice, and to explore the underlying mechanisms. BZBS was orally administered to aging mice induced by D-galactose (D-gal) and NaNO Sustained exposure to D-gal/NaNO BZBS preserves testicular morphology and spermatogenesis possibly via inhibition of oxidative stress and the modulation of the Sirt6/P53 and Sirt6/NF-κB signaling pathways. The results shed light on the beneficial effect of BZBS on sperm quality and fertility in aging males.&quot;,
+      &quot;citation_count&quot;: null,
+      &quot;sources_found_in&quot;: [
+        &quot;pubmed&quot;
+      ],
+      &quot;semantic_scholar_id&quot;: null,
+      &quot;openalex_id&quot;: null,
+      &quot;pubmed_id&quot;: &quot;33508368&quot;,
+      &quot;arxiv_id&quot;: null,
+      &quot;references&quot;: [],
+      &quot;cited_by&quot;: [],
+      &quot;is_seed_paper&quot;: false,
+      &quot;found_via&quot;: &quot;Q3&quot;,
+      &quot;citation_network&quot;: {
+        &quot;in_degree&quot;: 0,
+        &quot;out_degree&quot;: 0,
+        &quot;is_hub&quot;: false,
+        &quot;cluster&quot;: null
+      }
+    },
+    {
+      &quot;id&quot;: &quot;paper_024&quot;,
+      &quot;title&quot;: &quot;Imperatorin alleviates cancer cachexia and prevents muscle wasting via directly inhibiting STAT3.&quot;,
+      &quot;authors&quot;: [],
+      &quot;year&quot;: 2020,
+      &quot;journal&quot;: &quot;Pharmacological research&quot;,
+      &quot;doi&quot;: &quot;10.1016/j.phrs.2020.104871&quot;,
+      &quot;url&quot;: &quot;https://pubmed.ncbi.nlm.nih.gov/32413482/&quot;,
+      &quot;abstract&quot;: &quot;Skeletal muscle wasting is the most remarkable phenotypic feature of cancer cachexia that increases the risk of morbidity and mortality. Imperatorin (IMP), a main bioactive component of Angelica dahurica Radix, has been reported to possess several pharmacological effects including potential anti-colitis, anti-arthritis and anti-tumor activities. In this work, we demonstrated that IMP is a promising agent for the treatment of muscle wasting in cancer cachexia. IMP (5-20 μM) dose-dependently attenuated TCM-induced C2C12 myotube atrophy and prevented the induction of E3 ubiquitin ligases muscle RING-finger containing protein-1 (MuRF1) and muscle atrophy Fbox protein (Atrogin-1/MAFbx). Moreove, IMP administration significantly improved chief features of cancer cachexia in vivo, with significant prevention of the loss of body weight and deleterious wasting of multiple tissues, including skeletal muscle, fat and kidney and decreased expression of MuRF1 and Atrogin-1 in cachectic muscles. Cellular signaling pathway analysis showed that IMP selectively inhibited the phosphorylation of signal transducer and activator of transcription 3 (STAT3) in vitro and in vivo, and surface plasmon resonance (SPR) affinity experiments further demonstrated IMP bound to STAT3 in a concentration-dependent resonance manner. Molecular docking results revealed that IMP binds to the SH2 domain of STAT3, forming a hydrogen bond interaction with Arg-609, and a Sigma-Pi interaction with Lys-591. Mechanism analysis demonstrated that STAT3 overexpression markedly weakens the improvements of IMP on myotube atrophy and muscle wasting of cancer cachexia, indicating that STAT3 mediated the therapeutic effect of IMP. All these favorable results indicated that IMP is a new potential therapeutic candidate for cancer cachexia.&quot;,
+      &quot;citation_count&quot;: null,
+      &quot;sources_found_in&quot;: [
+        &quot;pubmed&quot;
+      ],
+      &quot;semantic_scholar_id&quot;: null,
+      &quot;openalex_id&quot;: null,
+      &quot;pubmed_id&quot;: &quot;32413482&quot;,
+      &quot;arxiv_id&quot;: null,
+      &quot;references&quot;: [],
+      &quot;cited_by&quot;: [],
+      &quot;is_seed_paper&quot;: false,
+      &quot;found_via&quot;: &quot;Q2&quot;,
+      &quot;citation_network&quot;: {
+        &quot;in_degree&quot;: 0,
+        &quot;out_degree&quot;: 0,
+        &quot;is_hub&quot;: false,
+        &quot;cluster&quot;: null
+      }
+    },
+    {
+      &quot;id&quot;: &quot;paper_025&quot;,
+      &quot;title&quot;: &quot;Anti-nociceptive and anti-inflammatory effect of imperatorin: evidences for involvement of COX-2, iNOS, NFκB and inflammatory cytokines.&quot;,
+      &quot;authors&quot;: [],
+      &quot;year&quot;: 2020,
+      &quot;journal&quot;: &quot;The International journal of neuroscience&quot;,
+      &quot;doi&quot;: &quot;10.1080/00207454.2019.1667789&quot;,
+      &quot;url&quot;: &quot;https://pubmed.ncbi.nlm.nih.gov/31524564/&quot;,
+      &quot;abstract&quot;: null,
+      &quot;citation_count&quot;: null,
+      &quot;sources_found_in&quot;: [
+        &quot;pubmed&quot;
+      ],
+      &quot;semantic_scholar_id&quot;: null,
+      &quot;openalex_id&quot;: null,
+      &quot;pubmed_id&quot;: &quot;31524564&quot;,
+      &quot;arxiv_id&quot;: null,
+      &quot;references&quot;: [],
+      &quot;cited_by&quot;: [],
+      &quot;is_seed_paper&quot;: false,
+      &quot;found_via&quot;: &quot;Q3&quot;,
+      &quot;citation_network&quot;: {
+        &quot;in_degree&quot;: 0,
+        &quot;out_degree&quot;: 0,
+        &quot;is_hub&quot;: false,
+        &quot;cluster&quot;: null
+      }
+    },
+    {
+      &quot;id&quot;: &quot;paper_026&quot;,
+      &quot;title&quot;: &quot;Bakuchicin attenuates atopic skin inflammation.&quot;,
+      &quot;authors&quot;: [],
+      &quot;year&quot;: 2020,
+      &quot;journal&quot;: &quot;Biomedicine &amp; pharmacotherapy = Biomedecine &amp; pharmacotherapie&quot;,
+      &quot;doi&quot;: &quot;10.1016/j.biopha.2020.110466&quot;,
+      &quot;url&quot;: &quot;https://pubmed.ncbi.nlm.nih.gov/32768955/&quot;,
+      &quot;abstract&quot;: &quot;Psoralea corylifolia is a medicinal herb that provides advantageous pharmacological effects against vitiligo and skin rash. Former studies have shown that bakuchicin, a furanocoumarin compound from the fruits of P. corylifolia, has therapeutic effects against inflammation, and infection. This study aimed to define the pharmacological effects of bakuchicin on inflammatory responses and lichenification, the major symptoms of atopic dermatitis (AD). To induce AD-like skin inflammation, we exposed the ears of female BALB/c mice to 2, 4-dinitrochlorobenzene (DNCB) and Dermatophagoides farinae (house dust mite) extract (DFE) for 4 weeks. Intragastric administration of bakuchicin attenuated the symptoms of AD-like skin inflammation, as evident by reductions in ear thickness, erythema, and keratosis. Bakuchicin also reversed increases in auricular epidermal and dermal layer thicknesses, and attenuated eosinophil and mast cell infiltration in AD-induced mice. It also suppressed T&quot;,
+      &quot;citation_count&quot;: null,
+      &quot;sources_found_in&quot;: [
+        &quot;pubmed&quot;
+      ],
+      &quot;semantic_scholar_id&quot;: null,
+      &quot;openalex_id&quot;: null,
+      &quot;pubmed_id&quot;: &quot;32768955&quot;,
+      &quot;arxiv_id&quot;: null,
+      &quot;references&quot;: [],
+      &quot;cited_by&quot;: [],
+      &quot;is_seed_paper&quot;: false,
+      &quot;found_via&quot;: &quot;Q1&quot;,
+      &quot;citation_network&quot;: {
+        &quot;in_degree&quot;: 0,
+        &quot;out_degree&quot;: 0,
+        &quot;is_hub&quot;: false,
+        &quot;cluster&quot;: null
+      }
+    },
+    {
+      &quot;id&quot;: &quot;paper_027&quot;,
+      &quot;title&quot;: &quot;Wild parsnip (Pastinaca sativa)-induced photosensitization.&quot;,
+      &quot;authors&quot;: [],
+      &quot;year&quot;: 2019,
+      &quot;journal&quot;: &quot;Toxicon : official journal of the International Society on Toxinology&quot;,
+      &quot;doi&quot;: &quot;10.1016/j.toxicon.2019.06.007&quot;,
+      &quot;url&quot;: &quot;https://pubmed.ncbi.nlm.nih.gov/31173794/&quot;,
+      &quot;abstract&quot;: &quot;Wild parsnip (Pastinaca sativa) has been associated with livestock and human photosensitization. An investigation of a natural occurrence of photosensitization of grazing horses identified wild parsnip as a possible cause. HPLC-MS and MS/MS analysis of this plant identified five furanocoumarins i.e., xanthotoxin, bergapten, isopimpinellin, imperatorin and a putative methoxyimperatorin. Goats fed this wild parsnip were largely unaffected. Xanthotoxin was not detected in the serum of parsnip-fed goats or in the serum of goats dosed orally or intravenous with purified xanthotoxin. Cutaneous application produced severe photodermatitis in goats and a horse consistent with topical exposure as the likely route to produce wild parsnip-induced photosensitivity. Wild parsnip-induced superficial necrotizing dermatitis was consistent with photodermatitis with no evidence of other allergic or inflammatory components.&quot;,
+      &quot;citation_count&quot;: null,
+      &quot;sources_found_in&quot;: [
+        &quot;pubmed&quot;
+      ],
+      &quot;semantic_scholar_id&quot;: null,
+      &quot;openalex_id&quot;: null,
+      &quot;pubmed_id&quot;: &quot;31173794&quot;,
+      &quot;arxiv_id&quot;: null,
+      &quot;references&quot;: [],
+      &quot;cited_by&quot;: [],
+      &quot;is_seed_paper&quot;: false,
+      &quot;found_via&quot;: &quot;Q1&quot;,
+      &quot;citation_network&quot;: {
+        &quot;in_degree&quot;: 0,
+        &quot;out_degree&quot;: 0,
+        &quot;is_hub&quot;: false,
+        &quot;cluster&quot;: null
+      }
+    },
+    {
+      &quot;id&quot;: &quot;paper_028&quot;,
+      &quot;title&quot;: &quot;Imperatorin Suppresses Anaphylactic Reaction and IgE-Mediated Allergic Responses by Inhibiting Multiple Steps of FceRI Signaling in Mast Cells: IMP Alleviates Allergic Responses in PCA.&quot;,
+      &quot;authors&quot;: [],
+      &quot;year&quot;: 2019,
+      &quot;journal&quot;: &quot;BioMed research international&quot;,
+      &quot;doi&quot;: &quot;10.1038/aps.2017.143&quot;,
+      &quot;url&quot;: &quot;https://pubmed.ncbi.nlm.nih.gov/30800677/&quot;,
+      &quot;abstract&quot;: &quot;This study is to investigate the effects of imperatorin (IMP) on allergic responses mediated by mast cells, both&quot;,
+      &quot;citation_count&quot;: null,
+      &quot;sources_found_in&quot;: [
+        &quot;pubmed&quot;
+      ],
+      &quot;semantic_scholar_id&quot;: null,
+      &quot;openalex_id&quot;: null,
+      &quot;pubmed_id&quot;: &quot;30800677&quot;,
+      &quot;arxiv_id&quot;: null,
+      &quot;references&quot;: [],
+      &quot;cited_by&quot;: [],
+      &quot;is_seed_paper&quot;: false,
+      &quot;found_via&quot;: &quot;Q3&quot;,
+      &quot;citation_network&quot;: {
+        &quot;in_degree&quot;: 0,
+        &quot;out_degree&quot;: 0,
+        &quot;is_hub&quot;: false,
+        &quot;cluster&quot;: null
+      }
+    },
+    {
+      &quot;id&quot;: &quot;paper_029&quot;,
+      &quot;title&quot;: &quot;Imperatorin possesses notable anti‑inflammatory activity in vitro and in vivo through inhibition of the NF‑κB pathway.&quot;,
+      &quot;authors&quot;: [],
+      &quot;year&quot;: 2017,
+      &quot;journal&quot;: &quot;Molecular medicine reports&quot;,
+      &quot;doi&quot;: &quot;10.1186/ar2457&quot;,
+      &quot;url&quot;: &quot;https://pubmed.ncbi.nlm.nih.gov/28990061/&quot;,
+      &quot;abstract&quot;: &quot;Imperatorin (IMT) is a furanocoumarin from the root of Phlomis younghusbandii (Lamiaceae) with various activities. In the present study, the anti‑inflammatory effects of IMT were evaluated by examining dimethylbenzene‑induced ear edema, acetic acid‑induced vascular permeability and by performing cotton pellet granuloma assessments in mice. In addition, the expression of pro‑inflammatory cytokines, including tumor necrosis factor (TNF)‑α, interleukin (IL)‑6 and IL‑1β, were detected using enzyme‑linked immunosorbent assay kits in mice and using reverse transcription polymerase chain reaction analysis in RAW 264.7 cells. The expression levels of inducible nitric oxide synthase (iNOS), cyclooxygenase‑2 (COX‑2), nuclear p65, cytosolic p65 and inhibitor of nuclear factor (NF)‑κB (IκB) in RAW 264.7 cells were determined using western blot analysis. The results showed that the oral administration of IMT significantly inhibited the inflammatory reactions and reduced the release of TNF‑α, IL‑6 and IL‑1β reactions and reduced and suppressed the mRNA expression of TNF‑A expressionact1o, and the protein expression of iNOS and COX‑2 in the RAW 264.7 cells. The results also indicated that IMT suppressed the activity of NF‑κB via upregulating p65 and IκB in the cytoplasm and downregulating p65 in the nucleus. In conclusion, IMT possessed notable anti‑inflammatory activities in vitro and in vivo through inhibiting the NF‑κB pathway.&quot;,
+      &quot;citation_count&quot;: null,
+      &quot;sources_found_in&quot;: [
+        &quot;pubmed&quot;
+      ],
+      &quot;semantic_scholar_id&quot;: null,
+      &quot;openalex_id&quot;: null,
+      &quot;pubmed_id&quot;: &quot;28990061&quot;,
+      &quot;arxiv_id&quot;: null,
+      &quot;references&quot;: [],
+      &quot;cited_by&quot;: [],
+      &quot;is_seed_paper&quot;: false,
+      &quot;found_via&quot;: &quot;Q5&quot;,
+      &quot;citation_network&quot;: {
+        &quot;in_degree&quot;: 0,
+        &quot;out_degree&quot;: 0,
+        &quot;is_hub&quot;: false,
+        &quot;cluster&quot;: null
+      }
+    },
+    {
+      &quot;id&quot;: &quot;paper_030&quot;,
+      &quot;title&quot;: &quot;Coumarins from the roots of &quot;,
+      &quot;authors&quot;: [],
+      &quot;year&quot;: 2017,
+      &quot;journal&quot;: &quot;Experimental and therapeutic medicine&quot;,
+      &quot;doi&quot;: &quot;10.1007/s12272-001-1200-y&quot;,
+      &quot;url&quot;: &quot;https://pubmed.ncbi.nlm.nih.gov/28673013/&quot;,
+      &quot;abstract&quot;: &quot;Allergic inflammation is induced by allergens and leads to various allergic diseases, including rhinitis, asthma and conjunctivitis. Histamine is important in the pathogenesis of an immunoglobulin E-dependent allergic reaction and results in the secretion of cytokines associated with inflammation.&quot;,
+      &quot;citation_count&quot;: null,
+      &quot;sources_found_in&quot;: [
+        &quot;pubmed&quot;
+      ],
+      &quot;semantic_scholar_id&quot;: null,
+      &quot;openalex_id&quot;: null,
+      &quot;pubmed_id&quot;: &quot;28673013&quot;,
+      &quot;arxiv_id&quot;: null,
+      &quot;references&quot;: [],
+      &quot;cited_by&quot;: [],
+      &quot;is_seed_paper&quot;: false,
+      &quot;found_via&quot;: &quot;Q5&quot;,
+      &quot;citation_network&quot;: {
+        &quot;in_degree&quot;: 0,
+        &quot;out_degree&quot;: 0,
+        &quot;is_hub&quot;: false,
+        &quot;cluster&quot;: null
+      }
+    },
+    {
+      &quot;id&quot;: &quot;paper_031&quot;,
+      &quot;title&quot;: &quot;Decreased risk of stroke in patients receiving traditional Chinese medicine for vertigo: A population-based cohort study.&quot;,
+      &quot;authors&quot;: [],
+      &quot;year&quot;: 2016,
+      &quot;journal&quot;: &quot;Journal of ethnopharmacology&quot;,
+      &quot;doi&quot;: &quot;10.1016/j.jep.2016.03.008&quot;,
+      &quot;url&quot;: &quot;https://pubmed.ncbi.nlm.nih.gov/26969404/&quot;,
+      &quot;abstract&quot;: &quot;Patients with vertigo are reported to exhibit a higher risk of subsequent stroke. However, it remains unclear if Traditional Chinese Medicine (TCM), the most common form of complementary and alternative medicine, can help lower the risk of stroke for these patients. So the aim of the study was to investigate the effects of TCM on stroke risk among patients with vertigo. This longitudinal cohort study used the Taiwanese National Health Insurance Research Database to identify 112,458 newly diagnosed vertigo patients aged ≥20 years who received treatment between 1998 and 2007. Among these patients, 53,203 (47.31%) received TCM after vertigo onset (TCM users), and the remaining 59,201 patients were designated as a control group (non-TCM users). All enrollees received follow-up until the end of 2012 to measure stroke incidence. Cox proportional hazards regression was used to compute the hazard ratio (HR) of stroke in recipients of TCM services. During 15-year follow-up, 5532 TCM users and 12,295 non-TCM users developed stroke, representing an incidence rate of 13.10% and 25.71% per 1000 person-years. TCM users had a significantly reduced risk of stroke compared to non-TCM users (adjusted HR=0.64; 95% confidence interval CI=0.59-0.74). The predominant effect was observed for those receiving TCM for more than 180 days (adjusted HR=0.52; 95% CI=0.49-0.56). Commonly used TCM formulae, including Ban-Xia-Bai-Zhu-Tian-Ma-Tang, Ling-Gui-Zhu-Gan-Tang, Bai Zhi (Angelica dahurica (Hoffm.) Benth. &amp; Hook.f. ex Franch. &amp; Sav., root), Ge Gen (Pueraria lobata (Willd.) Ohwi, root) and Hai Piao Xiao (Endoconcha Sepiae, Cuttlefish Bone) were significantly associated with lower risk of stroke. Results of this population-based study support the effects of TCM on reducing stroke risk, and may provide a reference for stroke prevention strategies. The study results may also help to integrate TCM into clinical intervention programs that provide a favorable prognosis for vertigo patients.&quot;,
+      &quot;citation_count&quot;: null,
+      &quot;sources_found_in&quot;: [
+        &quot;pubmed&quot;
+      ],
+      &quot;semantic_scholar_id&quot;: null,
+      &quot;openalex_id&quot;: null,
+      &quot;pubmed_id&quot;: &quot;26969404&quot;,
+      &quot;arxiv_id&quot;: null,
+      &quot;references&quot;: [],
+      &quot;cited_by&quot;: [],
+      &quot;is_seed_paper&quot;: false,
+      &quot;found_via&quot;: &quot;Q2&quot;,
+      &quot;citation_network&quot;: {
+        &quot;in_degree&quot;: 0,
+        &quot;out_degree&quot;: 0,
+        &quot;is_hub&quot;: false,
+        &quot;cluster&quot;: null
+      }
+    },
+    {
+      &quot;id&quot;: &quot;paper_032&quot;,
+      &quot;title&quot;: &quot;A combinational effect of acetaminophen and oriental herbs on the regulation of inflammatory mediators in microglia cell line, BV2.&quot;,
+      &quot;authors&quot;: [],
+      &quot;year&quot;: 2015,
+      &quot;journal&quot;: &quot;Anatomy &amp; cell biology&quot;,
+      &quot;doi&quot;: &quot;10.5115/acb.2015.48.4.244&quot;,
+      &quot;url&quot;: &quot;https://pubmed.ncbi.nlm.nih.gov/26770874/&quot;,
+      &quot;abstract&quot;: &quot;The mechanism of Western medicine that is commonly used for pain relief is well-known. However, very little is known for oriental herbs, and even less is known for mixture of the two. We investigated the combinational effect of 3 kinds of oriental herbs, usually used for the control of headache, and acetaminophen to relieve headache in microglia cell line, BV2. Lipopolysaccharide (LPS) stimulation induced to produce nitrite and increased the expression of inflammation-related factors like inducible nitric oxide synthase and cyclooxygenase-2 (COX-2) in murine microglia cell line, BV2. Oriental herbs such as Angelica tenuissima, Angelica dahurica, and Scutellaria baicalensis reduced the production of nitric oxide and the expression of COX-2. Moreover, a treatment of acetaminophen combined with oriental herbs was more decreased the COX-2 expression, and its product, prostaglandin E2 production in BV2 cells. Therefore, a combined treatment of oriental herbs such as A. tenuissima, A. dahurica, and S. baicalensis and Western medicine like acetaminophen has a synergistic effect on the decrease of LPS-induced inflammation in microglia.&quot;,
+      &quot;citation_count&quot;: null,
+      &quot;sources_found_in&quot;: [
+        &quot;pubmed&quot;
+      ],
+      &quot;semantic_scholar_id&quot;: null,
+      &quot;openalex_id&quot;: null,
+      &quot;pubmed_id&quot;: &quot;26770874&quot;,
+      &quot;arxiv_id&quot;: null,
+      &quot;references&quot;: [],
+      &quot;cited_by&quot;: [],
+      &quot;is_seed_paper&quot;: false,
+      &quot;found_via&quot;: &quot;Q2&quot;,
+      &quot;citation_network&quot;: {
+        &quot;in_degree&quot;: 0,
+        &quot;out_degree&quot;: 0,
+        &quot;is_hub&quot;: false,
+        &quot;cluster&quot;: null
+      }
+    },
+    {
+      &quot;id&quot;: &quot;paper_033&quot;,
+      &quot;title&quot;: &quot;Angelicae Dahuricae Radix Inhibits Dust Mite Extract-Induced Atopic Dermatitis-Like Skin Lesions in NC/Nga Mice.&quot;,
+      &quot;authors&quot;: [],
+      &quot;year&quot;: 2012,
+      &quot;journal&quot;: &quot;Evidence-based complementary and alternative medicine : eCAM&quot;,
+      &quot;doi&quot;: &quot;10.1155/2012/743075&quot;,
+      &quot;url&quot;: &quot;https://pubmed.ncbi.nlm.nih.gov/22454682/&quot;,
+      &quot;abstract&quot;: &quot;We examined whether Angelicae Dahuricae Radix (AR) suppresses the development of atopic dermatitis (AD)-like skin lesions induced by Dermatophagoides farinae in NC/Nga mice. To investigate the effect of AR, we measured the AD severity score, measured plasma levels of IgE and histamine, and performed histological analysis in NC/Nga mice. We also confirmed the anti-inflammatory effects of AR by measuring TARC/CCL17 production from LPS-treated RAW 264.7 cells and mRNA levels of TARC and MDC/CCL22 in TNF-α/IFN-γ-treated HaCaT cells. 10 mg/day of AR extract was applied for 4 weeks to NC/Nga mice. Both the AR extract and 0.1% tacrolimus suppressed the development of AD-like skin lesions and reduced dermatitis scores of the back and ear skin. AR extracts caused an inhibition of histological changes induced by repeated application of D. farinae and a reduction of IgE and histamine levels in plasma (P &lt; 0.05). Furthermore, NO production in LPS-treated RAW 264.7 cells was diminished in a dose-dependent manner, and hTARC production and TARC and MDC mRNA levels in TNF-α/IFN-γ-treated HaCaT cells were diminished by AR. The inhibitory effect of AR on NO, TARC and MDC production may be associated with the suppression of AD-like skin lesions in D. farinae-induced NC/Nga mice.&quot;,
+      &quot;citation_count&quot;: null,
+      &quot;sources_found_in&quot;: [
+        &quot;pubmed&quot;
+      ],
+      &quot;semantic_scholar_id&quot;: null,
+      &quot;openalex_id&quot;: null,
+      &quot;pubmed_id&quot;: &quot;22454682&quot;,
+      &quot;arxiv_id&quot;: null,
+      &quot;references&quot;: [],
+      &quot;cited_by&quot;: [],
+      &quot;is_seed_paper&quot;: true,
+      &quot;found_via&quot;: &quot;Q1&quot;,
+      &quot;citation_network&quot;: {
+        &quot;in_degree&quot;: 0,
+        &quot;out_degree&quot;: 0,
+        &quot;is_hub&quot;: false,
+        &quot;cluster&quot;: null
+      }
+    },
+    {
+      &quot;id&quot;: &quot;paper_034&quot;,
+      &quot;title&quot;: &quot;Anti-asthmatic effects of Angelica dahurica against ovalbumin-induced airway inflammation via upregulation of heme oxygenase-1.&quot;,
+      &quot;authors&quot;: [],
+      &quot;year&quot;: 2011,
+      &quot;journal&quot;: &quot;Food and chemical toxicology : an international journal published for the British Industrial Biological Research Association&quot;,
+      &quot;doi&quot;: &quot;10.1016/j.fct.2010.12.004&quot;,
+      &quot;url&quot;: &quot;https://pubmed.ncbi.nlm.nih.gov/21146576/&quot;,
+      &quot;abstract&quot;: &quot;Asthma is a chronic immune inflammatory disease characterized by variable airflow obstruction. The present study was undertaken to assess the effects of an Angelica dahurica Bentham et Hooker ethanolic extract (AD) on airway inflammation in an ovalbumin (OVA)-induced airway inflammation model. Mice that received AD displayed significantly lower airway eosinophilia, cytokine levels, including interleukin (IL)-4, IL-5, and tumor necrosis factor (TNF)-alpha levels, mucus production and immunoglobulin (Ig)E, compared with OVA-induced mice. In our experiments, AD treatment reduced airway inflammation and suppressed oxidative stress in the OVA-induced asthma model, partly via induction of heme oxygenase (HO)-1. The effects of AD on OVA-induced HO-1 induction were partially reversed by the HO-1 inhibitor, tin protoporphyrin (SnPP). Our results clearly indicate that AD is a suppressor of airway allergic inflammation, and may thus be effectively used as an anti-inflammatory drug in the treatment of asthma.&quot;,
+      &quot;citation_count&quot;: null,
+      &quot;sources_found_in&quot;: [
+        &quot;pubmed&quot;
+      ],
+      &quot;semantic_scholar_id&quot;: null,
+      &quot;openalex_id&quot;: null,
+      &quot;pubmed_id&quot;: &quot;21146576&quot;,
+      &quot;arxiv_id&quot;: null,
+      &quot;references&quot;: [],
+      &quot;cited_by&quot;: [],
+      &quot;is_seed_paper&quot;: false,
+      &quot;found_via&quot;: &quot;Q2&quot;,
+      &quot;citation_network&quot;: {
+        &quot;in_degree&quot;: 0,
+        &quot;out_degree&quot;: 0,
+        &quot;is_hub&quot;: false,
+        &quot;cluster&quot;: null
+      }
+    },
+    {
+      &quot;id&quot;: &quot;paper_035&quot;,
+      &quot;title&quot;: &quot;Lead compounds for anti-inflammatory drugs isolated from the plants of the traditional oriental medicine in Korea.&quot;,
+      &quot;authors&quot;: [],
+      &quot;year&quot;: 2008,
+      &quot;journal&quot;: &quot;Inflammation &amp; allergy drug targets&quot;,
+      &quot;doi&quot;: &quot;10.2174/187152808785748100&quot;,
+      &quot;url&quot;: &quot;https://pubmed.ncbi.nlm.nih.gov/18782027/&quot;,
+      &quot;abstract&quot;: &quot;Effects of compounds isolated from medicinal plants in Korea on prostaglandin E2 (PGE2) production in rat peritoneal macrophages were examined, and mechanism of action of the active constituents was analyzed. The active constituents were as follows; tectorigenin and tectoridin isolated from the rhizomes of Belamcanda chinensis, platycodin D isolated from the roots of Platycodon grandiflorum, imperatorin isolated from the roots of Angelica dahurica, and hyperin isolated from the roots of Acanthopanax chiisanensis. These compounds inhibit the induction of cyclooxygenase-2 (COX-2), thus inhibiting PGE2 production. The chemically synthesized chalcone derivative, 2'-hydroxy-4'-methoxychalcone, also inhibits PGE2 production by suppressing COX-2 induction. In contrast, taiwanin C isolated from the roots of Acanthopanax chiisanensis inhibited PGE2 production by direct inhibition of COX-1 and COX-2.&quot;,
+      &quot;citation_count&quot;: null,
+      &quot;sources_found_in&quot;: [
+        &quot;pubmed&quot;
+      ],
+      &quot;semantic_scholar_id&quot;: null,
+      &quot;openalex_id&quot;: null,
+      &quot;pubmed_id&quot;: &quot;18782027&quot;,
+      &quot;arxiv_id&quot;: null,
+      &quot;references&quot;: [],
+      &quot;cited_by&quot;: [],
+      &quot;is_seed_paper&quot;: false,
+      &quot;found_via&quot;: &quot;Q2&quot;,
+      &quot;citation_network&quot;: {
+        &quot;in_degree&quot;: 0,
+        &quot;out_degree&quot;: 0,
+        &quot;is_hub&quot;: false,
+        &quot;cluster&quot;: null
+      }
+    },
+    {
+      &quot;id&quot;: &quot;paper_036&quot;,
+      &quot;title&quot;: &quot;The prescriptions frequencies and patterns of Chinese herbal medicine for allergic rhinitis in Taiwan.&quot;,
+      &quot;authors&quot;: [],
+      &quot;year&quot;: 2006,
+      &quot;journal&quot;: &quot;Allergy&quot;,
+      &quot;doi&quot;: &quot;10.1111/j.1398-9995.2006.01152.x&quot;,
+      &quot;url&quot;: &quot;https://pubmed.ncbi.nlm.nih.gov/17002708/&quot;,
+      &quot;abstract&quot;: &quot;The evaluation of Chinese herbal medicines (CHM) to allergic rhinitis (AR) by large-scale pharmaco-epidemiological study is not ease found, although CHM had been reported to have potential effect for AR in some clinical trials. To explore the frequency and pattern of CHM prescriptions on AR, we have the study by analysing the population-based CHM database in Taiwan. The way for this study was linked and processed the complete traditional Chinese medicine database for Taiwanese recorded in the year 2002. The diagnosis of AR was extracted with the only single ICD-9 Code of 477 to calculate the frequency and pattern of prescriptions. Association rule was applied to analyse co-prescription of CHM for patients with AR. In the year 2002, among the 22 520 776 valid beneficiaries of the National Health Insurance, Taiwan, 914 612 subjects (3.8% of the total valid beneficiaries) have diagnosed AR. There were 35.6% of AR patients been treated by CHM. The peak age of AR patients treated by CHM was at the first decade (0-10). For the AR patients, the most common Chinese herbal formula prescription was Shin-yi-qing-fei-tang, or Angelica dahurica (Bai-zhi) for the single Chinese herb. While for the combination treatments the most common prescription was the two formulae, Xiao-qing-long-tang and Shin-yi-san. Because of the high utilization rate of the CHM treatment for AR, a large-scale randomized trial warrants further research for its efficacy and safety.&quot;,
+      &quot;citation_count&quot;: null,
+      &quot;sources_found_in&quot;: [
+        &quot;pubmed&quot;
+      ],
+      &quot;semantic_scholar_id&quot;: null,
+      &quot;openalex_id&quot;: null,
+      &quot;pubmed_id&quot;: &quot;17002708&quot;,
+      &quot;arxiv_id&quot;: null,
+      &quot;references&quot;: [],
+      &quot;cited_by&quot;: [],
+      &quot;is_seed_paper&quot;: false,
+      &quot;found_via&quot;: &quot;Q2&quot;,
+      &quot;citation_network&quot;: {
+        &quot;in_degree&quot;: 0,
+        &quot;out_degree&quot;: 0,
+        &quot;is_hub&quot;: false,
+        &quot;cluster&quot;: null
+      }
+    }
+  ]
+}</pre></main>
+
+</body>
+</html>

@@ -1,0 +1,1198 @@
+{
+ "B2RXH2": {
+  "ensembl": "ENSG00000235268",
+  "gene": "KDM4E"
+ },
+ "O00141": {
+  "ensembl": "ENSG00000118515",
+  "gene": "SGK1"
+ },
+ "O00167": {
+  "ensembl": "ENSG00000064655",
+  "gene": "EYA2"
+ },
+ "O00255": {
+  "ensembl": "ENSG00000133895",
+  "gene": "MEN1"
+ },
+ "O14757": {
+  "ensembl": "ENSG00000149554",
+  "gene": "CHEK1"
+ },
+ "O15118": {
+  "ensembl": "ENSG00000141458",
+  "gene": "NPC1"
+ },
+ "O15264": {
+  "ensembl": "ENSG00000156711",
+  "gene": "MAPK13"
+ },
+ "O15296": {
+  "ensembl": "ENSG00000179593",
+  "gene": "ALOX15B"
+ },
+ "O43451": {
+  "ensembl": "ENSG00000257335",
+  "gene": "MGAM"
+ },
+ "O43524": {
+  "ensembl": "ENSG00000118689",
+  "gene": "FOXO3"
+ },
+ "O43570": {
+  "ensembl": "ENSG00000074410",
+  "gene": "CA12"
+ },
+ "O60341": {
+  "ensembl": "ENSG00000004487",
+  "gene": "KDM1A"
+ },
+ "O75164": {
+  "ensembl": "ENSG00000066135",
+  "gene": "KDM4A"
+ },
+ "O75496": {
+  "ensembl": "ENSG00000112312",
+  "gene": "GMNN"
+ },
+ "O75582": {
+  "ensembl": "ENSG00000100784",
+  "gene": "RPS6KA5"
+ },
+ "O75604": {
+  "ensembl": "ENSG00000036672",
+  "gene": "USP2"
+ },
+ "O75762": {
+  "ensembl": "ENSG00000104321",
+  "gene": "TRPA1"
+ },
+ "O75828": {
+  "ensembl": "ENSG00000159231",
+  "gene": "CBR3"
+ },
+ "O75874": {
+  "ensembl": "ENSG00000138413",
+  "gene": "IDH1"
+ },
+ "O75908": {
+  "ensembl": "ENSG00000167780",
+  "gene": "SOAT2"
+ },
+ "O76074": {
+  "ensembl": "ENSG00000138735",
+  "gene": "PDE5A"
+ },
+ "O94782": {
+  "ensembl": "ENSG00000162607",
+  "gene": "USP1"
+ },
+ "O94925": {
+  "ensembl": "ENSG00000115419",
+  "gene": "GLS"
+ },
+ "O94956": {
+  "ensembl": "ENSG00000137491",
+  "gene": "SLCO2B1"
+ },
+ "O95342": {
+  "ensembl": "ENSG00000073734",
+  "gene": "ABCB11"
+ },
+ "O95398": {
+  "ensembl": "ENSG00000079337",
+  "gene": "RAPGEF3"
+ },
+ "P00352": {
+  "ensembl": "ENSG00000165092",
+  "gene": "ALDH1A1"
+ },
+ "P00390": {
+  "ensembl": "ENSG00000104687",
+  "gene": "GSR"
+ },
+ "P00519": {
+  "ensembl": "ENSG00000097007",
+  "gene": "ABL1"
+ },
+ "P00533": {
+  "ensembl": "ENSG00000146648",
+  "gene": "EGFR"
+ },
+ "P00734": {
+  "ensembl": "ENSG00000180210",
+  "gene": "F2"
+ },
+ "P00742": {
+  "ensembl": "ENSG00000126218",
+  "gene": "F10"
+ },
+ "P00915": {
+  "ensembl": "ENSG00000133742",
+  "gene": "CA1"
+ },
+ "P00918": {
+  "ensembl": "ENSG00000104267",
+  "gene": "CA2"
+ },
+ "P01106": {
+  "ensembl": "ENSG00000136997",
+  "gene": "MYC"
+ },
+ "P02545": {
+  "ensembl": "ENSG00000160789",
+  "gene": "LMNA"
+ },
+ "P02768": {
+  "ensembl": "ENSG00000163631",
+  "gene": "ALB"
+ },
+ "P03372": {
+  "ensembl": "ENSG00000091831",
+  "gene": "ESR1"
+ },
+ "P03956": {
+  "ensembl": "ENSG00000196611",
+  "gene": "MMP1"
+ },
+ "P04035": {
+  "ensembl": "ENSG00000113161",
+  "gene": "HMGCR"
+ },
+ "P04054": {
+  "ensembl": "ENSG00000170890",
+  "gene": "PLA2G1B"
+ },
+ "P04062": {
+  "ensembl": "ENSG00000177628",
+  "gene": "GBA1"
+ },
+ "P04150": {
+  "ensembl": "ENSG00000113580",
+  "gene": "NR3C1"
+ },
+ "P04626": {
+  "ensembl": "ENSG00000141736",
+  "gene": "ERBB2"
+ },
+ "P04637": {
+  "ensembl": "ENSG00000141510",
+  "gene": "TP53"
+ },
+ "P04792": {
+  "ensembl": "ENSG00000106211",
+  "gene": "HSPB1"
+ },
+ "P05067": {
+  "ensembl": "ENSG00000142192",
+  "gene": "APP"
+ },
+ "P05412": {
+  "ensembl": "ENSG00000177606",
+  "gene": "JUN"
+ },
+ "P06239": {
+  "ensembl": "ENSG00000182866",
+  "gene": "LCK"
+ },
+ "P06241": {
+  "ensembl": "ENSG00000010810",
+  "gene": "FYN"
+ },
+ "P06276": {
+  "ensembl": "ENSG00000114200",
+  "gene": "BCHE"
+ },
+ "P06401": {
+  "ensembl": "ENSG00000082175",
+  "gene": "PGR"
+ },
+ "P06493": {
+  "ensembl": "ENSG00000170312",
+  "gene": "CDK1"
+ },
+ "P06746": {
+  "ensembl": "ENSG00000070501",
+  "gene": "POLB"
+ },
+ "P07339": {
+  "ensembl": "ENSG00000117984",
+  "gene": "CTSD"
+ },
+ "P07451": {
+  "ensembl": "ENSG00000164879",
+  "gene": "CA3"
+ },
+ "P07550": {
+  "ensembl": "ENSG00000169252",
+  "gene": "ADRB2"
+ },
+ "P07711": {
+  "ensembl": "ENSG00000135047",
+  "gene": "CTSL"
+ },
+ "P07900": {
+  "ensembl": "ENSG00000080824",
+  "gene": "HSP90AA1"
+ },
+ "P08047": {
+  "ensembl": "ENSG00000185591",
+  "gene": "SP1"
+ },
+ "P08172": {
+  "ensembl": "ENSG00000181072",
+  "gene": "CHRM2"
+ },
+ "P08173": {
+  "ensembl": "ENSG00000180720",
+  "gene": "CHRM4"
+ },
+ "P08236": {
+  "ensembl": "ENSG00000169919",
+  "gene": "GUSB"
+ },
+ "P08238": {
+  "ensembl": "ENSG00000096384",
+  "gene": "HSP90AB1"
+ },
+ "P08246": {
+  "ensembl": "ENSG00000197561",
+  "gene": "ELANE"
+ },
+ "P08311": {
+  "ensembl": "ENSG00000100448",
+  "gene": "CTSG"
+ },
+ "P08575": {
+  "ensembl": "ENSG00000081237",
+  "gene": "PTPRC"
+ },
+ "P08581": {
+  "ensembl": "ENSG00000105976",
+  "gene": "MET"
+ },
+ "P08588": {
+  "ensembl": "ENSG00000043591",
+  "gene": "ADRB1"
+ },
+ "P08908": {
+  "ensembl": "ENSG00000178394",
+  "gene": "HTR1A"
+ },
+ "P08912": {
+  "ensembl": "ENSG00000184984",
+  "gene": "CHRM5"
+ },
+ "P08913": {
+  "ensembl": "ENSG00000150594",
+  "gene": "ADRA2A"
+ },
+ "P09917": {
+  "ensembl": "ENSG00000012779",
+  "gene": "ALOX5"
+ },
+ "P09960": {
+  "ensembl": "ENSG00000111144",
+  "gene": "LTA4H"
+ },
+ "P0DMS8": {
+  "ensembl": "ENSG00000282608",
+  "gene": "ADORA3"
+ },
+ "P0DP23": {
+  "ensembl": "ENSG00000143933",
+  "gene": "CALM1"
+ },
+ "P0DUB6": {
+  "ensembl": "ENSG00000174876",
+  "gene": "AMY1A"
+ },
+ "P10145": {
+  "ensembl": "ENSG00000169429",
+  "gene": "CXCL8"
+ },
+ "P10253": {
+  "ensembl": "ENSG00000171298",
+  "gene": "GAA"
+ },
+ "P10275": {
+  "ensembl": "ENSG00000169083",
+  "gene": "AR"
+ },
+ "P10636": {
+  "ensembl": "ENSG00000186868",
+  "gene": "MAPT"
+ },
+ "P10696": {
+  "ensembl": "ENSG00000163286",
+  "gene": "ALPG"
+ },
+ "P10828": {
+  "ensembl": "ENSG00000151090",
+  "gene": "THRB"
+ },
+ "P11021": {
+  "ensembl": "ENSG00000044574",
+  "gene": "HSPA5"
+ },
+ "P11169": {
+  "ensembl": "ENSG00000059804",
+  "gene": "SLC2A3"
+ },
+ "P11229": {
+  "ensembl": "ENSG00000168539",
+  "gene": "CHRM1"
+ },
+ "P11309": {
+  "ensembl": "ENSG00000137193",
+  "gene": "PIM1"
+ },
+ "P11387": {
+  "ensembl": "ENSG00000198900",
+  "gene": "TOP1"
+ },
+ "P11388": {
+  "ensembl": "ENSG00000131747",
+  "gene": "TOP2A"
+ },
+ "P11413": {
+  "ensembl": "ENSG00000160211",
+  "gene": "G6PD"
+ },
+ "P11473": {
+  "ensembl": "ENSG00000111424",
+  "gene": "VDR"
+ },
+ "P11511": {
+  "ensembl": "ENSG00000137869",
+  "gene": "CYP19A1"
+ },
+ "P11802": {
+  "ensembl": "ENSG00000135446",
+  "gene": "CDK4"
+ },
+ "P11926": {
+  "ensembl": "ENSG00000115758",
+  "gene": "ODC1"
+ },
+ "P12821": {
+  "ensembl": "ENSG00000159640",
+  "gene": "ACE"
+ },
+ "P12931": {
+  "ensembl": "ENSG00000197122",
+  "gene": "SRC"
+ },
+ "P13945": {
+  "ensembl": "ENSG00000188778",
+  "gene": "ADRB3"
+ },
+ "P14061": {
+  "ensembl": "ENSG00000108786",
+  "gene": "HSD17B1"
+ },
+ "P14151": {
+  "ensembl": "ENSG00000188404",
+  "gene": "SELL"
+ },
+ "P14416": {
+  "ensembl": "ENSG00000149295",
+  "gene": "DRD2"
+ },
+ "P14679": {
+  "ensembl": "ENSG00000077498",
+  "gene": "TYR"
+ },
+ "P14780": {
+  "ensembl": "ENSG00000100985",
+  "gene": "MMP9"
+ },
+ "P14867": {
+  "ensembl": "ENSG00000022355",
+  "gene": "GABRA1"
+ },
+ "P15121": {
+  "ensembl": "ENSG00000085662",
+  "gene": "AKR1B1"
+ },
+ "P15428": {
+  "ensembl": "ENSG00000164120",
+  "gene": "HPGD"
+ },
+ "P16050": {
+  "ensembl": "ENSG00000161905",
+  "gene": "ALOX15"
+ },
+ "P16083": {
+  "ensembl": "ENSG00000124588",
+  "gene": "NQO2"
+ },
+ "P16109": {
+  "ensembl": "ENSG00000174175",
+  "gene": "SELP"
+ },
+ "P16152": {
+  "ensembl": "ENSG00000159228",
+  "gene": "CBR1"
+ },
+ "P16389": {
+  "ensembl": "ENSG00000177301",
+  "gene": "KCNA2"
+ },
+ "P16473": {
+  "ensembl": "ENSG00000165409",
+  "gene": "TSHR"
+ },
+ "P16581": {
+  "ensembl": "ENSG00000007908",
+  "gene": "SELE"
+ },
+ "P17252": {
+  "ensembl": "ENSG00000154229",
+  "gene": "PRKCA"
+ },
+ "P17538": {
+  "ensembl": "ENSG00000168925",
+  "gene": "CTRB1"
+ },
+ "P17658": {
+  "ensembl": "ENSG00000151079",
+  "gene": "KCNA6"
+ },
+ "P17948": {
+  "ensembl": "ENSG00000102755",
+  "gene": "FLT1"
+ },
+ "P18031": {
+  "ensembl": "ENSG00000196396",
+  "gene": "PTPN1"
+ },
+ "P18054": {
+  "ensembl": "ENSG00000108839",
+  "gene": "ALOX12"
+ },
+ "P18089": {
+  "ensembl": "ENSG00000274286",
+  "gene": "ADRA2B"
+ },
+ "P18825": {
+  "ensembl": "ENSG00000184160",
+  "gene": "ADRA2C"
+ },
+ "P19838": {
+  "ensembl": "ENSG00000109320",
+  "gene": "NFKB1"
+ },
+ "P20309": {
+  "ensembl": "ENSG00000133019",
+  "gene": "CHRM3"
+ },
+ "P21397": {
+  "ensembl": "ENSG00000189221",
+  "gene": "MAOA"
+ },
+ "P21452": {
+  "ensembl": "ENSG00000075073",
+  "gene": "TACR2"
+ },
+ "P21554": {
+  "ensembl": "ENSG00000118432",
+  "gene": "CNR1"
+ },
+ "P21728": {
+  "ensembl": "ENSG00000184845",
+  "gene": "DRD1"
+ },
+ "P21731": {
+  "ensembl": "ENSG00000006638",
+  "gene": "TBXA2R"
+ },
+ "P21917": {
+  "ensembl": "ENSG00000069696",
+  "gene": "DRD4"
+ },
+ "P22001": {
+  "ensembl": "ENSG00000177272",
+  "gene": "KCNA3"
+ },
+ "P22083": {
+  "ensembl": "ENSG00000196371",
+  "gene": "FUT4"
+ },
+ "P22303": {
+  "ensembl": "ENSG00000087085",
+  "gene": "ACHE"
+ },
+ "P22460": {
+  "ensembl": "ENSG00000130037",
+  "gene": "KCNA5"
+ },
+ "P22748": {
+  "ensembl": "ENSG00000167434",
+  "gene": "CA4"
+ },
+ "P23219": {
+  "ensembl": "ENSG00000095303",
+  "gene": "PTGS1"
+ },
+ "P23280": {
+  "ensembl": "ENSG00000131686",
+  "gene": "CA6"
+ },
+ "P23443": {
+  "ensembl": "ENSG00000108443",
+  "gene": "RPS6KB1"
+ },
+ "P23975": {
+  "ensembl": "ENSG00000103546",
+  "gene": "SLC6A2"
+ },
+ "P24557": {
+  "ensembl": "ENSG00000059377",
+  "gene": "TBXAS1"
+ },
+ "P24941": {
+  "ensembl": "ENSG00000123374",
+  "gene": "CDK2"
+ },
+ "P25021": {
+  "ensembl": "ENSG00000113749",
+  "gene": "HRH2"
+ },
+ "P25024": {
+  "ensembl": "ENSG00000163464",
+  "gene": "CXCR1"
+ },
+ "P25025": {
+  "ensembl": "ENSG00000180871",
+  "gene": "CXCR2"
+ },
+ "P25100": {
+  "ensembl": "ENSG00000171873",
+  "gene": "ADRA1D"
+ },
+ "P25101": {
+  "ensembl": "ENSG00000151617",
+  "gene": "EDNRA"
+ },
+ "P25103": {
+  "ensembl": "ENSG00000115353",
+  "gene": "TACR1"
+ },
+ "P25105": {
+  "ensembl": "ENSG00000169403",
+  "gene": "PTAFR"
+ },
+ "P25929": {
+  "ensembl": "ENSG00000164128",
+  "gene": "NPY1R"
+ },
+ "P27338": {
+  "ensembl": "ENSG00000069535",
+  "gene": "MAOB"
+ },
+ "P27361": {
+  "ensembl": "ENSG00000102882",
+  "gene": "MAPK3"
+ },
+ "P27487": {
+  "ensembl": "ENSG00000197635",
+  "gene": "DPP4"
+ },
+ "P27695": {
+  "ensembl": "ENSG00000100823",
+  "gene": "APEX1"
+ },
+ "P27815": {
+  "ensembl": "ENSG00000065989",
+  "gene": "PDE4A"
+ },
+ "P27986": {
+  "ensembl": "ENSG00000145675",
+  "gene": "PIK3R1"
+ },
+ "P28074": {
+  "ensembl": "ENSG00000100804",
+  "gene": "PSMB5"
+ },
+ "P28223": {
+  "ensembl": "ENSG00000102468",
+  "gene": "HTR2A"
+ },
+ "P28335": {
+  "ensembl": "ENSG00000147246",
+  "gene": "HTR2C"
+ },
+ "P28482": {
+  "ensembl": "ENSG00000100030",
+  "gene": "MAPK1"
+ },
+ "P28845": {
+  "ensembl": "ENSG00000117594",
+  "gene": "HSD11B1"
+ },
+ "P28907": {
+  "ensembl": "ENSG00000004468",
+  "gene": "CD38"
+ },
+ "P29274": {
+  "ensembl": "ENSG00000128271",
+  "gene": "ADORA2A"
+ },
+ "P29466": {
+  "ensembl": "ENSG00000137752",
+  "gene": "CASP1"
+ },
+ "P30411": {
+  "ensembl": "ENSG00000168398",
+  "gene": "BDKRB2"
+ },
+ "P30542": {
+  "ensembl": "ENSG00000163485",
+  "gene": "ADORA1"
+ },
+ "P30988": {
+  "ensembl": "ENSG00000004948",
+  "gene": "CALCR"
+ },
+ "P31645": {
+  "ensembl": "ENSG00000108576",
+  "gene": "SLC6A4"
+ },
+ "P31749": {
+  "ensembl": "ENSG00000142208",
+  "gene": "AKT1"
+ },
+ "P32238": {
+  "ensembl": "ENSG00000163394",
+  "gene": "CCKAR"
+ },
+ "P32241": {
+  "ensembl": "ENSG00000114812",
+  "gene": "VIPR1"
+ },
+ "P32245": {
+  "ensembl": "ENSG00000166603",
+  "gene": "MC4R"
+ },
+ "P33032": {
+  "ensembl": "ENSG00000176136",
+  "gene": "MC5R"
+ },
+ "P33527": {
+  "ensembl": "ENSG00000103222",
+  "gene": "ABCC1"
+ },
+ "P34969": {
+  "ensembl": "ENSG00000148680",
+  "gene": "HTR7"
+ },
+ "P35218": {
+  "ensembl": "ENSG00000174990",
+  "gene": "CA5A"
+ },
+ "P35236": {
+  "ensembl": "ENSG00000143851",
+  "gene": "PTPN7"
+ },
+ "P35348": {
+  "ensembl": "ENSG00000120907",
+  "gene": "ADRA1A"
+ },
+ "P35354": {
+  "ensembl": "ENSG00000073756",
+  "gene": "PTGS2"
+ },
+ "P35367": {
+  "ensembl": "ENSG00000196639",
+  "gene": "HRH1"
+ },
+ "P35372": {
+  "ensembl": "ENSG00000112038",
+  "gene": "OPRM1"
+ },
+ "P35462": {
+  "ensembl": "ENSG00000151577",
+  "gene": "DRD3"
+ },
+ "P35610": {
+  "ensembl": "ENSG00000057252",
+  "gene": "SOAT1"
+ },
+ "P35869": {
+  "ensembl": "ENSG00000106546",
+  "gene": "AHR"
+ },
+ "P35968": {
+  "ensembl": "ENSG00000128052",
+  "gene": "KDR"
+ },
+ "P37059": {
+  "ensembl": "ENSG00000086696",
+  "gene": "HSD17B2"
+ },
+ "P37231": {
+  "ensembl": "ENSG00000132170",
+  "gene": "PPARG"
+ },
+ "P37288": {
+  "ensembl": "ENSG00000166148",
+  "gene": "AVPR1A"
+ },
+ "P37840": {
+  "ensembl": "ENSG00000145335",
+  "gene": "SNCA"
+ },
+ "P41143": {
+  "ensembl": "ENSG00000116329",
+  "gene": "OPRD1"
+ },
+ "P41145": {
+  "ensembl": "ENSG00000082556",
+  "gene": "OPRK1"
+ },
+ "P41595": {
+  "ensembl": "ENSG00000135914",
+  "gene": "HTR2B"
+ },
+ "P41597": {
+  "ensembl": "ENSG00000121807",
+  "gene": "CCR2"
+ },
+ "P41968": {
+  "ensembl": "ENSG00000124089",
+  "gene": "MC3R"
+ },
+ "P42226": {
+  "ensembl": "ENSG00000166888",
+  "gene": "STAT6"
+ },
+ "P42345": {
+  "ensembl": "ENSG00000198793",
+  "gene": "MTOR"
+ },
+ "P42858": {
+  "ensembl": "ENSG00000197386",
+  "gene": "HTT"
+ },
+ "P43166": {
+  "ensembl": "ENSG00000168748",
+  "gene": "CA7"
+ },
+ "P43220": {
+  "ensembl": "ENSG00000112164",
+  "gene": "GLP1R"
+ },
+ "P45983": {
+  "ensembl": "ENSG00000107643",
+  "gene": "MAPK8"
+ },
+ "P46063": {
+  "ensembl": "ENSG00000004700",
+  "gene": "RECQL"
+ },
+ "P47870": {
+  "ensembl": "ENSG00000145864",
+  "gene": "GABRB2"
+ },
+ "P47989": {
+  "ensembl": "ENSG00000158125",
+  "gene": "XDH"
+ },
+ "P48147": {
+  "ensembl": "ENSG00000085377",
+  "gene": "PREP"
+ },
+ "P48547": {
+  "ensembl": "ENSG00000129159",
+  "gene": "KCNC1"
+ },
+ "P49137": {
+  "ensembl": "ENSG00000162889",
+  "gene": "MAPKAPK2"
+ },
+ "P49146": {
+  "ensembl": "ENSG00000185149",
+  "gene": "NPY2R"
+ },
+ "P49798": {
+  "ensembl": "ENSG00000117152",
+  "gene": "RGS4"
+ },
+ "P49840": {
+  "ensembl": "ENSG00000105723",
+  "gene": "GSK3A"
+ },
+ "P49841": {
+  "ensembl": "ENSG00000082701",
+  "gene": "GSK3B"
+ },
+ "P50052": {
+  "ensembl": "ENSG00000180772",
+  "gene": "AGTR2"
+ },
+ "P50406": {
+  "ensembl": "ENSG00000158748",
+  "gene": "HTR6"
+ },
+ "P51151": {
+  "ensembl": "ENSG00000123595",
+  "gene": "RAB9A"
+ },
+ "P51449": {
+  "ensembl": "ENSG00000143365",
+  "gene": "RORC"
+ },
+ "P51452": {
+  "ensembl": "ENSG00000108861",
+  "gene": "DUSP3"
+ },
+ "P51570": {
+  "ensembl": "ENSG00000108479",
+  "gene": "GALK1"
+ },
+ "P51679": {
+  "ensembl": "ENSG00000183813",
+  "gene": "CCR4"
+ },
+ "P51681": {
+  "ensembl": "ENSG00000160791",
+  "gene": "CCR5"
+ },
+ "P53350": {
+  "ensembl": "ENSG00000166851",
+  "gene": "PLK1"
+ },
+ "P53778": {
+  "ensembl": "ENSG00000188130",
+  "gene": "MAPK12"
+ },
+ "P54132": {
+  "ensembl": "ENSG00000197299",
+  "gene": "BLM"
+ },
+ "P55789": {
+  "ensembl": "ENSG00000127554",
+  "gene": "GFER"
+ },
+ "P56817": {
+  "ensembl": "ENSG00000186318",
+  "gene": "BACE1"
+ },
+ "P58335": {
+  "ensembl": "ENSG00000163297",
+  "gene": "ANTXR2"
+ },
+ "P59534": {
+  "ensembl": "ENSG00000236398",
+  "gene": "TAS2R39"
+ },
+ "P63092": {
+  "ensembl": "ENSG00000087460",
+  "gene": "GNAS"
+ },
+ "P68400": {
+  "ensembl": "ENSG00000101266",
+  "gene": "CSNK2A1"
+ },
+ "P69905": {
+  "ensembl": "ENSG00000188536",
+  "gene": "HBA1"
+ },
+ "P78536": {
+  "ensembl": "ENSG00000151694",
+  "gene": "ADAM17"
+ },
+ "P80365": {
+  "ensembl": "ENSG00000176387",
+  "gene": "HSD11B2"
+ },
+ "P83916": {
+  "ensembl": "ENSG00000108468",
+  "gene": "CBX1"
+ },
+ "P84022": {
+  "ensembl": "ENSG00000166949",
+  "gene": "SMAD3"
+ },
+ "Q00534": {
+  "ensembl": "ENSG00000105810",
+  "gene": "CDK6"
+ },
+ "Q00535": {
+  "ensembl": "ENSG00000164885",
+  "gene": "CDK5"
+ },
+ "Q00613": {
+  "ensembl": "ENSG00000185122",
+  "gene": "HSF1"
+ },
+ "Q00796": {
+  "ensembl": "ENSG00000140263",
+  "gene": "SORD"
+ },
+ "Q01196": {
+  "ensembl": "ENSG00000159216",
+  "gene": "RUNX1"
+ },
+ "Q01453": {
+  "ensembl": "ENSG00000109099",
+  "gene": "PMP22"
+ },
+ "Q01959": {
+  "ensembl": "ENSG00000142319",
+  "gene": "SLC6A3"
+ },
+ "Q02880": {
+  "ensembl": "ENSG00000077097",
+  "gene": "TOP2B"
+ },
+ "Q03164": {
+  "ensembl": "ENSG00000118058",
+  "gene": "KMT2A"
+ },
+ "Q03181": {
+  "ensembl": "ENSG00000112033",
+  "gene": "PPARD"
+ },
+ "Q03405": {
+  "ensembl": "ENSG00000011422",
+  "gene": "PLAUR"
+ },
+ "Q03431": {
+  "ensembl": "ENSG00000160801",
+  "gene": "PTH1R"
+ },
+ "Q04760": {
+  "ensembl": "ENSG00000124767",
+  "gene": "GLO1"
+ },
+ "Q07817": {
+  "ensembl": "ENSG00000171552",
+  "gene": "BCL2L1"
+ },
+ "Q07869": {
+  "ensembl": "ENSG00000186951",
+  "gene": "PPARA"
+ },
+ "Q08209": {
+  "ensembl": "ENSG00000138814",
+  "gene": "PPP3CA"
+ },
+ "Q09470": {
+  "ensembl": "ENSG00000111262",
+  "gene": "KCNA1"
+ },
+ "Q10471": {
+  "ensembl": "ENSG00000143641",
+  "gene": "GALNT2"
+ },
+ "Q11130": {
+  "ensembl": "ENSG00000180549",
+  "gene": "FUT7"
+ },
+ "Q12809": {
+  "ensembl": "ENSG00000055118",
+  "gene": "KCNH2"
+ },
+ "Q13093": {
+  "ensembl": "ENSG00000146070",
+  "gene": "PLA2G7"
+ },
+ "Q13148": {
+  "ensembl": "ENSG00000120948",
+  "gene": "TARDBP"
+ },
+ "Q13526": {
+  "ensembl": "ENSG00000127445",
+  "gene": "PIN1"
+ },
+ "Q14432": {
+  "ensembl": "ENSG00000172572",
+  "gene": "PDE3A"
+ },
+ "Q14974": {
+  "ensembl": "ENSG00000108424",
+  "gene": "KPNB1"
+ },
+ "Q15118": {
+  "ensembl": "ENSG00000152256",
+  "gene": "PDK1"
+ },
+ "Q15759": {
+  "ensembl": "ENSG00000185386",
+  "gene": "MAPK11"
+ },
+ "Q16236": {
+  "ensembl": "ENSG00000116044",
+  "gene": "NFE2L2"
+ },
+ "Q16539": {
+  "ensembl": "ENSG00000112062",
+  "gene": "MAPK14"
+ },
+ "Q16637": {
+  "ensembl": "ENSG00000172062",
+  "gene": "SMN1"
+ },
+ "Q16665": {
+  "ensembl": "ENSG00000100644",
+  "gene": "HIF1A"
+ },
+ "Q16790": {
+  "ensembl": "ENSG00000107159",
+  "gene": "CA9"
+ },
+ "Q6W5P4": {
+  "ensembl": "ENSG00000187258",
+  "gene": "NPSR1"
+ },
+ "Q86VL8": {
+  "ensembl": "ENSG00000180638",
+  "gene": "SLC47A2"
+ },
+ "Q8IUX4": {
+  "ensembl": "ENSG00000128394",
+  "gene": "APOBEC3F"
+ },
+ "Q8IW41": {
+  "ensembl": "ENSG00000089022",
+  "gene": "MAPKAPK5"
+ },
+ "Q8IXJ6": {
+  "ensembl": "ENSG00000068903",
+  "gene": "SIRT2"
+ },
+ "Q8N1Q1": {
+  "ensembl": "ENSG00000185015",
+  "gene": "CA13"
+ },
+ "Q92731": {
+  "ensembl": "ENSG00000140009",
+  "gene": "ESR2"
+ },
+ "Q92830": {
+  "ensembl": "ENSG00000108773",
+  "gene": "KAT2A"
+ },
+ "Q92887": {
+  "ensembl": "ENSG00000023839",
+  "gene": "ABCC2"
+ },
+ "Q96EB6": {
+  "ensembl": "ENSG00000096717",
+  "gene": "SIRT1"
+ },
+ "Q96FL8": {
+  "ensembl": "ENSG00000142494",
+  "gene": "SLC47A1"
+ },
+ "Q96KQ7": {
+  "ensembl": "ENSG00000204371",
+  "gene": "EHMT2"
+ },
+ "Q96QE3": {
+  "ensembl": "ENSG00000176208",
+  "gene": "ATAD5"
+ },
+ "Q96RI1": {
+  "ensembl": "ENSG00000012504",
+  "gene": "NR1H4"
+ },
+ "Q99549": {
+  "ensembl": "ENSG00000196199",
+  "gene": "MPHOSPH8"
+ },
+ "Q99700": {
+  "ensembl": "ENSG00000204842",
+  "gene": "ATXN2"
+ },
+ "Q99714": {
+  "ensembl": "ENSG00000072506",
+  "gene": "HSD17B10"
+ },
+ "Q99720": {
+  "ensembl": "ENSG00000147955",
+  "gene": "SIGMAR1"
+ },
+ "Q99895": {
+  "ensembl": "ENSG00000162438",
+  "gene": "CTRC"
+ },
+ "Q9NPD5": {
+  "ensembl": "ENSG00000111700",
+  "gene": "SLCO1B3"
+ },
+ "Q9NPH5": {
+  "ensembl": "ENSG00000086991",
+  "gene": "NOX4"
+ },
+ "Q9NR56": {
+  "ensembl": "ENSG00000152601",
+  "gene": "MBNL1"
+ },
+ "Q9NTG7": {
+  "ensembl": "ENSG00000142082",
+  "gene": "SIRT3"
+ },
+ "Q9NUW8": {
+  "ensembl": "ENSG00000042088",
+  "gene": "TDP1"
+ },
+ "Q9NWT6": {
+  "ensembl": "ENSG00000166135",
+  "gene": "HIF1AN"
+ },
+ "Q9NZ45": {
+  "ensembl": "ENSG00000122873",
+  "gene": "CISD1"
+ },
+ "Q9UBN7": {
+  "ensembl": "ENSG00000094631",
+  "gene": "HDAC6"
+ },
+ "Q9UBT6": {
+  "ensembl": "ENSG00000122008",
+  "gene": "POLK"
+ },
+ "Q9UIF8": {
+  "ensembl": "ENSG00000123636",
+  "gene": "BAZ2B"
+ },
+ "Q9ULX7": {
+  "ensembl": "ENSG00000118298",
+  "gene": "CA14"
+ },
+ "Q9UNA4": {
+  "ensembl": "ENSG00000101751",
+  "gene": "POLI"
+ },
+ "Q9Y253": {
+  "ensembl": "ENSG00000170734",
+  "gene": "POLH"
+ },
+ "Q9Y271": {
+  "ensembl": "ENSG00000173198",
+  "gene": "CYSLTR1"
+ },
+ "Q9Y2D0": {
+  "ensembl": "ENSG00000169239",
+  "gene": "CA5B"
+ },
+ "Q9Y3R4": {
+  "ensembl": "ENSG00000115488",
+  "gene": "NEU2"
+ },
+ "Q9Y3Z3": {
+  "ensembl": "ENSG00000101347",
+  "gene": "SAMHD1"
+ },
+ "Q9Y5N1": {
+  "ensembl": "ENSG00000101180",
+  "gene": "HRH3"
+ },
+ "Q9Y6L6": {
+  "ensembl": "ENSG00000134538",
+  "gene": "SLCO1B1"
+ }
+}

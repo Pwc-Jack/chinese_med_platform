@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>screening_calibration_report.md</title>
+<style>:root{--brand:#d04a02;--bg:#f5f4f2;--surface:#fff;--surface-2:#faf9f8;--border:#e8e6e3;
+  --border-strong:#d1cecb;--neutral-bg:#f0efed;--text:#2d2d2d;--text-2:#545454;--text-3:#8c8c8c;
+  --mono:"SF Mono","JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);line-height:1.6;
+  font-family:"Inter","PingFang TC","Microsoft JhengHei","Noto Sans TC",system-ui,sans-serif}
+header{background:var(--surface);border-bottom:1px solid var(--border);padding:14px 24px;
+  display:flex;align-items:center;gap:16px;flex-wrap:wrap;position:sticky;top:0;z-index:5}
+.tag{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--text-3)}
+h1.fname{margin:2px 0 0;font-size:17px;font-weight:650;word-break:break-all}
+.path{font-size:12px;color:var(--text-3);word-break:break-all;margin-top:3px}
+.spacer{margin-left:auto}
+a.btn,button.btn{display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:7px;
+  background:var(--brand);color:#fff;text-decoration:none;font-size:13px;font-weight:550;
+  white-space:nowrap;border:none;cursor:pointer;font-family:inherit}
+.seg{display:flex;border:1px solid var(--border-strong);border-radius:7px;overflow:hidden}
+.seg button{background:var(--surface);color:var(--text-2);border:none;padding:7px 14px;
+  font-size:13px;font-family:inherit;cursor:pointer}
+.seg button+button{border-left:1px solid var(--border)}
+.seg button.on{background:var(--brand);color:#fff}
+main{padding:28px 24px 64px;max-width:960px;margin:0 auto}
+.note{background:#fdf2e0;border:1px solid #f3d9a8;color:#8a5a00;border-radius:8px;
+  padding:11px 15px;font-size:13px;margin-bottom:18px}
+
+/* 原始碼檢視 */
+pre.raw{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:20px;
+  overflow-x:auto;font-size:12.5px;line-height:1.65;white-space:pre-wrap;word-break:break-word;
+  font-family:var(--mono)}
+
+/* 閱讀檢視（比照 app 的 .md-body） */
+.md-body{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:32px 36px}
+.md-body>:first-child{margin-top:0}
+.md-body h1{font-size:23px;margin:22px 0 10px}
+.md-body h2{font-size:18px;margin:22px 0 8px;padding-bottom:6px;border-bottom:1px solid var(--border)}
+.md-body h3{font-size:15.5px;margin:18px 0 6px}
+.md-body h4,.md-body h5,.md-body h6{font-size:14px;margin:14px 0 4px}
+.md-body p{margin:0 0 11px;color:var(--text-2)}
+.md-body ul,.md-body ol{margin:8px 0 12px;padding-left:24px;color:var(--text-2)}
+.md-body li{margin:4px 0}
+.md-body blockquote{border-left:3px solid var(--border-strong);margin:12px 0;padding:8px 16px;
+  color:var(--text-3);background:var(--surface-2);border-radius:0 8px 8px 0}
+.md-body hr{border:none;border-top:1px solid var(--border);margin:22px 0}
+.md-body a{color:var(--brand);text-decoration:underline}
+.md-body code{font-family:var(--mono);font-size:.88em;background:var(--neutral-bg);
+  padding:1px 5px;border-radius:4px}
+.md-body pre.code-block{background:#0f1729;color:#e6edf7;padding:14px 16px;border-radius:8px;
+  overflow:auto;font-family:var(--mono);font-size:12px;margin:12px 0;line-height:1.6}
+.md-body pre.code-block code{background:none;padding:0;color:inherit}
+.md-body .table-wrap{overflow-x:auto;margin:12px 0}
+.md-body table.tbl{width:100%;border-collapse:collapse;font-size:13px}
+.md-body table.tbl th,.md-body table.tbl td{border:1px solid var(--border);padding:7px 11px;
+  text-align:left;vertical-align:top}
+.md-body table.tbl th{background:var(--surface-2);font-weight:600;white-space:nowrap}
+.md-body table.tbl tr:nth-child(even) td{background:#fcfcfb}
+
+/* 兩種檢視切換 */
+body:not(.raw-mode) #raw{display:none}
+body.raw-mode #read{display:none}
+
+ul.files{list-style:none;padding:0;margin:0;background:var(--surface);
+  border:1px solid var(--border);border-radius:10px;overflow:hidden}
+ul.files li{border-bottom:1px solid var(--border)}
+ul.files li:last-child{border-bottom:none}
+ul.files a{display:flex;gap:12px;padding:11px 18px;text-decoration:none;color:var(--text);font-size:13.5px}
+ul.files a:hover{background:var(--bg)}
+ul.files .sz{margin-left:auto;color:var(--text-3);font-size:12px}</style>
+</head>
+<body>
+<header><div>
+      <div class="tag">來源檔案 · 9.2 KB</div>
+      <h1 class="fname">screening_calibration_report.md</h1>
+      <div class="path">Research/20260709_chinese_medicine_demo/20260714_ad-pathogenesis-batch/data</div>
+    </div><div class="spacer"></div><div class="seg">
+      <button id="t-read" class="on" type="button">閱讀</button>
+      <button id="t-raw" type="button">原始碼</button>
+    </div><a class="btn" href="screening_calibration_report.md" download>下載原始檔</a></header>
+<main>
+<div id="read" class="md-body"><h1>Screening Calibration Audit Report</h1><p><strong>Session:</strong> 20260714_ad-pathogenesis-batch<br><strong>Scope:</strong> Full re-audit of chunk 2 (58 papers) and chunk 6 (57 papers); 10-paper random spot-checks of chunks 1, 3, 4, 5 (40 papers). Anchor calibration set of 12 papers spanning all four chunks.<br><strong>Rubric:</strong> relevance (1-5, weight 0.50) + quality (1-5, weight 0.30) + recency_impact (1-5, weight 0.20) → composite. Included ≥3.5, borderline 3.0-3.49, excluded &lt;3.0.</p><h2>Headline verdict</h2><p><strong>The suspected inter-rater drift is NOT confirmed as a leniency/strictness artifact.</strong> The 32%-67% inclusion-rate spread across the six chunks is explained almost entirely by genuine differences in paper content between chunks, not by reviewers applying different standards. Full independent re-scoring of all 115 chunk-2/chunk-6 papers, plus 40 spot-checked papers from the other four chunks, found the original scores well-calibrated: agreement was near-total in chunk 2, and in chunk 6 the handful of genuine disagreements (5 of 57 papers) split roughly evenly between "should have scored higher" and "should have scored lower," which is consistent with ordinary single-rater noise rather than a systematic strictness bias.</p><h2>Calibration anchor (12 papers, reasoning summary)</h2><p>Selected to span clear-include / borderline / clear-exclude across chunks 1, 2, 4, 6, with emphasis on chunk 2 and chunk 6:</p>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>Paper</th><th>Chunk</th><th>Orig. comp.</th><th>My independent comp.</th><th>Verdict</th></tr></thead><tbody><tr><td>paper_062 (JAK signaling in AD pathology, JACI)</td><td>2</td><td>5.0 included</td><td>5.0</td><td>Confirmed — textbook red_sea match</td></tr><tr><td>paper_075 (Viola yedoensis DNCB AD, JAK2/STAT3)</td><td>2</td><td>3.7 included</td><td>3.7</td><td>Confirmed — genuine red_sea pathway data</td></tr><tr><td>paper_112 (Myricetin DNCB AD, JAK1/JAK2/STAT1/STAT6)</td><td>2</td><td>3.8 included</td><td>3.8</td><td>Confirmed</td></tr><tr><td>paper_070 (Immune digital twins, methods review)</td><td>2</td><td>2.7 excluded</td><td>2.7</td><td>Confirmed — correctly caught as off-topic</td></tr><tr><td>paper_090 (Network pharmacology, Coptidis Rhizoma vs <em>Alzheimer's</em> disease)</td><td>2</td><td>2.3 excluded</td><td>2.3</td><td>Confirmed — correctly disambiguated "AD"</td></tr><tr><td>paper_334 (Genetics/Epigenetics of AD, FLG)</td><td>6</td><td>4.8 included</td><td>4.8</td><td>Confirmed — barrier-zone match</td></tr><tr><td>paper_307 (STAT1/ETC/GBP1, granuloma annulare)</td><td>6</td><td>3.1 borderline</td><td>2.6 excluded</td><td><strong>Disagree</strong> — wrong disease (IFN-γ/macrophage, not Th2)</td></tr><tr><td>paper_318 (Phloretin nanoparticle, psoriasis)</td><td>6</td><td>3.1 borderline</td><td>~2.8</td><td>Close, no tier change</td></tr><tr><td>paper_293 (Dupilumab-CTCL safety signal, no abstract)</td><td>6</td><td>2.5 excluded</td><td>2.5</td><td>Confirmed</td></tr><tr><td>paper_298 (Berberine-Mangiferin hydrogel, psoriasis)</td><td>6</td><td>2.8 excluded</td><td>2.8</td><td>Confirmed</td></tr><tr><td>paper_023 (Immune Dictionary, Nature, mouse lymph node)</td><td>1</td><td>3.3 borderline</td><td>3.3</td><td>Confirmed</td></tr><tr><td>paper_198 (JAK inhibitors AD, regional Hungarian journal)</td><td>4</td><td>3.0 borderline</td><td>3.0</td><td>Confirmed</td></tr></tbody></table></div>
+<p>Only 1 of 12 anchor papers showed a tier-relevant disagreement, and it pointed toward chunk 6 being slightly <em>too lenient</em> on that specific paper, not too strict — the opposite of the drift hypothesis.</p><h2>Chunk 2 full re-audit (58/58 papers, suspected too lenient)</h2><p>Every paper's title + abstract was re-read against the rubric independently. Result: <strong>no tier-changing disagreements found across all 58 papers.</strong> The 67% inclusion rate reflects a genuine concentration of highly on-target content in this paper-ID block — many papers explicitly measure red_sea pathway components (JAK1/JAK2/STAT1/STAT3/STAT6 phosphorylation, IL-4/IL-13/IL-31/IL-22, OX40/OX40L, TYK2) directly in AD models or AD patients. The reviewer also correctly caught and excluded off-topic content that superficially resembles AD literature (e.g., "AD" = Alzheimer's disease network-pharmacology papers, general immunology/bioinformatics methods papers). Internal nuance was also detected and preserved correctly — e.g., two similar DNCB/TCM keratinocyte papers (paper_103 vs paper_108) were differentiated by whether a human keratinocyte (HaCaT) component was present, a defensible distinction, not noise.</p><p><strong>Action:</strong> all 58 chunk-2 scores kept as originally computed (<code>calibration_action: "re-scored"</code>, values unchanged after independent verification).</p><h2>Chunk 6 full re-audit (57/57 papers, suspected too strict)</h2><p>Every paper's title + abstract was re-read. A quantitative check first confirmed the qualitative reading: chunk 6's average <strong>relevance</strong> score (2.37) is far below every other chunk (chunk 1: 2.93, chunk 2: 3.62, chunk 3: 3.53, chunk 4: 3.29, chunk 5: 3.67), while its average <strong>quality</strong> score (4.04) is the <em>highest</em> of all six chunks. This is the opposite of what a "harsh/stingy rater" signature would look like (a harsh rater suppresses everything, including quality); instead it shows a rater giving deservedly high quality marks to genuinely rigorous but off-topic papers. Direct reading confirmed why: roughly half of chunk 6 (paper_297-330 range) consists of breast-cancer multi-omics, lupus nephritis, chronic-wound-healing, and arXiv bioinformatics/ML-methods papers with no AD content at all — apparently pulled in by broad "multi-omics therapeutic target" / "network pharmacology skin" style search queries or citation-network snowballing, not reviewer error.</p><p>Within the remaining genuinely AD/psoriasis-adjacent papers, 5 of 57 scores were corrected after independent re-reading:</p>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>Paper</th><th>Issue</th><th>Original</th><th>Corrected</th><th>Direction</th></tr></thead><tbody><tr><td>paper_307</td><td>STAT1/ETC/GBP1 axis is a <em>different</em> disease (IFN-γ-driven granuloma annulare/cutaneous sarcoidosis), not Th2/AD; relevance overstated</td><td>3.1 borderline</td><td>2.6 excluded</td><td>strictness ↑</td></tr><tr><td>paper_345</td><td>FCER1A×TLR2 polymorphism study — correct disease but wrong genes (not a target-zone gene), thin single-cohort association evidence; relevance overstated</td><td>3.1 borderline</td><td>2.6 excluded</td><td>strictness ↑</td></tr><tr><td>paper_331</td><td>JADE COMPARE abrocitinib-vs-dupilumab RCT — near-perfect red_sea head-to-head trial; relevance undersold</td><td>4.5 included</td><td>5.0 included</td><td>leniency ↑ (no tier change)</td></tr><tr><td>paper_342</td><td>Direct abrocitinib (JAK1) mechanism-and-trials review; relevance undersold</td><td>3.3 borderline</td><td>3.8 included</td><td>leniency ↑</td></tr><tr><td>paper_344</td><td>First-approval abrocitinib (JAK1) MOA/PK review; relevance undersold</td><td>3.3 borderline</td><td>3.8 included</td><td>leniency ↑</td></tr></tbody></table></div>
+<p>Net effect: 2 papers moved from borderline→excluded, 2 moved from borderline→included, 1 stayed included but with a sharper score. <strong>The corrections are bidirectional and roughly cancel out</strong> (borderline count drops from 9→5, included rises 18→20, excluded rises 30→32) — this is consistent with normal single-pass rater noise on genuinely ambiguous drug-review papers, not a one-directional strictness bias.</p><p><strong>Action:</strong> all 57 chunk-6 scores set to my re-audited values (<code>calibration_action: "re-scored"</code>); 5 papers show materially different numbers than the original chunk, the remaining 52 confirmed unchanged.</p><h2>Spot-checks: chunks 1, 3, 4, 5 (40 papers, 10 random per chunk, seed=42)</h2>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>Chunk</th><th>Orig. inclusion rate</th><th>Spot-check result</th></tr></thead><tbody><tr><td>1</td><td>50%</td><td>10/10 confirmed, no material disagreement</td></tr><tr><td>3</td><td>57%</td><td>10/10 confirmed, no material disagreement</td></tr><tr><td>4</td><td>40%</td><td>9/10 confirmed; 1 soft single-tier disagreement (paper_216, excluded 2.8 vs. a plausible 3.3 borderline depending on whether IL-4/IL-13 downregulation counts as direct red_sea evidence) — a close numeric call on one paper, not a pattern</td></tr><tr><td>5</td><td>60%</td><td>10/10 confirmed, no material disagreement</td></tr></tbody></table></div>
+<p>No systematic drift pattern was found in any of the four "normal-range" chunks. Per the audit instructions, <strong>no systematic correction was applied</strong> to chunks 1, 3, 4, or 5 — there is no clear evidence of a chunk-wide problem to correct, only isolated, non-directional judgment-call variance of the kind expected between any two competent reviewers.</p><h2>Overall counts: before vs. after calibration</h2>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>Classification</th><th>Before</th><th>After</th><th>Δ</th></tr></thead><tbody><tr><td>Included</td><td>177</td><td>179</td><td>+2</td></tr><tr><td>Borderline</td><td>68</td><td>64</td><td>-4</td></tr><tr><td>Excluded</td><td>102</td><td>104</td><td>+2</td></tr><tr><td><strong>Total</strong></td><td><strong>347</strong></td><td><strong>347</strong></td><td>0</td></tr></tbody></table></div>
+<p>Per-chunk (unchanged except chunk 6):</p>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>Chunk</th><th>n</th><th>Included (before→after)</th><th>Borderline (before→after)</th><th>Excluded (before→after)</th></tr></thead><tbody><tr><td>1</td><td>58</td><td>29 → 29</td><td>7 → 7</td><td>22 → 22</td></tr><tr><td>2</td><td>58</td><td>39 → 39</td><td>7 → 7</td><td>12 → 12</td></tr><tr><td>3</td><td>58</td><td>33 → 33</td><td>14 → 14</td><td>11 → 11</td></tr><tr><td>4</td><td>58</td><td>23 → 23</td><td>15 → 15</td><td>20 → 20</td></tr><tr><td>5</td><td>58</td><td>35 → 35</td><td>16 → 16</td><td>7 → 7</td></tr><tr><td>6</td><td>57</td><td>18 → 20</td><td>9 → 5</td><td>30 → 32</td></tr></tbody></table></div>
+<p>Chunk 6's inclusion rate moves only from 31.6% to 35.1% after full re-audit — it remains genuinely the lowest-inclusion chunk in the pool, because it genuinely contains the least on-topic content, not because its original reviewer was miscalibrated.</p><h2>Bottom line for downstream use</h2><p>The pre-calibration shortlist (177 included papers) was already close to correct. The calibrated shortlist (179 included, 64 borderline, 104 excluded) differs by only 5 papers total, all within chunk 6, and the net change is small. Analysts using this shortlist should treat the wide inclusion-rate range across the original 6 reviewer chunks as a <strong>feature of the underlying paper pool's topical heterogeneity</strong> (different search-query/citation-snowball neighborhoods pulled in very different concentrations of on-topic vs. off-topic papers), not as a sign that the screening scores themselves need a global re-anchoring.</p></div>
+<pre id="raw" class="raw"># Screening Calibration Audit Report
+
+**Session:** 20260714_ad-pathogenesis-batch
+**Scope:** Full re-audit of chunk 2 (58 papers) and chunk 6 (57 papers); 10-paper random spot-checks of chunks 1, 3, 4, 5 (40 papers). Anchor calibration set of 12 papers spanning all four chunks.
+**Rubric:** relevance (1-5, weight 0.50) + quality (1-5, weight 0.30) + recency_impact (1-5, weight 0.20) → composite. Included ≥3.5, borderline 3.0-3.49, excluded &lt;3.0.
+
+## Headline verdict
+
+**The suspected inter-rater drift is NOT confirmed as a leniency/strictness artifact.** The 32%-67% inclusion-rate spread across the six chunks is explained almost entirely by genuine differences in paper content between chunks, not by reviewers applying different standards. Full independent re-scoring of all 115 chunk-2/chunk-6 papers, plus 40 spot-checked papers from the other four chunks, found the original scores well-calibrated: agreement was near-total in chunk 2, and in chunk 6 the handful of genuine disagreements (5 of 57 papers) split roughly evenly between &quot;should have scored higher&quot; and &quot;should have scored lower,&quot; which is consistent with ordinary single-rater noise rather than a systematic strictness bias.
+
+## Calibration anchor (12 papers, reasoning summary)
+
+Selected to span clear-include / borderline / clear-exclude across chunks 1, 2, 4, 6, with emphasis on chunk 2 and chunk 6:
+
+| Paper | Chunk | Orig. comp. | My independent comp. | Verdict |
+|---|---|---|---|---|
+| paper_062 (JAK signaling in AD pathology, JACI) | 2 | 5.0 included | 5.0 | Confirmed — textbook red_sea match |
+| paper_075 (Viola yedoensis DNCB AD, JAK2/STAT3) | 2 | 3.7 included | 3.7 | Confirmed — genuine red_sea pathway data |
+| paper_112 (Myricetin DNCB AD, JAK1/JAK2/STAT1/STAT6) | 2 | 3.8 included | 3.8 | Confirmed |
+| paper_070 (Immune digital twins, methods review) | 2 | 2.7 excluded | 2.7 | Confirmed — correctly caught as off-topic |
+| paper_090 (Network pharmacology, Coptidis Rhizoma vs *Alzheimer's* disease) | 2 | 2.3 excluded | 2.3 | Confirmed — correctly disambiguated &quot;AD&quot; |
+| paper_334 (Genetics/Epigenetics of AD, FLG) | 6 | 4.8 included | 4.8 | Confirmed — barrier-zone match |
+| paper_307 (STAT1/ETC/GBP1, granuloma annulare) | 6 | 3.1 borderline | 2.6 excluded | **Disagree** — wrong disease (IFN-γ/macrophage, not Th2) |
+| paper_318 (Phloretin nanoparticle, psoriasis) | 6 | 3.1 borderline | ~2.8 | Close, no tier change |
+| paper_293 (Dupilumab-CTCL safety signal, no abstract) | 6 | 2.5 excluded | 2.5 | Confirmed |
+| paper_298 (Berberine-Mangiferin hydrogel, psoriasis) | 6 | 2.8 excluded | 2.8 | Confirmed |
+| paper_023 (Immune Dictionary, Nature, mouse lymph node) | 1 | 3.3 borderline | 3.3 | Confirmed |
+| paper_198 (JAK inhibitors AD, regional Hungarian journal) | 4 | 3.0 borderline | 3.0 | Confirmed |
+
+Only 1 of 12 anchor papers showed a tier-relevant disagreement, and it pointed toward chunk 6 being slightly *too lenient* on that specific paper, not too strict — the opposite of the drift hypothesis.
+
+## Chunk 2 full re-audit (58/58 papers, suspected too lenient)
+
+Every paper's title + abstract was re-read against the rubric independently. Result: **no tier-changing disagreements found across all 58 papers.** The 67% inclusion rate reflects a genuine concentration of highly on-target content in this paper-ID block — many papers explicitly measure red_sea pathway components (JAK1/JAK2/STAT1/STAT3/STAT6 phosphorylation, IL-4/IL-13/IL-31/IL-22, OX40/OX40L, TYK2) directly in AD models or AD patients. The reviewer also correctly caught and excluded off-topic content that superficially resembles AD literature (e.g., &quot;AD&quot; = Alzheimer's disease network-pharmacology papers, general immunology/bioinformatics methods papers). Internal nuance was also detected and preserved correctly — e.g., two similar DNCB/TCM keratinocyte papers (paper_103 vs paper_108) were differentiated by whether a human keratinocyte (HaCaT) component was present, a defensible distinction, not noise.
+
+**Action:** all 58 chunk-2 scores kept as originally computed (`calibration_action: &quot;re-scored&quot;`, values unchanged after independent verification).
+
+## Chunk 6 full re-audit (57/57 papers, suspected too strict)
+
+Every paper's title + abstract was re-read. A quantitative check first confirmed the qualitative reading: chunk 6's average **relevance** score (2.37) is far below every other chunk (chunk 1: 2.93, chunk 2: 3.62, chunk 3: 3.53, chunk 4: 3.29, chunk 5: 3.67), while its average **quality** score (4.04) is the *highest* of all six chunks. This is the opposite of what a &quot;harsh/stingy rater&quot; signature would look like (a harsh rater suppresses everything, including quality); instead it shows a rater giving deservedly high quality marks to genuinely rigorous but off-topic papers. Direct reading confirmed why: roughly half of chunk 6 (paper_297-330 range) consists of breast-cancer multi-omics, lupus nephritis, chronic-wound-healing, and arXiv bioinformatics/ML-methods papers with no AD content at all — apparently pulled in by broad &quot;multi-omics therapeutic target&quot; / &quot;network pharmacology skin&quot; style search queries or citation-network snowballing, not reviewer error.
+
+Within the remaining genuinely AD/psoriasis-adjacent papers, 5 of 57 scores were corrected after independent re-reading:
+
+| Paper | Issue | Original | Corrected | Direction |
+|---|---|---|---|---|
+| paper_307 | STAT1/ETC/GBP1 axis is a *different* disease (IFN-γ-driven granuloma annulare/cutaneous sarcoidosis), not Th2/AD; relevance overstated | 3.1 borderline | 2.6 excluded | strictness ↑ |
+| paper_345 | FCER1A×TLR2 polymorphism study — correct disease but wrong genes (not a target-zone gene), thin single-cohort association evidence; relevance overstated | 3.1 borderline | 2.6 excluded | strictness ↑ |
+| paper_331 | JADE COMPARE abrocitinib-vs-dupilumab RCT — near-perfect red_sea head-to-head trial; relevance undersold | 4.5 included | 5.0 included | leniency ↑ (no tier change) |
+| paper_342 | Direct abrocitinib (JAK1) mechanism-and-trials review; relevance undersold | 3.3 borderline | 3.8 included | leniency ↑ |
+| paper_344 | First-approval abrocitinib (JAK1) MOA/PK review; relevance undersold | 3.3 borderline | 3.8 included | leniency ↑ |
+
+Net effect: 2 papers moved from borderline→excluded, 2 moved from borderline→included, 1 stayed included but with a sharper score. **The corrections are bidirectional and roughly cancel out** (borderline count drops from 9→5, included rises 18→20, excluded rises 30→32) — this is consistent with normal single-pass rater noise on genuinely ambiguous drug-review papers, not a one-directional strictness bias.
+
+**Action:** all 57 chunk-6 scores set to my re-audited values (`calibration_action: &quot;re-scored&quot;`); 5 papers show materially different numbers than the original chunk, the remaining 52 confirmed unchanged.
+
+## Spot-checks: chunks 1, 3, 4, 5 (40 papers, 10 random per chunk, seed=42)
+
+| Chunk | Orig. inclusion rate | Spot-check result |
+|---|---|---|
+| 1 | 50% | 10/10 confirmed, no material disagreement |
+| 3 | 57% | 10/10 confirmed, no material disagreement |
+| 4 | 40% | 9/10 confirmed; 1 soft single-tier disagreement (paper_216, excluded 2.8 vs. a plausible 3.3 borderline depending on whether IL-4/IL-13 downregulation counts as direct red_sea evidence) — a close numeric call on one paper, not a pattern |
+| 5 | 60% | 10/10 confirmed, no material disagreement |
+
+No systematic drift pattern was found in any of the four &quot;normal-range&quot; chunks. Per the audit instructions, **no systematic correction was applied** to chunks 1, 3, 4, or 5 — there is no clear evidence of a chunk-wide problem to correct, only isolated, non-directional judgment-call variance of the kind expected between any two competent reviewers.
+
+## Overall counts: before vs. after calibration
+
+| Classification | Before | After | Δ |
+|---|---|---|---|
+| Included | 177 | 179 | +2 |
+| Borderline | 68 | 64 | -4 |
+| Excluded | 102 | 104 | +2 |
+| **Total** | **347** | **347** | 0 |
+
+Per-chunk (unchanged except chunk 6):
+
+| Chunk | n | Included (before→after) | Borderline (before→after) | Excluded (before→after) |
+|---|---|---|---|---|
+| 1 | 58 | 29 → 29 | 7 → 7 | 22 → 22 |
+| 2 | 58 | 39 → 39 | 7 → 7 | 12 → 12 |
+| 3 | 58 | 33 → 33 | 14 → 14 | 11 → 11 |
+| 4 | 58 | 23 → 23 | 15 → 15 | 20 → 20 |
+| 5 | 58 | 35 → 35 | 16 → 16 | 7 → 7 |
+| 6 | 57 | 18 → 20 | 9 → 5 | 30 → 32 |
+
+Chunk 6's inclusion rate moves only from 31.6% to 35.1% after full re-audit — it remains genuinely the lowest-inclusion chunk in the pool, because it genuinely contains the least on-topic content, not because its original reviewer was miscalibrated.
+
+## Bottom line for downstream use
+
+The pre-calibration shortlist (177 included papers) was already close to correct. The calibrated shortlist (179 included, 64 borderline, 104 excluded) differs by only 5 papers total, all within chunk 6, and the net change is small. Analysts using this shortlist should treat the wide inclusion-rate range across the original 6 reviewer chunks as a **feature of the underlying paper pool's topical heterogeneity** (different search-query/citation-snowball neighborhoods pulled in very different concentrations of on-topic vs. off-topic papers), not as a sign that the screening scores themselves need a global re-anchoring.
+</pre></main>
+<script>(function(){
+  var b=document.body, r=document.getElementById('t-raw'), d=document.getElementById('t-read');
+  if(!r||!d) return;
+  function set(raw){ b.classList.toggle('raw-mode',raw); r.classList.toggle('on',raw); d.classList.toggle('on',!raw); }
+  r.onclick=function(){set(true)}; d.onclick=function(){set(false)};
+})();</script>
+</body>
+</html>

@@ -9,12 +9,11 @@ import { getState } from '../store.js';
 import { stageConfig } from '../config/pipelineStages.js';
 import { KB_DOCS } from '../mock/kbDocs.js';
 import {
-  CARD, EDGES, backlinksOf, DIM_BY_TYPE, REL_LABEL,
+  CARD, EDGES, backlinksOf, DIM_BY_TYPE, REL_LABEL, shortLabel,
   RELATION_TYPE_LABEL, CLAIM_TYPE_LABEL, savedHref,
 } from '../lib/kbQuery.js';
 import { renderCardMd, cardHref } from '../lib/kbLinks.js';
 import { renderGraphHost } from '../kb/kbGraphView.js';
-import { shortLabel } from '../kb/kbGraph.js';
 
 const docOf = (id) => KB_DOCS[id] || { lead: '', sections: [] };
 const secOf = (id, key) => docOf(id).sections.find((s) => s.key === key) || null;

@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>step4_citation_keys.md</title>
+<style>:root{--brand:#d04a02;--bg:#f5f4f2;--surface:#fff;--surface-2:#faf9f8;--border:#e8e6e3;
+  --border-strong:#d1cecb;--neutral-bg:#f0efed;--text:#2d2d2d;--text-2:#545454;--text-3:#8c8c8c;
+  --mono:"SF Mono","JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);line-height:1.6;
+  font-family:"Inter","PingFang TC","Microsoft JhengHei","Noto Sans TC",system-ui,sans-serif}
+header{background:var(--surface);border-bottom:1px solid var(--border);padding:14px 24px;
+  display:flex;align-items:center;gap:16px;flex-wrap:wrap;position:sticky;top:0;z-index:5}
+.tag{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--text-3)}
+h1.fname{margin:2px 0 0;font-size:17px;font-weight:650;word-break:break-all}
+.path{font-size:12px;color:var(--text-3);word-break:break-all;margin-top:3px}
+.spacer{margin-left:auto}
+a.btn,button.btn{display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:7px;
+  background:var(--brand);color:#fff;text-decoration:none;font-size:13px;font-weight:550;
+  white-space:nowrap;border:none;cursor:pointer;font-family:inherit}
+.seg{display:flex;border:1px solid var(--border-strong);border-radius:7px;overflow:hidden}
+.seg button{background:var(--surface);color:var(--text-2);border:none;padding:7px 14px;
+  font-size:13px;font-family:inherit;cursor:pointer}
+.seg button+button{border-left:1px solid var(--border)}
+.seg button.on{background:var(--brand);color:#fff}
+main{padding:28px 24px 64px;max-width:960px;margin:0 auto}
+.note{background:#fdf2e0;border:1px solid #f3d9a8;color:#8a5a00;border-radius:8px;
+  padding:11px 15px;font-size:13px;margin-bottom:18px}
+
+/* 原始碼檢視 */
+pre.raw{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:20px;
+  overflow-x:auto;font-size:12.5px;line-height:1.65;white-space:pre-wrap;word-break:break-word;
+  font-family:var(--mono)}
+
+/* 閱讀檢視（比照 app 的 .md-body） */
+.md-body{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:32px 36px}
+.md-body>:first-child{margin-top:0}
+.md-body h1{font-size:23px;margin:22px 0 10px}
+.md-body h2{font-size:18px;margin:22px 0 8px;padding-bottom:6px;border-bottom:1px solid var(--border)}
+.md-body h3{font-size:15.5px;margin:18px 0 6px}
+.md-body h4,.md-body h5,.md-body h6{font-size:14px;margin:14px 0 4px}
+.md-body p{margin:0 0 11px;color:var(--text-2)}
+.md-body ul,.md-body ol{margin:8px 0 12px;padding-left:24px;color:var(--text-2)}
+.md-body li{margin:4px 0}
+.md-body blockquote{border-left:3px solid var(--border-strong);margin:12px 0;padding:8px 16px;
+  color:var(--text-3);background:var(--surface-2);border-radius:0 8px 8px 0}
+.md-body hr{border:none;border-top:1px solid var(--border);margin:22px 0}
+.md-body a{color:var(--brand);text-decoration:underline}
+.md-body code{font-family:var(--mono);font-size:.88em;background:var(--neutral-bg);
+  padding:1px 5px;border-radius:4px}
+.md-body pre.code-block{background:#0f1729;color:#e6edf7;padding:14px 16px;border-radius:8px;
+  overflow:auto;font-family:var(--mono);font-size:12px;margin:12px 0;line-height:1.6}
+.md-body pre.code-block code{background:none;padding:0;color:inherit}
+.md-body .table-wrap{overflow-x:auto;margin:12px 0}
+.md-body table.tbl{width:100%;border-collapse:collapse;font-size:13px}
+.md-body table.tbl th,.md-body table.tbl td{border:1px solid var(--border);padding:7px 11px;
+  text-align:left;vertical-align:top}
+.md-body table.tbl th{background:var(--surface-2);font-weight:600;white-space:nowrap}
+.md-body table.tbl tr:nth-child(even) td{background:#fcfcfb}
+
+/* 兩種檢視切換 */
+body:not(.raw-mode) #raw{display:none}
+body.raw-mode #read{display:none}
+
+ul.files{list-style:none;padding:0;margin:0;background:var(--surface);
+  border:1px solid var(--border);border-radius:10px;overflow:hidden}
+ul.files li{border-bottom:1px solid var(--border)}
+ul.files li:last-child{border-bottom:none}
+ul.files a{display:flex;gap:12px;padding:11px 18px;text-decoration:none;color:var(--text);font-size:13.5px}
+ul.files a:hover{background:var(--bg)}
+ul.files .sz{margin-left:auto;color:var(--text-3);font-size:12px}</style>
+</head>
+<body>
+<header><div>
+      <div class="tag">來源檔案 · 2.1 KB</div>
+      <h1 class="fname">step4_citation_keys.md</h1>
+      <div class="path">Research/20260709_chinese_medicine_demo/20260708_baizhi-phellopterin-moa</div>
+    </div><div class="spacer"></div><div class="seg">
+      <button id="t-read" class="on" type="button">閱讀</button>
+      <button id="t-raw" type="button">原始碼</button>
+    </div><a class="btn" href="step4_citation_keys.md" download>下載原始檔</a></header>
+<main>
+<div id="read" class="md-body"><hr><p>session_id: "20260708"<br>topic: "白芷 Phellopterin/Imperatorin MoA"<br>date: "2026-07-08"<br>step: 4</p><hr><h1>Citation Keys / 引用鍵值對照表</h1><blockquote>Total / 總數: 16 papers</blockquote>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>Citation Key</th><th>In-text</th><th>Short Title</th><th>Year</th><th>PMID</th><th>Composite</th></tr></thead><tbody><tr><td><code>ChenEtAl2022</code></td><td>(Chen et al., 2022)</td><td>Phellopterin alleviates atopic dermatitis-like inf</td><td>2022</td><td>36179418</td><td>5.0</td></tr><tr><td><code>LeeEtAl2012</code></td><td>(Lee et al., 2012)</td><td>Angelicae Dahuricae Radix Inhibits Dust Mite Extra</td><td>2012</td><td>22454682</td><td>4.5</td></tr><tr><td><code>WangZhu2026</code></td><td>(Wang &amp; Zhu, 2026)</td><td>Imperatorin Mitigates Rosacea-Like Inflammation by</td><td>2026</td><td>41773812</td><td>4.2</td></tr><tr><td><code>ParkEtAl2026</code></td><td>(Park et al., 2026)</td><td>Glehnia littoralis and imperatorin attenuate aller</td><td>2026</td><td>42264445</td><td>4.2</td></tr><tr><td><code>ZouEtAl2022</code></td><td>(Zou et al., 2022)</td><td>Phellopterin cream exerts an anti-inflammatory eff</td><td>2022</td><td>36150345</td><td>4.2</td></tr><tr><td><code>WangEtAl2022</code></td><td>(Wang et al., 2022)</td><td>Synthetic imperatorin derivatives alleviate allerg</td><td>2022</td><td>35483187</td><td>4.2</td></tr><tr><td><code>WangEtAl2023</code></td><td>(Wang et al., 2023)</td><td>Effects of imperatorin on airway remodeling in bro</td><td>2023</td><td>38279507</td><td>4.0</td></tr><tr><td><code>JiangEtAl2023</code></td><td>(Jiang et al., 2023)</td><td>Imperatorin inhibits LPS-induced bone marrow-deriv</td><td>2023</td><td>36995149</td><td>4.0</td></tr><tr><td><code>LimEtAl2020</code></td><td>(Lim et al., 2020)</td><td>Bakuchicin attenuates atopic skin inflammation.</td><td>2020</td><td>32768955</td><td>4.0</td></tr><tr><td><code>XianEtAl2019</code></td><td>(Xian et al., 2019)</td><td>Imperatorin Suppresses Anaphylactic Reaction and I</td><td>2019</td><td>30800677</td><td>4.0</td></tr><tr><td><code>ZhenEtAl2026</code></td><td>(Zhen et al., 2026)</td><td>AHR/NRF2 Dual Agonist Prediction and Natural Compo</td><td>2026</td><td>42074173</td><td>3.7</td></tr><tr><td><code>YangEtAl2026</code></td><td>(Yang et al., 2026)</td><td>Furanocoumarin derivatives inhibit MRGPRX2-mediate</td><td>2026</td><td>41692310</td><td>3.7</td></tr><tr><td><code>TsaiEtAl2021</code></td><td>(Tsai et al., 2021)</td><td>Imperatorin Alleviates Psoriasiform Dermatitis by</td><td>2021</td><td>33107318</td><td>3.7</td></tr><tr><td><code>GeEtAl2022</code></td><td>(Ge et al., 2022)</td><td>Imperatorin inhibits mitogen-activated protein kin</td><td>2022</td><td>34674376</td><td>3.5</td></tr><tr><td><code>ChenEtAl2020</code></td><td>(Chen et al., 2020)</td><td>Imperatorin alleviates cancer cachexia and prevent</td><td>2020</td><td>32413482</td><td>3.5</td></tr><tr><td><code>LeeEtAl2011</code></td><td>(Lee et al., 2011)</td><td>Anti-asthmatic effects of Angelica dahurica agains</td><td>2011</td><td>21146576</td><td>3.3</td></tr></tbody></table></div>
+</div>
+<pre id="raw" class="raw">---
+session_id: &quot;20260708&quot;
+topic: &quot;白芷 Phellopterin/Imperatorin MoA&quot;
+date: &quot;2026-07-08&quot;
+step: 4
+---
+
+# Citation Keys / 引用鍵值對照表
+
+&gt; Total / 總數: 16 papers
+
+| Citation Key | In-text | Short Title | Year | PMID | Composite |
+|---|---|---|---|---|---|
+| `ChenEtAl2022` | (Chen et al., 2022) | Phellopterin alleviates atopic dermatitis-like inf | 2022 | 36179418 | 5.0 |
+| `LeeEtAl2012` | (Lee et al., 2012) | Angelicae Dahuricae Radix Inhibits Dust Mite Extra | 2012 | 22454682 | 4.5 |
+| `WangZhu2026` | (Wang &amp; Zhu, 2026) | Imperatorin Mitigates Rosacea-Like Inflammation by | 2026 | 41773812 | 4.2 |
+| `ParkEtAl2026` | (Park et al., 2026) | Glehnia littoralis and imperatorin attenuate aller | 2026 | 42264445 | 4.2 |
+| `ZouEtAl2022` | (Zou et al., 2022) | Phellopterin cream exerts an anti-inflammatory eff | 2022 | 36150345 | 4.2 |
+| `WangEtAl2022` | (Wang et al., 2022) | Synthetic imperatorin derivatives alleviate allerg | 2022 | 35483187 | 4.2 |
+| `WangEtAl2023` | (Wang et al., 2023) | Effects of imperatorin on airway remodeling in bro | 2023 | 38279507 | 4.0 |
+| `JiangEtAl2023` | (Jiang et al., 2023) | Imperatorin inhibits LPS-induced bone marrow-deriv | 2023 | 36995149 | 4.0 |
+| `LimEtAl2020` | (Lim et al., 2020) | Bakuchicin attenuates atopic skin inflammation. | 2020 | 32768955 | 4.0 |
+| `XianEtAl2019` | (Xian et al., 2019) | Imperatorin Suppresses Anaphylactic Reaction and I | 2019 | 30800677 | 4.0 |
+| `ZhenEtAl2026` | (Zhen et al., 2026) | AHR/NRF2 Dual Agonist Prediction and Natural Compo | 2026 | 42074173 | 3.7 |
+| `YangEtAl2026` | (Yang et al., 2026) | Furanocoumarin derivatives inhibit MRGPRX2-mediate | 2026 | 41692310 | 3.7 |
+| `TsaiEtAl2021` | (Tsai et al., 2021) | Imperatorin Alleviates Psoriasiform Dermatitis by  | 2021 | 33107318 | 3.7 |
+| `GeEtAl2022` | (Ge et al., 2022) | Imperatorin inhibits mitogen-activated protein kin | 2022 | 34674376 | 3.5 |
+| `ChenEtAl2020` | (Chen et al., 2020) | Imperatorin alleviates cancer cachexia and prevent | 2020 | 32413482 | 3.5 |
+| `LeeEtAl2011` | (Lee et al., 2011) | Anti-asthmatic effects of Angelica dahurica agains | 2011 | 21146576 | 3.3 |
+</pre></main>
+<script>(function(){
+  var b=document.body, r=document.getElementById('t-raw'), d=document.getElementById('t-read');
+  if(!r||!d) return;
+  function set(raw){ b.classList.toggle('raw-mode',raw); r.classList.toggle('on',raw); d.classList.toggle('on',!raw); }
+  r.onclick=function(){set(true)}; d.onclick=function(){set(false)};
+})();</script>
+</body>
+</html>

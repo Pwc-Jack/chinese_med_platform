@@ -1,0 +1,2604 @@
+{
+  "elements": {
+    "nodes": [
+      {
+        "data": {
+          "id": "hsa04621",
+          "label": "NOD-like",
+          "kind": "pathway",
+          "axis": "microbial",
+          "axis_label": "微生物/先天免疫軸",
+          "betweenness": 0.0269,
+          "degree_cent": 0.1111,
+          "degree_raw": 7,
+          "full_name": "NOD-like receptor signaling pathway",
+          "coverage": 0.481,
+          "n_targets": 90
+        },
+        "position": {
+          "x": 636.0,
+          "y": 729.5
+        }
+      },
+      {
+        "data": {
+          "id": "hsa04620",
+          "label": "Toll-like",
+          "kind": "pathway",
+          "axis": "microbial",
+          "axis_label": "微生物/先天免疫軸",
+          "betweenness": 0.0121,
+          "degree_cent": 0.0952,
+          "degree_raw": 6,
+          "full_name": "Toll-like receptor signaling pathway",
+          "coverage": 0.624,
+          "n_targets": 68
+        },
+        "position": {
+          "x": 754.7,
+          "y": 785.3
+        }
+      },
+      {
+        "data": {
+          "id": "hsa04151",
+          "label": "PI3K-Akt",
+          "kind": "pathway",
+          "axis": "hub",
+          "axis_label": "訊號樞紐",
+          "betweenness": 0.1359,
+          "degree_cent": 0.2381,
+          "degree_raw": 15,
+          "full_name": "PI3K-Akt signaling pathway",
+          "coverage": 0.438,
+          "n_targets": 158
+        },
+        "position": {
+          "x": 1118.6,
+          "y": 590.6
+        }
+      },
+      {
+        "data": {
+          "id": "hsa04630",
+          "label": "JAK-STAT",
+          "kind": "pathway",
+          "axis": "immune",
+          "axis_label": "免疫/發炎軸",
+          "betweenness": 0.1505,
+          "degree_cent": 0.3968,
+          "degree_raw": 25,
+          "full_name": "JAK-STAT signaling pathway",
+          "coverage": 0.625,
+          "n_targets": 105
+        },
+        "position": {
+          "x": 1057.2,
+          "y": 519.2
+        }
+      },
+      {
+        "data": {
+          "id": "hsa04060",
+          "label": "Cytokine-receptor",
+          "kind": "pathway",
+          "axis": "immune",
+          "axis_label": "免疫/發炎軸",
+          "betweenness": 0.2564,
+          "degree_cent": 0.4286,
+          "degree_raw": 27,
+          "full_name": "Cytokine-cytokine receptor interaction",
+          "coverage": 0.664,
+          "n_targets": 198
+        },
+        "position": {
+          "x": 1064.8,
+          "y": 464.5
+        }
+      },
+      {
+        "data": {
+          "id": "hsa04658",
+          "label": "Th1/Th2",
+          "kind": "pathway",
+          "axis": "immune",
+          "axis_label": "免疫/發炎軸",
+          "betweenness": 0.0922,
+          "degree_cent": 0.2857,
+          "degree_raw": 18,
+          "full_name": "Th1 and Th2 cell differentiation",
+          "coverage": 0.667,
+          "n_targets": 62
+        },
+        "position": {
+          "x": 845.3,
+          "y": 600.6
+        }
+      },
+      {
+        "data": {
+          "id": "hsa04659",
+          "label": "Th17",
+          "kind": "pathway",
+          "axis": "immune",
+          "axis_label": "免疫/發炎軸",
+          "betweenness": 0.2727,
+          "degree_cent": 0.3968,
+          "degree_raw": 25,
+          "full_name": "Th17 cell differentiation",
+          "coverage": 0.761,
+          "n_targets": 83
+        },
+        "position": {
+          "x": 878.6,
+          "y": 583.6
+        }
+      },
+      {
+        "data": {
+          "id": "hsa04657",
+          "label": "IL-17",
+          "kind": "pathway",
+          "axis": "immune",
+          "axis_label": "免疫/發炎軸",
+          "betweenness": 0.0427,
+          "degree_cent": 0.1429,
+          "degree_raw": 9,
+          "full_name": "IL-17 signaling pathway",
+          "coverage": 0.734,
+          "n_targets": 69
+        },
+        "position": {
+          "x": 893.6,
+          "y": 729.6
+        }
+      },
+      {
+        "data": {
+          "id": "hsa04640",
+          "label": "Hematopoietic lineage",
+          "kind": "pathway",
+          "axis": "immune",
+          "axis_label": "免疫/發炎軸",
+          "betweenness": 0.0359,
+          "degree_cent": 0.1905,
+          "degree_raw": 12,
+          "full_name": "Hematopoietic cell lineage",
+          "coverage": 0.697,
+          "n_targets": 69
+        },
+        "position": {
+          "x": 1115.4,
+          "y": 549.6
+        }
+      },
+      {
+        "data": {
+          "id": "hsa04664",
+          "label": "FcεRI (IgE/mast)",
+          "kind": "pathway",
+          "axis": "immune",
+          "axis_label": "免疫/發炎軸",
+          "betweenness": 0.0172,
+          "degree_cent": 0.0952,
+          "degree_raw": 6,
+          "full_name": "Fc epsilon RI signaling pathway",
+          "coverage": 0.515,
+          "n_targets": 35
+        },
+        "position": {
+          "x": 1342.6,
+          "y": 571.2
+        }
+      },
+      {
+        "data": {
+          "id": "hsa04062",
+          "label": "Chemokine",
+          "kind": "pathway",
+          "axis": "immune",
+          "axis_label": "免疫/發炎軸",
+          "betweenness": 0.0128,
+          "degree_cent": 0.0952,
+          "degree_raw": 6,
+          "full_name": "Chemokine signaling pathway",
+          "coverage": 0.487,
+          "n_targets": 94
+        },
+        "position": {
+          "x": 861.6,
+          "y": 362.8
+        }
+      },
+      {
+        "data": {
+          "id": "hsa04915",
+          "label": "Estrogen",
+          "kind": "pathway",
+          "axis": "barrier",
+          "axis_label": "屏障軸(弱)",
+          "betweenness": 0.0352,
+          "degree_cent": 0.0476,
+          "degree_raw": 3,
+          "full_name": "Estrogen signaling pathway",
+          "coverage": 0.413,
+          "n_targets": 57
+        },
+        "position": {
+          "x": 1031.0,
+          "y": 855.3
+        }
+      },
+      {
+        "data": {
+          "id": "hsa04976",
+          "label": "Bile secretion",
+          "kind": "pathway",
+          "axis": "control",
+          "axis_label": "對照組",
+          "betweenness": 0.0,
+          "degree_cent": 0.0159,
+          "degree_raw": 1,
+          "full_name": "Bile secretion",
+          "coverage": 0.2,
+          "n_targets": 18
+        },
+        "position": {
+          "x": 751.3,
+          "y": 1020.0
+        }
+      },
+      {
+        "data": {
+          "id": "hsa04080",
+          "label": "Neuroactive R",
+          "kind": "pathway",
+          "axis": "itch",
+          "axis_label": "癢覺/神經軸",
+          "betweenness": 0.0062,
+          "degree_cent": 0.0476,
+          "degree_raw": 3,
+          "full_name": "Neuroactive ligand-receptor interaction",
+          "coverage": 0.375,
+          "n_targets": 139
+        },
+        "position": {
+          "x": 80.0,
+          "y": 369.7
+        }
+      },
+      {
+        "data": {
+          "id": "hsa04750",
+          "label": "TRP channels",
+          "kind": "pathway",
+          "axis": "itch",
+          "axis_label": "癢覺/神經軸",
+          "betweenness": 0.0862,
+          "degree_cent": 0.0794,
+          "degree_raw": 5,
+          "full_name": "Inflammatory mediator regulation of TRP channels",
+          "coverage": 0.404,
+          "n_targets": 40
+        },
+        "position": {
+          "x": 421.5,
+          "y": 287.6
+        }
+      },
+      {
+        "data": {
+          "id": "hsa04613",
+          "label": "NET formation",
+          "kind": "pathway",
+          "axis": "microbial",
+          "axis_label": "微生物/先天免疫軸",
+          "betweenness": 0.0,
+          "degree_cent": 0.0159,
+          "degree_raw": 1,
+          "full_name": "Neutrophil extracellular trap formation",
+          "coverage": 0.389,
+          "n_targets": 75
+        },
+        "position": {
+          "x": 1233.2,
+          "y": 80.0
+        }
+      },
+      {
+        "data": {
+          "id": "IL12B",
+          "label": "IL12B",
+          "kind": "target",
+          "axis": "immune",
+          "axis_label": "免疫/發炎軸",
+          "betweenness": 0.0088,
+          "degree_cent": 0.0635,
+          "degree_raw": 4,
+          "cross_axis": true,
+          "score": 0.105,
+          "n_pathways": 4
+        },
+        "position": {
+          "x": 755.0,
+          "y": 735.5
+        }
+      },
+      {
+        "data": {
+          "id": "STAT6",
+          "label": "STAT6",
+          "kind": "target",
+          "axis": "immune",
+          "axis_label": "免疫/發炎軸",
+          "betweenness": 0.0027,
+          "degree_cent": 0.0476,
+          "degree_raw": 3,
+          "cross_axis": false,
+          "score": 0.203,
+          "n_pathways": 3
+        },
+        "position": {
+          "x": 1087.9,
+          "y": 736.5
+        }
+      },
+      {
+        "data": {
+          "id": "TRPV1",
+          "label": "TRPV1",
+          "kind": "target",
+          "axis": "itch",
+          "axis_label": "癢覺/神經軸",
+          "betweenness": 0.0139,
+          "degree_cent": 0.0317,
+          "degree_raw": 2,
+          "cross_axis": false,
+          "score": 0.299,
+          "n_pathways": 2,
+          "ot_score": 0.2994
+        },
+        "position": {
+          "x": 243.0,
+          "y": 183.0
+        }
+      },
+      {
+        "data": {
+          "id": "IL4R",
+          "label": "IL4R",
+          "kind": "target",
+          "axis": "immune",
+          "axis_label": "免疫/發炎軸",
+          "betweenness": 0.0194,
+          "degree_cent": 0.0952,
+          "degree_raw": 6,
+          "cross_axis": true,
+          "score": 0.61,
+          "n_pathways": 6,
+          "ot_score": 0.6101
+        },
+        "position": {
+          "x": 996.3,
+          "y": 547.3
+        }
+      },
+      {
+        "data": {
+          "id": "JAK2",
+          "label": "JAK2",
+          "kind": "target",
+          "axis": "immune",
+          "axis_label": "免疫/發炎軸",
+          "betweenness": 0.0162,
+          "degree_cent": 0.0794,
+          "degree_raw": 5,
+          "cross_axis": true,
+          "score": 0.585,
+          "n_pathways": 5,
+          "ot_score": 0.5845
+        },
+        "position": {
+          "x": 881.9,
+          "y": 498.3
+        }
+      },
+      {
+        "data": {
+          "id": "IL1A",
+          "label": "IL1A",
+          "kind": "target",
+          "axis": "immune",
+          "axis_label": "免疫/發炎軸",
+          "betweenness": 0.0006,
+          "degree_cent": 0.0317,
+          "degree_raw": 2,
+          "cross_axis": false,
+          "score": 0.114,
+          "n_pathways": 2
+        },
+        "position": {
+          "x": 546.2,
+          "y": 472.2
+        }
+      },
+      {
+        "data": {
+          "id": "GATA3",
+          "label": "GATA3",
+          "kind": "target",
+          "axis": "immune",
+          "axis_label": "免疫/發炎軸",
+          "betweenness": 0.0004,
+          "degree_cent": 0.0317,
+          "degree_raw": 2,
+          "cross_axis": false,
+          "score": 0.342,
+          "n_pathways": 2,
+          "ot_score": 0.3415
+        },
+        "position": {
+          "x": 553.7,
+          "y": 587.7
+        }
+      },
+      {
+        "data": {
+          "id": "OPRM1",
+          "label": "OPRM1",
+          "kind": "target",
+          "axis": "barrier",
+          "axis_label": "屏障軸(弱)",
+          "betweenness": 0.008,
+          "degree_cent": 0.0317,
+          "degree_raw": 2,
+          "cross_axis": true,
+          "score": 0.101,
+          "n_pathways": 2
+        },
+        "position": {
+          "x": 435.6,
+          "y": 834.2
+        }
+      },
+      {
+        "data": {
+          "id": "IL18",
+          "label": "IL18",
+          "kind": "target",
+          "axis": "microbial",
+          "axis_label": "微生物/先天免疫軸",
+          "betweenness": 0.0038,
+          "degree_cent": 0.0317,
+          "degree_raw": 2,
+          "cross_axis": true,
+          "score": 0.113,
+          "n_pathways": 2
+        },
+        "position": {
+          "x": 400.9,
+          "y": 422.6
+        }
+      },
+      {
+        "data": {
+          "id": "IL6",
+          "label": "IL6",
+          "kind": "target",
+          "axis": "immune",
+          "axis_label": "免疫/發炎軸",
+          "betweenness": 0.0532,
+          "degree_cent": 0.127,
+          "degree_raw": 8,
+          "cross_axis": true,
+          "score": 0.257,
+          "n_pathways": 8
+        },
+        "position": {
+          "x": 963.1,
+          "y": 667.5
+        }
+      },
+      {
+        "data": {
+          "id": "JAK1",
+          "label": "JAK1",
+          "kind": "target",
+          "axis": "immune",
+          "axis_label": "免疫/發炎軸",
+          "betweenness": 0.0272,
+          "degree_cent": 0.0952,
+          "degree_raw": 6,
+          "cross_axis": true,
+          "score": 0.599,
+          "n_pathways": 6,
+          "ot_score": 0.5985
+        },
+        "position": {
+          "x": 880.8,
+          "y": 666.5
+        }
+      },
+      {
+        "data": {
+          "id": "IL4",
+          "label": "IL4",
+          "kind": "target",
+          "axis": "immune",
+          "axis_label": "免疫/發炎軸",
+          "betweenness": 0.0452,
+          "degree_cent": 0.127,
+          "degree_raw": 8,
+          "cross_axis": true,
+          "score": 0.272,
+          "n_pathways": 8,
+          "ot_score": 0.2718
+        },
+        "position": {
+          "x": 1127.8,
+          "y": 639.7
+        }
+      },
+      {
+        "data": {
+          "id": "JAK3",
+          "label": "JAK3",
+          "kind": "target",
+          "axis": "immune",
+          "axis_label": "免疫/發炎軸",
+          "betweenness": 0.0162,
+          "degree_cent": 0.0794,
+          "degree_raw": 5,
+          "cross_axis": true,
+          "score": 0.578,
+          "n_pathways": 5,
+          "ot_score": 0.5782
+        },
+        "position": {
+          "x": 927.9,
+          "y": 493.7
+        }
+      },
+      {
+        "data": {
+          "id": "STAT3",
+          "label": "STAT3",
+          "kind": "target",
+          "axis": "immune",
+          "axis_label": "免疫/發炎軸",
+          "betweenness": 0.0058,
+          "degree_cent": 0.0476,
+          "degree_raw": 3,
+          "cross_axis": false,
+          "score": 0.117,
+          "n_pathways": 3
+        },
+        "position": {
+          "x": 666.5,
+          "y": 324.6
+        }
+      },
+      {
+        "data": {
+          "id": "IL3",
+          "label": "IL3",
+          "kind": "target",
+          "axis": "immune",
+          "axis_label": "免疫/發炎軸",
+          "betweenness": 0.0127,
+          "degree_cent": 0.0794,
+          "degree_raw": 5,
+          "cross_axis": true,
+          "score": 0.338,
+          "n_pathways": 5,
+          "ot_score": 0.3376
+        },
+        "position": {
+          "x": 1327.6,
+          "y": 510.6
+        }
+      },
+      {
+        "data": {
+          "id": "CCR7",
+          "label": "CCR7",
+          "kind": "target",
+          "axis": "immune",
+          "axis_label": "免疫/發炎軸",
+          "betweenness": 0.0028,
+          "degree_cent": 0.0317,
+          "degree_raw": 2,
+          "cross_axis": false,
+          "score": 0.189,
+          "n_pathways": 2
+        },
+        "position": {
+          "x": 1173.4,
+          "y": 188.6
+        }
+      },
+      {
+        "data": {
+          "id": "TYK2",
+          "label": "TYK2",
+          "kind": "target",
+          "axis": "immune",
+          "axis_label": "免疫/發炎軸",
+          "betweenness": 0.0161,
+          "degree_cent": 0.0794,
+          "degree_raw": 5,
+          "cross_axis": true,
+          "score": 0.581,
+          "n_pathways": 5,
+          "ot_score": 0.5813
+        },
+        "position": {
+          "x": 801.3,
+          "y": 667.1
+        }
+      },
+      {
+        "data": {
+          "id": "CD247",
+          "label": "CD247",
+          "kind": "target",
+          "axis": "immune",
+          "axis_label": "免疫/發炎軸",
+          "betweenness": 0.0004,
+          "degree_cent": 0.0317,
+          "degree_raw": 2,
+          "cross_axis": false,
+          "score": 0.281,
+          "n_pathways": 2,
+          "ot_score": 0.2809
+        },
+        "position": {
+          "x": 486.7,
+          "y": 628.4
+        }
+      },
+      {
+        "data": {
+          "id": "TBX21",
+          "label": "TBX21",
+          "kind": "target",
+          "axis": "immune",
+          "axis_label": "免疫/發炎軸",
+          "betweenness": 0.0004,
+          "degree_cent": 0.0317,
+          "degree_raw": 2,
+          "cross_axis": false,
+          "score": 0.28,
+          "n_pathways": 2,
+          "ot_score": 0.2804
+        },
+        "position": {
+          "x": 528.8,
+          "y": 685.1
+        }
+      },
+      {
+        "data": {
+          "id": "NFKBIA",
+          "label": "NFKBIA",
+          "kind": "target",
+          "axis": "immune",
+          "axis_label": "免疫/發炎軸",
+          "betweenness": 0.0249,
+          "degree_cent": 0.0952,
+          "degree_raw": 6,
+          "cross_axis": true,
+          "score": 0.17,
+          "n_pathways": 6
+        },
+        "position": {
+          "x": 716.0,
+          "y": 632.5
+        }
+      },
+      {
+        "data": {
+          "id": "TNFAIP3",
+          "label": "TNFAIP3",
+          "kind": "target",
+          "axis": "microbial",
+          "axis_label": "微生物/先天免疫軸",
+          "betweenness": 0.0005,
+          "degree_cent": 0.0317,
+          "degree_raw": 2,
+          "cross_axis": true,
+          "score": 0.186,
+          "n_pathways": 2
+        },
+        "position": {
+          "x": 349.8,
+          "y": 826.3
+        }
+      },
+      {
+        "data": {
+          "id": "IL5",
+          "label": "IL5",
+          "kind": "target",
+          "axis": "immune",
+          "axis_label": "免疫/發炎軸",
+          "betweenness": 0.0191,
+          "degree_cent": 0.0952,
+          "degree_raw": 6,
+          "cross_axis": false,
+          "score": 0.156,
+          "n_pathways": 6
+        },
+        "position": {
+          "x": 1248.0,
+          "y": 673.2
+        }
+      },
+      {
+        "data": {
+          "id": "IL15",
+          "label": "IL15",
+          "kind": "target",
+          "axis": "immune",
+          "axis_label": "免疫/發炎軸",
+          "betweenness": 0.0005,
+          "degree_cent": 0.0317,
+          "degree_raw": 2,
+          "cross_axis": false,
+          "score": 0.232,
+          "n_pathways": 2
+        },
+        "position": {
+          "x": 1287.4,
+          "y": 308.4
+        }
+      },
+      {
+        "data": {
+          "id": "IL13",
+          "label": "IL13",
+          "kind": "target",
+          "axis": "immune",
+          "axis_label": "免疫/發炎軸",
+          "betweenness": 0.0152,
+          "degree_cent": 0.0794,
+          "degree_raw": 5,
+          "cross_axis": false,
+          "score": 0.728,
+          "n_pathways": 5,
+          "ot_score": 0.728
+        },
+        "position": {
+          "x": 1075.9,
+          "y": 610.6
+        }
+      },
+      {
+        "data": {
+          "id": "CSF2RB",
+          "label": "CSF2RB",
+          "kind": "target",
+          "axis": "immune",
+          "axis_label": "免疫/發炎軸",
+          "betweenness": 0.0005,
+          "degree_cent": 0.0317,
+          "degree_raw": 2,
+          "cross_axis": false,
+          "score": 0.411,
+          "n_pathways": 2,
+          "ot_score": 0.411
+        },
+        "position": {
+          "x": 1327.9,
+          "y": 396.6
+        }
+      },
+      {
+        "data": {
+          "id": "SYK",
+          "label": "SYK",
+          "kind": "target",
+          "axis": "hub",
+          "axis_label": "訊號樞紐",
+          "betweenness": 0.0332,
+          "degree_cent": 0.0476,
+          "degree_raw": 3,
+          "cross_axis": true,
+          "score": 0.111,
+          "n_pathways": 3
+        },
+        "position": {
+          "x": 1163.3,
+          "y": 235.1
+        }
+      },
+      {
+        "data": {
+          "id": "IL2",
+          "label": "IL2",
+          "kind": "target",
+          "axis": "immune",
+          "axis_label": "免疫/發炎軸",
+          "betweenness": 0.0152,
+          "degree_cent": 0.0794,
+          "degree_raw": 5,
+          "cross_axis": true,
+          "score": 0.35,
+          "n_pathways": 5,
+          "ot_score": 0.3503
+        },
+        "position": {
+          "x": 980.7,
+          "y": 475.5
+        }
+      },
+      {
+        "data": {
+          "id": "IL22",
+          "label": "IL22",
+          "kind": "target",
+          "axis": "immune",
+          "axis_label": "免疫/發炎軸",
+          "betweenness": 0.0046,
+          "degree_cent": 0.0476,
+          "degree_raw": 3,
+          "cross_axis": false,
+          "score": 0.53,
+          "n_pathways": 3,
+          "ot_score": 0.5303
+        },
+        "position": {
+          "x": 1014.4,
+          "y": 416.7
+        }
+      },
+      {
+        "data": {
+          "id": "FASLG",
+          "label": "FASLG",
+          "kind": "target",
+          "axis": "hub",
+          "axis_label": "訊號樞紐",
+          "betweenness": 0.0026,
+          "degree_cent": 0.0317,
+          "degree_raw": 2,
+          "cross_axis": true,
+          "score": 0.292,
+          "n_pathways": 2,
+          "ot_score": 0.292
+        },
+        "position": {
+          "x": 1458.3,
+          "y": 468.7
+        }
+      },
+      {
+        "data": {
+          "id": "RXRA",
+          "label": "RXRA",
+          "kind": "target",
+          "axis": "hub",
+          "axis_label": "訊號樞紐",
+          "betweenness": 0.0337,
+          "degree_cent": 0.0476,
+          "degree_raw": 3,
+          "cross_axis": true,
+          "score": 0.387,
+          "n_pathways": 3,
+          "ot_score": 0.387
+        },
+        "position": {
+          "x": 938.2,
+          "y": 812.9
+        }
+      },
+      {
+        "data": {
+          "id": "CREB5",
+          "label": "CREB5",
+          "kind": "target",
+          "axis": "hub",
+          "axis_label": "訊號樞紐",
+          "betweenness": 0.0244,
+          "degree_cent": 0.0317,
+          "degree_raw": 2,
+          "cross_axis": true,
+          "score": 0.46,
+          "n_pathways": 2,
+          "ot_score": 0.4604
+        },
+        "position": {
+          "x": 1275.5,
+          "y": 814.6
+        }
+      },
+      {
+        "data": {
+          "id": "IL6R",
+          "label": "IL6R",
+          "kind": "target",
+          "axis": "immune",
+          "axis_label": "免疫/發炎軸",
+          "betweenness": 0.014,
+          "degree_cent": 0.0794,
+          "degree_raw": 5,
+          "cross_axis": true,
+          "score": 0.554,
+          "n_pathways": 5,
+          "ot_score": 0.5537
+        },
+        "position": {
+          "x": 1153.8,
+          "y": 511.5
+        }
+      },
+      {
+        "data": {
+          "id": "IL23A",
+          "label": "IL23A",
+          "kind": "target",
+          "axis": "immune",
+          "axis_label": "免疫/發炎軸",
+          "betweenness": 0.0046,
+          "degree_cent": 0.0476,
+          "degree_raw": 3,
+          "cross_axis": false,
+          "score": 0.103,
+          "n_pathways": 3
+        },
+        "position": {
+          "x": 1520.0,
+          "y": 556.1
+        }
+      },
+      {
+        "data": {
+          "id": "IL17A",
+          "label": "IL17A",
+          "kind": "target",
+          "axis": "immune",
+          "axis_label": "免疫/發炎軸",
+          "betweenness": 0.0081,
+          "degree_cent": 0.0476,
+          "degree_raw": 3,
+          "cross_axis": false,
+          "score": 0.3,
+          "n_pathways": 3,
+          "ot_score": 0.3002
+        },
+        "position": {
+          "x": 745.9,
+          "y": 561.1
+        }
+      },
+      {
+        "data": {
+          "id": "TSLP",
+          "label": "TSLP",
+          "kind": "target",
+          "axis": "immune",
+          "axis_label": "免疫/發炎軸",
+          "betweenness": 0.0005,
+          "degree_cent": 0.0317,
+          "degree_raw": 2,
+          "cross_axis": false,
+          "score": 0.103,
+          "n_pathways": 2
+        },
+        "position": {
+          "x": 532.5,
+          "y": 381.6
+        }
+      },
+      {
+        "data": {
+          "id": "IL31",
+          "label": "IL31",
+          "kind": "target",
+          "axis": "immune",
+          "axis_label": "免疫/發炎軸",
+          "betweenness": 0.0005,
+          "degree_cent": 0.0317,
+          "degree_raw": 2,
+          "cross_axis": false,
+          "score": 0.179,
+          "n_pathways": 2
+        },
+        "position": {
+          "x": 902.6,
+          "y": 263.8
+        }
+      },
+      {
+        "data": {
+          "id": "IL1RAP",
+          "label": "IL1RAP",
+          "kind": "target",
+          "axis": "immune",
+          "axis_label": "免疫/發炎軸",
+          "betweenness": 0.0384,
+          "degree_cent": 0.0476,
+          "degree_raw": 3,
+          "cross_axis": true,
+          "score": 0.101,
+          "n_pathways": 3
+        },
+        "position": {
+          "x": 945.4,
+          "y": 225.8
+        }
+      },
+      {
+        "data": {
+          "id": "TRAF3",
+          "label": "TRAF3",
+          "kind": "target",
+          "axis": "microbial",
+          "axis_label": "微生物/先天免疫軸",
+          "betweenness": 0.0013,
+          "degree_cent": 0.0476,
+          "degree_raw": 3,
+          "cross_axis": true,
+          "score": 0.442,
+          "n_pathways": 3,
+          "ot_score": 0.4416
+        },
+        "position": {
+          "x": 646.9,
+          "y": 859.0
+        }
+      },
+      {
+        "data": {
+          "id": "CCR4",
+          "label": "CCR4",
+          "kind": "target",
+          "axis": "immune",
+          "axis_label": "免疫/發炎軸",
+          "betweenness": 0.0028,
+          "degree_cent": 0.0317,
+          "degree_raw": 2,
+          "cross_axis": false,
+          "score": 0.136,
+          "n_pathways": 2
+        },
+        "position": {
+          "x": 656.2,
+          "y": 190.7
+        }
+      },
+      {
+        "data": {
+          "id": "IL1R1",
+          "label": "IL1R1",
+          "kind": "target",
+          "axis": "immune",
+          "axis_label": "免疫/發炎軸",
+          "betweenness": 0.0496,
+          "degree_cent": 0.0635,
+          "degree_raw": 4,
+          "cross_axis": true,
+          "score": 0.276,
+          "n_pathways": 4,
+          "ot_score": 0.2756
+        },
+        "position": {
+          "x": 778.3,
+          "y": 402.4
+        }
+      },
+      {
+        "data": {
+          "id": "HLA-DRB5",
+          "label": "HLA-DRB5",
+          "kind": "target",
+          "axis": "immune",
+          "axis_label": "免疫/發炎軸",
+          "betweenness": 0.0024,
+          "degree_cent": 0.0476,
+          "degree_raw": 3,
+          "cross_axis": false,
+          "score": 0.143,
+          "n_pathways": 3
+        },
+        "position": {
+          "x": 1202.4,
+          "y": 771.0
+        }
+      },
+      {
+        "data": {
+          "id": "IL7R",
+          "label": "IL7R",
+          "kind": "target",
+          "axis": "immune",
+          "axis_label": "免疫/發炎軸",
+          "betweenness": 0.0068,
+          "degree_cent": 0.0635,
+          "degree_raw": 4,
+          "cross_axis": true,
+          "score": 0.553,
+          "n_pathways": 4,
+          "ot_score": 0.5526
+        },
+        "position": {
+          "x": 1244.8,
+          "y": 488.6
+        }
+      },
+      {
+        "data": {
+          "id": "IL31RA",
+          "label": "IL31RA",
+          "kind": "target",
+          "axis": "immune",
+          "axis_label": "免疫/發炎軸",
+          "betweenness": 0.0005,
+          "degree_cent": 0.0317,
+          "degree_raw": 2,
+          "cross_axis": false,
+          "score": 0.536,
+          "n_pathways": 2,
+          "ot_score": 0.5361
+        },
+        "position": {
+          "x": 1213.7,
+          "y": 379.2
+        }
+      },
+      {
+        "data": {
+          "id": "IL2RA",
+          "label": "IL2RA",
+          "kind": "target",
+          "axis": "immune",
+          "axis_label": "免疫/發炎軸",
+          "betweenness": 0.0194,
+          "degree_cent": 0.0952,
+          "degree_raw": 6,
+          "cross_axis": true,
+          "score": 0.412,
+          "n_pathways": 6,
+          "ot_score": 0.4121
+        },
+        "position": {
+          "x": 1010.6,
+          "y": 594.6
+        }
+      },
+      {
+        "data": {
+          "id": "CSF2",
+          "label": "CSF2",
+          "kind": "target",
+          "axis": "immune",
+          "axis_label": "免疫/發炎軸",
+          "betweenness": 0.0123,
+          "degree_cent": 0.0794,
+          "degree_raw": 5,
+          "cross_axis": false,
+          "score": 0.248,
+          "n_pathways": 5
+        },
+        "position": {
+          "x": 1274.5,
+          "y": 625.9
+        }
+      },
+      {
+        "data": {
+          "id": "PRKCQ",
+          "label": "PRKCQ",
+          "kind": "target",
+          "axis": "immune",
+          "axis_label": "免疫/發炎軸",
+          "betweenness": 0.0276,
+          "degree_cent": 0.0476,
+          "degree_raw": 3,
+          "cross_axis": true,
+          "score": 0.49,
+          "n_pathways": 3,
+          "ot_score": 0.49
+        },
+        "position": {
+          "x": 624.7,
+          "y": 455.7
+        }
+      },
+      {
+        "data": {
+          "id": "HRH1",
+          "label": "HRH1",
+          "kind": "target",
+          "axis": "itch",
+          "axis_label": "癢覺/神經軸",
+          "betweenness": 0.0139,
+          "degree_cent": 0.0317,
+          "degree_raw": 2,
+          "cross_axis": false,
+          "score": 0.588,
+          "n_pathways": 2,
+          "ot_score": 0.5882
+        },
+        "position": {
+          "x": 152.0,
+          "y": 257.5
+        }
+      },
+      {
+        "data": {
+          "id": "RARA",
+          "label": "RARA",
+          "kind": "target",
+          "axis": "immune",
+          "axis_label": "免疫/發炎軸",
+          "betweenness": 0.0358,
+          "degree_cent": 0.0317,
+          "degree_raw": 2,
+          "cross_axis": true,
+          "score": 0.376,
+          "n_pathways": 2,
+          "ot_score": 0.3757
+        },
+        "position": {
+          "x": 883.1,
+          "y": 857.4
+        }
+      }
+    ],
+    "edges": [
+      {
+        "data": {
+          "id": "e0",
+          "source": "hsa04621",
+          "target": "IL18",
+          "weight": 0.113
+        }
+      },
+      {
+        "data": {
+          "id": "e1",
+          "source": "hsa04621",
+          "target": "IL6",
+          "weight": 0.257
+        }
+      },
+      {
+        "data": {
+          "id": "e2",
+          "source": "hsa04621",
+          "target": "JAK1",
+          "weight": 0.599
+        }
+      },
+      {
+        "data": {
+          "id": "e3",
+          "source": "hsa04621",
+          "target": "TYK2",
+          "weight": 0.581
+        }
+      },
+      {
+        "data": {
+          "id": "e4",
+          "source": "hsa04621",
+          "target": "NFKBIA",
+          "weight": 0.17
+        }
+      },
+      {
+        "data": {
+          "id": "e5",
+          "source": "hsa04621",
+          "target": "TNFAIP3",
+          "weight": 0.186
+        }
+      },
+      {
+        "data": {
+          "id": "e6",
+          "source": "hsa04621",
+          "target": "TRAF3",
+          "weight": 0.442
+        }
+      },
+      {
+        "data": {
+          "id": "e7",
+          "source": "hsa04620",
+          "target": "IL12B",
+          "weight": 0.105
+        }
+      },
+      {
+        "data": {
+          "id": "e8",
+          "source": "hsa04620",
+          "target": "IL6",
+          "weight": 0.257
+        }
+      },
+      {
+        "data": {
+          "id": "e9",
+          "source": "hsa04620",
+          "target": "JAK1",
+          "weight": 0.599
+        }
+      },
+      {
+        "data": {
+          "id": "e10",
+          "source": "hsa04620",
+          "target": "TYK2",
+          "weight": 0.581
+        }
+      },
+      {
+        "data": {
+          "id": "e11",
+          "source": "hsa04620",
+          "target": "NFKBIA",
+          "weight": 0.17
+        }
+      },
+      {
+        "data": {
+          "id": "e12",
+          "source": "hsa04620",
+          "target": "TRAF3",
+          "weight": 0.442
+        }
+      },
+      {
+        "data": {
+          "id": "e13",
+          "source": "hsa04151",
+          "target": "IL4R",
+          "weight": 0.61
+        }
+      },
+      {
+        "data": {
+          "id": "e14",
+          "source": "hsa04151",
+          "target": "JAK2",
+          "weight": 0.585
+        }
+      },
+      {
+        "data": {
+          "id": "e15",
+          "source": "hsa04151",
+          "target": "IL6",
+          "weight": 0.257
+        }
+      },
+      {
+        "data": {
+          "id": "e16",
+          "source": "hsa04151",
+          "target": "JAK1",
+          "weight": 0.599
+        }
+      },
+      {
+        "data": {
+          "id": "e17",
+          "source": "hsa04151",
+          "target": "IL4",
+          "weight": 0.272
+        }
+      },
+      {
+        "data": {
+          "id": "e18",
+          "source": "hsa04151",
+          "target": "JAK3",
+          "weight": 0.578
+        }
+      },
+      {
+        "data": {
+          "id": "e19",
+          "source": "hsa04151",
+          "target": "IL3",
+          "weight": 0.338
+        }
+      },
+      {
+        "data": {
+          "id": "e20",
+          "source": "hsa04151",
+          "target": "SYK",
+          "weight": 0.111
+        }
+      },
+      {
+        "data": {
+          "id": "e21",
+          "source": "hsa04151",
+          "target": "IL2",
+          "weight": 0.35
+        }
+      },
+      {
+        "data": {
+          "id": "e22",
+          "source": "hsa04151",
+          "target": "FASLG",
+          "weight": 0.292
+        }
+      },
+      {
+        "data": {
+          "id": "e23",
+          "source": "hsa04151",
+          "target": "RXRA",
+          "weight": 0.387
+        }
+      },
+      {
+        "data": {
+          "id": "e24",
+          "source": "hsa04151",
+          "target": "CREB5",
+          "weight": 0.46
+        }
+      },
+      {
+        "data": {
+          "id": "e25",
+          "source": "hsa04151",
+          "target": "IL6R",
+          "weight": 0.554
+        }
+      },
+      {
+        "data": {
+          "id": "e26",
+          "source": "hsa04151",
+          "target": "IL7R",
+          "weight": 0.553
+        }
+      },
+      {
+        "data": {
+          "id": "e27",
+          "source": "hsa04151",
+          "target": "IL2RA",
+          "weight": 0.412
+        }
+      },
+      {
+        "data": {
+          "id": "e28",
+          "source": "hsa04630",
+          "target": "IL12B",
+          "weight": 0.105
+        }
+      },
+      {
+        "data": {
+          "id": "e29",
+          "source": "hsa04630",
+          "target": "STAT6",
+          "weight": 0.203
+        }
+      },
+      {
+        "data": {
+          "id": "e30",
+          "source": "hsa04630",
+          "target": "IL4R",
+          "weight": 0.61
+        }
+      },
+      {
+        "data": {
+          "id": "e31",
+          "source": "hsa04630",
+          "target": "JAK2",
+          "weight": 0.585
+        }
+      },
+      {
+        "data": {
+          "id": "e32",
+          "source": "hsa04630",
+          "target": "IL6",
+          "weight": 0.257
+        }
+      },
+      {
+        "data": {
+          "id": "e33",
+          "source": "hsa04630",
+          "target": "JAK1",
+          "weight": 0.599
+        }
+      },
+      {
+        "data": {
+          "id": "e34",
+          "source": "hsa04630",
+          "target": "IL4",
+          "weight": 0.272
+        }
+      },
+      {
+        "data": {
+          "id": "e35",
+          "source": "hsa04630",
+          "target": "JAK3",
+          "weight": 0.578
+        }
+      },
+      {
+        "data": {
+          "id": "e36",
+          "source": "hsa04630",
+          "target": "STAT3",
+          "weight": 0.117
+        }
+      },
+      {
+        "data": {
+          "id": "e37",
+          "source": "hsa04630",
+          "target": "IL3",
+          "weight": 0.338
+        }
+      },
+      {
+        "data": {
+          "id": "e38",
+          "source": "hsa04630",
+          "target": "TYK2",
+          "weight": 0.581
+        }
+      },
+      {
+        "data": {
+          "id": "e39",
+          "source": "hsa04630",
+          "target": "IL5",
+          "weight": 0.156
+        }
+      },
+      {
+        "data": {
+          "id": "e40",
+          "source": "hsa04630",
+          "target": "IL15",
+          "weight": 0.232
+        }
+      },
+      {
+        "data": {
+          "id": "e41",
+          "source": "hsa04630",
+          "target": "IL13",
+          "weight": 0.728
+        }
+      },
+      {
+        "data": {
+          "id": "e42",
+          "source": "hsa04630",
+          "target": "CSF2RB",
+          "weight": 0.411
+        }
+      },
+      {
+        "data": {
+          "id": "e43",
+          "source": "hsa04630",
+          "target": "IL2",
+          "weight": 0.35
+        }
+      },
+      {
+        "data": {
+          "id": "e44",
+          "source": "hsa04630",
+          "target": "IL22",
+          "weight": 0.53
+        }
+      },
+      {
+        "data": {
+          "id": "e45",
+          "source": "hsa04630",
+          "target": "IL6R",
+          "weight": 0.554
+        }
+      },
+      {
+        "data": {
+          "id": "e46",
+          "source": "hsa04630",
+          "target": "IL23A",
+          "weight": 0.103
+        }
+      },
+      {
+        "data": {
+          "id": "e47",
+          "source": "hsa04630",
+          "target": "TSLP",
+          "weight": 0.103
+        }
+      },
+      {
+        "data": {
+          "id": "e48",
+          "source": "hsa04630",
+          "target": "IL31",
+          "weight": 0.179
+        }
+      },
+      {
+        "data": {
+          "id": "e49",
+          "source": "hsa04630",
+          "target": "IL7R",
+          "weight": 0.553
+        }
+      },
+      {
+        "data": {
+          "id": "e50",
+          "source": "hsa04630",
+          "target": "IL31RA",
+          "weight": 0.536
+        }
+      },
+      {
+        "data": {
+          "id": "e51",
+          "source": "hsa04630",
+          "target": "IL2RA",
+          "weight": 0.412
+        }
+      },
+      {
+        "data": {
+          "id": "e52",
+          "source": "hsa04630",
+          "target": "CSF2",
+          "weight": 0.248
+        }
+      },
+      {
+        "data": {
+          "id": "e53",
+          "source": "hsa04060",
+          "target": "IL12B",
+          "weight": 0.105
+        }
+      },
+      {
+        "data": {
+          "id": "e54",
+          "source": "hsa04060",
+          "target": "IL4R",
+          "weight": 0.61
+        }
+      },
+      {
+        "data": {
+          "id": "e55",
+          "source": "hsa04060",
+          "target": "IL1A",
+          "weight": 0.114
+        }
+      },
+      {
+        "data": {
+          "id": "e56",
+          "source": "hsa04060",
+          "target": "IL18",
+          "weight": 0.113
+        }
+      },
+      {
+        "data": {
+          "id": "e57",
+          "source": "hsa04060",
+          "target": "IL6",
+          "weight": 0.257
+        }
+      },
+      {
+        "data": {
+          "id": "e58",
+          "source": "hsa04060",
+          "target": "IL4",
+          "weight": 0.272
+        }
+      },
+      {
+        "data": {
+          "id": "e59",
+          "source": "hsa04060",
+          "target": "IL3",
+          "weight": 0.338
+        }
+      },
+      {
+        "data": {
+          "id": "e60",
+          "source": "hsa04060",
+          "target": "CCR7",
+          "weight": 0.189
+        }
+      },
+      {
+        "data": {
+          "id": "e61",
+          "source": "hsa04060",
+          "target": "IL5",
+          "weight": 0.156
+        }
+      },
+      {
+        "data": {
+          "id": "e62",
+          "source": "hsa04060",
+          "target": "IL15",
+          "weight": 0.232
+        }
+      },
+      {
+        "data": {
+          "id": "e63",
+          "source": "hsa04060",
+          "target": "IL13",
+          "weight": 0.728
+        }
+      },
+      {
+        "data": {
+          "id": "e64",
+          "source": "hsa04060",
+          "target": "CSF2RB",
+          "weight": 0.411
+        }
+      },
+      {
+        "data": {
+          "id": "e65",
+          "source": "hsa04060",
+          "target": "IL2",
+          "weight": 0.35
+        }
+      },
+      {
+        "data": {
+          "id": "e66",
+          "source": "hsa04060",
+          "target": "IL22",
+          "weight": 0.53
+        }
+      },
+      {
+        "data": {
+          "id": "e67",
+          "source": "hsa04060",
+          "target": "FASLG",
+          "weight": 0.292
+        }
+      },
+      {
+        "data": {
+          "id": "e68",
+          "source": "hsa04060",
+          "target": "IL6R",
+          "weight": 0.554
+        }
+      },
+      {
+        "data": {
+          "id": "e69",
+          "source": "hsa04060",
+          "target": "IL23A",
+          "weight": 0.103
+        }
+      },
+      {
+        "data": {
+          "id": "e70",
+          "source": "hsa04060",
+          "target": "IL17A",
+          "weight": 0.3
+        }
+      },
+      {
+        "data": {
+          "id": "e71",
+          "source": "hsa04060",
+          "target": "TSLP",
+          "weight": 0.103
+        }
+      },
+      {
+        "data": {
+          "id": "e72",
+          "source": "hsa04060",
+          "target": "IL31",
+          "weight": 0.179
+        }
+      },
+      {
+        "data": {
+          "id": "e73",
+          "source": "hsa04060",
+          "target": "IL1RAP",
+          "weight": 0.101
+        }
+      },
+      {
+        "data": {
+          "id": "e74",
+          "source": "hsa04060",
+          "target": "CCR4",
+          "weight": 0.136
+        }
+      },
+      {
+        "data": {
+          "id": "e75",
+          "source": "hsa04060",
+          "target": "IL1R1",
+          "weight": 0.276
+        }
+      },
+      {
+        "data": {
+          "id": "e76",
+          "source": "hsa04060",
+          "target": "IL7R",
+          "weight": 0.553
+        }
+      },
+      {
+        "data": {
+          "id": "e77",
+          "source": "hsa04060",
+          "target": "IL31RA",
+          "weight": 0.536
+        }
+      },
+      {
+        "data": {
+          "id": "e78",
+          "source": "hsa04060",
+          "target": "IL2RA",
+          "weight": 0.412
+        }
+      },
+      {
+        "data": {
+          "id": "e79",
+          "source": "hsa04060",
+          "target": "CSF2",
+          "weight": 0.248
+        }
+      },
+      {
+        "data": {
+          "id": "e80",
+          "source": "hsa04658",
+          "target": "IL12B",
+          "weight": 0.105
+        }
+      },
+      {
+        "data": {
+          "id": "e81",
+          "source": "hsa04658",
+          "target": "STAT6",
+          "weight": 0.203
+        }
+      },
+      {
+        "data": {
+          "id": "e82",
+          "source": "hsa04658",
+          "target": "IL4R",
+          "weight": 0.61
+        }
+      },
+      {
+        "data": {
+          "id": "e83",
+          "source": "hsa04658",
+          "target": "JAK2",
+          "weight": 0.585
+        }
+      },
+      {
+        "data": {
+          "id": "e84",
+          "source": "hsa04658",
+          "target": "GATA3",
+          "weight": 0.342
+        }
+      },
+      {
+        "data": {
+          "id": "e85",
+          "source": "hsa04658",
+          "target": "JAK1",
+          "weight": 0.599
+        }
+      },
+      {
+        "data": {
+          "id": "e86",
+          "source": "hsa04658",
+          "target": "IL4",
+          "weight": 0.272
+        }
+      },
+      {
+        "data": {
+          "id": "e87",
+          "source": "hsa04658",
+          "target": "JAK3",
+          "weight": 0.578
+        }
+      },
+      {
+        "data": {
+          "id": "e88",
+          "source": "hsa04658",
+          "target": "TYK2",
+          "weight": 0.581
+        }
+      },
+      {
+        "data": {
+          "id": "e89",
+          "source": "hsa04658",
+          "target": "CD247",
+          "weight": 0.281
+        }
+      },
+      {
+        "data": {
+          "id": "e90",
+          "source": "hsa04658",
+          "target": "TBX21",
+          "weight": 0.28
+        }
+      },
+      {
+        "data": {
+          "id": "e91",
+          "source": "hsa04658",
+          "target": "NFKBIA",
+          "weight": 0.17
+        }
+      },
+      {
+        "data": {
+          "id": "e92",
+          "source": "hsa04658",
+          "target": "IL5",
+          "weight": 0.156
+        }
+      },
+      {
+        "data": {
+          "id": "e93",
+          "source": "hsa04658",
+          "target": "IL13",
+          "weight": 0.728
+        }
+      },
+      {
+        "data": {
+          "id": "e94",
+          "source": "hsa04658",
+          "target": "IL2",
+          "weight": 0.35
+        }
+      },
+      {
+        "data": {
+          "id": "e95",
+          "source": "hsa04658",
+          "target": "HLA-DRB5",
+          "weight": 0.143
+        }
+      },
+      {
+        "data": {
+          "id": "e96",
+          "source": "hsa04658",
+          "target": "IL2RA",
+          "weight": 0.412
+        }
+      },
+      {
+        "data": {
+          "id": "e97",
+          "source": "hsa04658",
+          "target": "PRKCQ",
+          "weight": 0.49
+        }
+      },
+      {
+        "data": {
+          "id": "e98",
+          "source": "hsa04659",
+          "target": "STAT6",
+          "weight": 0.203
+        }
+      },
+      {
+        "data": {
+          "id": "e99",
+          "source": "hsa04659",
+          "target": "IL4R",
+          "weight": 0.61
+        }
+      },
+      {
+        "data": {
+          "id": "e100",
+          "source": "hsa04659",
+          "target": "JAK2",
+          "weight": 0.585
+        }
+      },
+      {
+        "data": {
+          "id": "e101",
+          "source": "hsa04659",
+          "target": "GATA3",
+          "weight": 0.342
+        }
+      },
+      {
+        "data": {
+          "id": "e102",
+          "source": "hsa04659",
+          "target": "IL6",
+          "weight": 0.257
+        }
+      },
+      {
+        "data": {
+          "id": "e103",
+          "source": "hsa04659",
+          "target": "JAK1",
+          "weight": 0.599
+        }
+      },
+      {
+        "data": {
+          "id": "e104",
+          "source": "hsa04659",
+          "target": "IL4",
+          "weight": 0.272
+        }
+      },
+      {
+        "data": {
+          "id": "e105",
+          "source": "hsa04659",
+          "target": "JAK3",
+          "weight": 0.578
+        }
+      },
+      {
+        "data": {
+          "id": "e106",
+          "source": "hsa04659",
+          "target": "STAT3",
+          "weight": 0.117
+        }
+      },
+      {
+        "data": {
+          "id": "e107",
+          "source": "hsa04659",
+          "target": "TYK2",
+          "weight": 0.581
+        }
+      },
+      {
+        "data": {
+          "id": "e108",
+          "source": "hsa04659",
+          "target": "CD247",
+          "weight": 0.281
+        }
+      },
+      {
+        "data": {
+          "id": "e109",
+          "source": "hsa04659",
+          "target": "TBX21",
+          "weight": 0.28
+        }
+      },
+      {
+        "data": {
+          "id": "e110",
+          "source": "hsa04659",
+          "target": "NFKBIA",
+          "weight": 0.17
+        }
+      },
+      {
+        "data": {
+          "id": "e111",
+          "source": "hsa04659",
+          "target": "IL2",
+          "weight": 0.35
+        }
+      },
+      {
+        "data": {
+          "id": "e112",
+          "source": "hsa04659",
+          "target": "IL22",
+          "weight": 0.53
+        }
+      },
+      {
+        "data": {
+          "id": "e113",
+          "source": "hsa04659",
+          "target": "RXRA",
+          "weight": 0.387
+        }
+      },
+      {
+        "data": {
+          "id": "e114",
+          "source": "hsa04659",
+          "target": "IL6R",
+          "weight": 0.554
+        }
+      },
+      {
+        "data": {
+          "id": "e115",
+          "source": "hsa04659",
+          "target": "IL23A",
+          "weight": 0.103
+        }
+      },
+      {
+        "data": {
+          "id": "e116",
+          "source": "hsa04659",
+          "target": "IL17A",
+          "weight": 0.3
+        }
+      },
+      {
+        "data": {
+          "id": "e117",
+          "source": "hsa04659",
+          "target": "IL1RAP",
+          "weight": 0.101
+        }
+      },
+      {
+        "data": {
+          "id": "e118",
+          "source": "hsa04659",
+          "target": "IL1R1",
+          "weight": 0.276
+        }
+      },
+      {
+        "data": {
+          "id": "e119",
+          "source": "hsa04659",
+          "target": "HLA-DRB5",
+          "weight": 0.143
+        }
+      },
+      {
+        "data": {
+          "id": "e120",
+          "source": "hsa04659",
+          "target": "IL2RA",
+          "weight": 0.412
+        }
+      },
+      {
+        "data": {
+          "id": "e121",
+          "source": "hsa04659",
+          "target": "PRKCQ",
+          "weight": 0.49
+        }
+      },
+      {
+        "data": {
+          "id": "e122",
+          "source": "hsa04659",
+          "target": "RARA",
+          "weight": 0.376
+        }
+      },
+      {
+        "data": {
+          "id": "e123",
+          "source": "hsa04657",
+          "target": "IL6",
+          "weight": 0.257
+        }
+      },
+      {
+        "data": {
+          "id": "e124",
+          "source": "hsa04657",
+          "target": "IL4",
+          "weight": 0.272
+        }
+      },
+      {
+        "data": {
+          "id": "e125",
+          "source": "hsa04657",
+          "target": "NFKBIA",
+          "weight": 0.17
+        }
+      },
+      {
+        "data": {
+          "id": "e126",
+          "source": "hsa04657",
+          "target": "TNFAIP3",
+          "weight": 0.186
+        }
+      },
+      {
+        "data": {
+          "id": "e127",
+          "source": "hsa04657",
+          "target": "IL5",
+          "weight": 0.156
+        }
+      },
+      {
+        "data": {
+          "id": "e128",
+          "source": "hsa04657",
+          "target": "IL13",
+          "weight": 0.728
+        }
+      },
+      {
+        "data": {
+          "id": "e129",
+          "source": "hsa04657",
+          "target": "IL17A",
+          "weight": 0.3
+        }
+      },
+      {
+        "data": {
+          "id": "e130",
+          "source": "hsa04657",
+          "target": "TRAF3",
+          "weight": 0.442
+        }
+      },
+      {
+        "data": {
+          "id": "e131",
+          "source": "hsa04657",
+          "target": "CSF2",
+          "weight": 0.248
+        }
+      },
+      {
+        "data": {
+          "id": "e132",
+          "source": "hsa04640",
+          "target": "IL4R",
+          "weight": 0.61
+        }
+      },
+      {
+        "data": {
+          "id": "e133",
+          "source": "hsa04640",
+          "target": "IL1A",
+          "weight": 0.114
+        }
+      },
+      {
+        "data": {
+          "id": "e134",
+          "source": "hsa04640",
+          "target": "IL6",
+          "weight": 0.257
+        }
+      },
+      {
+        "data": {
+          "id": "e135",
+          "source": "hsa04640",
+          "target": "IL4",
+          "weight": 0.272
+        }
+      },
+      {
+        "data": {
+          "id": "e136",
+          "source": "hsa04640",
+          "target": "IL3",
+          "weight": 0.338
+        }
+      },
+      {
+        "data": {
+          "id": "e137",
+          "source": "hsa04640",
+          "target": "IL5",
+          "weight": 0.156
+        }
+      },
+      {
+        "data": {
+          "id": "e138",
+          "source": "hsa04640",
+          "target": "IL6R",
+          "weight": 0.554
+        }
+      },
+      {
+        "data": {
+          "id": "e139",
+          "source": "hsa04640",
+          "target": "IL1R1",
+          "weight": 0.276
+        }
+      },
+      {
+        "data": {
+          "id": "e140",
+          "source": "hsa04640",
+          "target": "HLA-DRB5",
+          "weight": 0.143
+        }
+      },
+      {
+        "data": {
+          "id": "e141",
+          "source": "hsa04640",
+          "target": "IL7R",
+          "weight": 0.553
+        }
+      },
+      {
+        "data": {
+          "id": "e142",
+          "source": "hsa04640",
+          "target": "IL2RA",
+          "weight": 0.412
+        }
+      },
+      {
+        "data": {
+          "id": "e143",
+          "source": "hsa04640",
+          "target": "CSF2",
+          "weight": 0.248
+        }
+      },
+      {
+        "data": {
+          "id": "e144",
+          "source": "hsa04664",
+          "target": "IL4",
+          "weight": 0.272
+        }
+      },
+      {
+        "data": {
+          "id": "e145",
+          "source": "hsa04664",
+          "target": "IL3",
+          "weight": 0.338
+        }
+      },
+      {
+        "data": {
+          "id": "e146",
+          "source": "hsa04664",
+          "target": "IL5",
+          "weight": 0.156
+        }
+      },
+      {
+        "data": {
+          "id": "e147",
+          "source": "hsa04664",
+          "target": "IL13",
+          "weight": 0.728
+        }
+      },
+      {
+        "data": {
+          "id": "e148",
+          "source": "hsa04664",
+          "target": "SYK",
+          "weight": 0.111
+        }
+      },
+      {
+        "data": {
+          "id": "e149",
+          "source": "hsa04664",
+          "target": "CSF2",
+          "weight": 0.248
+        }
+      },
+      {
+        "data": {
+          "id": "e150",
+          "source": "hsa04062",
+          "target": "JAK2",
+          "weight": 0.585
+        }
+      },
+      {
+        "data": {
+          "id": "e151",
+          "source": "hsa04062",
+          "target": "JAK3",
+          "weight": 0.578
+        }
+      },
+      {
+        "data": {
+          "id": "e152",
+          "source": "hsa04062",
+          "target": "STAT3",
+          "weight": 0.117
+        }
+      },
+      {
+        "data": {
+          "id": "e153",
+          "source": "hsa04062",
+          "target": "CCR7",
+          "weight": 0.189
+        }
+      },
+      {
+        "data": {
+          "id": "e154",
+          "source": "hsa04062",
+          "target": "NFKBIA",
+          "weight": 0.17
+        }
+      },
+      {
+        "data": {
+          "id": "e155",
+          "source": "hsa04062",
+          "target": "CCR4",
+          "weight": 0.136
+        }
+      },
+      {
+        "data": {
+          "id": "e156",
+          "source": "hsa04915",
+          "target": "OPRM1",
+          "weight": 0.101
+        }
+      },
+      {
+        "data": {
+          "id": "e157",
+          "source": "hsa04915",
+          "target": "CREB5",
+          "weight": 0.46
+        }
+      },
+      {
+        "data": {
+          "id": "e158",
+          "source": "hsa04915",
+          "target": "RARA",
+          "weight": 0.376
+        }
+      },
+      {
+        "data": {
+          "id": "e159",
+          "source": "hsa04976",
+          "target": "RXRA",
+          "weight": 0.387
+        }
+      },
+      {
+        "data": {
+          "id": "e160",
+          "source": "hsa04080",
+          "target": "TRPV1",
+          "weight": 0.299
+        }
+      },
+      {
+        "data": {
+          "id": "e161",
+          "source": "hsa04080",
+          "target": "OPRM1",
+          "weight": 0.101
+        }
+      },
+      {
+        "data": {
+          "id": "e162",
+          "source": "hsa04080",
+          "target": "HRH1",
+          "weight": 0.588
+        }
+      },
+      {
+        "data": {
+          "id": "e163",
+          "source": "hsa04750",
+          "target": "TRPV1",
+          "weight": 0.299
+        }
+      },
+      {
+        "data": {
+          "id": "e164",
+          "source": "hsa04750",
+          "target": "IL1RAP",
+          "weight": 0.101
+        }
+      },
+      {
+        "data": {
+          "id": "e165",
+          "source": "hsa04750",
+          "target": "IL1R1",
+          "weight": 0.276
+        }
+      },
+      {
+        "data": {
+          "id": "e166",
+          "source": "hsa04750",
+          "target": "PRKCQ",
+          "weight": 0.49
+        }
+      },
+      {
+        "data": {
+          "id": "e167",
+          "source": "hsa04750",
+          "target": "HRH1",
+          "weight": 0.588
+        }
+      },
+      {
+        "data": {
+          "id": "e168",
+          "source": "hsa04613",
+          "target": "SYK",
+          "weight": 0.111
+        }
+      }
+    ]
+  }
+}

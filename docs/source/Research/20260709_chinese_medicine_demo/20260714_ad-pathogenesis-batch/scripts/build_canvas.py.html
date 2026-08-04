@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>build_canvas.py</title>
+<style>:root{--brand:#d04a02;--bg:#f5f4f2;--surface:#fff;--surface-2:#faf9f8;--border:#e8e6e3;
+  --border-strong:#d1cecb;--neutral-bg:#f0efed;--text:#2d2d2d;--text-2:#545454;--text-3:#8c8c8c;
+  --mono:"SF Mono","JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);line-height:1.6;
+  font-family:"Inter","PingFang TC","Microsoft JhengHei","Noto Sans TC",system-ui,sans-serif}
+header{background:var(--surface);border-bottom:1px solid var(--border);padding:14px 24px;
+  display:flex;align-items:center;gap:16px;flex-wrap:wrap;position:sticky;top:0;z-index:5}
+.tag{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--text-3)}
+h1.fname{margin:2px 0 0;font-size:17px;font-weight:650;word-break:break-all}
+.path{font-size:12px;color:var(--text-3);word-break:break-all;margin-top:3px}
+.spacer{margin-left:auto}
+a.btn,button.btn{display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:7px;
+  background:var(--brand);color:#fff;text-decoration:none;font-size:13px;font-weight:550;
+  white-space:nowrap;border:none;cursor:pointer;font-family:inherit}
+.seg{display:flex;border:1px solid var(--border-strong);border-radius:7px;overflow:hidden}
+.seg button{background:var(--surface);color:var(--text-2);border:none;padding:7px 14px;
+  font-size:13px;font-family:inherit;cursor:pointer}
+.seg button+button{border-left:1px solid var(--border)}
+.seg button.on{background:var(--brand);color:#fff}
+main{padding:28px 24px 64px;max-width:960px;margin:0 auto}
+.note{background:#fdf2e0;border:1px solid #f3d9a8;color:#8a5a00;border-radius:8px;
+  padding:11px 15px;font-size:13px;margin-bottom:18px}
+
+/* 原始碼檢視 */
+pre.raw{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:20px;
+  overflow-x:auto;font-size:12.5px;line-height:1.65;white-space:pre-wrap;word-break:break-word;
+  font-family:var(--mono)}
+
+/* 閱讀檢視（比照 app 的 .md-body） */
+.md-body{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:32px 36px}
+.md-body>:first-child{margin-top:0}
+.md-body h1{font-size:23px;margin:22px 0 10px}
+.md-body h2{font-size:18px;margin:22px 0 8px;padding-bottom:6px;border-bottom:1px solid var(--border)}
+.md-body h3{font-size:15.5px;margin:18px 0 6px}
+.md-body h4,.md-body h5,.md-body h6{font-size:14px;margin:14px 0 4px}
+.md-body p{margin:0 0 11px;color:var(--text-2)}
+.md-body ul,.md-body ol{margin:8px 0 12px;padding-left:24px;color:var(--text-2)}
+.md-body li{margin:4px 0}
+.md-body blockquote{border-left:3px solid var(--border-strong);margin:12px 0;padding:8px 16px;
+  color:var(--text-3);background:var(--surface-2);border-radius:0 8px 8px 0}
+.md-body hr{border:none;border-top:1px solid var(--border);margin:22px 0}
+.md-body a{color:var(--brand);text-decoration:underline}
+.md-body code{font-family:var(--mono);font-size:.88em;background:var(--neutral-bg);
+  padding:1px 5px;border-radius:4px}
+.md-body pre.code-block{background:#0f1729;color:#e6edf7;padding:14px 16px;border-radius:8px;
+  overflow:auto;font-family:var(--mono);font-size:12px;margin:12px 0;line-height:1.6}
+.md-body pre.code-block code{background:none;padding:0;color:inherit}
+.md-body .table-wrap{overflow-x:auto;margin:12px 0}
+.md-body table.tbl{width:100%;border-collapse:collapse;font-size:13px}
+.md-body table.tbl th,.md-body table.tbl td{border:1px solid var(--border);padding:7px 11px;
+  text-align:left;vertical-align:top}
+.md-body table.tbl th{background:var(--surface-2);font-weight:600;white-space:nowrap}
+.md-body table.tbl tr:nth-child(even) td{background:#fcfcfb}
+
+/* 兩種檢視切換 */
+body:not(.raw-mode) #raw{display:none}
+body.raw-mode #read{display:none}
+
+ul.files{list-style:none;padding:0;margin:0;background:var(--surface);
+  border:1px solid var(--border);border-radius:10px;overflow:hidden}
+ul.files li{border-bottom:1px solid var(--border)}
+ul.files li:last-child{border-bottom:none}
+ul.files a{display:flex;gap:12px;padding:11px 18px;text-decoration:none;color:var(--text);font-size:13.5px}
+ul.files a:hover{background:var(--bg)}
+ul.files .sz{margin-left:auto;color:var(--text-3);font-size:12px}</style>
+</head>
+<body>
+<header><div>
+      <div class="tag">來源檔案 · 3.1 KB</div>
+      <h1 class="fname">build_canvas.py</h1>
+      <div class="path">Research/20260709_chinese_medicine_demo/20260714_ad-pathogenesis-batch/scripts</div>
+    </div><div class="spacer"></div><a class="btn" href="build_canvas.py" download>下載原始檔</a></header>
+<main><pre class="raw">#!/usr/bin/env python3
+&quot;&quot;&quot;
+Batch 5b — Obsidian Canvas 知識圖譜
+四大軸分組 → 軸內放 top 靶點(顏色=競品狀態)→ 連到代表藥物。
+JSONCanvas 格式。色碼: 1紅(紅海) 2橙(新興) 4綠(白地) 6紫(屏障/難成藥)
+&quot;&quot;&quot;
+import json, os
+
+OUT_DIR = os.path.join(os.path.dirname(__file__), &quot;..&quot;, &quot;data&quot;)
+SESSION = os.path.join(os.path.dirname(__file__), &quot;..&quot;)
+
+scored = {r[&quot;symbol&quot;]: r for r in json.load(open(os.path.join(OUT_DIR, &quot;ranking_scored.json&quot;)))}
+
+# 四大軸 → 代表靶點(手動策展,基於 Batch 2-4 軸歸類)
+AXES = {
+    &quot;免疫/發炎軸 Th2 (Immune)&quot;: [&quot;IL13&quot;, &quot;IL4R&quot;, &quot;JAK1&quot;, &quot;JAK2&quot;, &quot;TYK2&quot;, &quot;IL2&quot;, &quot;IL6R&quot;, &quot;IL7R&quot;, &quot;IL22&quot;, &quot;TSLP&quot;],
+    &quot;癢覺/神經軸 (Pruritus)&quot;: [&quot;IL31RA&quot;, &quot;HRH1&quot;, &quot;TRPV1&quot;, &quot;TACR1&quot;],
+    &quot;屏障軸 (Barrier)&quot;: [&quot;FLG&quot;, &quot;OVOL1&quot;, &quot;DSC1&quot;, &quot;KRT24&quot;],
+    &quot;警報素/先天免疫軸 (Alarmin/Innate)&quot;: [&quot;IL1RL1&quot;, &quot;IL18R1&quot;, &quot;IL33&quot;, &quot;TLR1&quot;, &quot;NLRP10&quot;],
+}
+# 代表藥物(靶點→AD藥)
+DRUGS = {
+    &quot;IL13&quot;: &quot;Dupilumab/Tralokinumab/Lebrikizumab&quot;, &quot;IL4R&quot;: &quot;Dupilumab&quot;,
+    &quot;JAK1&quot;: &quot;Upadacitinib/Abrocitinib&quot;, &quot;JAK2&quot;: &quot;Baricitinib&quot;, &quot;TYK2&quot;: &quot;(ph3)&quot;,
+    &quot;IL31RA&quot;: &quot;Nemolizumab&quot;, &quot;TNFSF4&quot;: &quot;Rocatinlimab/Amlitelimab(ph3)&quot;,
+    &quot;IL1RL1&quot;: &quot;Astegolimab(ph3)&quot;, &quot;HRH1&quot;: &quot;抗組織胺&quot;, &quot;FLG&quot;: &quot;(無藥-emollient only)&quot;,
+}
+
+def phase_color(r):
+    ph = r.get(&quot;ad_phase&quot;, 0) if r else 0
+    if ph &gt;= 3: return &quot;1&quot;   # 紅海
+    if ph &gt; 0:  return &quot;2&quot;   # 新興
+    return &quot;4&quot;               # 白地/未開發
+
+nodes, edges = [], []
+nodes.append({&quot;id&quot;: &quot;title&quot;, &quot;type&quot;: &quot;text&quot;,
+    &quot;text&quot;: &quot;# 異位性皮膚炎 Pathway Landscape\n四大軸 → 靶點(色:🔴紅海 🟠新興 🟢白地) → 代表藥物\n綜合分見 step6_pathway_ranking.md&quot;,
+    &quot;x&quot;: -200, &quot;y&quot;: -400, &quot;width&quot;: 700, &quot;height&quot;: 120, &quot;color&quot;: &quot;6&quot;})
+
+ax_x = 0
+for ai, (axis, syms) in enumerate(AXES.items()):
+    gx = ax_x
+    present = [s for s in syms if s in scored or s in DRUGS]
+    gh = max(200, 90 + len(present) * 150)
+    nodes.append({&quot;id&quot;: f&quot;axis-{ai}&quot;, &quot;type&quot;: &quot;group&quot;,
+        &quot;x&quot;: gx, &quot;y&quot;: 0, &quot;width&quot;: 620, &quot;height&quot;: gh, &quot;label&quot;: axis})
+    ty = 60
+    for s in present:
+        r = scored.get(s)
+        ov = r[&quot;overall&quot;] if r else &quot;-&quot;
+        ph = int(r[&quot;ad_phase&quot;]) if r else 0
+        d1 = r[&quot;dims&quot;][&quot;D1_causal&quot;] if r else &quot;-&quot;
+        tnode = f&quot;t-{ai}-{s}&quot;
+        nodes.append({&quot;id&quot;: tnode, &quot;type&quot;: &quot;text&quot;,
+            &quot;text&quot;: f&quot;**{s}** (綜合 {ov})\nD1因果 {d1} | AD ph{ph}&quot;,
+            &quot;x&quot;: gx + 30, &quot;y&quot;: ty, &quot;width&quot;: 250, &quot;height&quot;: 90,
+            &quot;color&quot;: phase_color(r) if s != &quot;FLG&quot; else &quot;6&quot;})
+        if s in DRUGS:
+            dnode = f&quot;d-{ai}-{s}&quot;
+            nodes.append({&quot;id&quot;: dnode, &quot;type&quot;: &quot;text&quot;, &quot;text&quot;: DRUGS[s],
+                &quot;x&quot;: gx + 330, &quot;y&quot;: ty, &quot;width&quot;: 250, &quot;height&quot;: 70, &quot;color&quot;: &quot;5&quot;})
+            edges.append({&quot;id&quot;: f&quot;e-{ai}-{s}&quot;, &quot;fromNode&quot;: tnode, &quot;toNode&quot;: dnode,
+                          &quot;fromSide&quot;: &quot;right&quot;, &quot;toSide&quot;: &quot;left&quot;})
+        ty += 150
+    ax_x += 700
+
+out = {&quot;nodes&quot;: nodes, &quot;edges&quot;: edges}
+path = os.path.join(SESSION, &quot;step6_knowledge_graph.canvas&quot;)
+with open(path, &quot;w&quot;) as f:
+    json.dump(out, f, indent=1, ensure_ascii=False)
+print(f&quot;Saved {path}: {len(nodes)} nodes, {len(edges)} edges&quot;)
+</pre></main>
+
+</body>
+</html>

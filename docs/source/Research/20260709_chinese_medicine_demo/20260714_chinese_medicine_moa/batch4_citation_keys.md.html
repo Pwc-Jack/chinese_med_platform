@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>batch4_citation_keys.md</title>
+<style>:root{--brand:#d04a02;--bg:#f5f4f2;--surface:#fff;--surface-2:#faf9f8;--border:#e8e6e3;
+  --border-strong:#d1cecb;--neutral-bg:#f0efed;--text:#2d2d2d;--text-2:#545454;--text-3:#8c8c8c;
+  --mono:"SF Mono","JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);line-height:1.6;
+  font-family:"Inter","PingFang TC","Microsoft JhengHei","Noto Sans TC",system-ui,sans-serif}
+header{background:var(--surface);border-bottom:1px solid var(--border);padding:14px 24px;
+  display:flex;align-items:center;gap:16px;flex-wrap:wrap;position:sticky;top:0;z-index:5}
+.tag{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--text-3)}
+h1.fname{margin:2px 0 0;font-size:17px;font-weight:650;word-break:break-all}
+.path{font-size:12px;color:var(--text-3);word-break:break-all;margin-top:3px}
+.spacer{margin-left:auto}
+a.btn,button.btn{display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:7px;
+  background:var(--brand);color:#fff;text-decoration:none;font-size:13px;font-weight:550;
+  white-space:nowrap;border:none;cursor:pointer;font-family:inherit}
+.seg{display:flex;border:1px solid var(--border-strong);border-radius:7px;overflow:hidden}
+.seg button{background:var(--surface);color:var(--text-2);border:none;padding:7px 14px;
+  font-size:13px;font-family:inherit;cursor:pointer}
+.seg button+button{border-left:1px solid var(--border)}
+.seg button.on{background:var(--brand);color:#fff}
+main{padding:28px 24px 64px;max-width:960px;margin:0 auto}
+.note{background:#fdf2e0;border:1px solid #f3d9a8;color:#8a5a00;border-radius:8px;
+  padding:11px 15px;font-size:13px;margin-bottom:18px}
+
+/* 原始碼檢視 */
+pre.raw{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:20px;
+  overflow-x:auto;font-size:12.5px;line-height:1.65;white-space:pre-wrap;word-break:break-word;
+  font-family:var(--mono)}
+
+/* 閱讀檢視（比照 app 的 .md-body） */
+.md-body{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:32px 36px}
+.md-body>:first-child{margin-top:0}
+.md-body h1{font-size:23px;margin:22px 0 10px}
+.md-body h2{font-size:18px;margin:22px 0 8px;padding-bottom:6px;border-bottom:1px solid var(--border)}
+.md-body h3{font-size:15.5px;margin:18px 0 6px}
+.md-body h4,.md-body h5,.md-body h6{font-size:14px;margin:14px 0 4px}
+.md-body p{margin:0 0 11px;color:var(--text-2)}
+.md-body ul,.md-body ol{margin:8px 0 12px;padding-left:24px;color:var(--text-2)}
+.md-body li{margin:4px 0}
+.md-body blockquote{border-left:3px solid var(--border-strong);margin:12px 0;padding:8px 16px;
+  color:var(--text-3);background:var(--surface-2);border-radius:0 8px 8px 0}
+.md-body hr{border:none;border-top:1px solid var(--border);margin:22px 0}
+.md-body a{color:var(--brand);text-decoration:underline}
+.md-body code{font-family:var(--mono);font-size:.88em;background:var(--neutral-bg);
+  padding:1px 5px;border-radius:4px}
+.md-body pre.code-block{background:#0f1729;color:#e6edf7;padding:14px 16px;border-radius:8px;
+  overflow:auto;font-family:var(--mono);font-size:12px;margin:12px 0;line-height:1.6}
+.md-body pre.code-block code{background:none;padding:0;color:inherit}
+.md-body .table-wrap{overflow-x:auto;margin:12px 0}
+.md-body table.tbl{width:100%;border-collapse:collapse;font-size:13px}
+.md-body table.tbl th,.md-body table.tbl td{border:1px solid var(--border);padding:7px 11px;
+  text-align:left;vertical-align:top}
+.md-body table.tbl th{background:var(--surface-2);font-weight:600;white-space:nowrap}
+.md-body table.tbl tr:nth-child(even) td{background:#fcfcfb}
+
+/* 兩種檢視切換 */
+body:not(.raw-mode) #raw{display:none}
+body.raw-mode #read{display:none}
+
+ul.files{list-style:none;padding:0;margin:0;background:var(--surface);
+  border:1px solid var(--border);border-radius:10px;overflow:hidden}
+ul.files li{border-bottom:1px solid var(--border)}
+ul.files li:last-child{border-bottom:none}
+ul.files a{display:flex;gap:12px;padding:11px 18px;text-decoration:none;color:var(--text);font-size:13.5px}
+ul.files a:hover{background:var(--bg)}
+ul.files .sz{margin-left:auto;color:var(--text-3);font-size:12px}</style>
+</head>
+<body>
+<header><div>
+      <div class="tag">來源檔案 · 3.3 KB</div>
+      <h1 class="fname">batch4_citation_keys.md</h1>
+      <div class="path">Research/20260709_chinese_medicine_demo/20260714_chinese_medicine_moa</div>
+    </div><div class="spacer"></div><div class="seg">
+      <button id="t-read" class="on" type="button">閱讀</button>
+      <button id="t-raw" type="button">原始碼</button>
+    </div><a class="btn" href="batch4_citation_keys.md" download>下載原始檔</a></header>
+<main>
+<div id="read" class="md-body"><hr><p>session_id: "20260714_taskB_herbs_moa"<br>batch: 4<br>date: "2026-07-14"</p><hr><h1>Batch 4 — Citation Keys / 引用鍵值對照表</h1><blockquote>Total: 38</blockquote>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>Citation Key</th><th>藥材</th><th>化合物</th><th>Year</th><th>Composite</th><th>PMID</th></tr></thead><tbody><tr><td><code>BaeEtAl2016</code></td><td>白茯苓 (Baifuli</td><td>Poria cocos bark extract</td><td>2016</td><td>3.8</td><td>27445434</td></tr><tr><td><code>BaiEtAl2021</code></td><td>白蘞 (Bailian,</td><td>gallic acid</td><td>2021</td><td>3.5</td><td>33212373</td></tr><tr><td><code>BakEtAl2023</code></td><td>白蘞 (Bailian,</td><td>Ampelopsis brevipeduncula</td><td>2023</td><td>4.7</td><td>37823139</td></tr><tr><td><code>BeaglesLerner2024</code></td><td>白蘞 (Bailian,</td><td>catechin (review, broader</td><td>2024</td><td>3.4</td><td>None</td></tr><tr><td><code>CEtAl2021</code></td><td>白芨 (Baiji, B</td><td>Coelonin (within whole-ex</td><td>2021</td><td>3.8</td><td>33776576</td></tr><tr><td><code>CQEtAl2007</code></td><td>白朮 (Baizhu,</td><td>Atractylenolide III</td><td>2007</td><td>3.6</td><td>17221938</td></tr><tr><td><code>ChoiEtAl2019</code></td><td>白蘞 (Bailian,</td><td>Ampelopsis brevipeduncula</td><td>2019</td><td>3.8</td><td>30953820</td></tr><tr><td><code>EEtAl2021</code></td><td>白朮 (Baizhu,</td><td>Atractylenolide III</td><td>2021</td><td>3.5</td><td>34765767</td></tr><tr><td><code>FEtAl2019</code></td><td>白芨 (Baiji, B</td><td>Coelonin</td><td>2019</td><td>4.3</td><td>31500401</td></tr><tr><td><code>GEtAl2024</code></td><td>細辛 Xixin</td><td>Asarum sieboldii (combina</td><td>2024</td><td>4.2</td><td>None</td></tr><tr><td><code>GuiEtAl2021</code></td><td>白茯苓 (Baifuli</td><td>Pachymic acid</td><td>2021</td><td>3.2</td><td>34476927</td></tr><tr><td><code>HEtAl2012</code></td><td>白朮 (Baizhu,</td><td>Atractylenolide III (co-i</td><td>2012</td><td>3.1</td><td>23212643</td></tr><tr><td><code>HuZhou2021</code></td><td>白蘞 (Bailian,</td><td>gallic acid</td><td>2021</td><td>4.5</td><td>34815684</td></tr><tr><td><code>JAEtAl2012</code></td><td>細辛 Xixin</td><td>Asarum sieboldii (= Asias</td><td>2012</td><td>3.6</td><td>21711123</td></tr><tr><td><code>JMEtAl2022</code></td><td>細辛 Xixin</td><td>Asarum sieboldii - essent</td><td>2022</td><td>3.5</td><td>None</td></tr><tr><td><code>KimEtAl2025</code></td><td>白蘞 (Bailian,</td><td>catechin (broader compoun</td><td>2025</td><td>4.2</td><td>39827243</td></tr><tr><td><code>LiEtAl2015</code></td><td>白茯苓 (Baifuli</td><td>Pachymic acid</td><td>2015</td><td>3.3</td><td>25936656</td></tr><tr><td><code>MSEtAl2017</code></td><td>白朮 (Baizhu,</td><td>Atractylenolide III</td><td>2017</td><td>4.3</td><td>28545868</td></tr><tr><td><code>NakanoEtAl2019</code></td><td>白蘞 (Bailian,</td><td>catechin (synthetic deriv</td><td>2019</td><td>4.3</td><td>30582907</td></tr><tr><td><code>OhEtAl2022</code></td><td>白蘞 (Bailian,</td><td>EEAJ (Ampelopsis japonica</td><td>2022</td><td>4.5</td><td>35907172</td></tr><tr><td><code>PrietoEtAl2003</code></td><td>白茯苓 (Baifuli</td><td>Pachymic acid (and dehydr</td><td>2003</td><td>4.1</td><td>14604471</td></tr><tr><td><code>SXEtAl2021</code></td><td>白芨 (Baiji, B</td><td>Militarine</td><td>2021</td><td>3.8</td><td>33675461</td></tr><tr><td><code>ShiuEtAl2023</code></td><td>白蘞 (Bailian,</td><td>gallic acid</td><td>2023</td><td>4.2</td><td>None</td></tr><tr><td><code>TEtAl2022</code></td><td>白附子 Baifuzi</td><td>关白附 / Aconitum coreanum (</td><td>2022</td><td>3.5</td><td>None</td></tr><tr><td><code>THEtAl2011</code></td><td>白朮 (Baizhu,</td><td>Atractylenolide III</td><td>2011</td><td>3.6</td><td>21302967</td></tr><tr><td><code>Tal.2022</code></td><td>細辛 Xixin</td><td>Asarum heterotropoides va</td><td>2022</td><td>4.0</td><td>35502747</td></tr><tr><td><code>TangEtAl2024</code></td><td>白蘞 (Bailian,</td><td>EGCG (catechin, broader c</td><td>2024</td><td>3.9</td><td>None</td></tr><tr><td><code>TsiogkasEtAl2023</code></td><td>白蘞 (Bailian,</td><td>gallic acid</td><td>2023</td><td>4.0</td><td>36754913</td></tr><tr><td><code>WEtAl2017</code></td><td>白附子 Baifuzi</td><td>禹白附 / Typhonium giganteum</td><td>2017</td><td>3.8</td><td>28880234</td></tr><tr><td><code>WeiEtAl2022</code></td><td>白茯苓 (Baifuli</td><td>Pachymic acid (review)</td><td>2022</td><td>3.5</td><td>35978941</td></tr><tr><td><code>WuEtAl2023</code></td><td>白茯苓 (Baifuli</td><td>Pachymic acid</td><td>2023</td><td>3.7</td><td>37657246</td></tr><tr><td><code>XEtAl2014</code></td><td>白附子 Baifuzi</td><td>关白附 / Aconitum coreanum (</td><td>2014</td><td>3.3</td><td>24927178</td></tr><tr><td><code>XEtAl2024</code></td><td>白芨 (Baiji, B</td><td>Militarine</td><td>2024</td><td>3.95</td><td>38293334</td></tr><tr><td><code>YEtAl2017</code></td><td>細辛 Xixin</td><td>Asarum heterotropoides va</td><td>2017</td><td>3.5</td><td>28098805</td></tr><tr><td><code>YEtAl2023</code></td><td>細辛 Xixin</td><td>Asarum (genus, essential</td><td>2023</td><td>4.2</td><td>None</td></tr><tr><td><code>ZEtAl2023</code></td><td>白朮 (Baizhu,</td><td>Atractylenolide III (clas</td><td>2023</td><td>4.2</td><td>37241729</td></tr><tr><td><code>ZhangEtAl2018</code></td><td>白蘞 (Bailian,</td><td>gallic acid</td><td>2018</td><td>3.8</td><td>30293051</td></tr><tr><td><code>ZhangEtAl2024</code></td><td>白蘞 (Bailian,</td><td>gallic acid</td><td>2024</td><td>3.9</td><td>None</td></tr></tbody></table></div></div>
+<pre id="raw" class="raw">---
+session_id: &quot;20260714_taskB_herbs_moa&quot;
+batch: 4
+date: &quot;2026-07-14&quot;
+---
+
+# Batch 4 — Citation Keys / 引用鍵值對照表
+
+&gt; Total: 38
+
+| Citation Key | 藥材 | 化合物 | Year | Composite | PMID |
+|---|---|---|---|---|---|
+| `BaeEtAl2016` | 白茯苓 (Baifuli | Poria cocos bark extract  | 2016 | 3.8 | 27445434 |
+| `BaiEtAl2021` | 白蘞 (Bailian, | gallic acid | 2021 | 3.5 | 33212373 |
+| `BakEtAl2023` | 白蘞 (Bailian, | Ampelopsis brevipeduncula | 2023 | 4.7 | 37823139 |
+| `BeaglesLerner2024` | 白蘞 (Bailian, | catechin (review, broader | 2024 | 3.4 | None |
+| `CEtAl2021` | 白芨 (Baiji, B | Coelonin (within whole-ex | 2021 | 3.8 | 33776576 |
+| `CQEtAl2007` | 白朮 (Baizhu,  | Atractylenolide III | 2007 | 3.6 | 17221938 |
+| `ChoiEtAl2019` | 白蘞 (Bailian, | Ampelopsis brevipeduncula | 2019 | 3.8 | 30953820 |
+| `EEtAl2021` | 白朮 (Baizhu,  | Atractylenolide III | 2021 | 3.5 | 34765767 |
+| `FEtAl2019` | 白芨 (Baiji, B | Coelonin | 2019 | 4.3 | 31500401 |
+| `GEtAl2024` | 細辛 Xixin | Asarum sieboldii (combina | 2024 | 4.2 | None |
+| `GuiEtAl2021` | 白茯苓 (Baifuli | Pachymic acid | 2021 | 3.2 | 34476927 |
+| `HEtAl2012` | 白朮 (Baizhu,  | Atractylenolide III (co-i | 2012 | 3.1 | 23212643 |
+| `HuZhou2021` | 白蘞 (Bailian, | gallic acid | 2021 | 4.5 | 34815684 |
+| `JAEtAl2012` | 細辛 Xixin | Asarum sieboldii (= Asias | 2012 | 3.6 | 21711123 |
+| `JMEtAl2022` | 細辛 Xixin | Asarum sieboldii - essent | 2022 | 3.5 | None |
+| `KimEtAl2025` | 白蘞 (Bailian, | catechin (broader compoun | 2025 | 4.2 | 39827243 |
+| `LiEtAl2015` | 白茯苓 (Baifuli | Pachymic acid | 2015 | 3.3 | 25936656 |
+| `MSEtAl2017` | 白朮 (Baizhu,  | Atractylenolide III | 2017 | 4.3 | 28545868 |
+| `NakanoEtAl2019` | 白蘞 (Bailian, | catechin (synthetic deriv | 2019 | 4.3 | 30582907 |
+| `OhEtAl2022` | 白蘞 (Bailian, | EEAJ (Ampelopsis japonica | 2022 | 4.5 | 35907172 |
+| `PrietoEtAl2003` | 白茯苓 (Baifuli | Pachymic acid (and dehydr | 2003 | 4.1 | 14604471 |
+| `SXEtAl2021` | 白芨 (Baiji, B | Militarine | 2021 | 3.8 | 33675461 |
+| `ShiuEtAl2023` | 白蘞 (Bailian, | gallic acid | 2023 | 4.2 | None |
+| `TEtAl2022` | 白附子 Baifuzi | 关白附 / Aconitum coreanum ( | 2022 | 3.5 | None |
+| `THEtAl2011` | 白朮 (Baizhu,  | Atractylenolide III | 2011 | 3.6 | 21302967 |
+| `Tal.2022` | 細辛 Xixin | Asarum heterotropoides va | 2022 | 4.0 | 35502747 |
+| `TangEtAl2024` | 白蘞 (Bailian, | EGCG (catechin, broader c | 2024 | 3.9 | None |
+| `TsiogkasEtAl2023` | 白蘞 (Bailian, | gallic acid | 2023 | 4.0 | 36754913 |
+| `WEtAl2017` | 白附子 Baifuzi | 禹白附 / Typhonium giganteum | 2017 | 3.8 | 28880234 |
+| `WeiEtAl2022` | 白茯苓 (Baifuli | Pachymic acid (review) | 2022 | 3.5 | 35978941 |
+| `WuEtAl2023` | 白茯苓 (Baifuli | Pachymic acid | 2023 | 3.7 | 37657246 |
+| `XEtAl2014` | 白附子 Baifuzi | 关白附 / Aconitum coreanum ( | 2014 | 3.3 | 24927178 |
+| `XEtAl2024` | 白芨 (Baiji, B | Militarine | 2024 | 3.95 | 38293334 |
+| `YEtAl2017` | 細辛 Xixin | Asarum heterotropoides va | 2017 | 3.5 | 28098805 |
+| `YEtAl2023` | 細辛 Xixin | Asarum (genus, essential  | 2023 | 4.2 | None |
+| `ZEtAl2023` | 白朮 (Baizhu,  | Atractylenolide III (clas | 2023 | 4.2 | 37241729 |
+| `ZhangEtAl2018` | 白蘞 (Bailian, | gallic acid | 2018 | 3.8 | 30293051 |
+| `ZhangEtAl2024` | 白蘞 (Bailian, | gallic acid | 2024 | 3.9 | None |</pre></main>
+<script>(function(){
+  var b=document.body, r=document.getElementById('t-raw'), d=document.getElementById('t-read');
+  if(!r||!d) return;
+  function set(raw){ b.classList.toggle('raw-mode',raw); r.classList.toggle('on',raw); d.classList.toggle('on',!raw); }
+  r.onclick=function(){set(true)}; d.onclick=function(){set(false)};
+})();</script>
+</body>
+</html>

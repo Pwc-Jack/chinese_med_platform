@@ -60,14 +60,18 @@ export function renderShell(view, activeKey) {
         <div class="crumbs">${crumbs}</div>
         <div class="topbar__right">
           <button class="btn btn--ghost btn--sm" data-action="reset-data" title="還原為範例資料">${icon('refresh')}重置資料</button>
-          <div class="role-select" title="切換使用者（扮演不同身分 / 簽核者）">
+          <div class="role-select" title="切換使用者（Demo：直接扮演其他身分 / 簽核者）">
             ${icon('users')}
             <select data-action="switch-user" aria-label="切換使用者">${userOptions}</select>
           </div>
-          <div class="avatar" title="${esc(u.name)}（${esc(role ? role.name : '')}）">${esc(initials(u.name))}</div>
+          <div class="whoami" title="目前登入：${esc(u.name)}（${esc(role ? role.name : '')}）">
+            <div class="avatar">${esc(initials(u.name))}</div>
+            <div class="whoami__text"><b>${esc(u.name)}</b><span>${esc(role ? role.name : '')}</span></div>
+          </div>
+          <button class="btn btn--ghost btn--sm btn--icon" data-action="logout" title="登出" aria-label="登出">${icon('logout')}</button>
         </div>
       </header>
-      <main class="content" id="view-root">${view.body}</main>
+      <main class="content ${view.full ? 'content--full' : ''}" id="view-root">${view.body}</main>
     </div>
   </div>`;
 }

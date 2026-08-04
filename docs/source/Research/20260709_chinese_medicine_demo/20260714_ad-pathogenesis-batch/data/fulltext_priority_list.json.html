@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>fulltext_priority_list.json</title>
+<style>:root{--brand:#d04a02;--bg:#f5f4f2;--surface:#fff;--surface-2:#faf9f8;--border:#e8e6e3;
+  --border-strong:#d1cecb;--neutral-bg:#f0efed;--text:#2d2d2d;--text-2:#545454;--text-3:#8c8c8c;
+  --mono:"SF Mono","JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);line-height:1.6;
+  font-family:"Inter","PingFang TC","Microsoft JhengHei","Noto Sans TC",system-ui,sans-serif}
+header{background:var(--surface);border-bottom:1px solid var(--border);padding:14px 24px;
+  display:flex;align-items:center;gap:16px;flex-wrap:wrap;position:sticky;top:0;z-index:5}
+.tag{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--text-3)}
+h1.fname{margin:2px 0 0;font-size:17px;font-weight:650;word-break:break-all}
+.path{font-size:12px;color:var(--text-3);word-break:break-all;margin-top:3px}
+.spacer{margin-left:auto}
+a.btn,button.btn{display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:7px;
+  background:var(--brand);color:#fff;text-decoration:none;font-size:13px;font-weight:550;
+  white-space:nowrap;border:none;cursor:pointer;font-family:inherit}
+.seg{display:flex;border:1px solid var(--border-strong);border-radius:7px;overflow:hidden}
+.seg button{background:var(--surface);color:var(--text-2);border:none;padding:7px 14px;
+  font-size:13px;font-family:inherit;cursor:pointer}
+.seg button+button{border-left:1px solid var(--border)}
+.seg button.on{background:var(--brand);color:#fff}
+main{padding:28px 24px 64px;max-width:960px;margin:0 auto}
+.note{background:#fdf2e0;border:1px solid #f3d9a8;color:#8a5a00;border-radius:8px;
+  padding:11px 15px;font-size:13px;margin-bottom:18px}
+
+/* 原始碼檢視 */
+pre.raw{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:20px;
+  overflow-x:auto;font-size:12.5px;line-height:1.65;white-space:pre-wrap;word-break:break-word;
+  font-family:var(--mono)}
+
+/* 閱讀檢視（比照 app 的 .md-body） */
+.md-body{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:32px 36px}
+.md-body>:first-child{margin-top:0}
+.md-body h1{font-size:23px;margin:22px 0 10px}
+.md-body h2{font-size:18px;margin:22px 0 8px;padding-bottom:6px;border-bottom:1px solid var(--border)}
+.md-body h3{font-size:15.5px;margin:18px 0 6px}
+.md-body h4,.md-body h5,.md-body h6{font-size:14px;margin:14px 0 4px}
+.md-body p{margin:0 0 11px;color:var(--text-2)}
+.md-body ul,.md-body ol{margin:8px 0 12px;padding-left:24px;color:var(--text-2)}
+.md-body li{margin:4px 0}
+.md-body blockquote{border-left:3px solid var(--border-strong);margin:12px 0;padding:8px 16px;
+  color:var(--text-3);background:var(--surface-2);border-radius:0 8px 8px 0}
+.md-body hr{border:none;border-top:1px solid var(--border);margin:22px 0}
+.md-body a{color:var(--brand);text-decoration:underline}
+.md-body code{font-family:var(--mono);font-size:.88em;background:var(--neutral-bg);
+  padding:1px 5px;border-radius:4px}
+.md-body pre.code-block{background:#0f1729;color:#e6edf7;padding:14px 16px;border-radius:8px;
+  overflow:auto;font-family:var(--mono);font-size:12px;margin:12px 0;line-height:1.6}
+.md-body pre.code-block code{background:none;padding:0;color:inherit}
+.md-body .table-wrap{overflow-x:auto;margin:12px 0}
+.md-body table.tbl{width:100%;border-collapse:collapse;font-size:13px}
+.md-body table.tbl th,.md-body table.tbl td{border:1px solid var(--border);padding:7px 11px;
+  text-align:left;vertical-align:top}
+.md-body table.tbl th{background:var(--surface-2);font-weight:600;white-space:nowrap}
+.md-body table.tbl tr:nth-child(even) td{background:#fcfcfb}
+
+/* 兩種檢視切換 */
+body:not(.raw-mode) #raw{display:none}
+body.raw-mode #read{display:none}
+
+ul.files{list-style:none;padding:0;margin:0;background:var(--surface);
+  border:1px solid var(--border);border-radius:10px;overflow:hidden}
+ul.files li{border-bottom:1px solid var(--border)}
+ul.files li:last-child{border-bottom:none}
+ul.files a{display:flex;gap:12px;padding:11px 18px;text-decoration:none;color:var(--text);font-size:13.5px}
+ul.files a:hover{background:var(--bg)}
+ul.files .sz{margin-left:auto;color:var(--text-3);font-size:12px}</style>
+</head>
+<body>
+<header><div>
+      <div class="tag">來源檔案 · 5.1 KB</div>
+      <h1 class="fname">fulltext_priority_list.json</h1>
+      <div class="path">Research/20260709_chinese_medicine_demo/20260714_ad-pathogenesis-batch/data</div>
+    </div><div class="spacer"></div><a class="btn" href="fulltext_priority_list.json" download>下載原始檔</a></header>
+<main><pre class="raw">[
+  {
+    &quot;citation_key&quot;: &quot;Guttman-YasskyEtAl2023&quot;,
+    &quot;title&quot;: &quot;The Role of Janus Kinase Signaling in the Pathology of Atopic Dermatitis.&quot;,
+    &quot;doi&quot;: &quot;10.1016/j.jaci.2023.07.010&quot;,
+    &quot;pubmed_id&quot;: &quot;37536511&quot;,
+    &quot;url&quot;: &quot;https://www.semanticscholar.org/paper/8ead4f7fd1faa2a0cf2909427f85a3ff20577f25&quot;,
+    &quot;composite&quot;: 5.0,
+    &quot;zone&quot;: &quot;red_sea&quot;
+  },
+  {
+    &quot;citation_key&quot;: &quot;TsiogkaEtAl2022&quot;,
+    &quot;title&quot;: &quot;The JAK/STAT Pathway and Its Selective Inhibition in the Treatment of Atopic Dermatitis: A Systematic Review&quot;,
+    &quot;doi&quot;: &quot;10.3390/jcm11154431&quot;,
+    &quot;pubmed_id&quot;: &quot;35956047&quot;,
+    &quot;url&quot;: &quot;https://www.semanticscholar.org/paper/1e1a1e7020cc2335c86993a1235779ba13339db0&quot;,
+    &quot;composite&quot;: 4.8,
+    &quot;zone&quot;: &quot;red_sea&quot;
+  },
+  {
+    &quot;citation_key&quot;: &quot;SadrolashrafiEtAl2024&quot;,
+    &quot;title&quot;: &quot;An OX-Tra’Ordinary Tale: The Role of OX40 and OX40L in Atopic Dermatitis&quot;,
+    &quot;doi&quot;: &quot;10.3390/cells13070587&quot;,
+    &quot;pubmed_id&quot;: &quot;38607026&quot;,
+    &quot;url&quot;: &quot;https://www.semanticscholar.org/paper/a36f48dcdf46c2794ec27c39f41e772592dcd5d2&quot;,
+    &quot;composite&quot;: 4.5,
+    &quot;zone&quot;: &quot;emerging&quot;
+  },
+  {
+    &quot;citation_key&quot;: &quot;CroftEtAl2024&quot;,
+    &quot;title&quot;: &quot;OX40 in the Pathogenesis of Atopic Dermatitis—A New Therapeutic Target&quot;,
+    &quot;doi&quot;: &quot;10.1007/s40257-023-00838-9&quot;,
+    &quot;pubmed_id&quot;: &quot;38236520&quot;,
+    &quot;url&quot;: &quot;https://doi.org/10.1007/s40257-023-00838-9&quot;,
+    &quot;composite&quot;: 4.7,
+    &quot;zone&quot;: &quot;emerging&quot;
+  },
+  {
+    &quot;citation_key&quot;: &quot;MeestersEtAl2025&quot;,
+    &quot;title&quot;: &quot;Dissecting key contributions of TH2 and TH17 cytokines to atopic dermatitis pathophysiology.&quot;,
+    &quot;doi&quot;: &quot;10.1016/j.jaci.2025.05.007&quot;,
+    &quot;pubmed_id&quot;: &quot;40409379&quot;,
+    &quot;url&quot;: &quot;https://pubmed.ncbi.nlm.nih.gov/40409379/&quot;,
+    &quot;composite&quot;: 4.8,
+    &quot;zone&quot;: &quot;emerging&quot;
+  },
+  {
+    &quot;citation_key&quot;: &quot;Budu-AggreyEtAl2023&quot;,
+    &quot;title&quot;: &quot;European and multi-ancestry genome-wide association meta-analysis of atopic dermatitis highlights importance of systemic immune regulation&quot;,
+    &quot;doi&quot;: &quot;10.1038/s41467-023-41180-2&quot;,
+    &quot;pubmed_id&quot;: &quot;37794016&quot;,
+    &quot;url&quot;: &quot;https://doi.org/10.1038/s41467-023-41180-2&quot;,
+    &quot;composite&quot;: 4.8,
+    &quot;zone&quot;: &quot;whitespace&quot;
+  },
+  {
+    &quot;citation_key&quot;: &quot;GriecoEtAl2025&quot;,
+    &quot;title&quot;: &quot;Transcriptomic Profiling of Lesional and Perilesional Skin in Atopic Dermatitis Suggests Barrier Dysfunction, Inflammatory Activation, and Alterations to Vitamin D Metabolism&quot;,
+    &quot;doi&quot;: &quot;10.3390/ijms26136152&quot;,
+    &quot;pubmed_id&quot;: &quot;40649943&quot;,
+    &quot;url&quot;: &quot;https://pmc.ncbi.nlm.nih.gov/articles/PMC12249519/&quot;,
+    &quot;composite&quot;: 4.7,
+    &quot;zone&quot;: &quot;whitespace&quot;
+  },
+  {
+    &quot;citation_key&quot;: &quot;BernaEtAl2020&quot;,
+    &quot;title&quot;: &quot;Thymic Stromal Lymphopoietin and IL7R Variants are Associated with Persistent Atopic Dermatitis&quot;,
+    &quot;doi&quot;: &quot;10.1016/j.jid.2020.05.119&quot;,
+    &quot;pubmed_id&quot;: &quot;32712161&quot;,
+    &quot;url&quot;: &quot;https://pmc.ncbi.nlm.nih.gov/articles/PMC7855148/&quot;,
+    &quot;composite&quot;: 4.5,
+    &quot;zone&quot;: &quot;whitespace&quot;
+  },
+  {
+    &quot;citation_key&quot;: &quot;ZhaoYiu2024&quot;,
+    &quot;title&quot;: &quot;Genetically proxied IL-6 receptor inhibition is associated with increased risk of atopic dermatitis&quot;,
+    &quot;doi&quot;: &quot;10.1016/j.jaci.2024.05.016&quot;,
+    &quot;pubmed_id&quot;: &quot;38801923&quot;,
+    &quot;url&quot;: &quot;https://www.jacionline.org/article/S0091-6749(24)00554-2/fulltext&quot;,
+    &quot;composite&quot;: 4.7,
+    &quot;zone&quot;: &quot;whitespace&quot;
+  },
+  {
+    &quot;citation_key&quot;: &quot;KonishiEtAl2002&quot;,
+    &quot;title&quot;: &quot;IL-18 contributes to the spontaneous development of atopic dermatitis-like inflammatory skin lesion independently of IgE/stat6 under specific pathogen-free conditions&quot;,
+    &quot;doi&quot;: &quot;10.1073/pnas.152337799&quot;,
+    &quot;pubmed_id&quot;: &quot;12151598&quot;,
+    &quot;url&quot;: &quot;https://pubmed.ncbi.nlm.nih.gov/12151598/&quot;,
+    &quot;composite&quot;: 3.8,
+    &quot;zone&quot;: &quot;whitespace&quot;
+  },
+  {
+    &quot;citation_key&quot;: &quot;OlivaEtAl2025&quot;,
+    &quot;title&quot;: &quot;Integration of GWAS, QTLs and keratinocyte functional assays reveals molecular mechanisms of atopic dermatitis.&quot;,
+    &quot;doi&quot;: &quot;10.1038/s41467-025-58310-7&quot;,
+    &quot;pubmed_id&quot;: &quot;40164604&quot;,
+    &quot;url&quot;: &quot;https://pubmed.ncbi.nlm.nih.gov/40164604/&quot;,
+    &quot;composite&quot;: 5.0,
+    &quot;zone&quot;: &quot;barrier&quot;
+  },
+  {
+    &quot;citation_key&quot;: &quot;Sroka-TomaszewskaTrzeciak2021&quot;,
+    &quot;title&quot;: &quot;Molecular Mechanisms of Atopic Dermatitis Pathogenesis&quot;,
+    &quot;doi&quot;: &quot;10.3390/ijms22084130&quot;,
+    &quot;pubmed_id&quot;: &quot;33923629&quot;,
+    &quot;url&quot;: &quot;https://doi.org/10.3390/ijms22084130&quot;,
+    &quot;composite&quot;: 4.7,
+    &quot;zone&quot;: &quot;barrier&quot;
+  },
+  {
+    &quot;citation_key&quot;: &quot;MartinEtAl2020&quot;,
+    &quot;title&quot;: &quot;Genetics and Epigenetics of Atopic Dermatitis: An Updated Systematic Review&quot;,
+    &quot;doi&quot;: &quot;10.3390/genes11040442&quot;,
+    &quot;pubmed_id&quot;: &quot;32325630&quot;,
+    &quot;url&quot;: &quot;https://doi.org/10.3390/genes11040442&quot;,
+    &quot;composite&quot;: 4.8,
+    &quot;zone&quot;: &quot;barrier&quot;
+  },
+  {
+    &quot;citation_key&quot;: &quot;DasEtAl2022&quot;,
+    &quot;title&quot;: &quot;Keratinocytes: An Enigmatic Factor in Atopic Dermatitis&quot;,
+    &quot;doi&quot;: &quot;10.3390/cells11101683&quot;,
+    &quot;pubmed_id&quot;: &quot;35626720&quot;,
+    &quot;url&quot;: &quot;https://doi.org/10.3390/cells11101683&quot;,
+    &quot;composite&quot;: 4.5,
+    &quot;zone&quot;: &quot;barrier&quot;
+  },
+  {
+    &quot;citation_key&quot;: &quot;WeidingerEtAl2025&quot;,
+    &quot;title&quot;: &quot;Phase 2b randomized clinical trial of amlitelimab, an anti-OX40 ligand antibody, in patients with moderate-to-severe atopic dermatitis&quot;,
+    &quot;doi&quot;: &quot;10.1016/j.jaci.2024.10.031&quot;,
+    &quot;pubmed_id&quot;: &quot;39522654&quot;,
+    &quot;url&quot;: &quot;https://www.jacionline.org/article/S0091-6749(24)01175-8/fulltext&quot;,
+    &quot;composite&quot;: 5.0,
+    &quot;zone&quot;: &quot;emerging&quot;
+  }
+]</pre></main>
+
+</body>
+</html>

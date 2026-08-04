@@ -1,0 +1,983 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>batch1_opentargets.json</title>
+<style>:root{--brand:#d04a02;--bg:#f5f4f2;--surface:#fff;--surface-2:#faf9f8;--border:#e8e6e3;
+  --border-strong:#d1cecb;--neutral-bg:#f0efed;--text:#2d2d2d;--text-2:#545454;--text-3:#8c8c8c;
+  --mono:"SF Mono","JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);line-height:1.6;
+  font-family:"Inter","PingFang TC","Microsoft JhengHei","Noto Sans TC",system-ui,sans-serif}
+header{background:var(--surface);border-bottom:1px solid var(--border);padding:14px 24px;
+  display:flex;align-items:center;gap:16px;flex-wrap:wrap;position:sticky;top:0;z-index:5}
+.tag{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--text-3)}
+h1.fname{margin:2px 0 0;font-size:17px;font-weight:650;word-break:break-all}
+.path{font-size:12px;color:var(--text-3);word-break:break-all;margin-top:3px}
+.spacer{margin-left:auto}
+a.btn,button.btn{display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:7px;
+  background:var(--brand);color:#fff;text-decoration:none;font-size:13px;font-weight:550;
+  white-space:nowrap;border:none;cursor:pointer;font-family:inherit}
+.seg{display:flex;border:1px solid var(--border-strong);border-radius:7px;overflow:hidden}
+.seg button{background:var(--surface);color:var(--text-2);border:none;padding:7px 14px;
+  font-size:13px;font-family:inherit;cursor:pointer}
+.seg button+button{border-left:1px solid var(--border)}
+.seg button.on{background:var(--brand);color:#fff}
+main{padding:28px 24px 64px;max-width:960px;margin:0 auto}
+.note{background:#fdf2e0;border:1px solid #f3d9a8;color:#8a5a00;border-radius:8px;
+  padding:11px 15px;font-size:13px;margin-bottom:18px}
+
+/* 原始碼檢視 */
+pre.raw{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:20px;
+  overflow-x:auto;font-size:12.5px;line-height:1.65;white-space:pre-wrap;word-break:break-word;
+  font-family:var(--mono)}
+
+/* 閱讀檢視（比照 app 的 .md-body） */
+.md-body{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:32px 36px}
+.md-body>:first-child{margin-top:0}
+.md-body h1{font-size:23px;margin:22px 0 10px}
+.md-body h2{font-size:18px;margin:22px 0 8px;padding-bottom:6px;border-bottom:1px solid var(--border)}
+.md-body h3{font-size:15.5px;margin:18px 0 6px}
+.md-body h4,.md-body h5,.md-body h6{font-size:14px;margin:14px 0 4px}
+.md-body p{margin:0 0 11px;color:var(--text-2)}
+.md-body ul,.md-body ol{margin:8px 0 12px;padding-left:24px;color:var(--text-2)}
+.md-body li{margin:4px 0}
+.md-body blockquote{border-left:3px solid var(--border-strong);margin:12px 0;padding:8px 16px;
+  color:var(--text-3);background:var(--surface-2);border-radius:0 8px 8px 0}
+.md-body hr{border:none;border-top:1px solid var(--border);margin:22px 0}
+.md-body a{color:var(--brand);text-decoration:underline}
+.md-body code{font-family:var(--mono);font-size:.88em;background:var(--neutral-bg);
+  padding:1px 5px;border-radius:4px}
+.md-body pre.code-block{background:#0f1729;color:#e6edf7;padding:14px 16px;border-radius:8px;
+  overflow:auto;font-family:var(--mono);font-size:12px;margin:12px 0;line-height:1.6}
+.md-body pre.code-block code{background:none;padding:0;color:inherit}
+.md-body .table-wrap{overflow-x:auto;margin:12px 0}
+.md-body table.tbl{width:100%;border-collapse:collapse;font-size:13px}
+.md-body table.tbl th,.md-body table.tbl td{border:1px solid var(--border);padding:7px 11px;
+  text-align:left;vertical-align:top}
+.md-body table.tbl th{background:var(--surface-2);font-weight:600;white-space:nowrap}
+.md-body table.tbl tr:nth-child(even) td{background:#fcfcfb}
+
+/* 兩種檢視切換 */
+body:not(.raw-mode) #raw{display:none}
+body.raw-mode #read{display:none}
+
+ul.files{list-style:none;padding:0;margin:0;background:var(--surface);
+  border:1px solid var(--border);border-radius:10px;overflow:hidden}
+ul.files li{border-bottom:1px solid var(--border)}
+ul.files li:last-child{border-bottom:none}
+ul.files a{display:flex;gap:12px;padding:11px 18px;text-decoration:none;color:var(--text);font-size:13.5px}
+ul.files a:hover{background:var(--bg)}
+ul.files .sz{margin-left:auto;color:var(--text-3);font-size:12px}</style>
+</head>
+<body>
+<header><div>
+      <div class="tag">來源檔案 · 21.0 KB</div>
+      <h1 class="fname">batch1_opentargets.json</h1>
+      <div class="path">Research/20260709_chinese_medicine_demo/20260714_ad-pathogenesis-batch</div>
+    </div><div class="spacer"></div><a class="btn" href="batch1_opentargets.json" download>下載原始檔</a></header>
+<main><pre class="raw">{
+  &quot;batch&quot;: 1,
+  &quot;run&quot;: &quot;A&quot;,
+  &quot;session_id&quot;: &quot;20260714_ad-pathogenesis-batch&quot;,
+  &quot;date&quot;: &quot;2026-07-14&quot;,
+  &quot;source&quot;: &quot;Open Targets Platform GraphQL API v4&quot;,
+  &quot;disease_id&quot;: &quot;MONDO_0004980&quot;,
+  &quot;disease_name&quot;: &quot;atopic eczema&quot;,
+  &quot;total_associated_targets&quot;: 3207,
+  &quot;top_30&quot;: [
+    {
+      &quot;ensembl_id&quot;: &quot;ENSG00000143631&quot;,
+      &quot;symbol&quot;: &quot;FLG&quot;,
+      &quot;name&quot;: &quot;filaggrin&quot;,
+      &quot;biotype&quot;: &quot;protein_coding&quot;,
+      &quot;overall_score&quot;: 0.8149,
+      &quot;datatype_scores&quot;: {
+        &quot;rna_expression&quot;: 0.039,
+        &quot;genetic_literature&quot;: 0.7295,
+        &quot;literature&quot;: 0.8058,
+        &quot;genetic_association&quot;: 0.9252,
+        &quot;animal_model&quot;: 0.4153
+      },
+      &quot;tractability&quot;: {
+        &quot;AB&quot;: [
+          &quot;GO CC high conf&quot;
+        ]
+      },
+      &quot;rank&quot;: 1,
+      &quot;zone&quot;: &quot;barrier&quot;
+    },
+    {
+      &quot;ensembl_id&quot;: &quot;ENSG00000169194&quot;,
+      &quot;symbol&quot;: &quot;IL13&quot;,
+      &quot;name&quot;: &quot;interleukin 13&quot;,
+      &quot;biotype&quot;: &quot;protein_coding&quot;,
+      &quot;overall_score&quot;: 0.728,
+      &quot;datatype_scores&quot;: {
+        &quot;literature&quot;: 0.407,
+        &quot;genetic_association&quot;: 0.8672,
+        &quot;clinical&quot;: 0.9716
+      },
+      &quot;tractability&quot;: {
+        &quot;SM&quot;: [
+          &quot;High-Quality Pocket&quot;
+        ],
+        &quot;AB&quot;: [
+          &quot;Approved Drug&quot;,
+          &quot;GO CC high conf&quot;,
+          &quot;UniProt loc med conf&quot;,
+          &quot;UniProt SigP or TMHMM&quot;
+        ]
+      },
+      &quot;rank&quot;: 2,
+      &quot;zone&quot;: &quot;red_sea&quot;
+    },
+    {
+      &quot;ensembl_id&quot;: &quot;ENSG00000113580&quot;,
+      &quot;symbol&quot;: &quot;NR3C1&quot;,
+      &quot;name&quot;: &quot;nuclear receptor subfamily 3 group C member 1&quot;,
+      &quot;biotype&quot;: &quot;protein_coding&quot;,
+      &quot;overall_score&quot;: 0.6104,
+      &quot;datatype_scores&quot;: {
+        &quot;literature&quot;: 0.1509,
+        &quot;clinical&quot;: 0.9965
+      },
+      &quot;tractability&quot;: {
+        &quot;SM&quot;: [
+          &quot;Approved Drug&quot;,
+          &quot;Structure with Ligand&quot;,
+          &quot;High-Quality Ligand&quot;,
+          &quot;High-Quality Pocket&quot;,
+          &quot;Druggable Family&quot;
+        ],
+        &quot;PR&quot;: [
+          &quot;UniProt Ubiquitination&quot;,
+          &quot;Database Ubiquitination&quot;,
+          &quot;Half-life Data&quot;,
+          &quot;Small Molecule Binder&quot;
+        ],
+        &quot;OC&quot;: [
+          &quot;Advanced Clinical&quot;
+        ]
+      },
+      &quot;rank&quot;: 3,
+      &quot;zone&quot;: null
+    },
+    {
+      &quot;ensembl_id&quot;: &quot;ENSG00000077238&quot;,
+      &quot;symbol&quot;: &quot;IL4R&quot;,
+      &quot;name&quot;: &quot;interleukin 4 receptor&quot;,
+      &quot;biotype&quot;: &quot;protein_coding&quot;,
+      &quot;overall_score&quot;: 0.6101,
+      &quot;datatype_scores&quot;: {
+        &quot;literature&quot;: 0.219,
+        &quot;rna_expression&quot;: 0.0325,
+        &quot;genetic_association&quot;: 0.0563,
+        &quot;clinical&quot;: 0.9843
+      },
+      &quot;tractability&quot;: {
+        &quot;AB&quot;: [
+          &quot;Approved Drug&quot;,
+          &quot;GO CC high conf&quot;,
+          &quot;UniProt loc med conf&quot;,
+          &quot;UniProt SigP or TMHMM&quot;,
+          &quot;Human Protein Atlas loc&quot;
+        ],
+        &quot;PR&quot;: [
+          &quot;Database Ubiquitination&quot;
+        ],
+        &quot;OC&quot;: [
+          &quot;Advanced Clinical&quot;
+        ]
+      },
+      &quot;rank&quot;: 4,
+      &quot;zone&quot;: &quot;red_sea&quot;
+    },
+    {
+      &quot;ensembl_id&quot;: &quot;ENSG00000088832&quot;,
+      &quot;symbol&quot;: &quot;FKBP1A&quot;,
+      &quot;name&quot;: &quot;FKBP prolyl isomerase 1A&quot;,
+      &quot;biotype&quot;: &quot;protein_coding&quot;,
+      &quot;overall_score&quot;: 0.6008,
+      &quot;datatype_scores&quot;: {
+        &quot;literature&quot;: 0.0213,
+        &quot;clinical&quot;: 0.9872
+      },
+      &quot;tractability&quot;: {
+        &quot;SM&quot;: [
+          &quot;Approved Drug&quot;,
+          &quot;Structure with Ligand&quot;,
+          &quot;High-Quality Ligand&quot;,
+          &quot;High-Quality Pocket&quot;,
+          &quot;Druggable Family&quot;
+        ],
+        &quot;AB&quot;: [
+          &quot;UniProt loc med conf&quot;
+        ],
+        &quot;PR&quot;: [
+          &quot;Literature&quot;,
+          &quot;Database Ubiquitination&quot;,
+          &quot;Half-life Data&quot;,
+          &quot;Small Molecule Binder&quot;
+        ]
+      },
+      &quot;rank&quot;: 5,
+      &quot;zone&quot;: null
+    },
+    {
+      &quot;ensembl_id&quot;: &quot;ENSG00000113448&quot;,
+      &quot;symbol&quot;: &quot;PDE4D&quot;,
+      &quot;name&quot;: &quot;phosphodiesterase 4D&quot;,
+      &quot;biotype&quot;: &quot;protein_coding&quot;,
+      &quot;overall_score&quot;: 0.6007,
+      &quot;datatype_scores&quot;: {
+        &quot;literature&quot;: 0.213,
+        &quot;clinical&quot;: 0.9775
+      },
+      &quot;tractability&quot;: {
+        &quot;SM&quot;: [
+          &quot;Approved Drug&quot;,
+          &quot;Structure with Ligand&quot;,
+          &quot;High-Quality Ligand&quot;,
+          &quot;High-Quality Pocket&quot;,
+          &quot;Druggable Family&quot;
+        ],
+        &quot;AB&quot;: [
+          &quot;UniProt loc high conf&quot;,
+          &quot;GO CC high conf&quot;
+        ],
+        &quot;PR&quot;: [
+          &quot;Literature&quot;,
+          &quot;UniProt Ubiquitination&quot;,
+          &quot;Database Ubiquitination&quot;,
+          &quot;Half-life Data&quot;,
+          &quot;Small Molecule Binder&quot;
+        ]
+      },
+      &quot;rank&quot;: 6,
+      &quot;zone&quot;: null
+    },
+    {
+      &quot;ensembl_id&quot;: &quot;ENSG00000065989&quot;,
+      &quot;symbol&quot;: &quot;PDE4A&quot;,
+      &quot;name&quot;: &quot;phosphodiesterase 4A&quot;,
+      &quot;biotype&quot;: &quot;protein_coding&quot;,
+      &quot;overall_score&quot;: 0.5994,
+      &quot;datatype_scores&quot;: {
+        &quot;literature&quot;: 0.1696,
+        &quot;clinical&quot;: 0.9775
+      },
+      &quot;tractability&quot;: {
+        &quot;SM&quot;: [
+          &quot;Approved Drug&quot;,
+          &quot;Structure with Ligand&quot;,
+          &quot;High-Quality Ligand&quot;,
+          &quot;High-Quality Pocket&quot;,
+          &quot;Druggable Family&quot;
+        ],
+        &quot;AB&quot;: [
+          &quot;UniProt loc high conf&quot;,
+          &quot;GO CC high conf&quot;,
+          &quot;Human Protein Atlas loc&quot;
+        ],
+        &quot;PR&quot;: [
+          &quot;Literature&quot;,
+          &quot;UniProt Ubiquitination&quot;,
+          &quot;Database Ubiquitination&quot;,
+          &quot;Small Molecule Binder&quot;
+        ]
+      },
+      &quot;rank&quot;: 7,
+      &quot;zone&quot;: null
+    },
+    {
+      &quot;ensembl_id&quot;: &quot;ENSG00000162434&quot;,
+      &quot;symbol&quot;: &quot;JAK1&quot;,
+      &quot;name&quot;: &quot;Janus kinase 1&quot;,
+      &quot;biotype&quot;: &quot;protein_coding&quot;,
+      &quot;overall_score&quot;: 0.5985,
+      &quot;datatype_scores&quot;: {
+        &quot;literature&quot;: 0.2228,
+        &quot;clinical&quot;: 0.9733
+      },
+      &quot;tractability&quot;: {
+        &quot;SM&quot;: [
+          &quot;Approved Drug&quot;,
+          &quot;Structure with Ligand&quot;,
+          &quot;High-Quality Ligand&quot;,
+          &quot;Druggable Family&quot;
+        ],
+        &quot;AB&quot;: [
+          &quot;GO CC high conf&quot;,
+          &quot;UniProt loc med conf&quot;
+        ],
+        &quot;PR&quot;: [
+          &quot;Literature&quot;,
+          &quot;UniProt Ubiquitination&quot;,
+          &quot;Database Ubiquitination&quot;,
+          &quot;Half-life Data&quot;,
+          &quot;Small Molecule Binder&quot;
+        ]
+      },
+      &quot;rank&quot;: 8,
+      &quot;zone&quot;: &quot;red_sea&quot;
+    },
+    {
+      &quot;ensembl_id&quot;: &quot;ENSG00000184588&quot;,
+      &quot;symbol&quot;: &quot;PDE4B&quot;,
+      &quot;name&quot;: &quot;phosphodiesterase 4B&quot;,
+      &quot;biotype&quot;: &quot;protein_coding&quot;,
+      &quot;overall_score&quot;: 0.5978,
+      &quot;datatype_scores&quot;: {
+        &quot;literature&quot;: 0.1165,
+        &quot;clinical&quot;: 0.9775
+      },
+      &quot;tractability&quot;: {
+        &quot;SM&quot;: [
+          &quot;Approved Drug&quot;,
+          &quot;Structure with Ligand&quot;,
+          &quot;High-Quality Ligand&quot;,
+          &quot;High-Quality Pocket&quot;,
+          &quot;Druggable Family&quot;
+        ],
+        &quot;AB&quot;: [
+          &quot;UniProt loc high conf&quot;,
+          &quot;GO CC med conf&quot;
+        ],
+        &quot;PR&quot;: [
+          &quot;Literature&quot;,
+          &quot;Database Ubiquitination&quot;,
+          &quot;Half-life Data&quot;,
+          &quot;Small Molecule Binder&quot;
+        ]
+      },
+      &quot;rank&quot;: 9,
+      &quot;zone&quot;: null
+    },
+    {
+      &quot;ensembl_id&quot;: &quot;ENSG00000105650&quot;,
+      &quot;symbol&quot;: &quot;PDE4C&quot;,
+      &quot;name&quot;: &quot;phosphodiesterase 4C&quot;,
+      &quot;biotype&quot;: &quot;protein_coding&quot;,
+      &quot;overall_score&quot;: 0.5942,
+      &quot;datatype_scores&quot;: {
+        &quot;clinical&quot;: 0.9775
+      },
+      &quot;tractability&quot;: {
+        &quot;SM&quot;: [
+          &quot;Approved Drug&quot;,
+          &quot;High-Quality Ligand&quot;,
+          &quot;Med-Quality Pocket&quot;,
+          &quot;Druggable Family&quot;
+        ],
+        &quot;PR&quot;: [
+          &quot;Literature&quot;,
+          &quot;Small Molecule Binder&quot;
+        ]
+      },
+      &quot;rank&quot;: 10,
+      &quot;zone&quot;: null
+    },
+    {
+      &quot;ensembl_id&quot;: &quot;ENSG00000196639&quot;,
+      &quot;symbol&quot;: &quot;HRH1&quot;,
+      &quot;name&quot;: &quot;histamine receptor H1&quot;,
+      &quot;biotype&quot;: &quot;protein_coding&quot;,
+      &quot;overall_score&quot;: 0.5882,
+      &quot;datatype_scores&quot;: {
+        &quot;literature&quot;: 0.1717,
+        &quot;clinical&quot;: 0.9589
+      },
+      &quot;tractability&quot;: {
+        &quot;SM&quot;: [
+          &quot;Approved Drug&quot;,
+          &quot;Structure with Ligand&quot;,
+          &quot;High-Quality Ligand&quot;,
+          &quot;Med-Quality Pocket&quot;,
+          &quot;Druggable Family&quot;
+        ],
+        &quot;AB&quot;: [
+          &quot;UniProt loc high conf&quot;,
+          &quot;GO CC high conf&quot;,
+          &quot;UniProt SigP or TMHMM&quot;,
+          &quot;Human Protein Atlas loc&quot;
+        ],
+        &quot;PR&quot;: [
+          &quot;Database Ubiquitination&quot;,
+          &quot;Small Molecule Binder&quot;
+        ]
+      },
+      &quot;rank&quot;: 11,
+      &quot;zone&quot;: null
+    },
+    {
+      &quot;ensembl_id&quot;: &quot;ENSG00000096968&quot;,
+      &quot;symbol&quot;: &quot;JAK2&quot;,
+      &quot;name&quot;: &quot;Janus kinase 2&quot;,
+      &quot;biotype&quot;: &quot;protein_coding&quot;,
+      &quot;overall_score&quot;: 0.5845,
+      &quot;datatype_scores&quot;: {
+        &quot;literature&quot;: 0.0968,
+        &quot;clinical&quot;: 0.9566
+      },
+      &quot;tractability&quot;: {
+        &quot;SM&quot;: [
+          &quot;Approved Drug&quot;,
+          &quot;Structure with Ligand&quot;,
+          &quot;High-Quality Ligand&quot;,
+          &quot;High-Quality Pocket&quot;,
+          &quot;Druggable Family&quot;
+        ],
+        &quot;AB&quot;: [
+          &quot;GO CC high conf&quot;,
+          &quot;UniProt loc med conf&quot;
+        ],
+        &quot;PR&quot;: [
+          &quot;Literature&quot;,
+          &quot;UniProt Ubiquitination&quot;,
+          &quot;Database Ubiquitination&quot;,
+          &quot;Half-life Data&quot;,
+          &quot;Small Molecule Binder&quot;
+        ]
+      },
+      &quot;rank&quot;: 12,
+      &quot;zone&quot;: &quot;red_sea&quot;
+    },
+    {
+      &quot;ensembl_id&quot;: &quot;ENSG00000105397&quot;,
+      &quot;symbol&quot;: &quot;TYK2&quot;,
+      &quot;name&quot;: &quot;tyrosine kinase 2&quot;,
+      &quot;biotype&quot;: &quot;protein_coding&quot;,
+      &quot;overall_score&quot;: 0.5813,
+      &quot;datatype_scores&quot;: {
+        &quot;literature&quot;: 0.1994,
+        &quot;clinical&quot;: 0.9462
+      },
+      &quot;tractability&quot;: {
+        &quot;SM&quot;: [
+          &quot;Approved Drug&quot;,
+          &quot;Structure with Ligand&quot;,
+          &quot;High-Quality Ligand&quot;,
+          &quot;Med-Quality Pocket&quot;,
+          &quot;Druggable Family&quot;
+        ],
+        &quot;AB&quot;: [
+          &quot;GO CC high conf&quot;
+        ],
+        &quot;PR&quot;: [
+          &quot;Literature&quot;,
+          &quot;Database Ubiquitination&quot;,
+          &quot;Half-life Data&quot;,
+          &quot;Small Molecule Binder&quot;
+        ]
+      },
+      &quot;rank&quot;: 13,
+      &quot;zone&quot;: &quot;red_sea&quot;
+    },
+    {
+      &quot;ensembl_id&quot;: &quot;ENSG00000105639&quot;,
+      &quot;symbol&quot;: &quot;JAK3&quot;,
+      &quot;name&quot;: &quot;Janus kinase 3&quot;,
+      &quot;biotype&quot;: &quot;protein_coding&quot;,
+      &quot;overall_score&quot;: 0.5782,
+      &quot;datatype_scores&quot;: {
+        &quot;literature&quot;: 0.0891,
+        &quot;rna_expression&quot;: 0.0219,
+        &quot;clinical&quot;: 0.9461
+      },
+      &quot;tractability&quot;: {
+        &quot;SM&quot;: [
+          &quot;Approved Drug&quot;,
+          &quot;Structure with Ligand&quot;,
+          &quot;High-Quality Ligand&quot;,
+          &quot;High-Quality Pocket&quot;,
+          &quot;Druggable Family&quot;
+        ],
+        &quot;AB&quot;: [
+          &quot;GO CC high conf&quot;,
+          &quot;UniProt loc med conf&quot;,
+          &quot;Human Protein Atlas loc&quot;
+        ],
+        &quot;PR&quot;: [
+          &quot;Literature&quot;,
+          &quot;Database Ubiquitination&quot;,
+          &quot;Half-life Data&quot;,
+          &quot;Small Molecule Binder&quot;
+        ]
+      },
+      &quot;rank&quot;: 14,
+      &quot;zone&quot;: null
+    },
+    {
+      &quot;ensembl_id&quot;: &quot;ENSG00000160712&quot;,
+      &quot;symbol&quot;: &quot;IL6R&quot;,
+      &quot;name&quot;: &quot;interleukin 6 receptor&quot;,
+      &quot;biotype&quot;: &quot;protein_coding&quot;,
+      &quot;overall_score&quot;: 0.5537,
+      &quot;datatype_scores&quot;: {
+        &quot;literature&quot;: 0.086,
+        &quot;genetic_association&quot;: 0.9065
+      },
+      &quot;tractability&quot;: {
+        &quot;SM&quot;: [
+          &quot;Structure with Ligand&quot;
+        ],
+        &quot;AB&quot;: [
+          &quot;Approved Drug&quot;,
+          &quot;UniProt loc high conf&quot;,
+          &quot;GO CC high conf&quot;,
+          &quot;UniProt loc med conf&quot;,
+          &quot;UniProt SigP or TMHMM&quot;
+        ]
+      },
+      &quot;rank&quot;: 15,
+      &quot;zone&quot;: &quot;whitespace&quot;
+    },
+    {
+      &quot;ensembl_id&quot;: &quot;ENSG00000168685&quot;,
+      &quot;symbol&quot;: &quot;IL7R&quot;,
+      &quot;name&quot;: &quot;interleukin 7 receptor&quot;,
+      &quot;biotype&quot;: &quot;protein_coding&quot;,
+      &quot;overall_score&quot;: 0.5526,
+      &quot;datatype_scores&quot;: {
+        &quot;literature&quot;: 0.0931,
+        &quot;rna_expression&quot;: 0.0369,
+        &quot;genetic_association&quot;: 0.9035
+      },
+      &quot;tractability&quot;: {
+        &quot;AB&quot;: [
+          &quot;GO CC high conf&quot;,
+          &quot;UniProt loc med conf&quot;,
+          &quot;UniProt SigP or TMHMM&quot;,
+          &quot;Human Protein Atlas loc&quot;
+        ],
+        &quot;PR&quot;: [
+          &quot;UniProt Ubiquitination&quot;,
+          &quot;Database Ubiquitination&quot;
+        ]
+      },
+      &quot;rank&quot;: 16,
+      &quot;zone&quot;: &quot;whitespace&quot;
+    },
+    {
+      &quot;ensembl_id&quot;: &quot;ENSG00000164509&quot;,
+      &quot;symbol&quot;: &quot;IL31RA&quot;,
+      &quot;name&quot;: &quot;interleukin 31 receptor A&quot;,
+      &quot;biotype&quot;: &quot;protein_coding&quot;,
+      &quot;overall_score&quot;: 0.5361,
+      &quot;datatype_scores&quot;: {
+        &quot;literature&quot;: 0.097,
+        &quot;clinical&quot;: 0.877
+      },
+      &quot;tractability&quot;: {
+        &quot;AB&quot;: [
+          &quot;Advanced Clinical&quot;,
+          &quot;UniProt loc high conf&quot;,
+          &quot;GO CC high conf&quot;,
+          &quot;UniProt loc med conf&quot;,
+          &quot;UniProt SigP or TMHMM&quot;,
+          &quot;Human Protein Atlas loc&quot;
+        ]
+      },
+      &quot;rank&quot;: 17,
+      &quot;zone&quot;: &quot;red_sea&quot;
+    },
+    {
+      &quot;ensembl_id&quot;: &quot;ENSG00000127318&quot;,
+      &quot;symbol&quot;: &quot;IL22&quot;,
+      &quot;name&quot;: &quot;interleukin 22&quot;,
+      &quot;biotype&quot;: &quot;protein_coding&quot;,
+      &quot;overall_score&quot;: 0.5303,
+      &quot;datatype_scores&quot;: {
+        &quot;literature&quot;: 0.2254,
+        &quot;genetic_association&quot;: 0.8369,
+        &quot;clinical&quot;: 0.1216
+      },
+      &quot;tractability&quot;: {
+        &quot;SM&quot;: [
+          &quot;Structure with Ligand&quot;
+        ],
+        &quot;AB&quot;: [
+          &quot;Advanced Clinical&quot;,
+          &quot;GO CC high conf&quot;,
+          &quot;UniProt loc med conf&quot;,
+          &quot;UniProt SigP or TMHMM&quot;
+        ]
+      },
+      &quot;rank&quot;: 18,
+      &quot;zone&quot;: &quot;emerging&quot;
+    },
+    {
+      &quot;ensembl_id&quot;: &quot;ENSG00000019186&quot;,
+      &quot;symbol&quot;: &quot;CYP24A1&quot;,
+      &quot;name&quot;: &quot;cytochrome P450 family 24 subfamily A member 1&quot;,
+      &quot;biotype&quot;: &quot;protein_coding&quot;,
+      &quot;overall_score&quot;: 0.5273,
+      &quot;datatype_scores&quot;: {
+        &quot;literature&quot;: 0.1455,
+        &quot;genetic_association&quot;: 0.8602
+      },
+      &quot;tractability&quot;: {
+        &quot;SM&quot;: [
+          &quot;High-Quality Ligand&quot;,
+          &quot;Druggable Family&quot;
+        ],
+        &quot;PR&quot;: [
+          &quot;Database Ubiquitination&quot;,
+          &quot;Small Molecule Binder&quot;
+        ]
+      },
+      &quot;rank&quot;: 19,
+      &quot;zone&quot;: &quot;whitespace&quot;
+    },
+    {
+      &quot;ensembl_id&quot;: &quot;ENSG00000117586&quot;,
+      &quot;symbol&quot;: &quot;TNFSF4&quot;,
+      &quot;name&quot;: &quot;TNF superfamily member 4&quot;,
+      &quot;biotype&quot;: &quot;protein_coding&quot;,
+      &quot;overall_score&quot;: 0.5238,
+      &quot;datatype_scores&quot;: {
+        &quot;literature&quot;: 0.2005,
+        &quot;genetic_association&quot;: 0.6976,
+        &quot;clinical&quot;: 0.6384
+      },
+      &quot;tractability&quot;: {
+        &quot;AB&quot;: [
+          &quot;Advanced Clinical&quot;,
+          &quot;GO CC high conf&quot;,
+          &quot;UniProt SigP or TMHMM&quot;
+        ]
+      },
+      &quot;rank&quot;: 20,
+      &quot;zone&quot;: &quot;emerging&quot;
+    },
+    {
+      &quot;ensembl_id&quot;: &quot;ENSG00000106546&quot;,
+      &quot;symbol&quot;: &quot;AHR&quot;,
+      &quot;name&quot;: &quot;aryl hydrocarbon receptor&quot;,
+      &quot;biotype&quot;: &quot;protein_coding&quot;,
+      &quot;overall_score&quot;: 0.5157,
+      &quot;datatype_scores&quot;: {
+        &quot;literature&quot;: 0.318,
+        &quot;clinical&quot;: 0.8323
+      },
+      &quot;tractability&quot;: {
+        &quot;SM&quot;: [
+          &quot;Approved Drug&quot;,
+          &quot;Structure with Ligand&quot;,
+          &quot;High-Quality Ligand&quot;,
+          &quot;Druggable Family&quot;
+        ],
+        &quot;PR&quot;: [
+          &quot;Literature&quot;,
+          &quot;Database Ubiquitination&quot;,
+          &quot;Half-life Data&quot;,
+          &quot;Small Molecule Binder&quot;
+        ]
+      },
+      &quot;rank&quot;: 21,
+      &quot;zone&quot;: null
+    },
+    {
+      &quot;ensembl_id&quot;: &quot;ENSG00000135426&quot;,
+      &quot;symbol&quot;: &quot;TESPA1&quot;,
+      &quot;name&quot;: &quot;thymocyte expressed, positive selection associated 1&quot;,
+      &quot;biotype&quot;: &quot;protein_coding&quot;,
+      &quot;overall_score&quot;: 0.5119,
+      &quot;datatype_scores&quot;: {
+        &quot;literature&quot;: 0.0304,
+        &quot;genetic_association&quot;: 0.8405
+      },
+      &quot;tractability&quot;: {
+        &quot;PR&quot;: [
+          &quot;Database Ubiquitination&quot;
+        ]
+      },
+      &quot;rank&quot;: 22,
+      &quot;zone&quot;: null
+    },
+    {
+      &quot;ensembl_id&quot;: &quot;ENSG00000147443&quot;,
+      &quot;symbol&quot;: &quot;DOK2&quot;,
+      &quot;name&quot;: &quot;docking protein 2&quot;,
+      &quot;biotype&quot;: &quot;protein_coding&quot;,
+      &quot;overall_score&quot;: 0.5104,
+      &quot;datatype_scores&quot;: {
+        &quot;genetic_association&quot;: 0.8396
+      },
+      &quot;tractability&quot;: {
+        &quot;SM&quot;: [
+          &quot;Med-Quality Pocket&quot;
+        ],
+        &quot;AB&quot;: [
+          &quot;GO CC high conf&quot;,
+          &quot;Human Protein Atlas loc&quot;
+        ],
+        &quot;PR&quot;: [
+          &quot;Database Ubiquitination&quot;,
+          &quot;Half-life Data&quot;
+        ]
+      },
+      &quot;rank&quot;: 23,
+      &quot;zone&quot;: null
+    },
+    {
+      &quot;ensembl_id&quot;: &quot;ENSG00000182261&quot;,
+      &quot;symbol&quot;: &quot;NLRP10&quot;,
+      &quot;name&quot;: &quot;NLR family pyrin domain containing 10&quot;,
+      &quot;biotype&quot;: &quot;protein_coding&quot;,
+      &quot;overall_score&quot;: 0.4959,
+      &quot;datatype_scores&quot;: {
+        &quot;literature&quot;: 0.0608,
+        &quot;genetic_association&quot;: 0.8127
+      },
+      &quot;tractability&quot;: {
+        &quot;AB&quot;: [
+          &quot;UniProt loc high conf&quot;,
+          &quot;GO CC med conf&quot;
+        ]
+      },
+      &quot;rank&quot;: 24,
+      &quot;zone&quot;: null
+    },
+    {
+      &quot;ensembl_id&quot;: &quot;ENSG00000065675&quot;,
+      &quot;symbol&quot;: &quot;PRKCQ&quot;,
+      &quot;name&quot;: &quot;protein kinase C theta&quot;,
+      &quot;biotype&quot;: &quot;protein_coding&quot;,
+      &quot;overall_score&quot;: 0.49,
+      &quot;datatype_scores&quot;: {
+        &quot;literature&quot;: 0.0304,
+        &quot;rna_expression&quot;: 0.0136,
+        &quot;genetic_association&quot;: 0.8043
+      },
+      &quot;tractability&quot;: {
+        &quot;SM&quot;: [
+          &quot;Approved Drug&quot;,
+          &quot;Structure with Ligand&quot;,
+          &quot;High-Quality Ligand&quot;,
+          &quot;Med-Quality Pocket&quot;,
+          &quot;Druggable Family&quot;
+        ],
+        &quot;AB&quot;: [
+          &quot;GO CC high conf&quot;,
+          &quot;UniProt loc med conf&quot;
+        ],
+        &quot;PR&quot;: [
+          &quot;Database Ubiquitination&quot;,
+          &quot;Half-life Data&quot;,
+          &quot;Small Molecule Binder&quot;
+        ]
+      },
+      &quot;rank&quot;: 25,
+      &quot;zone&quot;: null
+    },
+    {
+      &quot;ensembl_id&quot;: &quot;ENSG00000166396&quot;,
+      &quot;symbol&quot;: &quot;SERPINB7&quot;,
+      &quot;name&quot;: &quot;serpin family B member 7&quot;,
+      &quot;biotype&quot;: &quot;protein_coding&quot;,
+      &quot;overall_score&quot;: 0.4679,
+      &quot;datatype_scores&quot;: {
+        &quot;literature&quot;: 0.0748,
+        &quot;rna_expression&quot;: 0.0955,
+        &quot;genetic_association&quot;: 0.7632
+      },
+      &quot;tractability&quot;: {
+        &quot;PR&quot;: [
+          &quot;Database Ubiquitination&quot;
+        ]
+      },
+      &quot;rank&quot;: 26,
+      &quot;zone&quot;: null
+    },
+    {
+      &quot;ensembl_id&quot;: &quot;ENSG00000182568&quot;,
+      &quot;symbol&quot;: &quot;SATB1&quot;,
+      &quot;name&quot;: &quot;SATB homeobox 1&quot;,
+      &quot;biotype&quot;: &quot;protein_coding&quot;,
+      &quot;overall_score&quot;: 0.4654,
+      &quot;datatype_scores&quot;: {
+        &quot;literature&quot;: 0.0122,
+        &quot;genetic_association&quot;: 0.765
+      },
+      &quot;tractability&quot;: {
+        &quot;PR&quot;: [
+          &quot;UniProt Ubiquitination&quot;,
+          &quot;Database Ubiquitination&quot;,
+          &quot;Half-life Data&quot;
+        ]
+      },
+      &quot;rank&quot;: 27,
+      &quot;zone&quot;: null
+    },
+    {
+      &quot;ensembl_id&quot;: &quot;ENSG00000112182&quot;,
+      &quot;symbol&quot;: &quot;BACH2&quot;,
+      &quot;name&quot;: &quot;BACH transcriptional regulator 2&quot;,
+      &quot;biotype&quot;: &quot;protein_coding&quot;,
+      &quot;overall_score&quot;: 0.4628,
+      &quot;datatype_scores&quot;: {
+        &quot;literature&quot;: 0.0365,
+        &quot;genetic_association&quot;: 0.7595
+      },
+      &quot;tractability&quot;: {
+        &quot;SM&quot;: [
+          &quot;Med-Quality Pocket&quot;
+        ],
+        &quot;PR&quot;: [
+          &quot;UniProt Ubiquitination&quot;,
+          &quot;Database Ubiquitination&quot;,
+          &quot;Half-life Data&quot;
+        ]
+      },
+      &quot;rank&quot;: 28,
+      &quot;zone&quot;: null
+    },
+    {
+      &quot;ensembl_id&quot;: &quot;ENSG00000103546&quot;,
+      &quot;symbol&quot;: &quot;SLC6A2&quot;,
+      &quot;name&quot;: &quot;solute carrier family 6 member 2&quot;,
+      &quot;biotype&quot;: &quot;protein_coding&quot;,
+      &quot;overall_score&quot;: 0.462,
+      &quot;datatype_scores&quot;: {
+        &quot;clinical&quot;: 0.7599
+      },
+      &quot;tractability&quot;: {
+        &quot;SM&quot;: [
+          &quot;Approved Drug&quot;,
+          &quot;Structure with Ligand&quot;,
+          &quot;High-Quality Ligand&quot;,
+          &quot;Druggable Family&quot;
+        ],
+        &quot;AB&quot;: [
+          &quot;UniProt loc high conf&quot;,
+          &quot;GO CC high conf&quot;,
+          &quot;UniProt SigP or TMHMM&quot;
+        ],
+        &quot;PR&quot;: [
+          &quot;Small Molecule Binder&quot;
+        ]
+      },
+      &quot;rank&quot;: 29,
+      &quot;zone&quot;: null
+    },
+    {
+      &quot;ensembl_id&quot;: &quot;ENSG00000146592&quot;,
+      &quot;symbol&quot;: &quot;CREB5&quot;,
+      &quot;name&quot;: &quot;cAMP responsive element binding protein 5&quot;,
+      &quot;biotype&quot;: &quot;protein_coding&quot;,
+      &quot;overall_score&quot;: 0.4604,
+      &quot;datatype_scores&quot;: {
+        &quot;rna_expression&quot;: 0.0141,
+        &quot;genetic_association&quot;: 0.7567
+      },
+      &quot;tractability&quot;: {
+        &quot;AB&quot;: [
+          &quot;Human Protein Atlas loc&quot;
+        ],
+        &quot;PR&quot;: [
+          &quot;UniProt Ubiquitination&quot;,
+          &quot;Database Ubiquitination&quot;
+        ]
+      },
+      &quot;rank&quot;: 30,
+      &quot;zone&quot;: null
+    }
+  ],
+  &quot;zone_detail&quot;: {
+    &quot;red_sea&quot;: [
+      {
+        &quot;symbol&quot;: &quot;IL13&quot;,
+        &quot;rank&quot;: 2,
+        &quot;overall_score&quot;: 0.728
+      },
+      {
+        &quot;symbol&quot;: &quot;IL4R&quot;,
+        &quot;rank&quot;: 4,
+        &quot;overall_score&quot;: 0.6101
+      },
+      {
+        &quot;symbol&quot;: &quot;IL31RA&quot;,
+        &quot;rank&quot;: 17,
+        &quot;overall_score&quot;: 0.5361
+      },
+      {
+        &quot;symbol&quot;: &quot;JAK1&quot;,
+        &quot;rank&quot;: 8,
+        &quot;overall_score&quot;: 0.5985
+      },
+      {
+        &quot;symbol&quot;: &quot;JAK2&quot;,
+        &quot;rank&quot;: 12,
+        &quot;overall_score&quot;: 0.5845
+      },
+      {
+        &quot;symbol&quot;: &quot;TYK2&quot;,
+        &quot;rank&quot;: 13,
+        &quot;overall_score&quot;: 0.5813
+      }
+    ],
+    &quot;emerging&quot;: [
+      {
+        &quot;symbol&quot;: &quot;TNFSF4&quot;,
+        &quot;rank&quot;: 20,
+        &quot;overall_score&quot;: 0.5238
+      },
+      {
+        &quot;symbol&quot;: &quot;IL1RL1&quot;,
+        &quot;rank&quot;: 44,
+        &quot;overall_score&quot;: 0.4272
+      },
+      {
+        &quot;symbol&quot;: &quot;INPP5D&quot;,
+        &quot;rank&quot;: 47,
+        &quot;overall_score&quot;: 0.4189
+      },
+      {
+        &quot;symbol&quot;: &quot;IL22&quot;,
+        &quot;rank&quot;: 18,
+        &quot;overall_score&quot;: 0.5303
+      }
+    ],
+    &quot;whitespace&quot;: [
+      {
+        &quot;symbol&quot;: &quot;IL7R&quot;,
+        &quot;rank&quot;: 16,
+        &quot;overall_score&quot;: 0.5526
+      },
+      {
+        &quot;symbol&quot;: &quot;IL6R&quot;,
+        &quot;rank&quot;: 15,
+        &quot;overall_score&quot;: 0.5537
+      },
+      {
+        &quot;symbol&quot;: &quot;IL18R1&quot;,
+        &quot;rank&quot;: 46,
+        &quot;overall_score&quot;: 0.425
+      },
+      {
+        &quot;symbol&quot;: &quot;CYP24A1&quot;,
+        &quot;rank&quot;: 19,
+        &quot;overall_score&quot;: 0.5273
+      }
+    ],
+    &quot;barrier&quot;: [
+      {
+        &quot;symbol&quot;: &quot;FLG&quot;,
+        &quot;rank&quot;: 1,
+        &quot;overall_score&quot;: 0.8149
+      },
+      {
+        &quot;symbol&quot;: &quot;OVOL1&quot;,
+        &quot;rank&quot;: 174,
+        &quot;overall_score&quot;: 0.2477
+      }
+    ]
+  },
+  &quot;comparison_to_20260630_run&quot;: &quot;total_associated_targets identical (3207); top ranks for FLG(#1)/IL13(#2)/IL4R(#4) consistent with prior run — Open Targets association scores are stable across the 2-week interval since the data source itself only updates on its own release cycle (not live per-query).&quot;
+}</pre></main>
+
+</body>
+</html>

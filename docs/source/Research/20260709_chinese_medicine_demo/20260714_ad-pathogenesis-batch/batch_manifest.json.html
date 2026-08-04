@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>batch_manifest.json</title>
+<style>:root{--brand:#d04a02;--bg:#f5f4f2;--surface:#fff;--surface-2:#faf9f8;--border:#e8e6e3;
+  --border-strong:#d1cecb;--neutral-bg:#f0efed;--text:#2d2d2d;--text-2:#545454;--text-3:#8c8c8c;
+  --mono:"SF Mono","JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);line-height:1.6;
+  font-family:"Inter","PingFang TC","Microsoft JhengHei","Noto Sans TC",system-ui,sans-serif}
+header{background:var(--surface);border-bottom:1px solid var(--border);padding:14px 24px;
+  display:flex;align-items:center;gap:16px;flex-wrap:wrap;position:sticky;top:0;z-index:5}
+.tag{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--text-3)}
+h1.fname{margin:2px 0 0;font-size:17px;font-weight:650;word-break:break-all}
+.path{font-size:12px;color:var(--text-3);word-break:break-all;margin-top:3px}
+.spacer{margin-left:auto}
+a.btn,button.btn{display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:7px;
+  background:var(--brand);color:#fff;text-decoration:none;font-size:13px;font-weight:550;
+  white-space:nowrap;border:none;cursor:pointer;font-family:inherit}
+.seg{display:flex;border:1px solid var(--border-strong);border-radius:7px;overflow:hidden}
+.seg button{background:var(--surface);color:var(--text-2);border:none;padding:7px 14px;
+  font-size:13px;font-family:inherit;cursor:pointer}
+.seg button+button{border-left:1px solid var(--border)}
+.seg button.on{background:var(--brand);color:#fff}
+main{padding:28px 24px 64px;max-width:960px;margin:0 auto}
+.note{background:#fdf2e0;border:1px solid #f3d9a8;color:#8a5a00;border-radius:8px;
+  padding:11px 15px;font-size:13px;margin-bottom:18px}
+
+/* 原始碼檢視 */
+pre.raw{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:20px;
+  overflow-x:auto;font-size:12.5px;line-height:1.65;white-space:pre-wrap;word-break:break-word;
+  font-family:var(--mono)}
+
+/* 閱讀檢視（比照 app 的 .md-body） */
+.md-body{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:32px 36px}
+.md-body>:first-child{margin-top:0}
+.md-body h1{font-size:23px;margin:22px 0 10px}
+.md-body h2{font-size:18px;margin:22px 0 8px;padding-bottom:6px;border-bottom:1px solid var(--border)}
+.md-body h3{font-size:15.5px;margin:18px 0 6px}
+.md-body h4,.md-body h5,.md-body h6{font-size:14px;margin:14px 0 4px}
+.md-body p{margin:0 0 11px;color:var(--text-2)}
+.md-body ul,.md-body ol{margin:8px 0 12px;padding-left:24px;color:var(--text-2)}
+.md-body li{margin:4px 0}
+.md-body blockquote{border-left:3px solid var(--border-strong);margin:12px 0;padding:8px 16px;
+  color:var(--text-3);background:var(--surface-2);border-radius:0 8px 8px 0}
+.md-body hr{border:none;border-top:1px solid var(--border);margin:22px 0}
+.md-body a{color:var(--brand);text-decoration:underline}
+.md-body code{font-family:var(--mono);font-size:.88em;background:var(--neutral-bg);
+  padding:1px 5px;border-radius:4px}
+.md-body pre.code-block{background:#0f1729;color:#e6edf7;padding:14px 16px;border-radius:8px;
+  overflow:auto;font-family:var(--mono);font-size:12px;margin:12px 0;line-height:1.6}
+.md-body pre.code-block code{background:none;padding:0;color:inherit}
+.md-body .table-wrap{overflow-x:auto;margin:12px 0}
+.md-body table.tbl{width:100%;border-collapse:collapse;font-size:13px}
+.md-body table.tbl th,.md-body table.tbl td{border:1px solid var(--border);padding:7px 11px;
+  text-align:left;vertical-align:top}
+.md-body table.tbl th{background:var(--surface-2);font-weight:600;white-space:nowrap}
+.md-body table.tbl tr:nth-child(even) td{background:#fcfcfb}
+
+/* 兩種檢視切換 */
+body:not(.raw-mode) #raw{display:none}
+body.raw-mode #read{display:none}
+
+ul.files{list-style:none;padding:0;margin:0;background:var(--surface);
+  border:1px solid var(--border);border-radius:10px;overflow:hidden}
+ul.files li{border-bottom:1px solid var(--border)}
+ul.files li:last-child{border-bottom:none}
+ul.files a{display:flex;gap:12px;padding:11px 18px;text-decoration:none;color:var(--text);font-size:13.5px}
+ul.files a:hover{background:var(--bg)}
+ul.files .sz{margin-left:auto;color:var(--text-3);font-size:12px}</style>
+</head>
+<body>
+<header><div>
+      <div class="tag">來源檔案 · 4.2 KB</div>
+      <h1 class="fname">batch_manifest.json</h1>
+      <div class="path">Research/20260709_chinese_medicine_demo/20260714_ad-pathogenesis-batch</div>
+    </div><div class="spacer"></div><a class="btn" href="batch_manifest.json" download>下載原始檔</a></header>
+<main><pre class="raw">{
+  &quot;session_id&quot;: &quot;20260714_ad-pathogenesis-batch&quot;,
+  &quot;run&quot;: &quot;A&quot;,
+  &quot;run_label&quot;: &quot;Pathogenesis / 致病機轉&quot;,
+  &quot;date&quot;: &quot;2026-07-14&quot;,
+  &quot;overall_status&quot;: &quot;complete&quot;,
+  &quot;checkpoint_model&quot;: &quot;researcher (使用者本人) 依序確認 Batch 0-6,每個 Batch 都是檢查點&quot;,
+  &quot;batches&quot;: [
+    {
+      &quot;batch&quot;: 0,
+      &quot;title&quot;: &quot;Config / PICO&quot;,
+      &quot;status&quot;: &quot;complete&quot;,
+      &quot;files&quot;: [&quot;batch0_config.json&quot;, &quot;batch0_config.md&quot;],
+      &quot;checkpoint_note&quot;: &quot;研究範疇定義:疾病錨點、PICO、四象限起點清單&quot;
+    },
+    {
+      &quot;batch&quot;: 1,
+      &quot;title&quot;: &quot;Open Targets 骨架 (L0)&quot;,
+      &quot;status&quot;: &quot;complete&quot;,
+      &quot;files&quot;: [&quot;batch1_opentargets.json&quot;, &quot;batch1_opentargets.md&quot;],
+      &quot;checkpoint_note&quot;: &quot;3,207 個關聯靶點,即時拉取,與上一輪(20260630)一致&quot;
+    },
+    {
+      &quot;batch&quot;: 2,
+      &quot;title&quot;: &quot;Pathway 庫 (L1: KEGG+Reactome+WikiPathways)&quot;,
+      &quot;status&quot;: &quot;complete&quot;,
+      &quot;files&quot;: [&quot;batch2_pathways.json&quot;, &quot;batch2_pathways.md&quot;],
+      &quot;checkpoint_note&quot;: &quot;17 條通路;WikiPathways API 不可用(已知限制,不阻塞)&quot;
+    },
+    {
+      &quot;batch&quot;: 3,
+      &quot;title&quot;: &quot;證據增補 (L3: STRING+GWAS+文獻)&quot;,
+      &quot;status&quot;: &quot;complete&quot;,
+      &quot;files&quot;: [&quot;batch3_evidence.json&quot;, &quot;batch3_evidence.md&quot;],
+      &quot;checkpoint_note&quot;: &quot;2,201 筆 GWAS 關聯;IL7R STRING degree 全網第 3&quot;
+    },
+    {
+      &quot;batch&quot;: 4,
+      &quot;title&quot;: &quot;競品層 (L4: ChEMBL+專利+MoA方向)&quot;,
+      &quot;status&quot;: &quot;complete&quot;,
+      &quot;files&quot;: [&quot;batch4_competitive.json&quot;, &quot;batch4_competitive.md&quot;],
+      &quot;checkpoint_note&quot;: &quot;199 個 AD 適應症藥物;The Lens 專利 API 不可用,退 ChEMBL 代理;OVOL1 超出 top-80 查詢範圍未涵蓋&quot;
+    },
+    {
+      &quot;batch&quot;: 5,
+      &quot;title&quot;: &quot;6 維 Ranking + 知識圖譜 (L5)&quot;,
+      &quot;status&quot;: &quot;complete&quot;,
+      &quot;files&quot;: [&quot;batch5_ranking.json&quot;, &quot;batch5_ranking.md&quot;, &quot;batch5_knowledge_graph.canvas&quot;],
+      &quot;checkpoint_note&quot;: &quot;榜首 IL6R/IL2/FLG/IL13/IL7R;OVOL1 超出 top-150 評分窗口,無 composite 分數(已知缺口)&quot;
+    },
+    {
+      &quot;batch&quot;: 6,
+      &quot;title&quot;: &quot;Research Agent (search→screen→export→fulltext→sota→機轉表)&quot;,
+      &quot;status&quot;: &quot;complete&quot;,
+      &quot;files&quot;: [
+        &quot;batch6_search_queries.md&quot;, &quot;batch6_raw_papers.json&quot;,
+        &quot;batch6_screening_results.md&quot;, &quot;batch6_shortlist.json&quot;,
+        &quot;batch6_references_apa.md&quot;, &quot;batch6_citation_keys.md&quot;, &quot;batch6_references.bib&quot;,
+        &quot;batch6_full_text/&quot;, &quot;batch6_sota_review.md&quot;,
+        &quot;batch6_mechanism_map.json&quot;, &quot;batch6_mechanism_map.md&quot;,
+        &quot;batch6_knowledge_graph.canvas&quot;
+      ],
+      &quot;checkpoint_note&quot;: &quot;347+24 篇篩選(含跨區塊校準稽核與去重複)→ 199 篇納入 → 15 篇全文(80% 取得率)→ 50 列 PMID 可追溯機轉 + 8 項 beyond-scope 發現 + 5 項誠實缺口(OVOL1/INPP5D/IL18R1/CYP24A1/IL7R 效應端)&quot;
+    }
+  ],
+  &quot;final_deliverable&quot;: {
+    &quot;file&quot;: &quot;knowledge_system/body/B_draft_AD_pathogenesis_pathway_v2.md&quot;,
+    &quot;status&quot;: &quot;content-complete, awaiting_professional_review&quot;,
+    &quot;promotable_to_20_Knowledge&quot;: false,
+    &quot;promotion_blocked_reason&quot;: &quot;標準專案規範:AI 產出的領域宣稱知識卡需經專業人士驗證才能 promote,見 memory: feedback-professional-review-before-promotion&quot;
+  },
+  &quot;known_gaps&quot;: [
+    {&quot;item&quot;: &quot;OVOL1&quot;, &quot;gap&quot;: &quot;落在 Open Targets top-150 評分窗口外,Batch 5 無 composite 分數;Batch 6 機轉表僅 1 條薄弱機轉宣稱&quot;},
+    {&quot;item&quot;: &quot;INPP5D&quot;, &quot;gap&quot;: &quot;僅小鼠功能研究(非皮膚特異)+ GWAS locus,無人類 AD 特異機轉數據&quot;},
+    {&quot;item&quot;: &quot;IL18R1&quot;, &quot;gap&quot;: &quot;證據指向 IL-18 配體與 IL18RAP locus,非受體鏈本身的直接機轉證據&quot;},
+    {&quot;item&quot;: &quot;CYP24A1&quot;, &quot;gap&quot;: &quot;維生素 D 代謝酶,因果方向未解決,不完全符合細胞×細胞激素框架&quot;},
+    {&quot;item&quot;: &quot;IL7R 效應端&quot;, &quot;gap&quot;: &quot;遺傳證據強,但無論文直接量測其驅動的特定細胞激素分泌事件&quot;},
+    {&quot;item&quot;: &quot;專利維度 (D6)&quot;, &quot;gap&quot;: &quot;The Lens API token 不可用,退 ChEMBL max_phase 代理&quot;},
+    {&quot;item&quot;: &quot;WikiPathways&quot;, &quot;gap&quot;: &quot;Legacy web API 回傳 404,KEGG+Reactome 已足夠覆蓋&quot;}
+  ],
+  &quot;next_actions&quot;: [
+    &quot;使用者確認 Run A 全部 Batch 0-6 內容&quot;,
+    &quot;啟動 Run B (作用機轉 MoA) — 相同 Batch 0-6 命名規則,對象為現有 AD 核准藥物&quot;,
+    &quot;待專業審查通過後,promote B_draft_AD_pathogenesis_pathway_v2.md 進 20_Knowledge/40-Body/&quot;
+  ]
+}
+</pre></main>
+
+</body>
+</html>

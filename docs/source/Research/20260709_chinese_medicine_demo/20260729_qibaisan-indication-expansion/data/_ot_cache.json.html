@@ -1,0 +1,4082 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>_ot_cache.json</title>
+<style>:root{--brand:#d04a02;--bg:#f5f4f2;--surface:#fff;--surface-2:#faf9f8;--border:#e8e6e3;
+  --border-strong:#d1cecb;--neutral-bg:#f0efed;--text:#2d2d2d;--text-2:#545454;--text-3:#8c8c8c;
+  --mono:"SF Mono","JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);line-height:1.6;
+  font-family:"Inter","PingFang TC","Microsoft JhengHei","Noto Sans TC",system-ui,sans-serif}
+header{background:var(--surface);border-bottom:1px solid var(--border);padding:14px 24px;
+  display:flex;align-items:center;gap:16px;flex-wrap:wrap;position:sticky;top:0;z-index:5}
+.tag{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--text-3)}
+h1.fname{margin:2px 0 0;font-size:17px;font-weight:650;word-break:break-all}
+.path{font-size:12px;color:var(--text-3);word-break:break-all;margin-top:3px}
+.spacer{margin-left:auto}
+a.btn,button.btn{display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:7px;
+  background:var(--brand);color:#fff;text-decoration:none;font-size:13px;font-weight:550;
+  white-space:nowrap;border:none;cursor:pointer;font-family:inherit}
+.seg{display:flex;border:1px solid var(--border-strong);border-radius:7px;overflow:hidden}
+.seg button{background:var(--surface);color:var(--text-2);border:none;padding:7px 14px;
+  font-size:13px;font-family:inherit;cursor:pointer}
+.seg button+button{border-left:1px solid var(--border)}
+.seg button.on{background:var(--brand);color:#fff}
+main{padding:28px 24px 64px;max-width:960px;margin:0 auto}
+.note{background:#fdf2e0;border:1px solid #f3d9a8;color:#8a5a00;border-radius:8px;
+  padding:11px 15px;font-size:13px;margin-bottom:18px}
+
+/* 原始碼檢視 */
+pre.raw{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:20px;
+  overflow-x:auto;font-size:12.5px;line-height:1.65;white-space:pre-wrap;word-break:break-word;
+  font-family:var(--mono)}
+
+/* 閱讀檢視（比照 app 的 .md-body） */
+.md-body{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:32px 36px}
+.md-body>:first-child{margin-top:0}
+.md-body h1{font-size:23px;margin:22px 0 10px}
+.md-body h2{font-size:18px;margin:22px 0 8px;padding-bottom:6px;border-bottom:1px solid var(--border)}
+.md-body h3{font-size:15.5px;margin:18px 0 6px}
+.md-body h4,.md-body h5,.md-body h6{font-size:14px;margin:14px 0 4px}
+.md-body p{margin:0 0 11px;color:var(--text-2)}
+.md-body ul,.md-body ol{margin:8px 0 12px;padding-left:24px;color:var(--text-2)}
+.md-body li{margin:4px 0}
+.md-body blockquote{border-left:3px solid var(--border-strong);margin:12px 0;padding:8px 16px;
+  color:var(--text-3);background:var(--surface-2);border-radius:0 8px 8px 0}
+.md-body hr{border:none;border-top:1px solid var(--border);margin:22px 0}
+.md-body a{color:var(--brand);text-decoration:underline}
+.md-body code{font-family:var(--mono);font-size:.88em;background:var(--neutral-bg);
+  padding:1px 5px;border-radius:4px}
+.md-body pre.code-block{background:#0f1729;color:#e6edf7;padding:14px 16px;border-radius:8px;
+  overflow:auto;font-family:var(--mono);font-size:12px;margin:12px 0;line-height:1.6}
+.md-body pre.code-block code{background:none;padding:0;color:inherit}
+.md-body .table-wrap{overflow-x:auto;margin:12px 0}
+.md-body table.tbl{width:100%;border-collapse:collapse;font-size:13px}
+.md-body table.tbl th,.md-body table.tbl td{border:1px solid var(--border);padding:7px 11px;
+  text-align:left;vertical-align:top}
+.md-body table.tbl th{background:var(--surface-2);font-weight:600;white-space:nowrap}
+.md-body table.tbl tr:nth-child(even) td{background:#fcfcfb}
+
+/* 兩種檢視切換 */
+body:not(.raw-mode) #raw{display:none}
+body.raw-mode #read{display:none}
+
+ul.files{list-style:none;padding:0;margin:0;background:var(--surface);
+  border:1px solid var(--border);border-radius:10px;overflow:hidden}
+ul.files li{border-bottom:1px solid var(--border)}
+ul.files li:last-child{border-bottom:none}
+ul.files a{display:flex;gap:12px;padding:11px 18px;text-decoration:none;color:var(--text);font-size:13.5px}
+ul.files a:hover{background:var(--bg)}
+ul.files .sz{margin-left:auto;color:var(--text-3);font-size:12px}</style>
+</head>
+<body>
+<header><div>
+      <div class="tag">來源檔案 · 34.8 MB</div>
+      <h1 class="fname">_ot_cache.json</h1>
+      <div class="path">Research/20260709_chinese_medicine_demo/20260729_qibaisan-indication-expansion/data</div>
+    </div><div class="spacer"></div><a class="btn" href="_ot_cache.json" download>下載原始檔</a></header>
+<main><div class="note">檔案較大（34.8 MB／共 1734309 行），此處僅顯示前 4000 行。完整內容請下載原始檔。</div><pre class="raw">{
+ &quot;ENSG00000004468&quot;: {
+  &quot;approvedSymbol&quot;: &quot;CD38&quot;,
+  &quot;associatedDiseases&quot;: {
+   &quot;count&quot;: 1023,
+   &quot;rows&quot;: [
+    {
+     &quot;score&quot;: 0.6266709755272178,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.957142955572576
+      },
+      {
+       &quot;id&quot;: &quot;clinical&quot;,
+       &quot;score&quot;: 0.9829690218926913
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0009693&quot;,
+      &quot;name&quot;: &quot;plasma cell myeloma&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;MONDO_0005046&quot;,
+        &quot;name&quot;: &quot;immune system disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0005570&quot;,
+        &quot;name&quot;: &quot;hematologic disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0045024&quot;,
+        &quot;name&quot;: &quot;cancer or benign tumor&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.49242625450153166,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.9882964304717818
+      },
+      {
+       &quot;id&quot;: &quot;clinical&quot;,
+       &quot;score&quot;: 0.7605889756785392
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0005070&quot;,
+      &quot;name&quot;: &quot;neoplasm&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;MONDO_0045024&quot;,
+        &quot;name&quot;: &quot;cancer or benign tumor&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.4621725415844517,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.7547020048828111
+      },
+      {
+       &quot;id&quot;: &quot;genetic_association&quot;,
+       &quot;score&quot;: 0.7225036364676527
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0005180&quot;,
+      &quot;name&quot;: &quot;Parkinson disease&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;MONDO_0005071&quot;,
+        &quot;name&quot;: &quot;nervous system disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;OTAR_0000018&quot;,
+        &quot;name&quot;: &quot;genetic, familial or congenital disease&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.36400473000603967,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.024317231904464845
+      },
+      {
+       &quot;id&quot;: &quot;clinical&quot;,
+       &quot;score&quot;: 0.5975442792565082
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0005235&quot;,
+      &quot;name&quot;: &quot;smoldering plasma cell myeloma&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;MONDO_0005046&quot;,
+        &quot;name&quot;: &quot;immune system disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0005570&quot;,
+        &quot;name&quot;: &quot;hematologic disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0045024&quot;,
+        &quot;name&quot;: &quot;cancer or benign tumor&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.3530187394727864,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.20905545819698246
+      },
+      {
+       &quot;id&quot;: &quot;clinical&quot;,
+       &quot;score&quot;: 0.5702362477150177
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0008558&quot;,
+      &quot;name&quot;: &quot;autoimmune thrombocytopenic purpura&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;MONDO_0005046&quot;,
+        &quot;name&quot;: &quot;immune system disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0005570&quot;,
+        &quot;name&quot;: &quot;hematologic disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;EFO_0000651&quot;,
+        &quot;name&quot;: &quot;phenotype&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.3240456265185684,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.7830768343061962
+      },
+      {
+       &quot;id&quot;: &quot;clinical&quot;,
+       &quot;score&quot;: 0.4938766081182026
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0019438&quot;,
+      &quot;name&quot;: &quot;AL amyloidosis&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;MONDO_0005071&quot;,
+        &quot;name&quot;: &quot;nervous system disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;OTAR_0000020&quot;,
+        &quot;name&quot;: &quot;nutritional or metabolic disease&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0004995&quot;,
+        &quot;name&quot;: &quot;cardiovascular disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;OTAR_0000006&quot;,
+        &quot;name&quot;: &quot;musculoskeletal or connective tissue disease&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.28675947878779523,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;genetic_association&quot;,
+       &quot;score&quot;: 0.47169756806924035
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;EFO_0010817&quot;,
+      &quot;name&quot;: &quot;self-injurious ideation&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;EFO_0000651&quot;,
+        &quot;name&quot;: &quot;phenotype&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.2821246403322433,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.7704410483876569
+      },
+      {
+       &quot;id&quot;: &quot;clinical&quot;,
+       &quot;score&quot;: 0.42555155832813474
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0005059&quot;,
+      &quot;name&quot;: &quot;leukemia&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;MONDO_0005570&quot;,
+        &quot;name&quot;: &quot;hematologic disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0045024&quot;,
+        &quot;name&quot;: &quot;cancer or benign tumor&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.2649430802654883,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.2051938151743937
+      },
+      {
+       &quot;id&quot;: &quot;clinical&quot;,
+       &quot;score&quot;: 0.42555155832813474
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0010643&quot;,
+      &quot;name&quot;: &quot;acute leukemia&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;MONDO_0005570&quot;,
+        &quot;name&quot;: &quot;hematologic disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0045024&quot;,
+        &quot;name&quot;: &quot;cancer or benign tumor&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.25935266302498944,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.021277577916406734
+      },
+      {
+       &quot;id&quot;: &quot;clinical&quot;,
+       &quot;score&quot;: 0.42555155832813474
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0020640&quot;,
+      &quot;name&quot;: &quot;autoimmune encephalitis&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;MONDO_0005071&quot;,
+        &quot;name&quot;: &quot;nervous system disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0005046&quot;,
+        &quot;name&quot;: &quot;immune system disorder&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.25870589827929125,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;clinical&quot;,
+       &quot;score&quot;: 0.42555155832813474
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;HP_0000093&quot;,
+      &quot;name&quot;: &quot;Proteinuria&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;EFO_0000651&quot;,
+        &quot;name&quot;: &quot;phenotype&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.25595107577337484,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;genetic_association&quot;,
+       &quot;score&quot;: 0.4210200844881199
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;EFO_0009888&quot;,
+      &quot;name&quot;: &quot;trauma complication&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;OTAR_0000009&quot;,
+        &quot;name&quot;: &quot;injury, poisoning or other complication&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.25595107577337484,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;genetic_association&quot;,
+       &quot;score&quot;: 0.4210200844881199
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0005129&quot;,
+      &quot;name&quot;: &quot;cataract&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;OTAR_0000018&quot;,
+        &quot;name&quot;: &quot;genetic, familial or congenital disease&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0024458&quot;,
+        &quot;name&quot;: &quot;disorder of visual system&quot;
+       },
+       {
+        &quot;id&quot;: &quot;EFO_0000651&quot;,
+        &quot;name&quot;: &quot;phenotype&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.25595107577337484,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;genetic_association&quot;,
+       &quot;score&quot;: 0.4210200844881199
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0024470&quot;,
+      &quot;name&quot;: &quot;benign chondrogenic neoplasm&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;MONDO_0045024&quot;,
+        &quot;name&quot;: &quot;cancer or benign tumor&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.25169845019154274,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.9004244964880376
+      },
+      {
+       &quot;id&quot;: &quot;clinical&quot;,
+       &quot;score&quot;: 0.3690036134966553
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0004967&quot;,
+      &quot;name&quot;: &quot;acute lymphoblastic leukemia&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;MONDO_0005570&quot;,
+        &quot;name&quot;: &quot;hematologic disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0045024&quot;,
+        &quot;name&quot;: &quot;cancer or benign tumor&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.2336180075744117,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;genetic_association&quot;,
+       &quot;score&quot;: 0.3842838831199657
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;HP_0001336&quot;,
+      &quot;name&quot;: &quot;Myoclonus&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;EFO_0000651&quot;,
+        &quot;name&quot;: &quot;phenotype&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.2193837266720097,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.18396984873784147
+      },
+      {
+       &quot;id&quot;: &quot;clinical&quot;,
+       &quot;score&quot;: 0.3516710794517225
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0004963&quot;,
+      &quot;name&quot;: &quot;T-cell acute lymphoblastic leukemia&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;MONDO_0005570&quot;,
+        &quot;name&quot;: &quot;hematologic disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0005046&quot;,
+        &quot;name&quot;: &quot;immune system disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0045024&quot;,
+        &quot;name&quot;: &quot;cancer or benign tumor&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.19439900356415316,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.012158615952232422
+      },
+      {
+       &quot;id&quot;: &quot;clinical&quot;,
+       &quot;score&quot;: 0.3191636687461011
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0044917&quot;,
+      &quot;name&quot;: &quot;T-lymphoblastic lymphoma&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;MONDO_0005570&quot;,
+        &quot;name&quot;: &quot;hematologic disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0045024&quot;,
+        &quot;name&quot;: &quot;cancer or benign tumor&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.19294597294354912,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.2683215140026103
+      },
+      {
+       &quot;id&quot;: &quot;clinical&quot;,
+       &quot;score&quot;: 0.3039653988058105
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0020511&quot;,
+      &quot;name&quot;: &quot;precursor B-cell acute lymphoblastic leukemia&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;MONDO_0005570&quot;,
+        &quot;name&quot;: &quot;hematologic disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0005046&quot;,
+        &quot;name&quot;: &quot;immune system disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0045024&quot;,
+        &quot;name&quot;: &quot;cancer or benign tumor&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.18722350488169306,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.080061005262539
+      },
+      {
+       &quot;id&quot;: &quot;clinical&quot;,
+       &quot;score&quot;: 0.3039653988058105
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0019100&quot;,
+      &quot;name&quot;: &quot;neuromyelitis optica&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;MONDO_0005071&quot;,
+        &quot;name&quot;: &quot;nervous system disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0024458&quot;,
+        &quot;name&quot;: &quot;disorder of visual system&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.1430946996272521,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.9753384445911153
+      },
+      {
+       &quot;id&quot;: &quot;genetic_association&quot;,
+       &quot;score&quot;: 0
+      },
+      {
+       &quot;id&quot;: &quot;clinical&quot;,
+       &quot;score&quot;: 0.16124890537687528
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0018874&quot;,
+      &quot;name&quot;: &quot;acute myeloid leukemia&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;MONDO_0005570&quot;,
+        &quot;name&quot;: &quot;hematologic disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0005046&quot;,
+        &quot;name&quot;: &quot;immune system disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0045024&quot;,
+        &quot;name&quot;: &quot;cancer or benign tumor&quot;
+       },
+       {
+        &quot;id&quot;: &quot;OTAR_0000006&quot;,
+        &quot;name&quot;: &quot;musculoskeletal or connective tissue disease&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.14255202401996653,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.9720933178356571
+      },
+      {
+       &quot;id&quot;: &quot;rna_expression&quot;,
+       &quot;score&quot;: 0.017289900792417386
+      },
+      {
+       &quot;id&quot;: &quot;clinical&quot;,
+       &quot;score&quot;: 0.1587374860430344
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0004948&quot;,
+      &quot;name&quot;: &quot;B-cell chronic lymphocytic leukemia&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;MONDO_0005570&quot;,
+        &quot;name&quot;: &quot;hematologic disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0005046&quot;,
+        &quot;name&quot;: &quot;immune system disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0045024&quot;,
+        &quot;name&quot;: &quot;cancer or benign tumor&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.13745742249599405,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.9511110920588723
+      },
+      {
+       &quot;id&quot;: &quot;clinical&quot;,
+       &quot;score&quot;: 0.14353921610274387
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0007915&quot;,
+      &quot;name&quot;: &quot;systemic lupus erythematosus&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;MONDO_0005046&quot;,
+        &quot;name&quot;: &quot;immune system disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0002118&quot;,
+        &quot;name&quot;: &quot;urinary system disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;OTAR_0000006&quot;,
+        &quot;name&quot;: &quot;musculoskeletal or connective tissue disease&quot;
+       },
+       {
+        &quot;id&quot;: &quot;EFO_0000651&quot;,
+        &quot;name&quot;: &quot;phenotype&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.1255997724257789,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.9512658592959967
+      },
+      {
+       &quot;id&quot;: &quot;rna_expression&quot;,
+       &quot;score&quot;: 0.010880555318401411
+      },
+      {
+       &quot;id&quot;: &quot;animal_model&quot;,
+       &quot;score&quot;: 0.32214252965439805
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0011996&quot;,
+      &quot;name&quot;: &quot;chronic myelogenous leukemia, BCR-ABL1 positive&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;OTAR_0000006&quot;,
+        &quot;name&quot;: &quot;musculoskeletal or connective tissue disease&quot;
+       },
+       {
+        &quot;id&quot;: &quot;OTAR_0000018&quot;,
+        &quot;name&quot;: &quot;genetic, familial or congenital disease&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0005570&quot;,
+        &quot;name&quot;: &quot;hematologic disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0005046&quot;,
+        &quot;name&quot;: &quot;immune system disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0045024&quot;,
+        &quot;name&quot;: &quot;cancer or benign tumor&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.12263264608746276,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.8076731608478191
+      },
+      {
+       &quot;id&quot;: &quot;clinical&quot;,
+       &quot;score&quot;: 0.16074703506847282
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0018881&quot;,
+      &quot;name&quot;: &quot;myelodysplastic syndrome&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;MONDO_0005570&quot;,
+        &quot;name&quot;: &quot;hematologic disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0045024&quot;,
+        &quot;name&quot;: &quot;cancer or benign tumor&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.12095174503870194,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.8427994823345992
+      },
+      {
+       &quot;id&quot;: &quot;clinical&quot;,
+       &quot;score&quot;: 0.12158615952232422
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0004992&quot;,
+      &quot;name&quot;: &quot;cancer&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;MONDO_0045024&quot;,
+        &quot;name&quot;: &quot;cancer or benign tumor&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.12003758589741033,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.9872635698750766
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0009685&quot;,
+      &quot;name&quot;: &quot;Miyoshi myopathy&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;OTAR_0000018&quot;,
+        &quot;name&quot;: &quot;genetic, familial or congenital disease&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0005071&quot;,
+        &quot;name&quot;: &quot;nervous system disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;OTAR_0000006&quot;,
+        &quot;name&quot;: &quot;musculoskeletal or connective tissue disease&quot;
+       },
+       {
+        &quot;id&quot;: &quot;EFO_0000651&quot;,
+        &quot;name&quot;: &quot;phenotype&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.11826555349910459,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;genetic_association&quot;,
+       &quot;score&quot;: 0.19453785523571876
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0014379&quot;,
+      &quot;name&quot;: &quot;ADNP-related multiple congenital anomalies - intellectual disability - autism spectrum disorder&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;MONDO_0005071&quot;,
+        &quot;name&quot;: &quot;nervous system disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;OTAR_0000018&quot;,
+        &quot;name&quot;: &quot;genetic, familial or congenital disease&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.11826555349910459,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;genetic_association&quot;,
+       &quot;score&quot;: 0.19453785523571876
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;Orphanet_404448&quot;,
+      &quot;name&quot;: &quot;ADNP-related multiple congenital anomalies-intellectual disability-autism spectrum disorder&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;OTAR_0000018&quot;,
+        &quot;name&quot;: &quot;genetic, familial or congenital disease&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.11815313061397156,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.914771128355377
+      },
+      {
+       &quot;id&quot;: &quot;genetic_association&quot;,
+       &quot;score&quot;: 0
+      },
+      {
+       &quot;id&quot;: &quot;clinical&quot;,
+       &quot;score&quot;: 0.04559480982087158
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0007256&quot;,
+      &quot;name&quot;: &quot;hepatocellular carcinoma&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;MONDO_0002515&quot;,
+        &quot;name&quot;: &quot;hepatobiliary disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0005151&quot;,
+        &quot;name&quot;: &quot;endocrine system disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;EFO_0010282&quot;,
+        &quot;name&quot;: &quot;gastrointestinal disease&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0045024&quot;,
+        &quot;name&quot;: &quot;cancer or benign tumor&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.11777085018603821,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.8926291795489554
+      },
+      {
+       &quot;id&quot;: &quot;clinical&quot;,
+       &quot;score&quot;: 0.06079307976116211
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0007254&quot;,
+      &quot;name&quot;: &quot;breast cancer&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;OTAR_0000017&quot;,
+        &quot;name&quot;: &quot;reproductive system or breast disease&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0045024&quot;,
+        &quot;name&quot;: &quot;cancer or benign tumor&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.11730661651414355,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.5724992247895216
+      },
+      {
+       &quot;id&quot;: &quot;clinical&quot;,
+       &quot;score&quot;: 0.16433551547104144
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0018908&quot;,
+      &quot;name&quot;: &quot;non-Hodgkin lymphoma&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;MONDO_0005570&quot;,
+        &quot;name&quot;: &quot;hematologic disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0045024&quot;,
+        &quot;name&quot;: &quot;cancer or benign tumor&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.11689590139513903,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.4529371708617046
+      },
+      {
+       &quot;id&quot;: &quot;clinical&quot;,
+       &quot;score&quot;: 0.16963802298354277
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0005233&quot;,
+      &quot;name&quot;: &quot;non-small cell lung carcinoma&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;OTAR_0000010&quot;,
+        &quot;name&quot;: &quot;respiratory or thoracic disease&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0045024&quot;,
+        &quot;name&quot;: &quot;cancer or benign tumor&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.11548908557248842,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.4831530254737428
+      },
+      {
+       &quot;id&quot;: &quot;clinical&quot;,
+       &quot;score&quot;: 0.16581312504856965
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0005062&quot;,
+      &quot;name&quot;: &quot;lymphoma&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;MONDO_0005570&quot;,
+        &quot;name&quot;: &quot;hematologic disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0045024&quot;,
+        &quot;name&quot;: &quot;cancer or benign tumor&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.11449278947513936,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.7706791876415842
+      },
+      {
+       &quot;id&quot;: &quot;clinical&quot;,
+       &quot;score&quot;: 0.13678442946261474
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0008315&quot;,
+      &quot;name&quot;: &quot;prostate cancer&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;OTAR_0000017&quot;,
+        &quot;name&quot;: &quot;reproductive system or breast disease&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0045024&quot;,
+        &quot;name&quot;: &quot;cancer or benign tumor&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.11322332687074237,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.9312188765198528
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;EFO_0000544&quot;,
+      &quot;name&quot;: &quot;infection&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;GO_0008150&quot;,
+        &quot;name&quot;: &quot;biological_process&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.11296001813229722,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.8150662375632086
+      },
+      {
+       &quot;id&quot;: &quot;clinical&quot;,
+       &quot;score&quot;: 0.09118961964174316
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0015459&quot;,
+      &quot;name&quot;: &quot;nasopharyngeal carcinoma&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;MONDO_0005550&quot;,
+        &quot;name&quot;: &quot;infectious disease&quot;
+       },
+       {
+        &quot;id&quot;: &quot;OTAR_0000010&quot;,
+        &quot;name&quot;: &quot;respiratory or thoracic disease&quot;
+       },
+       {
+        &quot;id&quot;: &quot;EFO_0010282&quot;,
+        &quot;name&quot;: &quot;gastrointestinal disease&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0045024&quot;,
+        &quot;name&quot;: &quot;cancer or benign tumor&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.110394683196634,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.06934295095090555
+      },
+      {
+       &quot;id&quot;: &quot;clinical&quot;,
+       &quot;score&quot;: 0.17812372370020496
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0019065&quot;,
+      &quot;name&quot;: &quot;amyloidosis&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;OTAR_0000020&quot;,
+        &quot;name&quot;: &quot;nutritional or metabolic disease&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.10953213936622494,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.9008602607117789
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0018076&quot;,
+      &quot;name&quot;: &quot;tuberculosis&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;MONDO_0005550&quot;,
+        &quot;name&quot;: &quot;infectious disease&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.10907905712618626,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.7451511319042546
+      },
+      {
+       &quot;id&quot;: &quot;clinical&quot;,
+       &quot;score&quot;: 0.12158615952232422
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0004975&quot;,
+      &quot;name&quot;: &quot;Alzheimer disease&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;MONDO_0002025&quot;,
+        &quot;name&quot;: &quot;psychiatric disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0005071&quot;,
+        &quot;name&quot;: &quot;nervous system disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;EFO_0000651&quot;,
+        &quot;name&quot;: &quot;phenotype&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.10656305256698316,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.8764406490478656
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0008383&quot;,
+      &quot;name&quot;: &quot;rheumatoid arthritis&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;OTAR_0000006&quot;,
+        &quot;name&quot;: &quot;musculoskeletal or connective tissue disease&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0005046&quot;,
+        &quot;name&quot;: &quot;immune system disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;EFO_0000651&quot;,
+        &quot;name&quot;: &quot;phenotype&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.10619217364672305,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.8733903107386602
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0100096&quot;,
+      &quot;name&quot;: &quot;COVID-19&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;MONDO_0005550&quot;,
+        &quot;name&quot;: &quot;infectious disease&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.10613497972522135,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.8729199124488679
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0005105&quot;,
+      &quot;name&quot;: &quot;melanoma&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;MONDO_0045024&quot;,
+        &quot;name&quot;: &quot;cancer or benign tumor&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.10605639921887365,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.103257667109142
+      },
+      {
+       &quot;id&quot;: &quot;clinical&quot;,
+       &quot;score&quot;: 0.16929184016823612
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0018689&quot;,
+      &quot;name&quot;: &quot;plasma cell leukemia&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;MONDO_0005570&quot;,
+        &quot;name&quot;: &quot;hematologic disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0005046&quot;,
+        &quot;name&quot;: &quot;immune system disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0045024&quot;,
+        &quot;name&quot;: &quot;cancer or benign tumor&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.10514055638635761,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.14911917847655654
+      },
+      {
+       &quot;id&quot;: &quot;clinical&quot;,
+       &quot;score&quot;: 0.1654922726831635
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0005240&quot;,
+      &quot;name&quot;: &quot;kidney disorder&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;MONDO_0002118&quot;,
+        &quot;name&quot;: &quot;urinary system disorder&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.10472024604917245,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.8612842650889467
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0005100&quot;,
+      &quot;name&quot;: &quot;systemic sclerosis&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;MONDO_0002051&quot;,
+        &quot;name&quot;: &quot;integumentary system disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0005046&quot;,
+        &quot;name&quot;: &quot;immune system disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;OTAR_0000006&quot;,
+        &quot;name&quot;: &quot;musculoskeletal or connective tissue disease&quot;
+       },
+       {
+        &quot;id&quot;: &quot;EFO_0000651&quot;,
+        &quot;name&quot;: &quot;phenotype&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.10365352135278899,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.8525108594597672
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;HP_0100806&quot;,
+      &quot;name&quot;: &quot;Sepsis&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;EFO_0000651&quot;,
+        &quot;name&quot;: &quot;phenotype&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.10295515225945594,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.8467670388137601
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0024331&quot;,
+      &quot;name&quot;: &quot;colorectal carcinoma&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;EFO_0010282&quot;,
+        &quot;name&quot;: &quot;gastrointestinal disease&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0045024&quot;,
+        &quot;name&quot;: &quot;cancer or benign tumor&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.10187856081859711,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.7619211332558807
+      },
+      {
+       &quot;id&quot;: &quot;clinical&quot;,
+       &quot;score&quot;: 0.06079307976116211
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0018876&quot;,
+      &quot;name&quot;: &quot;mantle cell lymphoma&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;MONDO_0005570&quot;,
+        &quot;name&quot;: &quot;hematologic disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0005046&quot;,
+        &quot;name&quot;: &quot;immune system disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0045024&quot;,
+        &quot;name&quot;: &quot;cancer or benign tumor&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.09830056299631476,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.19428524918759374
+      },
+      {
+       &quot;id&quot;: &quot;clinical&quot;,
+       &quot;score&quot;: 0.15198269940290526
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0009688&quot;,
+      &quot;name&quot;: &quot;myasthenia gravis&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;MONDO_0005071&quot;,
+        &quot;name&quot;: &quot;nervous system disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0005046&quot;,
+        &quot;name&quot;: &quot;immune system disorder&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.09695769350920384,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.7974402176211646
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0005015&quot;,
+      &quot;name&quot;: &quot;diabetes mellitus&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;EFO_0000651&quot;,
+        &quot;name&quot;: &quot;phenotype&quot;
+       },
+       {
+        &quot;id&quot;: &quot;OTAR_0000020&quot;,
+        &quot;name&quot;: &quot;nutritional or metabolic disease&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0005151&quot;,
+        &quot;name&quot;: &quot;endocrine system disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;EFO_0010282&quot;,
+        &quot;name&quot;: &quot;gastrointestinal disease&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.09622646195342478,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.6394434162953773
+      },
+      {
+       &quot;id&quot;: &quot;clinical&quot;,
+       &quot;score&quot;: 0.12158615952232422
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0005615&quot;,
+      &quot;name&quot;: &quot;plasmacytoma&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;MONDO_0005570&quot;,
+        &quot;name&quot;: &quot;hematologic disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0005046&quot;,
+        &quot;name&quot;: &quot;immune system disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0045024&quot;,
+        &quot;name&quot;: &quot;cancer or benign tumor&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.09545018917310778,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.10051227915859541
+      },
+      {
+       &quot;id&quot;: &quot;clinical&quot;,
+       &quot;score&quot;: 0.15198269940290526
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0100280&quot;,
+      &quot;name&quot;: &quot;Waldenstrom macroglobulinemia&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;OTAR_0000020&quot;,
+        &quot;name&quot;: &quot;nutritional or metabolic disease&quot;
+       },
+       {
+        &quot;id&quot;: &quot;OTAR_0000018&quot;,
+        &quot;name&quot;: &quot;genetic, familial or congenital disease&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0005570&quot;,
+        &quot;name&quot;: &quot;hematologic disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0005046&quot;,
+        &quot;name&quot;: &quot;immune system disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0045024&quot;,
+        &quot;name&quot;: &quot;cancer or benign tumor&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.09532801508173723,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.0964929370936586
+      },
+      {
+       &quot;id&quot;: &quot;clinical&quot;,
+       &quot;score&quot;: 0.15198269940290526
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0004960&quot;,
+      &quot;name&quot;: &quot;monoclonal gammopathy&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;MONDO_0005570&quot;,
+        &quot;name&quot;: &quot;hematologic disorder&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.09370392264912489,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.7706791876415842
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;Orphanet_1331&quot;,
+      &quot;name&quot;: &quot;Familial prostate cancer&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;MONDO_0002118&quot;,
+        &quot;name&quot;: &quot;urinary system disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;OTAR_0000018&quot;,
+        &quot;name&quot;: &quot;genetic, familial or congenital disease&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0045024&quot;,
+        &quot;name&quot;: &quot;cancer or benign tumor&quot;
+       },
+       {
+        &quot;id&quot;: &quot;OTAR_0000017&quot;,
+        &quot;name&quot;: &quot;reproductive system or breast disease&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.09370392264912489,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.7706791876415842
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0005159&quot;,
+      &quot;name&quot;: &quot;prostate carcinoma&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;MONDO_0045024&quot;,
+        &quot;name&quot;: &quot;cancer or benign tumor&quot;
+       },
+       {
+        &quot;id&quot;: &quot;OTAR_0000017&quot;,
+        &quot;name&quot;: &quot;reproductive system or breast disease&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.0936792154131251,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.7134824677298817
+      },
+      {
+       &quot;id&quot;: &quot;clinical&quot;,
+       &quot;score&quot;: 0.04559480982087158
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0005140&quot;,
+      &quot;name&quot;: &quot;ovarian carcinoma&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;MONDO_0045024&quot;,
+        &quot;name&quot;: &quot;cancer or benign tumor&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0005151&quot;,
+        &quot;name&quot;: &quot;endocrine system disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;OTAR_0000017&quot;,
+        &quot;name&quot;: &quot;reproductive system or breast disease&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.09326758277251433,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.02870784322054877
+      },
+      {
+       &quot;id&quot;: &quot;clinical&quot;,
+       &quot;score&quot;: 0.15198269940290526
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0005377&quot;,
+      &quot;name&quot;: &quot;nephrotic syndrome&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;MONDO_0002118&quot;,
+        &quot;name&quot;: &quot;urinary system disorder&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.09283910334468735,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.16659422016338638
+      },
+      {
+       &quot;id&quot;: &quot;clinical&quot;,
+       &quot;score&quot;: 0.14438356443276001
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0005575&quot;,
+      &quot;name&quot;: &quot;colorectal cancer&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;EFO_0010282&quot;,
+        &quot;name&quot;: &quot;gastrointestinal disease&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0045024&quot;,
+        &quot;name&quot;: &quot;cancer or benign tumor&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.08991764937300975,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.07048282119642733
+      },
+      {
+       &quot;id&quot;: &quot;clinical&quot;,
+       &quot;score&quot;: 0.14438356443276001
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0005376&quot;,
+      &quot;name&quot;: &quot;membranous glomerulonephritis&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;MONDO_0002118&quot;,
+        &quot;name&quot;: &quot;urinary system disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;EFO_0000651&quot;,
+        &quot;name&quot;: &quot;phenotype&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.08981274569239578,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.7386757345181664
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0012268&quot;,
+      &quot;name&quot;: &quot;AIDS&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;MONDO_0005046&quot;,
+        &quot;name&quot;: &quot;immune system disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;OTAR_0000018&quot;,
+        &quot;name&quot;: &quot;genetic, familial or congenital disease&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0005550&quot;,
+        &quot;name&quot;: &quot;infectious disease&quot;
+       },
+       {
+        &quot;id&quot;: &quot;OTAR_0000017&quot;,
+        &quot;name&quot;: &quot;reproductive system or breast disease&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.08833583691853693,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.7265287205844982
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0005502&quot;,
+      &quot;name&quot;: &quot;dengue disease&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;MONDO_0005550&quot;,
+        &quot;name&quot;: &quot;infectious disease&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.08823171463799051,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;genetic_association&quot;,
+       &quot;score&quot;: 0.14513447087172854
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0005340&quot;,
+      &quot;name&quot;: &quot;alopecia areata&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;EFO_0000651&quot;,
+        &quot;name&quot;: &quot;phenotype&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0002051&quot;,
+        &quot;name&quot;: &quot;integumentary system disorder&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.08821154739201797,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.7255064864173262
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0005044&quot;,
+      &quot;name&quot;: &quot;hypertensive disorder&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;MONDO_0004995&quot;,
+        &quot;name&quot;: &quot;cardiovascular disorder&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.08789017940445822,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.7228633567319876
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;HP_0000822&quot;,
+      &quot;name&quot;: &quot;Hypertension&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;EFO_0000651&quot;,
+        &quot;name&quot;: &quot;phenotype&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.085914879907953,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.7066172683263207
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0009279&quot;,
+      &quot;name&quot;: &quot;triple-A syndrome&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;OTAR_0000018&quot;,
+        &quot;name&quot;: &quot;genetic, familial or congenital disease&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0005151&quot;,
+        &quot;name&quot;: &quot;endocrine system disorder&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.0855197486206467,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.07778126477149541
+      },
+      {
+       &quot;id&quot;: &quot;clinical&quot;,
+       &quot;score&quot;: 0.13678442946261474
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0005556&quot;,
+      &quot;name&quot;: &quot;lupus nephritis&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;MONDO_0002118&quot;,
+        &quot;name&quot;: &quot;urinary system disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;EFO_0000651&quot;,
+        &quot;name&quot;: &quot;phenotype&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.08500480383247189,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.6991322381299846
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0000607&quot;,
+      &quot;name&quot;: &quot;primary cutaneous T-cell non-Hodgkin lymphoma&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;MONDO_0002051&quot;,
+        &quot;name&quot;: &quot;integumentary system disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0045024&quot;,
+        &quot;name&quot;: &quot;cancer or benign tumor&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0005570&quot;,
+        &quot;name&quot;: &quot;hematologic disorder&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.08454470128591161,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.6953480693695938
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0008170&quot;,
+      &quot;name&quot;: &quot;ovarian cancer&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;MONDO_0005151&quot;,
+        &quot;name&quot;: &quot;endocrine system disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;OTAR_0000017&quot;,
+        &quot;name&quot;: &quot;reproductive system or breast disease&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0045024&quot;,
+        &quot;name&quot;: &quot;cancer or benign tumor&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.08415050658957525,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.03273528136513433
+      },
+      {
+       &quot;id&quot;: &quot;clinical&quot;,
+       &quot;score&quot;: 0.13678442946261474
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0005342&quot;,
+      &quot;name&quot;: &quot;IgA glomerulonephritis&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;OTAR_0000018&quot;,
+        &quot;name&quot;: &quot;genetic, familial or congenital disease&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0002118&quot;,
+        &quot;name&quot;: &quot;urinary system disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;EFO_0000651&quot;,
+        &quot;name&quot;: &quot;phenotype&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.08380223204975612,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.021277577916406734
+      },
+      {
+       &quot;id&quot;: &quot;clinical&quot;,
+       &quot;score&quot;: 0.13678442946261474
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0000873&quot;,
+      &quot;name&quot;: &quot;lymphoblastic lymphoma&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;MONDO_0005570&quot;,
+        &quot;name&quot;: &quot;hematologic disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0045024&quot;,
+        &quot;name&quot;: &quot;cancer or benign tumor&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.0831554673040579,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;clinical&quot;,
+       &quot;score&quot;: 0.13678442946261474
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0003539&quot;,
+      &quot;name&quot;: &quot;T-cell adult acute lymphocytic leukemia&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;MONDO_0005570&quot;,
+        &quot;name&quot;: &quot;hematologic disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0005046&quot;,
+        &quot;name&quot;: &quot;immune system disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0045024&quot;,
+        &quot;name&quot;: &quot;cancer or benign tumor&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.08303130338923222,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.6829009462543884
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0020076&quot;,
+      &quot;name&quot;: &quot;myeloproliferative neoplasm&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;MONDO_0005570&quot;,
+        &quot;name&quot;: &quot;hematologic disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0005046&quot;,
+        &quot;name&quot;: &quot;immune system disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0045024&quot;,
+        &quot;name&quot;: &quot;cancer or benign tumor&quot;
+       },
+       {
+        &quot;id&quot;: &quot;OTAR_0000006&quot;,
+        &quot;name&quot;: &quot;musculoskeletal or connective tissue disease&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.08303130338923222,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.6829009462543884
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;EFO_0004251&quot;,
+      &quot;name&quot;: &quot;myeloproliferative disorder&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;MONDO_0005570&quot;,
+        &quot;name&quot;: &quot;hematologic disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;OTAR_0000018&quot;,
+        &quot;name&quot;: &quot;genetic, familial or congenital disease&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0045024&quot;,
+        &quot;name&quot;: &quot;cancer or benign tumor&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.08257443965928098,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.6791434155309398
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;HP_0001394&quot;,
+      &quot;name&quot;: &quot;Cirrhosis&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;EFO_0000651&quot;,
+        &quot;name&quot;: &quot;phenotype&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.08252378454049333,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.6787267964109129
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0015545&quot;,
+      &quot;name&quot;: &quot;macrophage activation syndrome&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;MONDO_0005570&quot;,
+        &quot;name&quot;: &quot;hematologic disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0005046&quot;,
+        &quot;name&quot;: &quot;immune system disorder&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.08241168805286515,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.6778048453593413
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;EFO_0002503&quot;,
+      &quot;name&quot;: &quot;cardiac hypertrophy&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;EFO_0000651&quot;,
+        &quot;name&quot;: &quot;phenotype&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.08225022314451698,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.629395045603317
+      },
+      {
+       &quot;id&quot;: &quot;rna_expression&quot;,
+       &quot;score&quot;: 0.18832724875006807
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0005138&quot;,
+      &quot;name&quot;: &quot;lung carcinoma&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;OTAR_0000010&quot;,
+        &quot;name&quot;: &quot;respiratory or thoracic disease&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0045024&quot;,
+        &quot;name&quot;: &quot;cancer or benign tumor&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.08209431579653576,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.675194579046331
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0005072&quot;,
+      &quot;name&quot;: &quot;neuroblastoma&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;MONDO_0005071&quot;,
+        &quot;name&quot;: &quot;nervous system disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0045024&quot;,
+        &quot;name&quot;: &quot;cancer or benign tumor&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.08204531192991397,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.674791540848445
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0002771&quot;,
+      &quot;name&quot;: &quot;pulmonary fibrosis&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;OTAR_0000010&quot;,
+        &quot;name&quot;: &quot;respiratory or thoracic disease&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.08200261027375864,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.6744403359389132
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0004979&quot;,
+      &quot;name&quot;: &quot;asthma&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;EFO_0000651&quot;,
+        &quot;name&quot;: &quot;phenotype&quot;
+       },
+       {
+        &quot;id&quot;: &quot;OTAR_0000010&quot;,
+        &quot;name&quot;: &quot;respiratory or thoracic disease&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.08184582920308688,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.23048375430094614
+      },
+      {
+       &quot;id&quot;: &quot;clinical&quot;,
+       &quot;score&quot;: 0.12310598651635328
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0002492&quot;,
+      &quot;name&quot;: &quot;acute kidney injury&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;MONDO_0002118&quot;,
+        &quot;name&quot;: &quot;urinary system disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;EFO_0000651&quot;,
+        &quot;name&quot;: &quot;phenotype&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.08168634084929588,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.671839139999299
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;EFO_0000180&quot;,
+      &quot;name&quot;: &quot;HIV-1 infection&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;MONDO_0005550&quot;,
+        &quot;name&quot;: &quot;infectious disease&quot;
+       },
+       {
+        &quot;id&quot;: &quot;OTAR_0000017&quot;,
+        &quot;name&quot;: &quot;reproductive system or breast disease&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.08085614621240997,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.6650111043071816
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0005812&quot;,
+      &quot;name&quot;: &quot;influenza&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;MONDO_0005550&quot;,
+        &quot;name&quot;: &quot;infectious disease&quot;
+       },
+       {
+        &quot;id&quot;: &quot;OTAR_0000010&quot;,
+        &quot;name&quot;: &quot;respiratory or thoracic disease&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.07970800588734486,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.03856645432181723
+      },
+      {
+       &quot;id&quot;: &quot;clinical&quot;,
+       &quot;score&quot;: 0.1291852944924695
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0001106&quot;,
+      &quot;name&quot;: &quot;kidney failure&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;MONDO_0002118&quot;,
+        &quot;name&quot;: &quot;urinary system disorder&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.07947780190664556,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.6536747457020615
+      },
+      {
+       &quot;id&quot;: &quot;genetic_association&quot;,
+       &quot;score&quot;: 0
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0008903&quot;,
+      &quot;name&quot;: &quot;lung cancer&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;OTAR_0000010&quot;,
+        &quot;name&quot;: &quot;respiratory or thoracic disease&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0045024&quot;,
+        &quot;name&quot;: &quot;cancer or benign tumor&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.07908899805257372,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.6504769816177335
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0004989&quot;,
+      &quot;name&quot;: &quot;breast carcinoma&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;OTAR_0000017&quot;,
+        &quot;name&quot;: &quot;reproductive system or breast disease&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0045024&quot;,
+        &quot;name&quot;: &quot;cancer or benign tumor&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.07848563259022145,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.6455145297669415
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0016060&quot;,
+      &quot;name&quot;: &quot;laryngotracheoesophageal cleft&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;EFO_0010282&quot;,
+        &quot;name&quot;: &quot;gastrointestinal disease&quot;
+       },
+       {
+        &quot;id&quot;: &quot;OTAR_0000010&quot;,
+        &quot;name&quot;: &quot;respiratory or thoracic disease&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.07843870126595856,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.14879095932585282
+      },
+      {
+       &quot;id&quot;: &quot;clinical&quot;,
+       &quot;score&quot;: 0.12158615952232422
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0017364&quot;,
+      &quot;name&quot;: &quot;POEMS syndrome&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;MONDO_0005071&quot;,
+        &quot;name&quot;: &quot;nervous system disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0005570&quot;,
+        &quot;name&quot;: &quot;hematologic disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0005046&quot;,
+        &quot;name&quot;: &quot;immune system disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0005151&quot;,
+        &quot;name&quot;: &quot;endocrine system disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0045024&quot;,
+        &quot;name&quot;: &quot;cancer or benign tumor&quot;
+       },
+       {
+        &quot;id&quot;: &quot;EFO_0000651&quot;,
+        &quot;name&quot;: &quot;phenotype&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.07795133577213366,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.132757374722486
+      },
+      {
+       &quot;id&quot;: &quot;clinical&quot;,
+       &quot;score&quot;: 0.12158615952232422
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0018842&quot;,
+      &quot;name&quot;: &quot;primary effusion lymphoma&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;MONDO_0005550&quot;,
+        &quot;name&quot;: &quot;infectious disease&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0045024&quot;,
+        &quot;name&quot;: &quot;cancer or benign tumor&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0005570&quot;,
+        &quot;name&quot;: &quot;hematologic disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0005046&quot;,
+        &quot;name&quot;: &quot;immune system disorder&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.07749637844026917,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.637378289969264
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0008433&quot;,
+      &quot;name&quot;: &quot;small cell lung carcinoma&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;MONDO_0005151&quot;,
+        &quot;name&quot;: &quot;endocrine system disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;OTAR_0000010&quot;,
+        &quot;name&quot;: &quot;respiratory or thoracic disease&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0045024&quot;,
+        &quot;name&quot;: &quot;cancer or benign tumor&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.07694960557747729,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.632881290763598
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;EFO_1001390&quot;,
+      &quot;name&quot;: &quot;Peri-Implantitis&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;EFO_0010282&quot;,
+        &quot;name&quot;: &quot;gastrointestinal disease&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.07688368459931517,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.6323391157461363
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0015925&quot;,
+      &quot;name&quot;: &quot;interstitial lung disease&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;OTAR_0000010&quot;,
+        &quot;name&quot;: &quot;respiratory or thoracic disease&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.0764444550615383,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.6287266195582274
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0015759&quot;,
+      &quot;name&quot;: &quot;B-cell non-Hodgkin lymphoma&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;MONDO_0005570&quot;,
+        &quot;name&quot;: &quot;hematologic disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0005046&quot;,
+        &quot;name&quot;: &quot;immune system disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0045024&quot;,
+        &quot;name&quot;: &quot;cancer or benign tumor&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.07614566673246732,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.0733536055184822
+      },
+      {
+       &quot;id&quot;: &quot;clinical&quot;,
+       &quot;score&quot;: 0.12158615952232422
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0005184&quot;,
+      &quot;name&quot;: &quot;pancreatic ductal adenocarcinoma&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;EFO_0010282&quot;,
+        &quot;name&quot;: &quot;gastrointestinal disease&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0045024&quot;,
+        &quot;name&quot;: &quot;cancer or benign tumor&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0005151&quot;,
+        &quot;name&quot;: &quot;endocrine system disorder&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.07598972456600452,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.6249866338779471
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0005313&quot;,
+      &quot;name&quot;: &quot;necrotizing enterocolitis&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;EFO_0010282&quot;,
+        &quot;name&quot;: &quot;gastrointestinal disease&quot;
+       },
+       {
+        &quot;id&quot;: &quot;OTAR_0000018&quot;,
+        &quot;name&quot;: &quot;genetic, familial or congenital disease&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.07594432607752387,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.6246132485464339
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0015540&quot;,
+      &quot;name&quot;: &quot;hemophagocytic syndrome&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;MONDO_0005570&quot;,
+        &quot;name&quot;: &quot;hematologic disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0005046&quot;,
+        &quot;name&quot;: &quot;immune system disorder&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.0759346982320848,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.6245340631730586
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0016367&quot;,
+      &quot;name&quot;: &quot;dermatomyositis&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;MONDO_0002051&quot;,
+        &quot;name&quot;: &quot;integumentary system disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;OTAR_0000006&quot;,
+        &quot;name&quot;: &quot;musculoskeletal or connective tissue disease&quot;
+       },
+       {
+        &quot;id&quot;: &quot;EFO_0000651&quot;,
+        &quot;name&quot;: &quot;phenotype&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.07576387021036388,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.06079307976116211
+      },
+      {
+       &quot;id&quot;: &quot;clinical&quot;,
+       &quot;score&quot;: 0.12158615952232422
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;HP_0012410&quot;,
+      &quot;name&quot;: &quot;Pure red cell aplasia&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;EFO_0000651&quot;,
+        &quot;name&quot;: &quot;phenotype&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.07576387021036386,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.6231290675519116
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0010679&quot;,
+      &quot;name&quot;: &quot;Duchenne muscular dystrophy&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;OTAR_0000018&quot;,
+        &quot;name&quot;: &quot;genetic, familial or congenital disease&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0005071&quot;,
+        &quot;name&quot;: &quot;nervous system disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;OTAR_0000006&quot;,
+        &quot;name&quot;: &quot;musculoskeletal or connective tissue disease&quot;
+       },
+       {
+        &quot;id&quot;: &quot;EFO_0000651&quot;,
+        &quot;name&quot;: &quot;phenotype&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.07554392852714015,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.6213201307116676
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;HP_0000083&quot;,
+      &quot;name&quot;: &quot;Renal insufficiency&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;EFO_0000651&quot;,
+        &quot;name&quot;: &quot;phenotype&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.07518018027521732,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.04159056732258567
+      },
+      {
+       &quot;id&quot;: &quot;clinical&quot;,
+       &quot;score&quot;: 0.12158615952232422
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0001705&quot;,
+      &quot;name&quot;: &quot;pure red-cell aplasia&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;MONDO_0005570&quot;,
+        &quot;name&quot;: &quot;hematologic disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;EFO_0000651&quot;,
+        &quot;name&quot;: &quot;phenotype&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.07511197241112835,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.039346632178752144
+      },
+      {
+       &quot;id&quot;: &quot;clinical&quot;,
+       &quot;score&quot;: 0.12158615952232422
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0005244&quot;,
+      &quot;name&quot;: &quot;peripheral neuropathy&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;MONDO_0005071&quot;,
+        &quot;name&quot;: &quot;nervous system disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;EFO_0000651&quot;,
+        &quot;name&quot;: &quot;phenotype&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.07462689885185468,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.023388448741447087
+      },
+      {
+       &quot;id&quot;: &quot;clinical&quot;,
+       &quot;score&quot;: 0.12158615952232422
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0016030&quot;,
+      &quot;name&quot;: &quot;Evans syndrome&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;MONDO_0005046&quot;,
+        &quot;name&quot;: &quot;immune system disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0005570&quot;,
+        &quot;name&quot;: &quot;hematologic disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;EFO_0000651&quot;,
+        &quot;name&quot;: &quot;phenotype&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.07447034071896741,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.01823792392834863
+      },
+      {
+       &quot;id&quot;: &quot;clinical&quot;,
+       &quot;score&quot;: 0.12158615952232422
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0018013&quot;,
+      &quot;name&quot;: &quot;complement 3 glomerulopathy&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;MONDO_0002118&quot;,
+        &quot;name&quot;: &quot;urinary system disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;EFO_0000651&quot;,
+        &quot;name&quot;: &quot;phenotype&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.07426152810107055,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;animal_model&quot;,
+       &quot;score&quot;: 0.6107728740904554
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0012381&quot;,
+      &quot;name&quot;: &quot;hyperinsulinism due to INSR deficiency&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;MONDO_0005151&quot;,
+        &quot;name&quot;: &quot;endocrine system disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;OTAR_0000020&quot;,
+        &quot;name&quot;: &quot;nutritional or metabolic disease&quot;
+       },
+       {
+        &quot;id&quot;: &quot;EFO_0010282&quot;,
+        &quot;name&quot;: &quot;gastrointestinal disease&quot;
+       },
+       {
+        &quot;id&quot;: &quot;OTAR_0000018&quot;,
+        &quot;name&quot;: &quot;genetic, familial or congenital disease&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.07402500245614194,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.6088275404615467
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0002714&quot;,
+      &quot;name&quot;: &quot;central nervous system cancer&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;MONDO_0005071&quot;,
+        &quot;name&quot;: &quot;nervous system disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0045024&quot;,
+        &quot;name&quot;: &quot;cancer or benign tumor&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.07402500245614194,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.6088275404615467
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0021042&quot;,
+      &quot;name&quot;: &quot;glioma&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;MONDO_0005071&quot;,
+        &quot;name&quot;: &quot;nervous system disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0045024&quot;,
+        &quot;name&quot;: &quot;cancer or benign tumor&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.07391597093694036,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;clinical&quot;,
+       &quot;score&quot;: 0.12158615952232422
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0019737&quot;,
+      &quot;name&quot;: &quot;thrombotic microangiopathy&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;MONDO_0005570&quot;,
+        &quot;name&quot;: &quot;hematologic disorder&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.07391597093694036,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.607930797611621
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0008758&quot;,
+      &quot;name&quot;: &quot;mitochondrial DNA depletion syndrome 4a&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;MONDO_0005071&quot;,
+        &quot;name&quot;: &quot;nervous system disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;OTAR_0000018&quot;,
+        &quot;name&quot;: &quot;genetic, familial or congenital disease&quot;
+       },
+       {
+        &quot;id&quot;: &quot;EFO_0000651&quot;,
+        &quot;name&quot;: &quot;phenotype&quot;
+       },
+       {
+        &quot;id&quot;: &quot;OTAR_0000020&quot;,
+        &quot;name&quot;: &quot;nutritional or metabolic disease&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.07391597093694036,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;clinical&quot;,
+       &quot;score&quot;: 0.12158615952232422
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0044765&quot;,
+      &quot;name&quot;: &quot;steroid-resistant nephrotic syndrome&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;MONDO_0002118&quot;,
+        &quot;name&quot;: &quot;urinary system disorder&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.0722675630162864,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.3257266312922757
+      },
+      {
+       &quot;id&quot;: &quot;clinical&quot;,
+       &quot;score&quot;: 0.10258832209696105
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0018177&quot;,
+      &quot;name&quot;: &quot;glioblastoma&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;MONDO_0005071&quot;,
+        &quot;name&quot;: &quot;nervous system disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0045024&quot;,
+        &quot;name&quot;: &quot;cancer or benign tumor&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.07120562588236236,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.5856392385622512
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0010434&quot;,
+      &quot;name&quot;: &quot;synovial sarcoma&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;MONDO_0045024&quot;,
+        &quot;name&quot;: &quot;cancer or benign tumor&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.07026365932878838,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.18380989352459037
+      },
+      {
+       &quot;id&quot;: &quot;clinical&quot;,
+       &quot;score&quot;: 0.10638788958203368
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0004952&quot;,
+      &quot;name&quot;: &quot;Hodgkins lymphoma&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;MONDO_0005570&quot;,
+        &quot;name&quot;: &quot;hematologic disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0005550&quot;,
+        &quot;name&quot;: &quot;infectious disease&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0045024&quot;,
+        &quot;name&quot;: &quot;cancer or benign tumor&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.06934632069885195,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.5703471593419266
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0005002&quot;,
+      &quot;name&quot;: &quot;chronic obstructive pulmonary disease&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;OTAR_0000010&quot;,
+        &quot;name&quot;: &quot;respiratory or thoracic disease&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.06918221449163259,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.14823200073138215
+      },
+      {
+       &quot;id&quot;: &quot;clinical&quot;,
+       &quot;score&quot;: 0.10638788958203368
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0005494&quot;,
+      &quot;name&quot;: &quot;triple-negative breast carcinoma&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;OTAR_0000017&quot;,
+        &quot;name&quot;: &quot;reproductive system or breast disease&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0045024&quot;,
+        &quot;name&quot;: &quot;cancer or benign tumor&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.06786109483747321,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.10476917044380131
+      },
+      {
+       &quot;id&quot;: &quot;clinical&quot;,
+       &quot;score&quot;: 0.10638788958203368
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0018906&quot;,
+      &quot;name&quot;: &quot;follicular lymphoma&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;MONDO_0005570&quot;,
+        &quot;name&quot;: &quot;hematologic disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0005046&quot;,
+        &quot;name&quot;: &quot;immune system disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0045024&quot;,
+        &quot;name&quot;: &quot;cancer or benign tumor&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.06728611398023969,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.5534027412707727
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0013209&quot;,
+      &quot;name&quot;: &quot;metabolic dysfunction-associated steatotic liver disease&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;MONDO_0005151&quot;,
+        &quot;name&quot;: &quot;endocrine system disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0002515&quot;,
+        &quot;name&quot;: &quot;hepatobiliary disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;EFO_0010282&quot;,
+        &quot;name&quot;: &quot;gastrointestinal disease&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.06711790882376288,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.08031947924111536
+      },
+      {
+       &quot;id&quot;: &quot;clinical&quot;,
+       &quot;score&quot;: 0.10638788958203368
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0015909&quot;,
+      &quot;name&quot;: &quot;aplastic anemia&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;MONDO_0005570&quot;,
+        &quot;name&quot;: &quot;hematologic disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;EFO_0000651&quot;,
+        &quot;name&quot;: &quot;phenotype&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.06608873095094665,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.35042648900463513
+      },
+      {
+       &quot;id&quot;: &quot;genetic_association&quot;,
+       &quot;score&quot;: 0
+      },
+      {
+       &quot;id&quot;: &quot;clinical&quot;,
+       &quot;score&quot;: 0.09118961964174316
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0002974&quot;,
+      &quot;name&quot;: &quot;cervical cancer&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;OTAR_0000017&quot;,
+        &quot;name&quot;: &quot;reproductive system or breast disease&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0045024&quot;,
+        &quot;name&quot;: &quot;cancer or benign tumor&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.06575117335495569,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.11134730762808019
+      },
+      {
+       &quot;id&quot;: &quot;clinical&quot;,
+       &quot;score&quot;: 0.10258832209696105
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0000430&quot;,
+      &quot;name&quot;: &quot;mature T-cell and NK-cell non-Hodgkin lymphoma&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;MONDO_0005570&quot;,
+        &quot;name&quot;: &quot;hematologic disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0045024&quot;,
+        &quot;name&quot;: &quot;cancer or benign tumor&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.06546042369215,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.5383871318028671
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0005292&quot;,
+      &quot;name&quot;: &quot;colitis&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;MONDO_0005046&quot;,
+        &quot;name&quot;: &quot;immune system disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;OTAR_0000018&quot;,
+        &quot;name&quot;: &quot;genetic, familial or congenital disease&quot;
+       },
+       {
+        &quot;id&quot;: &quot;EFO_0010282&quot;,
+        &quot;name&quot;: &quot;gastrointestinal disease&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.06402787709758066,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.5199838890225057
+      },
+      {
+       &quot;id&quot;: &quot;rna_expression&quot;,
+       &quot;score&quot;: 0.026484363714241083
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0005109&quot;,
+      &quot;name&quot;: &quot;HIV infectious disease&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;MONDO_0005550&quot;,
+        &quot;name&quot;: &quot;infectious disease&quot;
+       },
+       {
+        &quot;id&quot;: &quot;OTAR_0000017&quot;,
+        &quot;name&quot;: &quot;reproductive system or breast disease&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.06317225674880961,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.4293280996614841
+      },
+      {
+       &quot;id&quot;: &quot;clinical&quot;,
+       &quot;score&quot;: 0.07219178221638001
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0018905&quot;,
+      &quot;name&quot;: &quot;diffuse large B-cell lymphoma&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;MONDO_0005570&quot;,
+        &quot;name&quot;: &quot;hematologic disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0005046&quot;,
+        &quot;name&quot;: &quot;immune system disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0045024&quot;,
+        &quot;name&quot;: &quot;cancer or benign tumor&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.06298195093609345,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;animal_model&quot;,
+       &quot;score&quot;: 0.518002634374922
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0011236&quot;,
+      &quot;name&quot;: &quot;hyperinsulinism due to glucokinase deficiency&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;OTAR_0000018&quot;,
+        &quot;name&quot;: &quot;genetic, familial or congenital disease&quot;
+       },
+       {
+        &quot;id&quot;: &quot;OTAR_0000020&quot;,
+        &quot;name&quot;: &quot;nutritional or metabolic disease&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0005151&quot;,
+        &quot;name&quot;: &quot;endocrine system disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;EFO_0010282&quot;,
+        &quot;name&quot;: &quot;gastrointestinal disease&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.0628285752963993,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.516741177969878
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0005520&quot;,
+      &quot;name&quot;: &quot;rickets&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;OTAR_0000006&quot;,
+        &quot;name&quot;: &quot;musculoskeletal or connective tissue disease&quot;
+       },
+       {
+        &quot;id&quot;: &quot;EFO_0000651&quot;,
+        &quot;name&quot;: &quot;phenotype&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.06156540395796796,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.201615900340613
+      },
+      {
+       &quot;id&quot;: &quot;genetic_association&quot;,
+       &quot;score&quot;: 0
+      },
+      {
+       &quot;id&quot;: &quot;clinical&quot;,
+       &quot;score&quot;: 0.09118961964174316
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0001056&quot;,
+      &quot;name&quot;: &quot;gastric cancer&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;EFO_0010282&quot;,
+        &quot;name&quot;: &quot;gastrointestinal disease&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0045024&quot;,
+        &quot;name&quot;: &quot;cancer or benign tumor&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.0613502558776605,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.5045825620176455
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;EFO_1001458&quot;,
+      &quot;name&quot;: &quot;diabetic cardiomyopathy&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;MONDO_0004995&quot;,
+        &quot;name&quot;: &quot;cardiovascular disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;OTAR_0000006&quot;,
+        &quot;name&quot;: &quot;musculoskeletal or connective tissue disease&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.06006596588263117,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;animal_model&quot;,
+       &quot;score&quot;: 0.4940197644091436
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0012396&quot;,
+      &quot;name&quot;: &quot;exercise-induced hyperinsulinism&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;OTAR_0000018&quot;,
+        &quot;name&quot;: &quot;genetic, familial or congenital disease&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0005151&quot;,
+        &quot;name&quot;: &quot;endocrine system disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;OTAR_0000020&quot;,
+        &quot;name&quot;: &quot;nutritional or metabolic disease&quot;
+       },
+       {
+        &quot;id&quot;: &quot;EFO_0010282&quot;,
+        &quot;name&quot;: &quot;gastrointestinal disease&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.05916135679905572,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.42958618586951414
+      },
+      {
+       &quot;id&quot;: &quot;genetic_association&quot;,
+       &quot;score&quot;: 0
+      },
+      {
+       &quot;id&quot;: &quot;clinical&quot;,
+       &quot;score&quot;: 0.04559480982087158
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0010150&quot;,
+      &quot;name&quot;: &quot;head and neck squamous cell carcinoma&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;MONDO_0045024&quot;,
+        &quot;name&quot;: &quot;cancer or benign tumor&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.05874873219318009,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.48318601742160744
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0005300&quot;,
+      &quot;name&quot;: &quot;chronic kidney disease&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;MONDO_0002118&quot;,
+        &quot;name&quot;: &quot;urinary system disorder&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.05843693911453961,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.4806216377268673
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0006052&quot;,
+      &quot;name&quot;: &quot;pulmonary tuberculosis&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;OTAR_0000010&quot;,
+        &quot;name&quot;: &quot;respiratory or thoracic disease&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0005550&quot;,
+        &quot;name&quot;: &quot;infectious disease&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.0583012220765117,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.09422927362980127
+      },
+      {
+       &quot;id&quot;: &quot;clinical&quot;,
+       &quot;score&quot;: 0.09118961964174316
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0019810&quot;,
+      &quot;name&quot;: &quot;toxic epidermal necrolysis&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;MONDO_0002051&quot;,
+        &quot;name&quot;: &quot;integumentary system disorder&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.057722309396461946,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.47474407961593396
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0016471&quot;,
+      &quot;name&quot;: &quot;pachyonychia congenita&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;MONDO_0002051&quot;,
+        &quot;name&quot;: &quot;integumentary system disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;OTAR_0000018&quot;,
+        &quot;name&quot;: &quot;genetic, familial or congenital disease&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.05761852595605246,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.07176960805137193
+      },
+      {
+       &quot;id&quot;: &quot;clinical&quot;,
+       &quot;score&quot;: 0.09118961964174316
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0005627&quot;,
+      &quot;name&quot;: &quot;head and neck cancer&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;MONDO_0045024&quot;,
+        &quot;name&quot;: &quot;cancer or benign tumor&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.05755692931360502,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.0697431720593332
+      },
+      {
+       &quot;id&quot;: &quot;clinical&quot;,
+       &quot;score&quot;: 0.09118961964174316
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;EFO_1001471&quot;,
+      &quot;name&quot;: &quot;Merkel cell skin cancer&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;MONDO_0002051&quot;,
+        &quot;name&quot;: &quot;integumentary system disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0045024&quot;,
+        &quot;name&quot;: &quot;cancer or benign tumor&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.05752880018022069,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.47315253978112465
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0000494&quot;,
+      &quot;name&quot;: &quot;renal fibrosis&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;MONDO_0002118&quot;,
+        &quot;name&quot;: &quot;urinary system disorder&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.057262208674060504,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.47095992585855706
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0007243&quot;,
+      &quot;name&quot;: &quot;Burkitt lymphoma&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;OTAR_0000018&quot;,
+        &quot;name&quot;: &quot;genetic, familial or congenital disease&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0005570&quot;,
+        &quot;name&quot;: &quot;hematologic disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0005046&quot;,
+        &quot;name&quot;: &quot;immune system disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0005550&quot;,
+        &quot;name&quot;: &quot;infectious disease&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0045024&quot;,
+        &quot;name&quot;: &quot;cancer or benign tumor&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.05663441693188371,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;animal_model&quot;,
+       &quot;score&quot;: 0.46579657713002404
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0014535&quot;,
+      &quot;name&quot;: &quot;hyperproinsulinemia&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;OTAR_0000018&quot;,
+        &quot;name&quot;: &quot;genetic, familial or congenital disease&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.056504955501032836,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.46473180601331565
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0005147&quot;,
+      &quot;name&quot;: &quot;type 1 diabetes mellitus&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;MONDO_0005151&quot;,
+        &quot;name&quot;: &quot;endocrine system disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0005046&quot;,
+        &quot;name&quot;: &quot;immune system disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;EFO_0010282&quot;,
+        &quot;name&quot;: &quot;gastrointestinal disease&quot;
+       },
+       {
+        &quot;id&quot;: &quot;EFO_0000651&quot;,
+        &quot;name&quot;: &quot;phenotype&quot;
+       },
+       {
+        &quot;id&quot;: &quot;OTAR_0000020&quot;,
+        &quot;name&quot;: &quot;nutritional or metabolic disease&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.05543697820270527,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;clinical&quot;,
+       &quot;score&quot;: 0.09118961964174316
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0015667&quot;,
+      &quot;name&quot;: &quot;acute myeloid leukemia by FAB classification&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;MONDO_0005570&quot;,
+        &quot;name&quot;: &quot;hematologic disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0005046&quot;,
+        &quot;name&quot;: &quot;immune system disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0045024&quot;,
+        &quot;name&quot;: &quot;cancer or benign tumor&quot;
+       },
+       {
+        &quot;id&quot;: &quot;OTAR_0000006&quot;,
+        &quot;name&quot;: &quot;musculoskeletal or connective tissue disease&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.05543697820270527,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;clinical&quot;,
+       &quot;score&quot;: 0.09118961964174316
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0001402&quot;,
+      &quot;name&quot;: &quot;vaginal cancer&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;OTAR_0000017&quot;,
+        &quot;name&quot;: &quot;reproductive system or breast disease&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0045024&quot;,
+        &quot;name&quot;: &quot;cancer or benign tumor&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.05543697820270527,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;clinical&quot;,
+       &quot;score&quot;: 0.09118961964174316
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0009831&quot;,
+      &quot;name&quot;: &quot;malignant pancreatic neoplasm&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;EFO_0010282&quot;,
+        &quot;name&quot;: &quot;gastrointestinal disease&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0005151&quot;,
+        &quot;name&quot;: &quot;endocrine system disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0045024&quot;,
+        &quot;name&quot;: &quot;cancer or benign tumor&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.05543697820270527,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;clinical&quot;,
+       &quot;score&quot;: 0.09118961964174316
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_8000010&quot;,
+      &quot;name&quot;: &quot;antiphospholipid syndrome&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;MONDO_0005046&quot;,
+        &quot;name&quot;: &quot;immune system disorder&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.05543697820270527,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;clinical&quot;,
+       &quot;score&quot;: 0.09118961964174316
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0001325&quot;,
+      &quot;name&quot;: &quot;penile cancer&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;OTAR_0000017&quot;,
+        &quot;name&quot;: &quot;reproductive system or breast disease&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0045024&quot;,
+        &quot;name&quot;: &quot;cancer or benign tumor&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.05543697820270527,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;clinical&quot;,
+       &quot;score&quot;: 0.09118961964174316
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0001528&quot;,
+      &quot;name&quot;: &quot;vulva cancer&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;OTAR_0000017&quot;,
+        &quot;name&quot;: &quot;reproductive system or breast disease&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0045024&quot;,
+        &quot;name&quot;: &quot;cancer or benign tumor&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.05506164452583665,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.4528611212177229
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0012883&quot;,
+      &quot;name&quot;: &quot;acute promyelocytic leukemia&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;MONDO_0005570&quot;,
+        &quot;name&quot;: &quot;hematologic disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0005046&quot;,
+        &quot;name&quot;: &quot;immune system disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0045024&quot;,
+        &quot;name&quot;: &quot;cancer or benign tumor&quot;
+       },
+       {
+        &quot;id&quot;: &quot;OTAR_0000006&quot;,
+        &quot;name&quot;: &quot;musculoskeletal or connective tissue disease&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.053765688813833416,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.4422023775161809
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0019115&quot;,
+      &quot;name&quot;: &quot;obesity due to melanocortin 4 receptor deficiency&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;MONDO_0005151&quot;,
+        &quot;name&quot;: &quot;endocrine system disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;OTAR_0000018&quot;,
+        &quot;name&quot;: &quot;genetic, familial or congenital disease&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.053765688813833416,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.4422023775161809
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0011122&quot;,
+      &quot;name&quot;: &quot;obesity disorder&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;MONDO_0005151&quot;,
+        &quot;name&quot;: &quot;endocrine system disorder&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.053765688813833416,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.4422023775161809
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;HP_0001513&quot;,
+      &quot;name&quot;: &quot;Obesity&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;EFO_0000651&quot;,
+        &quot;name&quot;: &quot;phenotype&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.05321210747750336,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;animal_model&quot;,
+       &quot;score&quot;: 0.437649381200606
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0008092&quot;,
+      &quot;name&quot;: &quot;hereditary neutrophilia&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;MONDO_0005570&quot;,
+        &quot;name&quot;: &quot;hematologic disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0005046&quot;,
+        &quot;name&quot;: &quot;immune system disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;OTAR_0000018&quot;,
+        &quot;name&quot;: &quot;genetic, familial or congenital disease&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.05303725042722555,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.43621124834926195
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0021040&quot;,
+      &quot;name&quot;: &quot;pancreatic neoplasm&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;MONDO_0005151&quot;,
+        &quot;name&quot;: &quot;endocrine system disorder&quot;
+       },
+       {
+        &quot;id&quot;: &quot;EFO_0010282&quot;,
+        &quot;name&quot;: &quot;gastrointestinal disease&quot;
+       },
+       {
+        &quot;id&quot;: &quot;MONDO_0045024&quot;,
+        &quot;name&quot;: &quot;cancer or benign tumor&quot;
+       }
+      ]
+     }
+    },
+    {
+     &quot;score&quot;: 0.052716751879866845,
+     &quot;datatypeScores&quot;: [
+      {
+       &quot;id&quot;: &quot;literature&quot;,
+       &quot;score&quot;: 0.43357526947948066
+      }
+     ],
+     &quot;disease&quot;: {
+      &quot;id&quot;: &quot;MONDO_0015278&quot;,
+      &quot;name&quot;: &quot;familial pancreatic carcinoma&quot;,
+      &quot;therapeuticAreas&quot;: [
+       {
+        &quot;id&quot;: &quot;OTAR_0000018&quot;,
+        &quot;name&quot;: &quot;genetic, familial or congenital disease&quot;
+       },
+       {
+        &quot;id&quot;: &quot;EFO_0010282&quot;,</pre></main>
+
+</body>
+</html>

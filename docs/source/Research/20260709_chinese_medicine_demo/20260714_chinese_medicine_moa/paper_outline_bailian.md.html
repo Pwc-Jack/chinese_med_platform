@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>paper_outline_bailian.md</title>
+<style>:root{--brand:#d04a02;--bg:#f5f4f2;--surface:#fff;--surface-2:#faf9f8;--border:#e8e6e3;
+  --border-strong:#d1cecb;--neutral-bg:#f0efed;--text:#2d2d2d;--text-2:#545454;--text-3:#8c8c8c;
+  --mono:"SF Mono","JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);line-height:1.6;
+  font-family:"Inter","PingFang TC","Microsoft JhengHei","Noto Sans TC",system-ui,sans-serif}
+header{background:var(--surface);border-bottom:1px solid var(--border);padding:14px 24px;
+  display:flex;align-items:center;gap:16px;flex-wrap:wrap;position:sticky;top:0;z-index:5}
+.tag{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--text-3)}
+h1.fname{margin:2px 0 0;font-size:17px;font-weight:650;word-break:break-all}
+.path{font-size:12px;color:var(--text-3);word-break:break-all;margin-top:3px}
+.spacer{margin-left:auto}
+a.btn,button.btn{display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:7px;
+  background:var(--brand);color:#fff;text-decoration:none;font-size:13px;font-weight:550;
+  white-space:nowrap;border:none;cursor:pointer;font-family:inherit}
+.seg{display:flex;border:1px solid var(--border-strong);border-radius:7px;overflow:hidden}
+.seg button{background:var(--surface);color:var(--text-2);border:none;padding:7px 14px;
+  font-size:13px;font-family:inherit;cursor:pointer}
+.seg button+button{border-left:1px solid var(--border)}
+.seg button.on{background:var(--brand);color:#fff}
+main{padding:28px 24px 64px;max-width:960px;margin:0 auto}
+.note{background:#fdf2e0;border:1px solid #f3d9a8;color:#8a5a00;border-radius:8px;
+  padding:11px 15px;font-size:13px;margin-bottom:18px}
+
+/* 原始碼檢視 */
+pre.raw{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:20px;
+  overflow-x:auto;font-size:12.5px;line-height:1.65;white-space:pre-wrap;word-break:break-word;
+  font-family:var(--mono)}
+
+/* 閱讀檢視（比照 app 的 .md-body） */
+.md-body{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:32px 36px}
+.md-body>:first-child{margin-top:0}
+.md-body h1{font-size:23px;margin:22px 0 10px}
+.md-body h2{font-size:18px;margin:22px 0 8px;padding-bottom:6px;border-bottom:1px solid var(--border)}
+.md-body h3{font-size:15.5px;margin:18px 0 6px}
+.md-body h4,.md-body h5,.md-body h6{font-size:14px;margin:14px 0 4px}
+.md-body p{margin:0 0 11px;color:var(--text-2)}
+.md-body ul,.md-body ol{margin:8px 0 12px;padding-left:24px;color:var(--text-2)}
+.md-body li{margin:4px 0}
+.md-body blockquote{border-left:3px solid var(--border-strong);margin:12px 0;padding:8px 16px;
+  color:var(--text-3);background:var(--surface-2);border-radius:0 8px 8px 0}
+.md-body hr{border:none;border-top:1px solid var(--border);margin:22px 0}
+.md-body a{color:var(--brand);text-decoration:underline}
+.md-body code{font-family:var(--mono);font-size:.88em;background:var(--neutral-bg);
+  padding:1px 5px;border-radius:4px}
+.md-body pre.code-block{background:#0f1729;color:#e6edf7;padding:14px 16px;border-radius:8px;
+  overflow:auto;font-family:var(--mono);font-size:12px;margin:12px 0;line-height:1.6}
+.md-body pre.code-block code{background:none;padding:0;color:inherit}
+.md-body .table-wrap{overflow-x:auto;margin:12px 0}
+.md-body table.tbl{width:100%;border-collapse:collapse;font-size:13px}
+.md-body table.tbl th,.md-body table.tbl td{border:1px solid var(--border);padding:7px 11px;
+  text-align:left;vertical-align:top}
+.md-body table.tbl th{background:var(--surface-2);font-weight:600;white-space:nowrap}
+.md-body table.tbl tr:nth-child(even) td{background:#fcfcfb}
+
+/* 兩種檢視切換 */
+body:not(.raw-mode) #raw{display:none}
+body.raw-mode #read{display:none}
+
+ul.files{list-style:none;padding:0;margin:0;background:var(--surface);
+  border:1px solid var(--border);border-radius:10px;overflow:hidden}
+ul.files li{border-bottom:1px solid var(--border)}
+ul.files li:last-child{border-bottom:none}
+ul.files a{display:flex;gap:12px;padding:11px 18px;text-decoration:none;color:var(--text);font-size:13.5px}
+ul.files a:hover{background:var(--bg)}
+ul.files .sz{margin-left:auto;color:var(--text-3);font-size:12px}</style>
+</head>
+<body>
+<header><div>
+      <div class="tag">來源檔案 · 13.5 KB</div>
+      <h1 class="fname">paper_outline_bailian.md</h1>
+      <div class="path">Research/20260709_chinese_medicine_demo/20260714_chinese_medicine_moa</div>
+    </div><div class="spacer"></div><div class="seg">
+      <button id="t-read" class="on" type="button">閱讀</button>
+      <button id="t-raw" type="button">原始碼</button>
+    </div><a class="btn" href="paper_outline_bailian.md" download>下載原始檔</a></header>
+<main>
+<div id="read" class="md-body"><hr><p>session_id: "20260714_taskB_herbs_moa"<br>batch: 7<br>subbatch: "per_herb_outline (sample 1 of 6)"<br>herb: "白蘞 Bailian — Ampelopsis japonica (+ 近緣種 A. brevipedunculata)"<br>date: "2026-07-14"<br>status: "draft — for user review before drafting remaining 5"<br>source: "batch6_mechanism_map.md (M9–M11) | batch6_recall_comparison.md §三 | batch6_sota_review.md Theme 1/2/4 | batch4_references_apa.md"</p><hr><h1>Paper Outline — Bailian (<em>Ampelopsis japonica</em>) Against Atopic Dermatitis: Three Convergent Direct-Skin-Model Mechanisms and an Emergent STAT3 Signal</h1><blockquote><strong>來源 session</strong>: <code>20260714_taskB_herbs_moa</code>(2026-07-14),自六味合一版 <code>../paper_outline.md</code> 拆出的單味藥版本。<br><strong>性質</strong>: 單一藥材(白蘞)之 MoA 文獻回顧 — 資料完全承接自本 session 既有全文精讀成果(<code>batch5_full_text/</code>、<code>batch6_mechanism_map.md</code>),<strong>不重新搜尋文獻</strong>。<br><strong>與六味合一版的關係</strong>: 白蘞的 STAT3 發現(M11/BakEtAl2023)是六味合一版《STAT 家族收斂假說》的第三塊拼圖之一;本篇聚焦白蘞自身的完整證據,STAT 收斂假說僅作為 Discussion 的橫向連結,不在此篇重複展開為主論點。<br><strong>為何白蘞適合單獨成篇</strong>: 六味中證據密度最高 — 三篇獨立論文、三個皆為<strong>直接皮膚/AD 模型</strong>(無需跨組織外推辯護),recall 對 Word GT 2/2 完整命中,是六味中最接近「可直接投稿」門檻的一味。</blockquote><p><strong>Working title 候選</strong></p><ul><li><em>Ampelopsis japonica (Bailian) against atopic dermatitis: convergent evidence from gallic acid, ethanolic extract, and a related-species fraction across three direct skin models</em></li><li><em>Three papers, one herb, one skin axis: a recall-validated mechanism synthesis of Bailian's anti-inflammatory activity in atopic and contact dermatitis</em></li><li><em>From root extract to STAT3: reconstructing the multi-compound, multi-model evidence base for Ampelopsis in inflammatory skin disease</em></li></ul><p><strong>One-sentence thesis（Golden Thread）</strong><br>白蘞(<em>Ampelopsis japonica</em>)在 BHLA-18 六味藥中證據密度最高——三篇獨立研究、三個獨立化合物/萃取物(gallic acid、EEAJ 乙醇萃取、ABE-M 近緣種萃取),<strong>皆為直接的 AD 或接觸性皮膚炎動物/角質細胞模型</strong>,對既有人工 ground truth 兩條 claim 完整命中(2/2),且其中 ABE-M 萃取物額外報告抑制 STAT3 對 IL-6 之活性——使白蘞不僅是六味中證據等級最一致的藥材,也是跨藥材 STAT 家族收斂假說的第三塊獨立拼圖;但 STAT3 發現來自**近緣種 *A. brevipedunculata*** 而非藥典基原 <em>A. japonica</em> 本身,此物種邊界須在解讀時明確保留。</p><hr><h2>1. Introduction</h2><h3>1.1 背景</h3><ul><li>白蘞(<em>Ampelopsis japonica</em> root)為傳統清熱解毒藥材,BHLA-18 複方六味藥之一;既有人工整理 ground truth(Word「Mechanism of chronic inflammatory skin diseases.docx」§2)已列兩條機轉 claim,但僅以綜述文獻為引(GT-白蘞-1 原引 Bai et al. 2021 綜述,<code>[CITE: 33212373]</code>),未追溯至直接動物/細胞模型原始論文。<code>[DB: batch6_recall_comparison.md §三]</code></li><li>中藥材機轉文獻常見問題:綜述引用掩蓋了原始實驗證據的模型類型與強度差異 — 「gallic acid 降 TNF-α/IL-6」這句話,可能來自 AD 小鼠模型,也可能來自泛用細胞株,人工整理若只引綜述,讀者無法分辨。</li></ul><h3>1.2 問題陳述</h3><ul><li>白蘞在 GT 中僅有 2 條 claim,但全文精讀後發現至少 <strong>3 篇獨立、皆為直接皮膚相關模型</strong>的論文支持,且分屬 3 個不同化合物/萃取層級(單體 gallic acid、單一物種乙醇萃取 EEAJ、近緣種萃取 ABE-M)——這種「多層次、同方向收斂」的證據結構,在原始 GT 的兩行摘要中完全看不出。</li><li>三篇論文之一(BakEtAl2023, ABE-M)取材自 <em>A. brevipedunculata</em>,與藥典基原 <em>A. japonica</em> 為近緣種而非同一物種——這類「近緣種證據能否直接歸給基原藥材」的問題,在中藥 MoA 文獻回顧中普遍存在但常被忽略。</li></ul><h3>1.3 本文取徑</h3><ul><li>對白蘞執行 PICO 化合物層級的 search→screen→export→fulltext→SOTA 全文深度管線(本 session 步驟 0–6),並對 Word §2 之白蘞兩條 GT claim 做逐條 recall 驗證。<code>[DB: batch0_session_config.md]</code></li></ul><h3>1.4 貢獻列點</h3><ol><li>白蘞的 <strong>3 篇全文精讀機制記錄</strong>(M9–M11),涵蓋 gallic acid、EEAJ、ABE-M 三個化合物/萃取層級,皆為直接 AD 或接觸性皮膚炎模型。<code>[DB: batch6_mechanism_map.md]</code></li><li>對 Word GT 白蘞兩條 claim 的 recall 驗證:嚴格/寬鬆皆 2/2 = 100%,其中 GT-白蘞-1 由原本僅引綜述<strong>升級為直接 DNCB AD 小鼠模型全文</strong>(HuZhou2021)。<code>[DB: batch6_recall_comparison.md §三]</code></li><li>一條 beyond-GT 發現:ABE-M 萃取物抑制 <strong>STAT3 對 IL-6 之活性</strong>,是跨藥材 STAT 收斂假說(白芷+白朮+白蘞)的第三塊獨立證據。<code>[DB: batch6_sota_review.md Theme 1]</code></li><li>明確標註 <strong>物種邊界</strong>(<em>A. japonica</em> vs. <em>A. brevipedunculata</em>)作為證據解讀的必要但書,不可將近緣種證據無條件歸給藥典基原種。</li></ol><blockquote><strong>溯源標籤</strong>:<code>[DB: file]</code> 本 session 資料檔;<code>[CITE: 待補]</code> 需補真背景文獻(未收錄於 <code>batch4_references.bib</code> 者不杜撰)。</blockquote><hr><h2>2. Methods</h2><h3>2.1 研究對象</h3>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>化合物/萃取</th><th>物種來源</th><th>模型</th><th>citation key</th></tr></thead><tbody><tr><td>Gallic acid</td><td><em>A. japonica</em>(基原種)</td><td>DNCB 誘導 AD 小鼠</td><td>HuZhou2021 (PMID 34815684)</td></tr><tr><td>EEAJ(乙醇萃取)</td><td><em>A. japonica</em>(基原種)</td><td>接觸性皮膚炎小鼠</td><td>OhEtAl2022 (PMID 35907172)</td></tr><tr><td>ABE-M(萃取物)</td><td><em>A. brevipedunculata</em>(<strong>近緣種</strong>)</td><td>HaCaT 角質細胞 + DNCB AD 小鼠</td><td>BakEtAl2023 (PMID 37823139)</td></tr></tbody></table></div>
+<h3>2.2 PICO 模板</h3><p>沿用六味共用模板(Population=keratinocyte/mast cell/AD 動物模型;<strong>Intervention=化合物/萃取名</strong>;Comparison=vehicle;Outcome=分子標的+方向+cytokine;Setting=in-vitro+in-vivo;Timeframe 2010–2026)。<code>[DB: batch0_session_config.md]</code></p><h3>2.3 Search→Screen→Export→Full-text→SOTA(白蘞子集)</h3><p>承接六味藥共用管線,白蘞子集:13 篇搜得(排除 1 篇已撤回論文 PMID 27274634)、3 篇取得全文精讀。<code>[DB: batch3_screening_results.md]</code></p><h3>2.4 Recall 驗證設計</h3><ul><li>Ground truth:Word §2 白蘞 2 條原子化 claim。</li><li>判定量尺:✅完整/⚠️部分/❌未命中;嚴格 recall(僅計✅)vs. 寬鬆 recall(✅+⚠️皆計)。</li><li>前次基準:2026-07-08 摘要層 pass(白蘞 2/2 ✅,但 GT-白蘞-1 僅引綜述)。<code>[DB: batch6_recall_comparison.md §三]</code></li></ul><h3>2.5 可複現性</h3><p>Raw JSON、全文 markdown(<code>batch5_full_text/HuZhou2021.md</code>、<code>OhEtAl2022.md</code>、<code>BakEtAl2023.md</code>)全數存檔備查。</p><hr><h2>3. Results</h2><h3>3.1 機制表(M9–M11,承 <code>batch6_mechanism_map.md</code>)</h3>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>#</th><th>化合物</th><th>機制</th><th>模型</th><th>PMID</th><th>備註</th></tr></thead><tbody><tr><td>M9</td><td>Gallic acid</td><td>↓血清 IgE/TNF-α;↓淋巴結 TNF-α/IL-4/IFN-γ/IL-17;↓耳 IL-4/IL-5/IL-17/IL-23;↑IL-10/TGF-β;↓ROR-γt、↑SOCS3 → Th17/Treg 再平衡</td><td>DNCB AD 小鼠</td><td>34815684</td><td><strong>直接 AD 模型,tier 1</strong>;SOCS3↑ 為 JAK/STAT 負調控間接連結</td></tr><tr><td>M10</td><td>EEAJ</td><td>↓TNF-α/IL-6/MCP-1;抑制表皮增生+免疫細胞浸潤</td><td>接觸性皮膚炎小鼠</td><td>35907172</td><td>直接皮膚模型,tier 1;Word GT-白蘞-2 逐字命中原文</td></tr><tr><td>M11</td><td>ABE-M</td><td>↓CCL17/TARC、CCL22/MDC、IL-1β/IL-6/IL-8、TSLP、IL-4;↓IgE/IgG1/IgG2a;↓肥大細胞浸潤;抑 p-ERK/p-JNK/p-NF-κB;<strong>抑制 STAT3 對 IL-6 之活性</strong></td><td>HaCaT+DNCB AD 小鼠</td><td>37823139</td><td>⚠️近緣種(<em>A. brevipedunculata</em>非<em>A. japonica</em>);STAT3 = 跨藥材收斂第 3 味</td></tr></tbody></table></div>
+<h3>3.2 Recall 驗證結果:2/2 完整命中,其中一條由「引綜述」升級為「直接模型」</h3>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>GT#</th><th>Word §2 claim</th><th>判定</th><th>證據</th><th>vs. 前次</th></tr></thead><tbody><tr><td>GT-白蘞-1</td><td>gallic acid 降 TNF-α/IL-6</td><td>✅</td><td>M9(HuZhou2021),直接 DNCB AD 小鼠模型,含完整 Th17/Treg 免疫機制</td><td><strong>證據等級升級</strong>:前次僅引綜述(Bai et al. 2021),本次找到直接動物模型全文</td></tr><tr><td>GT-白蘞-2</td><td>EEAJ 降 TNF-α/IL-6/MCP-1,抑表皮增生+免疫浸潤</td><td>✅</td><td>M10(OhEtAl2022)逐字命中</td><td>維持✅</td></tr></tbody></table></div>
+<p><strong>白蘞 recall:嚴格 2/2 = 100% | 寬鬆 2/2 = 100%</strong>。<code>[DB: batch6_recall_comparison.md §三]</code></p><h3>3.3 Beyond-GT 發現:STAT3 收斂與 Th17/Treg 完整鏈</h3><ul><li>M11(ABE-M)報告抑制 <strong>STAT3 對 IL-6 之活性</strong> — Word §2 完全未提及,是跨藥材 STAT 家族收斂假說(白芷 Phellopterin→STAT3、白朮 ATL III→STAT3/5/6、白蘞→STAT3)的第三塊獨立拼圖。<code>[DB: batch6_sota_review.md Theme 1]</code></li><li>M9(gallic acid)之 <strong>Th17/Treg 再平衡</strong>(↓ROR-γt、↑SOCS3、多重 cytokine 軸)為 Word GT 原僅寫「降 TNF-α/IL-6」單點所看不出的完整免疫調控鏈。</li></ul><h3>3.4 ChEMBL Layer-2 交叉核對(gallic acid)</h3><p>Gallic acid 為六味核心化合物中唯一於 ChEMBL 有大量資料者(632 筆活性記錄,唯一達 max_phase=2 臨床 Phase 2),但<strong>0 筆 curated mechanism</strong>,且靶點多為表型/抗氧化(RAW264.7、自由基清除、tyrosinase),<strong>未</strong>直接佐證 M9 之 STAT/NF-κB/Th17-Treg 分子機制。<code>[DB: batch6_mechanism_map.md]</code></p><hr><h2>4. Discussion</h2><h3>4.1 主要發現的意義</h3><ul><li>白蘞是六味中<strong>唯一三篇獨立論文皆為直接皮膚/AD 模型</strong>的藥材(相較白芨全數為巨噬細胞/肺模型、白茯苓有一條心肌細胞跨組織外推),證據一致性最高。</li><li>三個不同層級的介入(單體 gallic acid、同種萃取 EEAJ、近緣種萃取 ABE-M)在<strong>不同實驗室、不同模型</strong>下皆指向 TNF-α/IL-6(±MCP-1/TSLP)抑制,構成跨研究的收斂而非單一課題組的重複發表。</li></ul><h3>4.2 與臨床/跨藥材脈絡對照</h3><ul><li>ABE-M 的 STAT3 抑制方向與臨床 AD 之 JAK/STAT 標靶生物製劑/小分子一致,呼應白芷、白朮的 STAT 家族收斂假說(完整假說展開見 <code>../paper_outline.md</code> Theme 1 / 六味合一版)。<code>[CITE: 待補 — JAK/STAT 抑制劑臨床背景文獻本 session 未收錄]</code></li><li>NF-κB p65 抑制(M11)與六味共通的 NF-κB/cytokine 抑制骨幹一致。<code>[DB: batch6_sota_review.md Theme 2]</code></li></ul><h3>4.3 限制(Limitations register)</h3><ul><li><strong>物種邊界</strong>:M11(ABE-M,含 STAT3 發現)取材自 <em>Ampelopsis brevipedunculata</em>,與藥典基原 <em>A. japonica</em> 為近緣種而非同一物種——STAT3 抑制活性<strong>不可未經保留地歸給</strong> <em>A. japonica</em> 本身,須待同物種驗證。</li><li><strong>Recall 樣本量小</strong>:僅 2 條 GT claim,單一 claim 之判定不足以支撐強統計宣稱。</li><li><strong>ChEMBL 對 gallic acid 之機制無新增佐證</strong>:雖資料量最大,但靶點集中於表型/抗氧化,STAT/NF-κB 機制仍完全依賴文獻本身。</li><li><strong>跨研究收斂 ≠ 直接比較</strong>:三篇論文之模型(DNCB AD 小鼠、接觸性皮膚炎小鼠、HaCaT+DNCB)雖同屬皮膚發炎範疇,但誘發方式與終點指標不完全相同,不宜直接加總或視為同一實驗的重複驗證。</li></ul><h3>4.4 未來工作</h3><ul><li>針對 STAT3 假說做 <em>A. japonica</em>(基原種)本身之 STAT3 磷酸化驗證,以排除近緣種混淆。</li><li>檢視 gallic acid、EEAJ、ABE-M 三者是否可在同一體外模型中做劑量-反應/加成效應比較。</li></ul><hr><h2>5. Conclusion</h2><p>白蘞在 BHLA-18 六味藥中是證據密度與一致性最高的一味——三篇獨立論文、三個化合物/萃取層級,全數為直接皮膚/AD 相關模型,對 Word GT 完整命中(2/2),且額外浮現 STAT3 收斂訊號,使其同時是「最適合單獨投稿的一味藥」與「跨藥材 STAT 假說的關鍵拼圖之一」;但 STAT3 發現的近緣種來源(<em>A. brevipedunculata</em>)必須在任何後續引用中明確保留,不可與藥典基原 <em>A. japonica</em> 混同。</p><blockquote>⚠️ <strong>Promotion caveat(承 batch6_sota_review 標準但書)</strong>:本綜整含 AI 整合之領域宣稱,未經使用者確認之專家複核前,不可自動晉升至 <code>20_Knowledge/</code>。</blockquote><hr><h2>附:Figures/Tables 規劃</h2><ul><li><strong>Table 1</strong>:白蘞三篇論文基本資料(化合物/萃取、物種、模型、PMID)。</li><li><strong>Table 2</strong>:GT claim × recall 判定表(2 條,含前後對照)。</li><li><strong>Fig 1</strong>:三個化合物/萃取層級 → 共同下游(TNF-α/IL-6/MCP-1)收斂示意圖,STAT3 節點另外標出並註記物種來源。</li></ul><h2>附:建議投稿方向</h2><ul><li>Ethnopharmacology 取向:<em>Journal of Ethnopharmacology</em>、<em>Phytomedicine</em>。</li><li>若強調「近緣種證據歸屬」方法論觀點:可作為 short report/correspondence 投遞 <em>Journal of Ethnopharmacology</em> 或 <em>Chinese Medicine</em>(BioMed Central)。</li></ul><h2>附:References(本篇正文引用,皆核對存在於 <code>batch4_references_apa.md</code>)</h2>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>citation key</th><th>出處</th><th>支撐 claim</th></tr></thead><tbody><tr><td><code>HuZhou2021</code></td><td>Hu, G., &amp; Zhou, X. (2021). Gallic acid ameliorates atopic dermatitis-like skin inflammation through immune regulation in a mouse model. <em>Clinical, Cosmetic and Investigational Dermatology</em>. https://doi.org/10.2147/CCID.S327825</td><td>M9, GT-白蘞-1(§3.1, 3.2)</td></tr><tr><td><code>OhEtAl2022</code></td><td>Oh, Y., Lee, H., Yang, B., Kim, S., Jeong, H., &amp; Kim, H. (2022). Anti-inflammatory effects of ampelopsis japonica root on contact dermatitis in mice. <em>Chinese Journal of Integrated Traditional and Western Medicine</em>. PMID 35907172</td><td>M10, GT-白蘞-2(§3.1, 3.2)</td></tr><tr><td><code>BakEtAl2023</code></td><td>Bak, S. G. et al. (2023). Effect of ampelopsis brevipedunculata (maxim.) trautv extract on a model of atopic dermatitis in HaCaT cells and mice. <em>Food Science &amp; Nutrition</em>. https://doi.org/10.1002/fsn3.3610</td><td>M11, STAT3 發現(§3.1, 3.3)</td></tr></tbody></table></div>
+<blockquote><strong>背景引文缺口誠實註</strong>:§4.2 涉及「JAK/STAT 標靶生物製劑臨床現況」之陳述,經核對 <code>batch4_references.bib</code> 未收錄對應背景文獻,已標記 <code>[CITE: 待補]</code>,定稿前須另行搜尋補入,不可挪用其他 session 之引用清單。</blockquote><hr><p>Files: <code>batch7_per_herb_outlines/paper_outline_bailian.md</code> | 交叉檔:<code>../batch6_mechanism_map.md</code>(M9–M11)、<code>../batch6_recall_comparison.md</code>(§三)、<code>../batch6_sota_review.md</code>(Theme 1)、<code>../paper_outline.md</code>(六味合一版,STAT 收斂假說完整展開處)</p></div>
+<pre id="raw" class="raw">---
+session_id: &quot;20260714_taskB_herbs_moa&quot;
+batch: 7
+subbatch: &quot;per_herb_outline (sample 1 of 6)&quot;
+herb: &quot;白蘞 Bailian — Ampelopsis japonica (+ 近緣種 A. brevipedunculata)&quot;
+date: &quot;2026-07-14&quot;
+status: &quot;draft — for user review before drafting remaining 5&quot;
+source: &quot;batch6_mechanism_map.md (M9–M11) | batch6_recall_comparison.md §三 | batch6_sota_review.md Theme 1/2/4 | batch4_references_apa.md&quot;
+---
+
+# Paper Outline — Bailian (*Ampelopsis japonica*) Against Atopic Dermatitis: Three Convergent Direct-Skin-Model Mechanisms and an Emergent STAT3 Signal
+
+&gt; **來源 session**: `20260714_taskB_herbs_moa`(2026-07-14),自六味合一版 `../paper_outline.md` 拆出的單味藥版本。
+&gt; **性質**: 單一藥材(白蘞)之 MoA 文獻回顧 — 資料完全承接自本 session 既有全文精讀成果(`batch5_full_text/`、`batch6_mechanism_map.md`),**不重新搜尋文獻**。
+&gt; **與六味合一版的關係**: 白蘞的 STAT3 發現(M11/BakEtAl2023)是六味合一版《STAT 家族收斂假說》的第三塊拼圖之一;本篇聚焦白蘞自身的完整證據,STAT 收斂假說僅作為 Discussion 的橫向連結,不在此篇重複展開為主論點。
+&gt; **為何白蘞適合單獨成篇**: 六味中證據密度最高 — 三篇獨立論文、三個皆為**直接皮膚/AD 模型**(無需跨組織外推辯護),recall 對 Word GT 2/2 完整命中,是六味中最接近「可直接投稿」門檻的一味。
+
+**Working title 候選**
+- *Ampelopsis japonica (Bailian) against atopic dermatitis: convergent evidence from gallic acid, ethanolic extract, and a related-species fraction across three direct skin models*
+- *Three papers, one herb, one skin axis: a recall-validated mechanism synthesis of Bailian's anti-inflammatory activity in atopic and contact dermatitis*
+- *From root extract to STAT3: reconstructing the multi-compound, multi-model evidence base for Ampelopsis in inflammatory skin disease*
+
+**One-sentence thesis（Golden Thread）**
+白蘞(*Ampelopsis japonica*)在 BHLA-18 六味藥中證據密度最高——三篇獨立研究、三個獨立化合物/萃取物(gallic acid、EEAJ 乙醇萃取、ABE-M 近緣種萃取),**皆為直接的 AD 或接觸性皮膚炎動物/角質細胞模型**,對既有人工 ground truth 兩條 claim 完整命中(2/2),且其中 ABE-M 萃取物額外報告抑制 STAT3 對 IL-6 之活性——使白蘞不僅是六味中證據等級最一致的藥材,也是跨藥材 STAT 家族收斂假說的第三塊獨立拼圖;但 STAT3 發現來自**近緣種 *A. brevipedunculata*** 而非藥典基原 *A. japonica* 本身,此物種邊界須在解讀時明確保留。
+
+---
+
+## 1. Introduction
+
+### 1.1 背景
+- 白蘞(*Ampelopsis japonica* root)為傳統清熱解毒藥材,BHLA-18 複方六味藥之一;既有人工整理 ground truth(Word「Mechanism of chronic inflammatory skin diseases.docx」§2)已列兩條機轉 claim,但僅以綜述文獻為引(GT-白蘞-1 原引 Bai et al. 2021 綜述,`[CITE: 33212373]`),未追溯至直接動物/細胞模型原始論文。`[DB: batch6_recall_comparison.md §三]`
+- 中藥材機轉文獻常見問題:綜述引用掩蓋了原始實驗證據的模型類型與強度差異 — 「gallic acid 降 TNF-α/IL-6」這句話,可能來自 AD 小鼠模型,也可能來自泛用細胞株,人工整理若只引綜述,讀者無法分辨。
+
+### 1.2 問題陳述
+- 白蘞在 GT 中僅有 2 條 claim,但全文精讀後發現至少 **3 篇獨立、皆為直接皮膚相關模型**的論文支持,且分屬 3 個不同化合物/萃取層級(單體 gallic acid、單一物種乙醇萃取 EEAJ、近緣種萃取 ABE-M)——這種「多層次、同方向收斂」的證據結構,在原始 GT 的兩行摘要中完全看不出。
+- 三篇論文之一(BakEtAl2023, ABE-M)取材自 *A. brevipedunculata*,與藥典基原 *A. japonica* 為近緣種而非同一物種——這類「近緣種證據能否直接歸給基原藥材」的問題,在中藥 MoA 文獻回顧中普遍存在但常被忽略。
+
+### 1.3 本文取徑
+- 對白蘞執行 PICO 化合物層級的 search→screen→export→fulltext→SOTA 全文深度管線(本 session 步驟 0–6),並對 Word §2 之白蘞兩條 GT claim 做逐條 recall 驗證。`[DB: batch0_session_config.md]`
+
+### 1.4 貢獻列點
+1. 白蘞的 **3 篇全文精讀機制記錄**(M9–M11),涵蓋 gallic acid、EEAJ、ABE-M 三個化合物/萃取層級,皆為直接 AD 或接觸性皮膚炎模型。`[DB: batch6_mechanism_map.md]`
+2. 對 Word GT 白蘞兩條 claim 的 recall 驗證:嚴格/寬鬆皆 2/2 = 100%,其中 GT-白蘞-1 由原本僅引綜述**升級為直接 DNCB AD 小鼠模型全文**(HuZhou2021)。`[DB: batch6_recall_comparison.md §三]`
+3. 一條 beyond-GT 發現:ABE-M 萃取物抑制 **STAT3 對 IL-6 之活性**,是跨藥材 STAT 收斂假說(白芷+白朮+白蘞)的第三塊獨立證據。`[DB: batch6_sota_review.md Theme 1]`
+4. 明確標註 **物種邊界**(*A. japonica* vs. *A. brevipedunculata*)作為證據解讀的必要但書,不可將近緣種證據無條件歸給藥典基原種。
+
+&gt; **溯源標籤**:`[DB: file]` 本 session 資料檔;`[CITE: 待補]` 需補真背景文獻(未收錄於 `batch4_references.bib` 者不杜撰)。
+
+---
+
+## 2. Methods
+
+### 2.1 研究對象
+| 化合物/萃取 | 物種來源 | 模型 | citation key |
+|---|---|---|---|
+| Gallic acid | *A. japonica*(基原種) | DNCB 誘導 AD 小鼠 | HuZhou2021 (PMID 34815684) |
+| EEAJ(乙醇萃取) | *A. japonica*(基原種) | 接觸性皮膚炎小鼠 | OhEtAl2022 (PMID 35907172) |
+| ABE-M(萃取物) | *A. brevipedunculata*(**近緣種**) | HaCaT 角質細胞 + DNCB AD 小鼠 | BakEtAl2023 (PMID 37823139) |
+
+### 2.2 PICO 模板
+沿用六味共用模板(Population=keratinocyte/mast cell/AD 動物模型;**Intervention=化合物/萃取名**;Comparison=vehicle;Outcome=分子標的+方向+cytokine;Setting=in-vitro+in-vivo;Timeframe 2010–2026)。`[DB: batch0_session_config.md]`
+
+### 2.3 Search→Screen→Export→Full-text→SOTA(白蘞子集)
+承接六味藥共用管線,白蘞子集:13 篇搜得(排除 1 篇已撤回論文 PMID 27274634)、3 篇取得全文精讀。`[DB: batch3_screening_results.md]`
+
+### 2.4 Recall 驗證設計
+- Ground truth:Word §2 白蘞 2 條原子化 claim。
+- 判定量尺:✅完整/⚠️部分/❌未命中;嚴格 recall(僅計✅)vs. 寬鬆 recall(✅+⚠️皆計)。
+- 前次基準:2026-07-08 摘要層 pass(白蘞 2/2 ✅,但 GT-白蘞-1 僅引綜述)。`[DB: batch6_recall_comparison.md §三]`
+
+### 2.5 可複現性
+Raw JSON、全文 markdown(`batch5_full_text/HuZhou2021.md`、`OhEtAl2022.md`、`BakEtAl2023.md`)全數存檔備查。
+
+---
+
+## 3. Results
+
+### 3.1 機制表(M9–M11,承 `batch6_mechanism_map.md`)
+
+| # | 化合物 | 機制 | 模型 | PMID | 備註 |
+|---|---|---|---|---|---|
+| M9 | Gallic acid | ↓血清 IgE/TNF-α;↓淋巴結 TNF-α/IL-4/IFN-γ/IL-17;↓耳 IL-4/IL-5/IL-17/IL-23;↑IL-10/TGF-β;↓ROR-γt、↑SOCS3 → Th17/Treg 再平衡 | DNCB AD 小鼠 | 34815684 | **直接 AD 模型,tier 1**;SOCS3↑ 為 JAK/STAT 負調控間接連結 |
+| M10 | EEAJ | ↓TNF-α/IL-6/MCP-1;抑制表皮增生+免疫細胞浸潤 | 接觸性皮膚炎小鼠 | 35907172 | 直接皮膚模型,tier 1;Word GT-白蘞-2 逐字命中原文 |
+| M11 | ABE-M | ↓CCL17/TARC、CCL22/MDC、IL-1β/IL-6/IL-8、TSLP、IL-4;↓IgE/IgG1/IgG2a;↓肥大細胞浸潤;抑 p-ERK/p-JNK/p-NF-κB;**抑制 STAT3 對 IL-6 之活性** | HaCaT+DNCB AD 小鼠 | 37823139 | ⚠️近緣種(*A. brevipedunculata*非*A. japonica*);STAT3 = 跨藥材收斂第 3 味 |
+
+### 3.2 Recall 驗證結果:2/2 完整命中,其中一條由「引綜述」升級為「直接模型」
+| GT# | Word §2 claim | 判定 | 證據 | vs. 前次 |
+|---|---|---|---|---|
+| GT-白蘞-1 | gallic acid 降 TNF-α/IL-6 | ✅ | M9(HuZhou2021),直接 DNCB AD 小鼠模型,含完整 Th17/Treg 免疫機制 | **證據等級升級**:前次僅引綜述(Bai et al. 2021),本次找到直接動物模型全文 |
+| GT-白蘞-2 | EEAJ 降 TNF-α/IL-6/MCP-1,抑表皮增生+免疫浸潤 | ✅ | M10(OhEtAl2022)逐字命中 | 維持✅ |
+
+**白蘞 recall:嚴格 2/2 = 100% | 寬鬆 2/2 = 100%**。`[DB: batch6_recall_comparison.md §三]`
+
+### 3.3 Beyond-GT 發現:STAT3 收斂與 Th17/Treg 完整鏈
+- M11(ABE-M)報告抑制 **STAT3 對 IL-6 之活性** — Word §2 完全未提及,是跨藥材 STAT 家族收斂假說(白芷 Phellopterin→STAT3、白朮 ATL III→STAT3/5/6、白蘞→STAT3)的第三塊獨立拼圖。`[DB: batch6_sota_review.md Theme 1]`
+- M9(gallic acid)之 **Th17/Treg 再平衡**(↓ROR-γt、↑SOCS3、多重 cytokine 軸)為 Word GT 原僅寫「降 TNF-α/IL-6」單點所看不出的完整免疫調控鏈。
+
+### 3.4 ChEMBL Layer-2 交叉核對(gallic acid)
+Gallic acid 為六味核心化合物中唯一於 ChEMBL 有大量資料者(632 筆活性記錄,唯一達 max_phase=2 臨床 Phase 2),但**0 筆 curated mechanism**,且靶點多為表型/抗氧化(RAW264.7、自由基清除、tyrosinase),**未**直接佐證 M9 之 STAT/NF-κB/Th17-Treg 分子機制。`[DB: batch6_mechanism_map.md]`
+
+---
+
+## 4. Discussion
+
+### 4.1 主要發現的意義
+- 白蘞是六味中**唯一三篇獨立論文皆為直接皮膚/AD 模型**的藥材(相較白芨全數為巨噬細胞/肺模型、白茯苓有一條心肌細胞跨組織外推),證據一致性最高。
+- 三個不同層級的介入(單體 gallic acid、同種萃取 EEAJ、近緣種萃取 ABE-M)在**不同實驗室、不同模型**下皆指向 TNF-α/IL-6(±MCP-1/TSLP)抑制,構成跨研究的收斂而非單一課題組的重複發表。
+
+### 4.2 與臨床/跨藥材脈絡對照
+- ABE-M 的 STAT3 抑制方向與臨床 AD 之 JAK/STAT 標靶生物製劑/小分子一致,呼應白芷、白朮的 STAT 家族收斂假說(完整假說展開見 `../paper_outline.md` Theme 1 / 六味合一版)。`[CITE: 待補 — JAK/STAT 抑制劑臨床背景文獻本 session 未收錄]`
+- NF-κB p65 抑制(M11)與六味共通的 NF-κB/cytokine 抑制骨幹一致。`[DB: batch6_sota_review.md Theme 2]`
+
+### 4.3 限制(Limitations register)
+- **物種邊界**:M11(ABE-M,含 STAT3 發現)取材自 *Ampelopsis brevipedunculata*,與藥典基原 *A. japonica* 為近緣種而非同一物種——STAT3 抑制活性**不可未經保留地歸給** *A. japonica* 本身,須待同物種驗證。
+- **Recall 樣本量小**:僅 2 條 GT claim,單一 claim 之判定不足以支撐強統計宣稱。
+- **ChEMBL 對 gallic acid 之機制無新增佐證**:雖資料量最大,但靶點集中於表型/抗氧化,STAT/NF-κB 機制仍完全依賴文獻本身。
+- **跨研究收斂 ≠ 直接比較**:三篇論文之模型(DNCB AD 小鼠、接觸性皮膚炎小鼠、HaCaT+DNCB)雖同屬皮膚發炎範疇,但誘發方式與終點指標不完全相同,不宜直接加總或視為同一實驗的重複驗證。
+
+### 4.4 未來工作
+- 針對 STAT3 假說做 *A. japonica*(基原種)本身之 STAT3 磷酸化驗證,以排除近緣種混淆。
+- 檢視 gallic acid、EEAJ、ABE-M 三者是否可在同一體外模型中做劑量-反應/加成效應比較。
+
+---
+
+## 5. Conclusion
+白蘞在 BHLA-18 六味藥中是證據密度與一致性最高的一味——三篇獨立論文、三個化合物/萃取層級,全數為直接皮膚/AD 相關模型,對 Word GT 完整命中(2/2),且額外浮現 STAT3 收斂訊號,使其同時是「最適合單獨投稿的一味藥」與「跨藥材 STAT 假說的關鍵拼圖之一」;但 STAT3 發現的近緣種來源(*A. brevipedunculata*)必須在任何後續引用中明確保留,不可與藥典基原 *A. japonica* 混同。
+
+&gt; ⚠️ **Promotion caveat(承 batch6_sota_review 標準但書)**:本綜整含 AI 整合之領域宣稱,未經使用者確認之專家複核前,不可自動晉升至 `20_Knowledge/`。
+
+---
+
+## 附:Figures/Tables 規劃
+- **Table 1**:白蘞三篇論文基本資料(化合物/萃取、物種、模型、PMID)。
+- **Table 2**:GT claim × recall 判定表(2 條,含前後對照)。
+- **Fig 1**:三個化合物/萃取層級 → 共同下游(TNF-α/IL-6/MCP-1)收斂示意圖,STAT3 節點另外標出並註記物種來源。
+
+## 附:建議投稿方向
+- Ethnopharmacology 取向:*Journal of Ethnopharmacology*、*Phytomedicine*。
+- 若強調「近緣種證據歸屬」方法論觀點:可作為 short report/correspondence 投遞 *Journal of Ethnopharmacology* 或 *Chinese Medicine*(BioMed Central)。
+
+## 附:References(本篇正文引用,皆核對存在於 `batch4_references_apa.md`)
+| citation key | 出處 | 支撐 claim |
+|---|---|---|
+| `HuZhou2021` | Hu, G., &amp; Zhou, X. (2021). Gallic acid ameliorates atopic dermatitis-like skin inflammation through immune regulation in a mouse model. *Clinical, Cosmetic and Investigational Dermatology*. https://doi.org/10.2147/CCID.S327825 | M9, GT-白蘞-1(§3.1, 3.2) |
+| `OhEtAl2022` | Oh, Y., Lee, H., Yang, B., Kim, S., Jeong, H., &amp; Kim, H. (2022). Anti-inflammatory effects of ampelopsis japonica root on contact dermatitis in mice. *Chinese Journal of Integrated Traditional and Western Medicine*. PMID 35907172 | M10, GT-白蘞-2(§3.1, 3.2) |
+| `BakEtAl2023` | Bak, S. G. et al. (2023). Effect of ampelopsis brevipedunculata (maxim.) trautv extract on a model of atopic dermatitis in HaCaT cells and mice. *Food Science &amp; Nutrition*. https://doi.org/10.1002/fsn3.3610 | M11, STAT3 發現(§3.1, 3.3) |
+
+&gt; **背景引文缺口誠實註**:§4.2 涉及「JAK/STAT 標靶生物製劑臨床現況」之陳述,經核對 `batch4_references.bib` 未收錄對應背景文獻,已標記 `[CITE: 待補]`,定稿前須另行搜尋補入,不可挪用其他 session 之引用清單。
+
+---
+Files: `batch7_per_herb_outlines/paper_outline_bailian.md` | 交叉檔:`../batch6_mechanism_map.md`(M9–M11)、`../batch6_recall_comparison.md`(§三)、`../batch6_sota_review.md`(Theme 1)、`../paper_outline.md`(六味合一版,STAT 收斂假說完整展開處)
+</pre></main>
+<script>(function(){
+  var b=document.body, r=document.getElementById('t-raw'), d=document.getElementById('t-read');
+  if(!r||!d) return;
+  function set(raw){ b.classList.toggle('raw-mode',raw); r.classList.toggle('on',raw); d.classList.toggle('on',!raw); }
+  r.onclick=function(){set(true)}; d.onclick=function(){set(false)};
+})();</script>
+</body>
+</html>

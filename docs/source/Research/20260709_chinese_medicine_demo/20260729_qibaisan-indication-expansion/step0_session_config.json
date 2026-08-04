@@ -1,0 +1,260 @@
+{
+  "session_id": "20260729",
+  "topic": "Qi-Bai-San (七白散) reverse indication expansion: from the seven-herb compound pool to target space to candidate indications",
+  "topic_original": "七白散反向適應症探索 — 根據七味藥的化合物,反推這個配方到底可能可以治療什麼適應症(有多少潛能)",
+  "topic_slug": "qibaisan-indication-expansion",
+  "timestamp": "2026-07-29T00:00:00+08:00",
+  "current_step": 0,
+  "direction": "reverse",
+
+  "project_context": {
+    "role": "反向流程 — 母 session 為正向(疾病→機轉→藥材定位),本 session 為反向(配方→化合物→靶點→適應症)",
+    "parent_session": "10_Research/20260709_chinese_medicine_demo",
+    "parent_plan": "10_Research/20260709_chinese_medicine_demo/20260729_qibaisan-indication-expansion/PLAN.md",
+    "design_notes": "step0_design_notes.md",
+    "ground_truth": null,
+    "ground_truth_note": "本 session 無 ground truth 文件可比對(母 session 有 Word 文件當 GT)。這是探索性分析,紀律來自事前承諾的數值判準,而非事後 recall 比對。禁止發明 recall 指標 —— 呼應 mechanism-mapper skill 的 'No ground-truth grading' 規則。",
+    "inherits_from": {
+      "compound_moa": "母 session Task B 已建的 5 味藥核心化合物 MoA(白朮/白芨/白蘞/白茯苓/白芷)",
+      "disease_axes": "母 session Task A 已建的 3 疾病致病軸(AD/乾癬/痤瘡),本 session 用作內部效度檢查的對照組",
+      "scripts": "20260630_atopic-dermatitis-pathway-landscape/scripts/fetch_moa_direction.py (ChEMBL action_type 查抑制/活化方向)"
+    }
+  },
+
+  "formula": {
+    "name_zh": "七白散",
+    "name_pinyin": "Qi-Bai-San",
+    "herb_count": 7,
+    "herbs": [
+      {
+        "zh": "白朮",
+        "latin": "Atractylodes macrocephala",
+        "parent_session_status": "done",
+        "known_compounds": ["Atractylenolide III"],
+        "action": "inherit_and_expand"
+      },
+      {
+        "zh": "白芨",
+        "latin": "Bletilla striata",
+        "parent_session_status": "done",
+        "known_compounds": ["coelonin", "militarine"],
+        "action": "inherit_and_expand"
+      },
+      {
+        "zh": "白蘞",
+        "latin": "Ampelopsis japonica",
+        "parent_session_status": "done",
+        "known_compounds": ["gallic acid"],
+        "action": "inherit_and_expand"
+      },
+      {
+        "zh": "白茯苓",
+        "latin": "Poria cocos / Wolfiporia extensa",
+        "parent_session_status": "done",
+        "known_compounds": ["Pachymic acid"],
+        "action": "inherit_and_expand"
+      },
+      {
+        "zh": "白芷",
+        "latin": "Angelica dahurica",
+        "parent_session_status": "done_poc_deepest",
+        "known_compounds": ["Phellopterin", "Imperatorin"],
+        "action": "inherit_and_expand"
+      },
+      {
+        "zh": "白附子",
+        "latin": "Typhonium giganteum",
+        "parent_session_status": "never_run",
+        "known_compounds": [],
+        "action": "build_new",
+        "parent_exclusion_reason": "母 session 標為賦形劑(C3 配方決策)故不跑",
+        "reinclusion_rationale": "「賦形劑」是配方決策(原方作者意圖),非化合物事實。反向探索問的是化合物潛能,依原作者意圖預先排除等於在畫潛能空間前先閹割它。配方角色屬 C3 不重建,化合物藥理屬 C1 照跑。"
+      },
+      {
+        "zh": "細辛",
+        "latin": "Asarum spp. (A. heterotropoides / A. sieboldii)",
+        "parent_session_status": "never_run",
+        "known_compounds": [],
+        "action": "build_new_with_safety_section",
+        "parent_exclusion_reason": "母 session 標為賦形劑(C3 配方決策)故不跑",
+        "reinclusion_rationale": "同白附子",
+        "safety_flag": "MANDATORY",
+        "safety_note": "含馬兜鈴酸(aristolochic acid,腎毒性/致癌性)風險 + asarone(肝毒性)。任何細辛相關適應症建議必須併列安全性註記,且須單獨成節,不得埋入表格。此為真實監管議題,非形式警語。"
+      }
+    ]
+  },
+
+  "pico": {
+    "population": null,
+    "population_note": "刻意不預設疾病。反向流程一旦把 P 寫死為某疾病,答案就被寫死了 —— 這是本 session 與母 session 最根本的紀律差異。疾病是本流程的『輸出』不是『輸入』。",
+    "intervention": "七白散七味藥的活性化合物集合(compound pool,集合層級而非單一化合物)",
+    "comparison": "泛靶點背景分布(promiscuous-target background) —— 反向流程特有的對照組:一個適應症要算數,必須顯著優於『任何抗發炎方都會命中』的背景",
+    "outcome": "候選適應症清單 + 理據等級(A 已知 / B 有機轉理據 / C in-silico 假設 / D 已刷除),非 cytokine",
+    "outcome_note": "母 session 五個 config 的 O 都是 cytokine/pathway。本 session 的 cytokine 是中間變數不是終點。",
+    "setting": "公開資料庫(PubChem/ChEMBL/Open Targets)+ 已發表文獻;in-vitro 與 in-vivo 機轉層",
+    "timeframe": "2000-2026"
+  },
+
+  "frozen_criteria": {
+    "_note": "以下所有判準於 Step 0 凍結,在看到任何資料前定案。無 GT 的探索性分析,紀律唯一來源是事前承諾。任何後續修改須明文記錄(見 risk_register.R6),不得靜默調整。",
+
+    "promiscuous_target": {
+      "definition": "關聯到極多疾病的靶點;抑制它幾乎對所有發炎疾病都『有關』,因此對『這個方特別適合治什麼』零鑑別力",
+      "rule": "雙軌,任一觸發即標記為泛靶點",
+      "track_A_absolute": {
+        "metric": "Open Targets 該靶點的關聯疾病數",
+        "threshold": 300,
+        "operator": ">",
+        "rationale": "客觀可查,不依賴主觀名單"
+      },
+      "track_B_prior": {
+        "metric": "預先列名的已知泛發炎節點",
+        "list": ["TNF", "IL6", "IL1B", "NFKB1", "RELA", "STAT3", "PTGS2", "NOS2", "MAPK1", "MAPK3", "AKT1", "TP53", "CASP3"],
+        "frozen": true,
+        "rationale": "防禦 A 軌在資料抓取失敗時失守",
+        "stat3_deliberate_inclusion": "STAT3 列入泛靶點是刻意的,且代價明確:母 session 最得意的『STAT 家族共通標靶』跨藥材假說(白芷 Phellopterin 抑 STAT3 + 白朮 ATL III 下調 pSTAT6)因此無法單獨支撐任何新適應症。若不這樣做,STAT3 會把數十種 STAT3 相關疾病(癌症/自體免疫/纖維化)全拉進候選,產出華麗但無意義的表。同一條證據在正向脈絡(已知是皮膚病,問哪味藥打得中)有效,在反向脈絡(問能治什麼病)是雜訊源。"
+      }
+    },
+
+    "indication_survival": {
+      "_note": "候選適應症須滿足至少一條方可存活至 Step 5;僅靠泛靶點單點命中一律刷除",
+      "S1_specific_target": {
+        "condition": "命中該病 >=1 個非泛靶點靶點,且 Open Targets association score >= 0.3",
+        "threshold": 0.3
+      },
+      "S2_multi_compound": {
+        "condition": ">=3 個不同化合物命中該病同一條致病軸(即使個別是泛靶點 —— 協同性本身是訊號)",
+        "threshold": 3
+      },
+      "S3_cross_herb": {
+        "condition": ">=2 味不同藥材的化合物命中該病,且須落在特異靶點上",
+        "threshold": 2,
+        "rationale": "呼應母 session 的跨藥材假說邏輯"
+      },
+      "on_rejection": "記入 D 級並附刷除理由,不做靜默截斷(no silent truncation)"
+    },
+
+    "internal_validity_check": {
+      "_note": "本 session 唯一的客觀效度錨點(因無 GT)。門檻事前定死,跑完不得放寬。",
+      "control_indications": ["atopic dermatitis", "psoriasis", "acne vulgaris"],
+      "control_source": "母 session Task A 已證,且母 session 已證五味藥對這三病有 MoA 理據",
+      "pass": "3/3 進入 A/B 級 → 正常繼續",
+      "partial": "2/3 進入 → 繼續,但 step6 須專節說明漏掉者的原因",
+      "fail": "<=1/3 進入 → 方法失效,停止產出適應症建議,改寫失敗分析報告",
+      "fail_threshold": 1
+    },
+
+    "compound_inclusion": {
+      "_note": "反向流程第一個雜訊入口。照單全收會混入無藥理活性的植化學成分(醣類/常見脂肪酸),其靶點全是代謝酵素,產生大批假適應症。",
+      "include_if_any": {
+        "C1_literature": "有該化合物的藥理/活性文獻(非僅成分鑑定)",
+        "C2_chembl": "ChEMBL 有 >=1 筆 bioactivity 紀錄",
+        "C3_inherited": "母 session 已建的核心化合物"
+      },
+      "exclude": "僅出現於成分分析(phytochemical profiling)而無任何活性紀錄者",
+      "on_exclusion": "記入 excluded_compounds 並附理由,不靜默丟棄"
+    },
+
+    "evidence_separation": {
+      "_note": "紅線同母 session REPORT_layer3_docking.md §5",
+      "measured": "ChEMBL/文獻實測活性 → 證據欄",
+      "predicted": "SwissTargetPrediction 等預測靶點 → 假設欄,標記 'in-silico 假設,待實驗'",
+      "rule": "兩者分欄不混寫;預測絕不進已驗證欄"
+    }
+  },
+
+  "queries": {
+    "_note": "與母 session 的結構差異:母 session 的 5 條 query 是主引擎(search→screen→fulltext 全靠它);本 session Step 1-3 是資料庫驅動(PubChem/ChEMBL/Open Targets),query 僅在兩處用到。故此處按用途分組,不寫死通用 5 條。",
+
+    "stage1_compound_discovery": {
+      "purpose": "Step 1 補漏 —— 白附子/細辛無現成化合物清單(母 session 從未跑過這兩味)",
+      "queries": [
+        {
+          "id": "C-BFZ-1",
+          "herb": "白附子",
+          "query": "\"Typhonium giganteum\" AND (constituent OR compound OR phytochemical OR isolation)",
+          "rationale": "成分鑑定 —— 建化合物池"
+        },
+        {
+          "id": "C-BFZ-2",
+          "herb": "白附子",
+          "query": "\"Typhonium giganteum\" AND (anti-inflammatory OR pharmacology OR bioactivity OR cytokine)",
+          "rationale": "藥理活性 —— 過納入門檻 C1"
+        },
+        {
+          "id": "C-XX-1",
+          "herb": "細辛",
+          "query": "(\"Asarum heterotropoides\" OR \"Asarum sieboldii\" OR Asarum) AND (constituent OR compound OR essential oil OR phytochemical)",
+          "rationale": "成分鑑定;細辛多品種,查詢須涵蓋"
+        },
+        {
+          "id": "C-XX-2",
+          "herb": "細辛",
+          "query": "(asarone OR \"Asarum\") AND (anti-inflammatory OR pharmacology OR bioactivity OR mechanism)",
+          "rationale": "藥理活性"
+        },
+        {
+          "id": "C-XX-SAFETY",
+          "herb": "細辛",
+          "query": "Asarum AND (\"aristolochic acid\" OR nephrotoxicity OR hepatotoxicity OR safety OR toxicity)",
+          "rationale": "強制安全性查詢 —— 對應 herbs[].safety_flag=MANDATORY,不可略過"
+        },
+        {
+          "id": "C-EXPAND",
+          "herb": "五味已建藥材",
+          "query": "<herb_latin> AND (constituent OR \"active compound\" OR phytochemical) NOT review",
+          "rationale": "模板 —— 逐味擴充母 session 只建了 1-2 個化合物的池"
+        }
+      ]
+    },
+
+    "stage5_pathogenesis_backing": {
+      "purpose": "Step 5 對存活候選適應症跑正向 pathogenesis 背書",
+      "queries_predefined": false,
+      "reason": "候選疾病要 Step 3-4 跑完才知道,無法預先寫死。假裝現在就能寫出是自欺。",
+      "template": "<disease> AND (pathogenesis OR immunopathology) AND (<hit_target> OR cytokine) AND (cell OR mechanism)",
+      "executor": "mechanism-mapper skill, pathogenesis mode",
+      "rule": "每條致病軸須附 PMID(同母 session 紀律)"
+    }
+  },
+
+  "asset_classification": {
+    "_note": "沿用母 session PLAN_reconstruct_ground_truth.md §1 的 C1/C2/C3 紀律,但對象不同:母 session 分類 GT 文件內容,本 session 分類產出",
+    "C1_public_reconstructible": ["化合物-靶點-疾病關聯(公開資料庫 + 文獻)", "白附子/細辛的化合物藥理"],
+    "C2_public_non_academic": ["適應症的市場/競品/專利狀態 —— 本 session OUT"],
+    "C3_private": ["七白散配方比例/炮製/劑量", "「白附子/細辛作賦形劑」的配方決策"],
+    "boundary_note": "白附子/細辛的『配方角色』是 C3(不重建),但『化合物藥理』是 C1(照跑)。母 session 把兩者綁定而整味排除,PLAN §三 修正此點。"
+  },
+
+  "risk_register": {
+    "R1": {"risk": "泛靶點淹沒", "trigger": "Step 3 候選 > 100 個", "response": "雙軌判準;若仍 >100,收緊 S1 閾值至 0.5 並記錄"},
+    "R2": {"risk": "白附子/細辛化合物資料稀缺", "trigger": "Step 1 該兩味 < 3 個合格化合物", "response": "誠實記為資料缺口,不用近緣種或屬級資料頂替(會製造假精確)"},
+    "R3": {"risk": "ChEMBL 對中藥化合物查無紀錄", "trigger": "母 session 已預警(REPORT_layer3_docking.md §1)", "response": "落到 SwissTargetPrediction 預測欄,分欄標記不混入實測"},
+    "R4": {"risk": "Open Targets 無直接靶點→疾病端點", "trigger": "Step 3 技術阻塞", "response": "改用 target-disease association 查詢後聚合;仍不通則記為技術限制並改用 KEGG/DisGeNET"},
+    "R5": {"risk": "內部效度檢查失敗", "trigger": "<=1/3 對照適應症進 A/B 級", "response": "按 internal_validity_check.fail 停止產出建議,改寫失敗分析(預先承諾,非失敗藉口)"},
+    "R6": {"risk": "執行者事後放寬判準", "trigger": "任何『這個雖是泛靶點但很有趣所以留下』的念頭", "response": "判準已凍結;Step 4 若真要改須明文記錄改動與理由,不得靜默修改。無 GT 分析最大偏誤來源是執行者本人。"}
+  },
+
+  "scope": {
+    "in": ["七味藥化合物池", "靶點譜(實測+預測分欄)", "候選適應症生成", "泛靶點過濾", "機轉背書", "分級總表"],
+    "out": ["docking 實跑(除非另行要求)", "臨床試驗設計", "劑量/PK/生體可用率", "複方配伍理論", "市場分析"],
+    "hard_limit": "本 session 輸出『值得研究的方向』,非『可以拿來治病』。機轉層適應症假設,不是臨床建議。"
+  },
+
+  "deliverables": {
+    "step0": ["step0_session_config.json", "step0_design_notes.md"],
+    "step1": ["step1_compound_pool.md", "data/compounds.json"],
+    "step2": ["step2_target_space.md", "data/targets.json"],
+    "step3": ["step3_candidate_indications.md", "data/indications.json"],
+    "step4": ["step4_filtered_shortlist.md"],
+    "step5": ["step5_moa_disease_crosswalk.md"],
+    "step6": ["step6_indication_landscape.md"],
+    "step7_optional": ["paper_outline.md"]
+  },
+
+  "checkpoints": {
+    "CP0": {"after": "step0", "gate": "使用者核准凍結判準(特別是泛靶點名單含 STAT3 的取捨)", "status": "pending"},
+    "CP1": {"after": "step1", "gate": "化合物池覆蓋度,特別是新跑的白附子/細辛", "status": "pending"},
+    "CP2": {"after": "step4", "gate": "過濾強度是否合理(過鬆=雜訊淹沒;過嚴=潛能被砍)", "status": "pending"}
+  }
+}

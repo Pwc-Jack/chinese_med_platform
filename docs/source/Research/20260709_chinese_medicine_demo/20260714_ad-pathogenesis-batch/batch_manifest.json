@@ -1,0 +1,86 @@
+{
+  "session_id": "20260714_ad-pathogenesis-batch",
+  "run": "A",
+  "run_label": "Pathogenesis / 致病機轉",
+  "date": "2026-07-14",
+  "overall_status": "complete",
+  "checkpoint_model": "researcher (使用者本人) 依序確認 Batch 0-6,每個 Batch 都是檢查點",
+  "batches": [
+    {
+      "batch": 0,
+      "title": "Config / PICO",
+      "status": "complete",
+      "files": ["batch0_config.json", "batch0_config.md"],
+      "checkpoint_note": "研究範疇定義:疾病錨點、PICO、四象限起點清單"
+    },
+    {
+      "batch": 1,
+      "title": "Open Targets 骨架 (L0)",
+      "status": "complete",
+      "files": ["batch1_opentargets.json", "batch1_opentargets.md"],
+      "checkpoint_note": "3,207 個關聯靶點,即時拉取,與上一輪(20260630)一致"
+    },
+    {
+      "batch": 2,
+      "title": "Pathway 庫 (L1: KEGG+Reactome+WikiPathways)",
+      "status": "complete",
+      "files": ["batch2_pathways.json", "batch2_pathways.md"],
+      "checkpoint_note": "17 條通路;WikiPathways API 不可用(已知限制,不阻塞)"
+    },
+    {
+      "batch": 3,
+      "title": "證據增補 (L3: STRING+GWAS+文獻)",
+      "status": "complete",
+      "files": ["batch3_evidence.json", "batch3_evidence.md"],
+      "checkpoint_note": "2,201 筆 GWAS 關聯;IL7R STRING degree 全網第 3"
+    },
+    {
+      "batch": 4,
+      "title": "競品層 (L4: ChEMBL+專利+MoA方向)",
+      "status": "complete",
+      "files": ["batch4_competitive.json", "batch4_competitive.md"],
+      "checkpoint_note": "199 個 AD 適應症藥物;The Lens 專利 API 不可用,退 ChEMBL 代理;OVOL1 超出 top-80 查詢範圍未涵蓋"
+    },
+    {
+      "batch": 5,
+      "title": "6 維 Ranking + 知識圖譜 (L5)",
+      "status": "complete",
+      "files": ["batch5_ranking.json", "batch5_ranking.md", "batch5_knowledge_graph.canvas"],
+      "checkpoint_note": "榜首 IL6R/IL2/FLG/IL13/IL7R;OVOL1 超出 top-150 評分窗口,無 composite 分數(已知缺口)"
+    },
+    {
+      "batch": 6,
+      "title": "Research Agent (search→screen→export→fulltext→sota→機轉表)",
+      "status": "complete",
+      "files": [
+        "batch6_search_queries.md", "batch6_raw_papers.json",
+        "batch6_screening_results.md", "batch6_shortlist.json",
+        "batch6_references_apa.md", "batch6_citation_keys.md", "batch6_references.bib",
+        "batch6_full_text/", "batch6_sota_review.md",
+        "batch6_mechanism_map.json", "batch6_mechanism_map.md",
+        "batch6_knowledge_graph.canvas"
+      ],
+      "checkpoint_note": "347+24 篇篩選(含跨區塊校準稽核與去重複)→ 199 篇納入 → 15 篇全文(80% 取得率)→ 50 列 PMID 可追溯機轉 + 8 項 beyond-scope 發現 + 5 項誠實缺口(OVOL1/INPP5D/IL18R1/CYP24A1/IL7R 效應端)"
+    }
+  ],
+  "final_deliverable": {
+    "file": "knowledge_system/body/B_draft_AD_pathogenesis_pathway_v2.md",
+    "status": "content-complete, awaiting_professional_review",
+    "promotable_to_20_Knowledge": false,
+    "promotion_blocked_reason": "標準專案規範:AI 產出的領域宣稱知識卡需經專業人士驗證才能 promote,見 memory: feedback-professional-review-before-promotion"
+  },
+  "known_gaps": [
+    {"item": "OVOL1", "gap": "落在 Open Targets top-150 評分窗口外,Batch 5 無 composite 分數;Batch 6 機轉表僅 1 條薄弱機轉宣稱"},
+    {"item": "INPP5D", "gap": "僅小鼠功能研究(非皮膚特異)+ GWAS locus,無人類 AD 特異機轉數據"},
+    {"item": "IL18R1", "gap": "證據指向 IL-18 配體與 IL18RAP locus,非受體鏈本身的直接機轉證據"},
+    {"item": "CYP24A1", "gap": "維生素 D 代謝酶,因果方向未解決,不完全符合細胞×細胞激素框架"},
+    {"item": "IL7R 效應端", "gap": "遺傳證據強,但無論文直接量測其驅動的特定細胞激素分泌事件"},
+    {"item": "專利維度 (D6)", "gap": "The Lens API token 不可用,退 ChEMBL max_phase 代理"},
+    {"item": "WikiPathways", "gap": "Legacy web API 回傳 404,KEGG+Reactome 已足夠覆蓋"}
+  ],
+  "next_actions": [
+    "使用者確認 Run A 全部 Batch 0-6 內容",
+    "啟動 Run B (作用機轉 MoA) — 相同 Batch 0-6 命名規則,對象為現有 AD 核准藥物",
+    "待專業審查通過後,promote B_draft_AD_pathogenesis_pathway_v2.md 進 20_Knowledge/40-Body/"
+  ]
+}

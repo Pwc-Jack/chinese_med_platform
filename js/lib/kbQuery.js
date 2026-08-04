@@ -39,6 +39,24 @@ export const CLAIM_TYPE_LABEL = {
   methodological: '方法論', empirical: '實測', theoretical: '理論', hypothetical: '假說',
 };
 
+// 短標籤：Point 取括號內中文、其餘取冒號後主體。
+// 放在這裡而不是 kbGraph.js —— 它是純粹的卡片顯示輔助，圖譜、卡片版面、
+// 查詢結果三邊都在用，掛在圖譜模組上會讓 kbGroups.js 跟 kbGraph.js 形成循環匯入。
+export function shortLabel(c) {
+  if (!c) return '—';
+  const num = (c.id.match(/^([A-Za-z]+\d+)/) || [, c.id])[1];
+  let t = c.h1 || c.name || c.id;
+  const paren = t.match(/[(（]([^)）]*[一-鿿][^)）]*)[)）]\s*$/);
+  if (paren) t = paren[1];
+  else {
+    const colon = t.match(/^[^:：]{1,12}[:：]\s*(.+)$/);
+    if (colon) t = colon[1];
+  }
+  t = t.replace(/[(（][^)）]*[)）]/g, '').trim();
+  if ([...t].length > 11) t = [...t].slice(0, 10).join('') + '…';
+  return `${num} ${t}`;
+}
+
 // ---------- 鄰接（供圖譜與 ego 子圖用）----------
 export const ADJ = new Map(CARDS.map((c) => [c.id, new Set()]));
 for (const e of EDGES) {

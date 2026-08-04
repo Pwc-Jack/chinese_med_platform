@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PLAN_withReasonsAndReference.md</title>
+<style>:root{--brand:#d04a02;--bg:#f5f4f2;--surface:#fff;--surface-2:#faf9f8;--border:#e8e6e3;
+  --border-strong:#d1cecb;--neutral-bg:#f0efed;--text:#2d2d2d;--text-2:#545454;--text-3:#8c8c8c;
+  --mono:"SF Mono","JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);line-height:1.6;
+  font-family:"Inter","PingFang TC","Microsoft JhengHei","Noto Sans TC",system-ui,sans-serif}
+header{background:var(--surface);border-bottom:1px solid var(--border);padding:14px 24px;
+  display:flex;align-items:center;gap:16px;flex-wrap:wrap;position:sticky;top:0;z-index:5}
+.tag{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--text-3)}
+h1.fname{margin:2px 0 0;font-size:17px;font-weight:650;word-break:break-all}
+.path{font-size:12px;color:var(--text-3);word-break:break-all;margin-top:3px}
+.spacer{margin-left:auto}
+a.btn,button.btn{display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:7px;
+  background:var(--brand);color:#fff;text-decoration:none;font-size:13px;font-weight:550;
+  white-space:nowrap;border:none;cursor:pointer;font-family:inherit}
+.seg{display:flex;border:1px solid var(--border-strong);border-radius:7px;overflow:hidden}
+.seg button{background:var(--surface);color:var(--text-2);border:none;padding:7px 14px;
+  font-size:13px;font-family:inherit;cursor:pointer}
+.seg button+button{border-left:1px solid var(--border)}
+.seg button.on{background:var(--brand);color:#fff}
+main{padding:28px 24px 64px;max-width:960px;margin:0 auto}
+.note{background:#fdf2e0;border:1px solid #f3d9a8;color:#8a5a00;border-radius:8px;
+  padding:11px 15px;font-size:13px;margin-bottom:18px}
+
+/* 原始碼檢視 */
+pre.raw{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:20px;
+  overflow-x:auto;font-size:12.5px;line-height:1.65;white-space:pre-wrap;word-break:break-word;
+  font-family:var(--mono)}
+
+/* 閱讀檢視（比照 app 的 .md-body） */
+.md-body{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:32px 36px}
+.md-body>:first-child{margin-top:0}
+.md-body h1{font-size:23px;margin:22px 0 10px}
+.md-body h2{font-size:18px;margin:22px 0 8px;padding-bottom:6px;border-bottom:1px solid var(--border)}
+.md-body h3{font-size:15.5px;margin:18px 0 6px}
+.md-body h4,.md-body h5,.md-body h6{font-size:14px;margin:14px 0 4px}
+.md-body p{margin:0 0 11px;color:var(--text-2)}
+.md-body ul,.md-body ol{margin:8px 0 12px;padding-left:24px;color:var(--text-2)}
+.md-body li{margin:4px 0}
+.md-body blockquote{border-left:3px solid var(--border-strong);margin:12px 0;padding:8px 16px;
+  color:var(--text-3);background:var(--surface-2);border-radius:0 8px 8px 0}
+.md-body hr{border:none;border-top:1px solid var(--border);margin:22px 0}
+.md-body a{color:var(--brand);text-decoration:underline}
+.md-body code{font-family:var(--mono);font-size:.88em;background:var(--neutral-bg);
+  padding:1px 5px;border-radius:4px}
+.md-body pre.code-block{background:#0f1729;color:#e6edf7;padding:14px 16px;border-radius:8px;
+  overflow:auto;font-family:var(--mono);font-size:12px;margin:12px 0;line-height:1.6}
+.md-body pre.code-block code{background:none;padding:0;color:inherit}
+.md-body .table-wrap{overflow-x:auto;margin:12px 0}
+.md-body table.tbl{width:100%;border-collapse:collapse;font-size:13px}
+.md-body table.tbl th,.md-body table.tbl td{border:1px solid var(--border);padding:7px 11px;
+  text-align:left;vertical-align:top}
+.md-body table.tbl th{background:var(--surface-2);font-weight:600;white-space:nowrap}
+.md-body table.tbl tr:nth-child(even) td{background:#fcfcfb}
+
+/* 兩種檢視切換 */
+body:not(.raw-mode) #raw{display:none}
+body.raw-mode #read{display:none}
+
+ul.files{list-style:none;padding:0;margin:0;background:var(--surface);
+  border:1px solid var(--border);border-radius:10px;overflow:hidden}
+ul.files li{border-bottom:1px solid var(--border)}
+ul.files li:last-child{border-bottom:none}
+ul.files a{display:flex;gap:12px;padding:11px 18px;text-decoration:none;color:var(--text);font-size:13.5px}
+ul.files a:hover{background:var(--bg)}
+ul.files .sz{margin-left:auto;color:var(--text-3);font-size:12px}</style>
+</head>
+<body>
+<header><div>
+      <div class="tag">來源檔案 · 21.7 KB</div>
+      <h1 class="fname">PLAN_withReasonsAndReference.md</h1>
+      <div class="path">Research/20260709_chinese_medicine_demo/20260714_ad-pathogenesis-batch</div>
+    </div><div class="spacer"></div><div class="seg">
+      <button id="t-read" class="on" type="button">閱讀</button>
+      <button id="t-raw" type="button">原始碼</button>
+    </div><a class="btn" href="PLAN_withReasonsAndReference.md" download>下載原始檔</a></header>
+<main>
+<div id="read" class="md-body"><hr><p>test_purpose: |<br>  v2(2026-07-15 second pass):使用者澄清這份 PLAN 是給合作方審閱、甚至可能要求修改的文件——<br>  但 PLAN 核准之後,執行端只會照著跑,合作方接下來看到的下一份文件就是 paper outline,中間不會逐步互動。<br>  所以這份文件的角色不是「客戶端 DP 互動畫面的簡化版」,而是「合作方核准前要能看懂、能挑戰、能信服的完整計畫書」——<br>  要比 v1 更詳細,每個步驟的證據要有真實文獻/資料庫佐證,並且新增兩塊 v1 沒有的內容:<br>  (1) 為什麼整條 pipeline 要拆成這 11 個步驟(整體架構理由,不是逐步散講);<br>  (2) 每個用到量化公式的步驟,把實際公式列出來,而不是只用白話帶過。<br>source_plan: ../PLAN.md<br>based_on_spec: ../../../../docs/02_System/Pathway_Pipeline_Frontend_IO_Spec.md（v0.2 §6.4）<br>stage_naming_source: 同上文件 §1「流程階段總覽」表(客戶友善命名沿用,不重新發明)<br>status: draft — test run v2, 待確認合作方是否可以直接拿這份去審閱/修改<br>generated: 2026-07-15</p><hr><h1>異位性皮膚炎 — 這份研究是怎麼做出來的</h1><blockquote>這頁說明我們怎麼從「異位性皮膚炎(AD)」這個疾病名稱,一步步找出最值得優先研究的致病標的,以及每一步為什麼要這樣做、根據什麼。全部 11 個步驟,分成兩大階段:<strong>第一階段(步驟 1–5)</strong>用公開資料庫建立標的排行榜,<strong>第二階段(步驟 6–10)</strong>針對排行榜選出的標的,回到原始文獻確認實際的致病機轉。第一階段做完會停下來讓您選要深入研究的方向,不會自動往下跑。<br><br>本文件經核准後,執行端會照計畫執行,<strong>不會在中途逐步跟您互動確認</strong>——下一次您看到的產出會是最終的 paper outline。所以這份計畫書必須在事前就講清楚每一步在做什麼、為什麼這樣做、根據什麼證據,讓您現在就能判斷要不要修改,而不是等執行完才發現方向不對。</blockquote><hr><h2>為什麼是這 11 個步驟?(整體架構的理由,不是逐步拼湊)</h2><p>這條 pipeline 的形狀不是我們隨意設計的,是兩個既有基礎疊出來的:</p><p><strong>1. 步驟 1–5 評估的「六個面向」,直接對應公司既有的藥物開發框架</strong>。我們的《台灣藥物開發工作流程說明書》把 Drug Discovery 拆成八個步驟,其中第一步「Target Identification and Validation(靶點識別與驗證)」明確定義了一個標的要被判定「值得開發」,必須評估:<strong>causal relevance(因果關聯)、human relevance(人類證據)、druggability(可成藥性)、assay ability(可檢測性,這裡用網絡中心性代理)、safety liability(安全風險)、競品差異化</strong>——這六項就是步驟 5 六維評分卡的 D1–D6,不是另外發明的框架,是把公司既有文件的評估標準轉成可量化的公式。</p><p><strong>2. 兩階段的分法(先資料庫、後文獻),來自對「目標識別」這個領域現有方法論的系統性文獻回顧</strong>。我們在另一個 session(<code>Research/20260610_target-identification-validation/</code>)完整跑過一輪 9 步驟的學術文獻回顧,系統性搜尋並整理了這個領域現有的五類主流方法:遺傳學導向驗證(孟德爾隨機化)、功能基因體(CRISPR screen)、<strong>證據整合平台</strong>(如 Open Targets)、AI/網絡生物學、以及 GWAS 目錄基礎資料。這次的步驟 1–5 就是「證據整合平台」與「GWAS 目錄」這兩類方法的具體落地;步驟 6–10 (回文獻確認機轉)則是回應那次文獻回顧發現的一個明確缺口——<strong>資料庫排序能告訴你「這個標的統計上顯著」,但無法告訴你「細胞層級實際發生了什麼」,這兩件事需要不同的方法論</strong>,所以拆成兩個階段而不是全部塞進一次資料庫查詢。</p><p><strong>3. 為什麼「因果關聯(D1)」權重最高(30%,是六維裡最高的)</strong>:這不是我們主觀認定遺傳證據比較重要,而是有一個具體、可引用的量化理由——King, Davis &amp; Degner (2019, 延續 Nelson et al. 2015 的先驅研究)回溯分析已獲批藥物,發現<strong>有人類遺傳證據支持的藥物標的,臨床試驗成功與最終獲批的機率,大約是沒有遺傳證據支持標的的兩倍</strong>。這是整個「先看遺傳證據」這個做法在業界最常被引用的量化正當化,Open Targets 平台本身也把這個結論編碼進它的證據加權設計裡。</p><hr><h2>第一階段:建立標的排行榜(資料庫驅動)</h2><h3>步驟 1 — 建立疾病相關基因/標靶總表</h3><p><strong>做什麼</strong>:把目前公開資料庫裡,所有跟異位性皮膚炎有關聯證據的基因/蛋白質(我們稱為「標的」)都列出來,每一個都附上證據強度分數。</p><p><strong>為什麼要這步</strong>:與其憑印象猜「哪個基因跟 AD 有關」,不如先看全貌——這次總共找到 <strong>3,207 個</strong>有關聯證據的標的。這個數字本身也有用:它告訴我們 AD 是一個牽涉很廣的疾病,不是單一基因就能解釋,後面的排序就是要從這 3,207 個裡面找出最值得先做的。</p><p><strong>參考依據</strong>:資料來自 <strong>Open Targets</strong>——這是一個整合了遺傳學研究、臨床文獻、基因表現量、動物實驗等約 20 種證據來源,並用加權調和平均統一給每個「疾病-基因」關聯打分數的公開資料庫,是目標識別領域公認的起點資料庫,而非我們自己發明的評分。原始論文:Ochoa D, et al. "Open Targets Platform: supporting systematic drug–target identification and prioritisation." <em>Nucleic Acids Research</em>(2021,平台持續更新版本見 2022、2025 後續論文)。</p><p><strong>這次實際結果</strong>:3,207 個關聯標的,即時向資料庫拉取,分數與兩週前(6/30)另一輪重跑結果一致,確認不是複製舊資料。</p><hr><h3>步驟 2 — 建立訊號路徑地圖</h3><p><strong>做什麼</strong>:把上一步的基因分門別類,看它們各自屬於哪一條「訊號傳遞路徑」(pathway)——例如「JAK-STAT」這條路徑就是很多免疫細胞激素傳遞訊號進細胞核的共同路線。</p><p><strong>為什麼要這步</strong>:單看一個基因的分數容易見樹不見林。用路徑分組後,我們能看出 AD 其實是由<strong>幾條主軸</strong>(免疫發炎、皮膚屏障、癢覺神經、先天免疫)交織而成,而不是零散的基因清單——這對後面判斷「這個標的重不重要」很關鍵:一個基因如果剛好卡在好幾條核心路徑的交會點,通常比孤立的基因更重要。</p><p><strong>參考依據</strong>:路徑資料主要來自 <strong>KEGG</strong>(業界最通用的訊號路徑資料庫,原始論文:Kanehisa M, Goto S. "KEGG: Kyoto Encyclopedia of Genes and Genomes." <em>Nucleic Acids Research</em> 28, 27–30, 2000,是分子生物學領域被引用最多次的資料庫論文之一),並用 <strong>Reactome</strong> 補上 KEGG 沒收錄但對 AD 很重要的「皮膚屏障角質化」路徑——這是我們核對後發現的一個資料庫盲點,特別記錄下來避免漏掉。</p><p><strong>這次實際結果</strong>:17 條核心路徑(KEGG 16 條 + Reactome 補 1 條)。</p><hr><h3>步驟 3 — 補充分子網絡與遺傳證據</h3><p><strong>做什麼</strong>:再加兩種獨立的證據:(a) 這些蛋白質彼此之間會不會互相作用、形成一個「網絡」,誰是網絡裡的樞紐;(b) 大規模人類基因體研究(比對成千上萬病人與健康人)有沒有直接指出這個基因跟 AD 相關。</p><p><strong>為什麼要這步</strong>:單一資料庫可能有盲點,用<strong>互相獨立</strong>的第二、第三種證據來源交叉確認,才不會因為某個資料庫的偏誤而誤判。如果一個標的同時被「資料庫關聯分數」「網絡樞紐地位」「大規模人類遺傳研究」三個獨立來源都指向,可信度遠高於只有一個來源支持。</p><p><strong>參考依據</strong>:蛋白質網絡來自 <strong>STRING</strong>(蛋白質交互作用領域最常用的資料庫,原始論文:Szklarczyk D, et al. "The STRING database in 2023." <em>Nucleic Acids Research</em> 51(D1), D638–D646, 2023, DOI: 10.1093/nar/gkac1000);人類遺傳證據來自 <strong>GWAS Catalog</strong>(全球基因體關聯研究的官方彙整目錄,原始論文:Sollis E, et al. "The NHGRI-EBI GWAS Catalog: knowledgebase and deposition resource." <em>Nucleic Acids Research</em>,2023)。</p><p><strong>這次實際結果</strong>:GWAS Catalog 命中 2,201 筆 AD 相關的基因體關聯;白地標的 IL7R 在蛋白質網絡裡的連結數排全網第 3 高——這是三重獨立證據交叉確認的一個具體例子。</p><p><strong>公式(這一步實際算出來的兩個分數)</strong>:</p><ul><li><strong>D1 因果關聯分數</strong> = 0.6 × (Open Targets 遺傳關聯分數) + 0.4 × norm(GWAS 命中次數)</li><li><strong>D4 網絡中心性分數</strong> = norm(STRING degree,即這個標的連到幾個其他 AD 相關標的)</li><li>其中 <code>norm(v) = clamp((v − 該指標最小值) / (該指標最大值 − 最小值), 0, 1)</code>,把不同量綱的指標統一縮放到 0–1 之間,才能加權合併。</li><li>D1 用「0.6 遺傳關聯 + 0.4 GWAS 命中」而非只看單一來源,是因為 Open Targets 的遺傳關聯分數本身已經是多研究整合過的,GWAS Catalog 命中次數則是額外一層獨立驗證,兩者加權合併比單看一個更穩健。</li></ul><blockquote>⚠️ <strong>目前的已知限制</strong>:這一步現有的遺傳資料只有「命中次數」的統計,還沒有拉到每一筆關聯背後更細的變異位點資訊(哪個 DNA 位置、跟哪個表現型有關),所以現階段還無法畫出您想看的「GWAS 關係圖」——這是下一輪要補的資料。</blockquote><hr><h3>步驟 4 — 分析現有藥物競爭態勢</h3><p><strong>做什麼</strong>:查每個標的目前有沒有已經上市或正在臨床試驗的藥物,開發到哪個階段。</p><p><strong>為什麼要這步</strong>:同樣證據強度的兩個標的,如果一個已經有好幾個藥物上市、一個完全沒有藥物開發過,策略意義完全不同——前者是「紅海」(競爭激烈但風險較低),後者是「白地」(可能是先行者機會,但也可能是有難度所以沒人做)。這步是把「值不值得做」從純粹的生物學證據,加上「有沒有人已經在做」的商業視角。</p><p><strong>參考依據</strong>:藥物開發階段資料來自 <strong>ChEMBL</strong>(生物活性與藥物資料的公開資料庫,原始論文:Zdrazil B, et al. "The ChEMBL Database in 2023." <em>Nucleic Acids Research</em> 52(D1), D1180–D1192, 2024);專利擁擠度原本計畫另外查專利資料庫,這次因為存取權限問題暫時無法取得,改用「已上市藥物數量」當代理指標——這點在報告裡會誠實標註,不會假裝有做到。</p><p><strong>這次實際結果</strong>:查到 199 個已核准用於 AD 的藥物,用來判斷每個標的的競爭擁擠程度。</p><p><strong>公式(這一步實際算出來的三個分數)</strong>:</p><ul><li><strong>D3 可成藥性分數</strong> = 1.0(若小分子藥與抗體藥兩種開發路徑皆可行)/ 0.6(僅一種可行)/ 0.1(兩種皆不可行)</li><li><strong>D5 安全風險分數(反向計分)</strong> = 1 − norm(該標的的安全警示旗標數量)——旗標越多分數越低</li><li><strong>D6 競品差異化分數(反向計分)</strong> = 依 AD 臨床開發階段對照表:完全無藥 = 1.0、一期 = 0.8、二期 = 0.6、三期 = 0.35、已上市 = 0.15——已上市代表最擁擠、扣分最多</li><li>D5、D6 刻意用反向計分,是要讓「安全疑慮多」「已經很擁擠」的標的自動被壓低分數,而不是需要人工事後篩掉。</li></ul><hr><h3>步驟 5 — 產出標靶優先順序清單</h3><p><strong>做什麼</strong>:把前面四步的證據,依六個面向(致病關聯性、人類證據強度、藥物可開發性、網絡重要性、安全風險、市場競爭度)加權算出一個總分,排出三份榜單:<strong>綜合榜</strong>(整體最平衡)、<strong>驗證度榜</strong>(證據最扎實,適合穩健跟進)、<strong>白地榜</strong>(有證據但還沒人做,適合搶先卡位)。</p><p><strong>為什麼要這步</strong>:如果每個面向平均給分,「完全沒藥物競爭」這一項很容易把冷門、證據其實不強的標的推到頂端(因為它自動拿滿分)。所以我們刻意讓「致病關聯性」佔比最高(30%),「市場競爭度」跟「安全風險」故意採<strong>反向計分</strong>(競爭越激烈、風險越高,分數倒扣越多)——這保證榜單前段是「證據夠硬」的標的,不是「剛好沒人做」的冷門標的。</p><p><strong>參考依據</strong>:六個評分面向的設計對應公司《台灣藥物開發工作流程說明書》Drug Discovery 第一步驟定義的六項標的評估角度(見文件開頭「為什麼是這 11 個步驟」);權重設計(D1 因果關聯佔比最高)的量化依據是 King, Davis &amp; Degner (2019, <em>Are drug targets with genetic support twice as likely to be approved?</em>,延續 Nelson MR, et al. "The support of human genetic evidence for approved drug indications." <em>Nature Genetics</em> 47, 856–860, 2015)——有遺傳證據支持的標的獲批機率約為無支持者的兩倍。</p><p><strong>公式(把六個分數合併成三份榜單)</strong>:</p><pre class="code-block"><code>綜合分     = 0.30×D1 + 0.15×D2 + 0.20×D3 + 0.10×D4 + 0.10×D5 + 0.15×D6
+
+驗證度分   = (D1 + D2 + D3 + D4) / 4
+            (只看證據硬不硬跟能不能開發,不管市場競爭——給「穩健跟進」策略用)
+
+白地分     = (0.5×D1 + 0.3×D2 + 0.2×D4) × D6
+            (證據強度加權後,再乘上「多沒人做」——只有兩者都高分才會排前面)</code></pre><p><strong>為什麼不是六個維度平均分配權重(每個都 1/6 ≈ 16.7%)</strong>:如果平權,「完全沒藥物競爭」(D6=1.0)這一項會自動把很多證據其實很薄弱、只是剛好冷門的標的推到榜單前段——這種標的與其說是「機會」,不如說是「沒人研究過」。把 D1(因果關聯)權重拉到 30%、D2+D3(人類證據+可成藥性)合計 35%,讓「證據夠不夠硬」主導排序,D5/D6(安全、競品)只扮演調節、修正的角色,而不是主導角色。</p><p><strong>這次實際結果</strong>:綜合榜前三名 IL6R / IL2 / FLG;白地榜點出 IL7R——同時有強遺傳證據、網絡樞紐地位、又完全沒有對應藥物,是這次分析裡最值得優先驗證的候選。</p><hr><h2>🔵 停下來,請您決定接下來要深入研究哪些標的</h2><p>到這裡,我們已經有一份有憑有據的候選清單,但<strong>還沒有回去讀原始論文確認實際的細胞層級機轉</strong>——那是第二階段要做的事,比較花時間,所以我們先讓您從清單裡挑要深入的方向,而不是每個標的都做一遍。</p><p><strong>這次您選定深入研究的標的</strong>:紅海(IL13、IL4R、IL31RA、JAK1/2、TYK2)、新興(TNFSF4/OX40L、IL1RL1/ST2、INPP5D、IL22)、白地(IL7R、IL6R、IL18R1、CYP24A1)、屏障(FLG、OVOL1)——涵蓋四種不同性質的標的,確保報告完整。</p><hr><h2>第二階段:回到文獻確認實際機轉(文獻驅動)</h2><h3>步驟 6–7 — 定義研究焦點,搜尋相關文獻</h3><p><strong>做什麼</strong>:針對您選定的標的,系統性搜尋 PubMed 等學術資料庫裡討論「哪種細胞、被什麼誘導、分泌什麼」這類機轉層級的論文。</p><p><strong>為什麼要這步</strong>:第一階段的資料庫分數能告訴您「這個標的跟 AD 有關聯」,但<strong>不能</strong>告訴您「這個標的實際上是透過哪種細胞、哪個訊號路徑造成傷害」——這個細胞層級的因果關係,只有原始文獻裡才有,資料庫不會直接給您。</p><p><strong>參考依據</strong>:搜尋沿用一個月前已經做過的系統性 4 資料庫搜尋結果(避免重複做同一件事浪費時間),這批文獻本身就是照學術文獻回顧的標準做法(多資料庫、去重複)產生的。</p><p><strong>這次實際結果</strong>:重複使用既有的 347 篇候選論文池。</p><hr><h3>步驟 8 — 篩選高品質文獻</h3><p><strong>做什麼</strong>:從候選論文裡篩掉不相關或品質不夠的,留下真正討論機轉細節的文獻。</p><p><strong>為什麼要這步</strong>:不是每篇搜尋到的論文都真的談機轉細節,有些只是提到關鍵字但內容其實不相關,或是研究方法不夠嚴謹。篩選確保後面深讀的都是真正有用的文獻,不浪費時間。</p><p><strong>參考依據</strong>:篩選標準是相關性、研究品質、時效性三個面向加權評分,不是憑感覺挑。</p><p><strong>公式</strong>:</p><pre class="code-block"><code>篩選分數 = 0.50×相關性(1–5分) + 0.30×研究品質(1–5分) + 0.20×時效影響力(1–5分)
+
+分數 ≥ 3.5 → 納入
+分數 3.0–3.49 → 邊緣,人工複核
+分數 &lt; 3.0 → 排除</code></pre><p>相關性權重最高(50%),是因為一篇論文再嚴謹、再新,如果內容根本不是在講這個標的的機轉,對報告就沒有價值——先確保「有沒有講對東西」,再看「講得好不好」「新不新」。</p><p><strong>品質控管</strong>:這次由 6 位獨立評分者分頭評分,事後發現各自的納入率從 32% 到 67% 不等,差距偏大,所以另外派了第 7 位評分者針對兩個極端組別重新完整評分、其餘組別抽樣覆核,確認差距來自論文內容本身(某組確實混入較多離題論文),而不是評分標準不一致——這一步是為了讓您能信任「347 篇裡選出 199 篇」這個數字不是隨意的。</p><p><strong>這次實際結果</strong>:347 篇裡篩出 199 篇納入;篩選過程中發現白地標的(IL7R 等)一開始搜尋到的文獻很少,所以另外多做了一輪針對性補充搜尋,確保白地標的的機轉也有文獻支持,不是空白。</p><hr><h3>步驟 9 — 取得文獻全文並深度分析</h3><p><strong>做什麼</strong>:把篩選出的重點論文,盡量取得完整全文(而非只看摘要),逐句找出「哪種細胞、被什麼誘導、分泌什麼」這樣的機轉描述。</p><p><strong>為什麼要這步</strong>:論文摘要通常只講結論(例如「這個化合物有抗發炎效果」),真正的機轉細節(例如「透過抑制 STAT3 的哪個位點磷酸化」)大多藏在全文的內文段落裡——只看摘要會漏掉最有價值的細節。</p><p><strong>參考依據</strong>:優先取得全文的論文是四個象限(紅海/新興/白地/屏障)平均分配挑選,確保每種類型的標的都有全文層級的證據,不會偏重某一類。</p><p><strong>這次實際結果</strong>:15 篇優先論文中取得 12 篇完整全文(80% 取得率,其餘因付費牆等限制只能用摘要)。</p><hr><h3>步驟 10 — 產出致病機轉報告</h3><p><strong>做什麼</strong>:把讀到的機轉細節整理成一張固定格式的表:哪種細胞、被什麼誘導、分泌什麼細胞激素、在疾病裡扮演什麼角色,<strong>每一列都附一篇可以直接查證的原始論文編號(PMID)</strong>,點開連結就能看到原文。</p><p><strong>為什麼要這步</strong>:這是整份報告裡最重要的可信度保證——每一個機轉主張都不是我們憑印象寫的,而是可以直接回到某一篇具名論文去核對的。這也是這次要解決「跟 Word 文件難對齊」問題的關鍵素材:表格裡的每一列都可以拿去跟您手上的既有文件逐條比對。</p><p><strong>參考依據</strong>:表格欄位設計(細胞類型/誘導者/分泌物質/疾病角色/文獻編號)是這個專案累積下來的固定格式,前一輪(痤瘡)案例也用同一套格式,方便您用同一套邏輯讀不同疾病的報告。</p><p><strong>這次實際結果</strong>:50 列機轉紀錄,每列都有真實 PMID;另外找到 8 項文獻裡提到、但不在原本四象限框架內的額外發現(例如皮膚微生物菌叢如何驅動發炎),這些是文獻回顧額外帶來的價值,不是原本預期要找的。</p><hr><h2>🔵 停下來,請您確認機轉報告是否完整</h2><p>您可以逐條核對機轉表跟您手上文件的對應關係,標記哪些已經確認、哪些還需要補充說明。</p><hr><h3>步驟 11 — 產出最終整合報告</h3><p><strong>做什麼</strong>:把第一階段的標的排行榜,跟第二階段的機轉表合併成一份報告,並且明確標出哪些標的是「排行榜跟機轉表兩邊都支持」(最可信)、哪些是「只有排行榜支持但機轉證據還薄弱」、哪些是「有機轉證據但排行榜排不進榜單」。</p><p><strong>為什麼要這步</strong>:兩份資料各自看都有價值,但合在一起看才知道「這個標的到底可不可信」——只看排行榜可能高估了某個其實沒什麼機轉細節支持的標的,只看機轉表又可能漏掉排行榜上證據很強但這次剛好沒查到文獻的標的。</p><p><strong>參考依據</strong>:合併判準是三層分類規則(兩邊都支持 / 只有排行榜支持 / 只有機轉支持),避免含糊地把兩張表並排就算完成。</p><hr><h2>🔵 最終確認</h2><p>這份報告<strong>尚未經過領域專家審查</strong>,確認後也不會自動被系統當作正式知識收錄——這是我們既有的規則,任何 AI 整合出來的內容,一定要有專業人士二次確認過,才會進入正式知識庫。</p><hr><h2>測試備註(這份文件本身,不是報告內容)</h2><p><strong>v2 這輪改了什麼</strong>(相對 v1):</p><ul><li>新增開頭「為什麼是這 11 個步驟」整體架構說明,不再只是逐步散講「為什麼」,而是先講清楚兩個更上層的理由:六維框架對應公司既有的《台灣藥物開發工作流程說明書》、兩階段分法對應 <code>20260610_target-identification-validation</code> 那次系統性文獻回顧的方法論分類。</li><li>每個用到量化評分的步驟(1、3、4、5、8)都補上實際公式,不再只用白話帶過「加權評分」四個字。</li><li>「參考依據」全面升級成有真實作者/年份/期刊的學術文獻引用(Open Targets/Ochoa 2021、KEGG/Kanehisa &amp; Goto 2000、STRING/Szklarczyk 2023、GWAS Catalog/Sollis 2023、ChEMBL/Zdrazil 2024、遺傳證據價值/King 2019 &amp; Nelson 2015),取代 v1「這是業界常用資料庫」這種沒有可查證出處的說法。這些引用是這次逐一核對過的:Open Targets/King/Nelson 的引用來自 <code>20260610_target-identification-validation/</code> 這個 session 已經完整跑過的文獻回顧成果(該 session 自己的知識卡裡已經標好作者年份);STRING/ChEMBL/KEGG/GWAS Catalog 這四個資料庫,專案內部目前還沒有既有的學術引用可用,這次額外查證後補上。</li></ul><p><strong>v1 遺留、v2 沒處理的部分</strong>:</p><ul><li>步驟 2、6–7、9–11 目前還是只有白話「為什麼」,沒有額外的量化公式或學術引用(這幾步本身不是量化評分步驟,是資料整合/文獻篩選/彙整步驟,沒有公式可附;若您覺得這幾步也需要更多佐證,請告訴我具體要補什麼)。</li><li>這份文件沒有動到 <code>../PLAN.md</code>、<code>../batch_manifest.json</code> 或任何原始資料檔案,純粹是呈現方式的實驗。</li><li>待確認事項:這樣的細節量跟公式呈現方式,合作方看得懂嗎?學術引用要用這種內文夾註的方式,還是集中列一份參考文獻附錄比較好核對?</li></ul></div>
+<pre id="raw" class="raw">---
+test_purpose: |
+  v2(2026-07-15 second pass):使用者澄清這份 PLAN 是給合作方審閱、甚至可能要求修改的文件——
+  但 PLAN 核准之後,執行端只會照著跑,合作方接下來看到的下一份文件就是 paper outline,中間不會逐步互動。
+  所以這份文件的角色不是「客戶端 DP 互動畫面的簡化版」,而是「合作方核准前要能看懂、能挑戰、能信服的完整計畫書」——
+  要比 v1 更詳細,每個步驟的證據要有真實文獻/資料庫佐證,並且新增兩塊 v1 沒有的內容:
+  (1) 為什麼整條 pipeline 要拆成這 11 個步驟(整體架構理由,不是逐步散講);
+  (2) 每個用到量化公式的步驟,把實際公式列出來,而不是只用白話帶過。
+source_plan: ../PLAN.md
+based_on_spec: ../../../../docs/02_System/Pathway_Pipeline_Frontend_IO_Spec.md（v0.2 §6.4）
+stage_naming_source: 同上文件 §1「流程階段總覽」表(客戶友善命名沿用,不重新發明)
+status: draft — test run v2, 待確認合作方是否可以直接拿這份去審閱/修改
+generated: 2026-07-15
+---
+
+# 異位性皮膚炎 — 這份研究是怎麼做出來的
+
+&gt; 這頁說明我們怎麼從「異位性皮膚炎(AD)」這個疾病名稱,一步步找出最值得優先研究的致病標的,以及每一步為什麼要這樣做、根據什麼。全部 11 個步驟,分成兩大階段:**第一階段(步驟 1–5)**用公開資料庫建立標的排行榜,**第二階段(步驟 6–10)**針對排行榜選出的標的,回到原始文獻確認實際的致病機轉。第一階段做完會停下來讓您選要深入研究的方向,不會自動往下跑。
+&gt;
+&gt; 本文件經核准後,執行端會照計畫執行,**不會在中途逐步跟您互動確認**——下一次您看到的產出會是最終的 paper outline。所以這份計畫書必須在事前就講清楚每一步在做什麼、為什麼這樣做、根據什麼證據,讓您現在就能判斷要不要修改,而不是等執行完才發現方向不對。
+
+---
+
+## 為什麼是這 11 個步驟?(整體架構的理由,不是逐步拼湊)
+
+這條 pipeline 的形狀不是我們隨意設計的,是兩個既有基礎疊出來的:
+
+**1. 步驟 1–5 評估的「六個面向」,直接對應公司既有的藥物開發框架**。我們的《台灣藥物開發工作流程說明書》把 Drug Discovery 拆成八個步驟,其中第一步「Target Identification and Validation(靶點識別與驗證)」明確定義了一個標的要被判定「值得開發」,必須評估:**causal relevance(因果關聯)、human relevance(人類證據)、druggability(可成藥性)、assay ability(可檢測性,這裡用網絡中心性代理)、safety liability(安全風險)、競品差異化**——這六項就是步驟 5 六維評分卡的 D1–D6,不是另外發明的框架,是把公司既有文件的評估標準轉成可量化的公式。
+
+**2. 兩階段的分法(先資料庫、後文獻),來自對「目標識別」這個領域現有方法論的系統性文獻回顧**。我們在另一個 session(`Research/20260610_target-identification-validation/`)完整跑過一輪 9 步驟的學術文獻回顧,系統性搜尋並整理了這個領域現有的五類主流方法:遺傳學導向驗證(孟德爾隨機化)、功能基因體(CRISPR screen)、**證據整合平台**(如 Open Targets)、AI/網絡生物學、以及 GWAS 目錄基礎資料。這次的步驟 1–5 就是「證據整合平台」與「GWAS 目錄」這兩類方法的具體落地;步驟 6–10 (回文獻確認機轉)則是回應那次文獻回顧發現的一個明確缺口——**資料庫排序能告訴你「這個標的統計上顯著」,但無法告訴你「細胞層級實際發生了什麼」,這兩件事需要不同的方法論**,所以拆成兩個階段而不是全部塞進一次資料庫查詢。
+
+**3. 為什麼「因果關聯(D1)」權重最高(30%,是六維裡最高的)**:這不是我們主觀認定遺傳證據比較重要,而是有一個具體、可引用的量化理由——King, Davis &amp; Degner (2019, 延續 Nelson et al. 2015 的先驅研究)回溯分析已獲批藥物,發現**有人類遺傳證據支持的藥物標的,臨床試驗成功與最終獲批的機率,大約是沒有遺傳證據支持標的的兩倍**。這是整個「先看遺傳證據」這個做法在業界最常被引用的量化正當化,Open Targets 平台本身也把這個結論編碼進它的證據加權設計裡。
+
+---
+
+## 第一階段:建立標的排行榜(資料庫驅動)
+
+### 步驟 1 — 建立疾病相關基因/標靶總表
+
+**做什麼**:把目前公開資料庫裡,所有跟異位性皮膚炎有關聯證據的基因/蛋白質(我們稱為「標的」)都列出來,每一個都附上證據強度分數。
+
+**為什麼要這步**:與其憑印象猜「哪個基因跟 AD 有關」,不如先看全貌——這次總共找到 **3,207 個**有關聯證據的標的。這個數字本身也有用:它告訴我們 AD 是一個牽涉很廣的疾病,不是單一基因就能解釋,後面的排序就是要從這 3,207 個裡面找出最值得先做的。
+
+**參考依據**:資料來自 **Open Targets**——這是一個整合了遺傳學研究、臨床文獻、基因表現量、動物實驗等約 20 種證據來源,並用加權調和平均統一給每個「疾病-基因」關聯打分數的公開資料庫,是目標識別領域公認的起點資料庫,而非我們自己發明的評分。原始論文:Ochoa D, et al. &quot;Open Targets Platform: supporting systematic drug–target identification and prioritisation.&quot; *Nucleic Acids Research*(2021,平台持續更新版本見 2022、2025 後續論文)。
+
+**這次實際結果**:3,207 個關聯標的,即時向資料庫拉取,分數與兩週前(6/30)另一輪重跑結果一致,確認不是複製舊資料。
+
+---
+
+### 步驟 2 — 建立訊號路徑地圖
+
+**做什麼**:把上一步的基因分門別類,看它們各自屬於哪一條「訊號傳遞路徑」(pathway)——例如「JAK-STAT」這條路徑就是很多免疫細胞激素傳遞訊號進細胞核的共同路線。
+
+**為什麼要這步**:單看一個基因的分數容易見樹不見林。用路徑分組後,我們能看出 AD 其實是由**幾條主軸**(免疫發炎、皮膚屏障、癢覺神經、先天免疫)交織而成,而不是零散的基因清單——這對後面判斷「這個標的重不重要」很關鍵:一個基因如果剛好卡在好幾條核心路徑的交會點,通常比孤立的基因更重要。
+
+**參考依據**:路徑資料主要來自 **KEGG**(業界最通用的訊號路徑資料庫,原始論文:Kanehisa M, Goto S. &quot;KEGG: Kyoto Encyclopedia of Genes and Genomes.&quot; *Nucleic Acids Research* 28, 27–30, 2000,是分子生物學領域被引用最多次的資料庫論文之一),並用 **Reactome** 補上 KEGG 沒收錄但對 AD 很重要的「皮膚屏障角質化」路徑——這是我們核對後發現的一個資料庫盲點,特別記錄下來避免漏掉。
+
+**這次實際結果**:17 條核心路徑(KEGG 16 條 + Reactome 補 1 條)。
+
+---
+
+### 步驟 3 — 補充分子網絡與遺傳證據
+
+**做什麼**:再加兩種獨立的證據:(a) 這些蛋白質彼此之間會不會互相作用、形成一個「網絡」,誰是網絡裡的樞紐;(b) 大規模人類基因體研究(比對成千上萬病人與健康人)有沒有直接指出這個基因跟 AD 相關。
+
+**為什麼要這步**:單一資料庫可能有盲點,用**互相獨立**的第二、第三種證據來源交叉確認,才不會因為某個資料庫的偏誤而誤判。如果一個標的同時被「資料庫關聯分數」「網絡樞紐地位」「大規模人類遺傳研究」三個獨立來源都指向,可信度遠高於只有一個來源支持。
+
+**參考依據**:蛋白質網絡來自 **STRING**(蛋白質交互作用領域最常用的資料庫,原始論文:Szklarczyk D, et al. &quot;The STRING database in 2023.&quot; *Nucleic Acids Research* 51(D1), D638–D646, 2023, DOI: 10.1093/nar/gkac1000);人類遺傳證據來自 **GWAS Catalog**(全球基因體關聯研究的官方彙整目錄,原始論文:Sollis E, et al. &quot;The NHGRI-EBI GWAS Catalog: knowledgebase and deposition resource.&quot; *Nucleic Acids Research*,2023)。
+
+**這次實際結果**:GWAS Catalog 命中 2,201 筆 AD 相關的基因體關聯;白地標的 IL7R 在蛋白質網絡裡的連結數排全網第 3 高——這是三重獨立證據交叉確認的一個具體例子。
+
+**公式(這一步實際算出來的兩個分數)**:
+- **D1 因果關聯分數** = 0.6 × (Open Targets 遺傳關聯分數) + 0.4 × norm(GWAS 命中次數)
+- **D4 網絡中心性分數** = norm(STRING degree,即這個標的連到幾個其他 AD 相關標的)
+- 其中 `norm(v) = clamp((v − 該指標最小值) / (該指標最大值 − 最小值), 0, 1)`,把不同量綱的指標統一縮放到 0–1 之間,才能加權合併。
+- D1 用「0.6 遺傳關聯 + 0.4 GWAS 命中」而非只看單一來源,是因為 Open Targets 的遺傳關聯分數本身已經是多研究整合過的,GWAS Catalog 命中次數則是額外一層獨立驗證,兩者加權合併比單看一個更穩健。
+
+&gt; ⚠️ **目前的已知限制**:這一步現有的遺傳資料只有「命中次數」的統計,還沒有拉到每一筆關聯背後更細的變異位點資訊(哪個 DNA 位置、跟哪個表現型有關),所以現階段還無法畫出您想看的「GWAS 關係圖」——這是下一輪要補的資料。
+
+---
+
+### 步驟 4 — 分析現有藥物競爭態勢
+
+**做什麼**:查每個標的目前有沒有已經上市或正在臨床試驗的藥物,開發到哪個階段。
+
+**為什麼要這步**:同樣證據強度的兩個標的,如果一個已經有好幾個藥物上市、一個完全沒有藥物開發過,策略意義完全不同——前者是「紅海」(競爭激烈但風險較低),後者是「白地」(可能是先行者機會,但也可能是有難度所以沒人做)。這步是把「值不值得做」從純粹的生物學證據,加上「有沒有人已經在做」的商業視角。
+
+**參考依據**:藥物開發階段資料來自 **ChEMBL**(生物活性與藥物資料的公開資料庫,原始論文:Zdrazil B, et al. &quot;The ChEMBL Database in 2023.&quot; *Nucleic Acids Research* 52(D1), D1180–D1192, 2024);專利擁擠度原本計畫另外查專利資料庫,這次因為存取權限問題暫時無法取得,改用「已上市藥物數量」當代理指標——這點在報告裡會誠實標註,不會假裝有做到。
+
+**這次實際結果**:查到 199 個已核准用於 AD 的藥物,用來判斷每個標的的競爭擁擠程度。
+
+**公式(這一步實際算出來的三個分數)**:
+- **D3 可成藥性分數** = 1.0(若小分子藥與抗體藥兩種開發路徑皆可行)/ 0.6(僅一種可行)/ 0.1(兩種皆不可行)
+- **D5 安全風險分數(反向計分)** = 1 − norm(該標的的安全警示旗標數量)——旗標越多分數越低
+- **D6 競品差異化分數(反向計分)** = 依 AD 臨床開發階段對照表:完全無藥 = 1.0、一期 = 0.8、二期 = 0.6、三期 = 0.35、已上市 = 0.15——已上市代表最擁擠、扣分最多
+- D5、D6 刻意用反向計分,是要讓「安全疑慮多」「已經很擁擠」的標的自動被壓低分數,而不是需要人工事後篩掉。
+
+---
+
+### 步驟 5 — 產出標靶優先順序清單
+
+**做什麼**:把前面四步的證據,依六個面向(致病關聯性、人類證據強度、藥物可開發性、網絡重要性、安全風險、市場競爭度)加權算出一個總分,排出三份榜單:**綜合榜**(整體最平衡)、**驗證度榜**(證據最扎實,適合穩健跟進)、**白地榜**(有證據但還沒人做,適合搶先卡位)。
+
+**為什麼要這步**:如果每個面向平均給分,「完全沒藥物競爭」這一項很容易把冷門、證據其實不強的標的推到頂端(因為它自動拿滿分)。所以我們刻意讓「致病關聯性」佔比最高(30%),「市場競爭度」跟「安全風險」故意採**反向計分**(競爭越激烈、風險越高,分數倒扣越多)——這保證榜單前段是「證據夠硬」的標的,不是「剛好沒人做」的冷門標的。
+
+**參考依據**:六個評分面向的設計對應公司《台灣藥物開發工作流程說明書》Drug Discovery 第一步驟定義的六項標的評估角度(見文件開頭「為什麼是這 11 個步驟」);權重設計(D1 因果關聯佔比最高)的量化依據是 King, Davis &amp; Degner (2019, *Are drug targets with genetic support twice as likely to be approved?*,延續 Nelson MR, et al. &quot;The support of human genetic evidence for approved drug indications.&quot; *Nature Genetics* 47, 856–860, 2015)——有遺傳證據支持的標的獲批機率約為無支持者的兩倍。
+
+**公式(把六個分數合併成三份榜單)**:
+
+```
+綜合分     = 0.30×D1 + 0.15×D2 + 0.20×D3 + 0.10×D4 + 0.10×D5 + 0.15×D6
+
+驗證度分   = (D1 + D2 + D3 + D4) / 4
+            (只看證據硬不硬跟能不能開發,不管市場競爭——給「穩健跟進」策略用)
+
+白地分     = (0.5×D1 + 0.3×D2 + 0.2×D4) × D6
+            (證據強度加權後,再乘上「多沒人做」——只有兩者都高分才會排前面)
+```
+
+**為什麼不是六個維度平均分配權重(每個都 1/6 ≈ 16.7%)**:如果平權,「完全沒藥物競爭」(D6=1.0)這一項會自動把很多證據其實很薄弱、只是剛好冷門的標的推到榜單前段——這種標的與其說是「機會」,不如說是「沒人研究過」。把 D1(因果關聯)權重拉到 30%、D2+D3(人類證據+可成藥性)合計 35%,讓「證據夠不夠硬」主導排序,D5/D6(安全、競品)只扮演調節、修正的角色,而不是主導角色。
+
+**這次實際結果**:綜合榜前三名 IL6R / IL2 / FLG;白地榜點出 IL7R——同時有強遺傳證據、網絡樞紐地位、又完全沒有對應藥物,是這次分析裡最值得優先驗證的候選。
+
+---
+
+## 🔵 停下來,請您決定接下來要深入研究哪些標的
+
+到這裡,我們已經有一份有憑有據的候選清單,但**還沒有回去讀原始論文確認實際的細胞層級機轉**——那是第二階段要做的事,比較花時間,所以我們先讓您從清單裡挑要深入的方向,而不是每個標的都做一遍。
+
+**這次您選定深入研究的標的**:紅海(IL13、IL4R、IL31RA、JAK1/2、TYK2)、新興(TNFSF4/OX40L、IL1RL1/ST2、INPP5D、IL22)、白地(IL7R、IL6R、IL18R1、CYP24A1)、屏障(FLG、OVOL1)——涵蓋四種不同性質的標的,確保報告完整。
+
+---
+
+## 第二階段:回到文獻確認實際機轉(文獻驅動)
+
+### 步驟 6–7 — 定義研究焦點,搜尋相關文獻
+
+**做什麼**:針對您選定的標的,系統性搜尋 PubMed 等學術資料庫裡討論「哪種細胞、被什麼誘導、分泌什麼」這類機轉層級的論文。
+
+**為什麼要這步**:第一階段的資料庫分數能告訴您「這個標的跟 AD 有關聯」,但**不能**告訴您「這個標的實際上是透過哪種細胞、哪個訊號路徑造成傷害」——這個細胞層級的因果關係,只有原始文獻裡才有,資料庫不會直接給您。
+
+**參考依據**:搜尋沿用一個月前已經做過的系統性 4 資料庫搜尋結果(避免重複做同一件事浪費時間),這批文獻本身就是照學術文獻回顧的標準做法(多資料庫、去重複)產生的。
+
+**這次實際結果**:重複使用既有的 347 篇候選論文池。
+
+---
+
+### 步驟 8 — 篩選高品質文獻
+
+**做什麼**:從候選論文裡篩掉不相關或品質不夠的,留下真正討論機轉細節的文獻。
+
+**為什麼要這步**:不是每篇搜尋到的論文都真的談機轉細節,有些只是提到關鍵字但內容其實不相關,或是研究方法不夠嚴謹。篩選確保後面深讀的都是真正有用的文獻,不浪費時間。
+
+**參考依據**:篩選標準是相關性、研究品質、時效性三個面向加權評分,不是憑感覺挑。
+
+**公式**:
+```
+篩選分數 = 0.50×相關性(1–5分) + 0.30×研究品質(1–5分) + 0.20×時效影響力(1–5分)
+
+分數 ≥ 3.5 → 納入
+分數 3.0–3.49 → 邊緣,人工複核
+分數 &lt; 3.0 → 排除
+```
+相關性權重最高(50%),是因為一篇論文再嚴謹、再新,如果內容根本不是在講這個標的的機轉,對報告就沒有價值——先確保「有沒有講對東西」,再看「講得好不好」「新不新」。
+
+**品質控管**:這次由 6 位獨立評分者分頭評分,事後發現各自的納入率從 32% 到 67% 不等,差距偏大,所以另外派了第 7 位評分者針對兩個極端組別重新完整評分、其餘組別抽樣覆核,確認差距來自論文內容本身(某組確實混入較多離題論文),而不是評分標準不一致——這一步是為了讓您能信任「347 篇裡選出 199 篇」這個數字不是隨意的。
+
+**這次實際結果**:347 篇裡篩出 199 篇納入;篩選過程中發現白地標的(IL7R 等)一開始搜尋到的文獻很少,所以另外多做了一輪針對性補充搜尋,確保白地標的的機轉也有文獻支持,不是空白。
+
+---
+
+### 步驟 9 — 取得文獻全文並深度分析
+
+**做什麼**:把篩選出的重點論文,盡量取得完整全文(而非只看摘要),逐句找出「哪種細胞、被什麼誘導、分泌什麼」這樣的機轉描述。
+
+**為什麼要這步**:論文摘要通常只講結論(例如「這個化合物有抗發炎效果」),真正的機轉細節(例如「透過抑制 STAT3 的哪個位點磷酸化」)大多藏在全文的內文段落裡——只看摘要會漏掉最有價值的細節。
+
+**參考依據**:優先取得全文的論文是四個象限(紅海/新興/白地/屏障)平均分配挑選,確保每種類型的標的都有全文層級的證據,不會偏重某一類。
+
+**這次實際結果**:15 篇優先論文中取得 12 篇完整全文(80% 取得率,其餘因付費牆等限制只能用摘要)。
+
+---
+
+### 步驟 10 — 產出致病機轉報告
+
+**做什麼**:把讀到的機轉細節整理成一張固定格式的表:哪種細胞、被什麼誘導、分泌什麼細胞激素、在疾病裡扮演什麼角色,**每一列都附一篇可以直接查證的原始論文編號(PMID)**,點開連結就能看到原文。
+
+**為什麼要這步**:這是整份報告裡最重要的可信度保證——每一個機轉主張都不是我們憑印象寫的,而是可以直接回到某一篇具名論文去核對的。這也是這次要解決「跟 Word 文件難對齊」問題的關鍵素材:表格裡的每一列都可以拿去跟您手上的既有文件逐條比對。
+
+**參考依據**:表格欄位設計(細胞類型/誘導者/分泌物質/疾病角色/文獻編號)是這個專案累積下來的固定格式,前一輪(痤瘡)案例也用同一套格式,方便您用同一套邏輯讀不同疾病的報告。
+
+**這次實際結果**:50 列機轉紀錄,每列都有真實 PMID;另外找到 8 項文獻裡提到、但不在原本四象限框架內的額外發現(例如皮膚微生物菌叢如何驅動發炎),這些是文獻回顧額外帶來的價值,不是原本預期要找的。
+
+---
+
+## 🔵 停下來,請您確認機轉報告是否完整
+
+您可以逐條核對機轉表跟您手上文件的對應關係,標記哪些已經確認、哪些還需要補充說明。
+
+---
+
+### 步驟 11 — 產出最終整合報告
+
+**做什麼**:把第一階段的標的排行榜,跟第二階段的機轉表合併成一份報告,並且明確標出哪些標的是「排行榜跟機轉表兩邊都支持」(最可信)、哪些是「只有排行榜支持但機轉證據還薄弱」、哪些是「有機轉證據但排行榜排不進榜單」。
+
+**為什麼要這步**:兩份資料各自看都有價值,但合在一起看才知道「這個標的到底可不可信」——只看排行榜可能高估了某個其實沒什麼機轉細節支持的標的,只看機轉表又可能漏掉排行榜上證據很強但這次剛好沒查到文獻的標的。
+
+**參考依據**:合併判準是三層分類規則(兩邊都支持 / 只有排行榜支持 / 只有機轉支持),避免含糊地把兩張表並排就算完成。
+
+---
+
+## 🔵 最終確認
+
+這份報告**尚未經過領域專家審查**,確認後也不會自動被系統當作正式知識收錄——這是我們既有的規則,任何 AI 整合出來的內容,一定要有專業人士二次確認過,才會進入正式知識庫。
+
+---
+
+## 測試備註(這份文件本身,不是報告內容)
+
+**v2 這輪改了什麼**(相對 v1):
+- 新增開頭「為什麼是這 11 個步驟」整體架構說明,不再只是逐步散講「為什麼」,而是先講清楚兩個更上層的理由:六維框架對應公司既有的《台灣藥物開發工作流程說明書》、兩階段分法對應 `20260610_target-identification-validation` 那次系統性文獻回顧的方法論分類。
+- 每個用到量化評分的步驟(1、3、4、5、8)都補上實際公式,不再只用白話帶過「加權評分」四個字。
+- 「參考依據」全面升級成有真實作者/年份/期刊的學術文獻引用(Open Targets/Ochoa 2021、KEGG/Kanehisa &amp; Goto 2000、STRING/Szklarczyk 2023、GWAS Catalog/Sollis 2023、ChEMBL/Zdrazil 2024、遺傳證據價值/King 2019 &amp; Nelson 2015),取代 v1「這是業界常用資料庫」這種沒有可查證出處的說法。這些引用是這次逐一核對過的:Open Targets/King/Nelson 的引用來自 `20260610_target-identification-validation/` 這個 session 已經完整跑過的文獻回顧成果(該 session 自己的知識卡裡已經標好作者年份);STRING/ChEMBL/KEGG/GWAS Catalog 這四個資料庫,專案內部目前還沒有既有的學術引用可用,這次額外查證後補上。
+
+**v1 遺留、v2 沒處理的部分**:
+- 步驟 2、6–7、9–11 目前還是只有白話「為什麼」,沒有額外的量化公式或學術引用(這幾步本身不是量化評分步驟,是資料整合/文獻篩選/彙整步驟,沒有公式可附;若您覺得這幾步也需要更多佐證,請告訴我具體要補什麼)。
+- 這份文件沒有動到 `../PLAN.md`、`../batch_manifest.json` 或任何原始資料檔案,純粹是呈現方式的實驗。
+- 待確認事項:這樣的細節量跟公式呈現方式,合作方看得懂嗎?學術引用要用這種內文夾註的方式,還是集中列一份參考文獻附錄比較好核對?
+</pre></main>
+<script>(function(){
+  var b=document.body, r=document.getElementById('t-raw'), d=document.getElementById('t-read');
+  if(!r||!d) return;
+  function set(raw){ b.classList.toggle('raw-mode',raw); r.classList.toggle('on',raw); d.classList.toggle('on',!raw); }
+  r.onclick=function(){set(true)}; d.onclick=function(){set(false)};
+})();</script>
+</body>
+</html>

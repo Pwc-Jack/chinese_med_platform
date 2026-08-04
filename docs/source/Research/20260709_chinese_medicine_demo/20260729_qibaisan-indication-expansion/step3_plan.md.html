@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>step3_plan.md</title>
+<style>:root{--brand:#d04a02;--bg:#f5f4f2;--surface:#fff;--surface-2:#faf9f8;--border:#e8e6e3;
+  --border-strong:#d1cecb;--neutral-bg:#f0efed;--text:#2d2d2d;--text-2:#545454;--text-3:#8c8c8c;
+  --mono:"SF Mono","JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);line-height:1.6;
+  font-family:"Inter","PingFang TC","Microsoft JhengHei","Noto Sans TC",system-ui,sans-serif}
+header{background:var(--surface);border-bottom:1px solid var(--border);padding:14px 24px;
+  display:flex;align-items:center;gap:16px;flex-wrap:wrap;position:sticky;top:0;z-index:5}
+.tag{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--text-3)}
+h1.fname{margin:2px 0 0;font-size:17px;font-weight:650;word-break:break-all}
+.path{font-size:12px;color:var(--text-3);word-break:break-all;margin-top:3px}
+.spacer{margin-left:auto}
+a.btn,button.btn{display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:7px;
+  background:var(--brand);color:#fff;text-decoration:none;font-size:13px;font-weight:550;
+  white-space:nowrap;border:none;cursor:pointer;font-family:inherit}
+.seg{display:flex;border:1px solid var(--border-strong);border-radius:7px;overflow:hidden}
+.seg button{background:var(--surface);color:var(--text-2);border:none;padding:7px 14px;
+  font-size:13px;font-family:inherit;cursor:pointer}
+.seg button+button{border-left:1px solid var(--border)}
+.seg button.on{background:var(--brand);color:#fff}
+main{padding:28px 24px 64px;max-width:960px;margin:0 auto}
+.note{background:#fdf2e0;border:1px solid #f3d9a8;color:#8a5a00;border-radius:8px;
+  padding:11px 15px;font-size:13px;margin-bottom:18px}
+
+/* 原始碼檢視 */
+pre.raw{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:20px;
+  overflow-x:auto;font-size:12.5px;line-height:1.65;white-space:pre-wrap;word-break:break-word;
+  font-family:var(--mono)}
+
+/* 閱讀檢視（比照 app 的 .md-body） */
+.md-body{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:32px 36px}
+.md-body>:first-child{margin-top:0}
+.md-body h1{font-size:23px;margin:22px 0 10px}
+.md-body h2{font-size:18px;margin:22px 0 8px;padding-bottom:6px;border-bottom:1px solid var(--border)}
+.md-body h3{font-size:15.5px;margin:18px 0 6px}
+.md-body h4,.md-body h5,.md-body h6{font-size:14px;margin:14px 0 4px}
+.md-body p{margin:0 0 11px;color:var(--text-2)}
+.md-body ul,.md-body ol{margin:8px 0 12px;padding-left:24px;color:var(--text-2)}
+.md-body li{margin:4px 0}
+.md-body blockquote{border-left:3px solid var(--border-strong);margin:12px 0;padding:8px 16px;
+  color:var(--text-3);background:var(--surface-2);border-radius:0 8px 8px 0}
+.md-body hr{border:none;border-top:1px solid var(--border);margin:22px 0}
+.md-body a{color:var(--brand);text-decoration:underline}
+.md-body code{font-family:var(--mono);font-size:.88em;background:var(--neutral-bg);
+  padding:1px 5px;border-radius:4px}
+.md-body pre.code-block{background:#0f1729;color:#e6edf7;padding:14px 16px;border-radius:8px;
+  overflow:auto;font-family:var(--mono);font-size:12px;margin:12px 0;line-height:1.6}
+.md-body pre.code-block code{background:none;padding:0;color:inherit}
+.md-body .table-wrap{overflow-x:auto;margin:12px 0}
+.md-body table.tbl{width:100%;border-collapse:collapse;font-size:13px}
+.md-body table.tbl th,.md-body table.tbl td{border:1px solid var(--border);padding:7px 11px;
+  text-align:left;vertical-align:top}
+.md-body table.tbl th{background:var(--surface-2);font-weight:600;white-space:nowrap}
+.md-body table.tbl tr:nth-child(even) td{background:#fcfcfb}
+
+/* 兩種檢視切換 */
+body:not(.raw-mode) #raw{display:none}
+body.raw-mode #read{display:none}
+
+ul.files{list-style:none;padding:0;margin:0;background:var(--surface);
+  border:1px solid var(--border);border-radius:10px;overflow:hidden}
+ul.files li{border-bottom:1px solid var(--border)}
+ul.files li:last-child{border-bottom:none}
+ul.files a{display:flex;gap:12px;padding:11px 18px;text-decoration:none;color:var(--text);font-size:13.5px}
+ul.files a:hover{background:var(--bg)}
+ul.files .sz{margin-left:auto;color:var(--text-3);font-size:12px}</style>
+</head>
+<body>
+<header><div>
+      <div class="tag">來源檔案 · 11.1 KB</div>
+      <h1 class="fname">step3_plan.md</h1>
+      <div class="path">Research/20260709_chinese_medicine_demo/20260729_qibaisan-indication-expansion</div>
+    </div><div class="spacer"></div><div class="seg">
+      <button id="t-read" class="on" type="button">閱讀</button>
+      <button id="t-raw" type="button">原始碼</button>
+    </div><a class="btn" href="step3_plan.md" download>下載原始檔</a></header>
+<main>
+<div id="read" class="md-body"><hr><p>session_id: "20260729"<br>step: "3 — 執行前深化規劃(候選適應症生成)"<br>date: "2026-07-29"<br>status: "規劃完成,待執行"</p><hr><h1>Step 3 執行前深化規劃 — 靶點 → 疾病反查</h1><blockquote><strong>本文件作用</strong>:實測 Open Targets 反查的真實行為,再定 Step 3 設計。<br><strong>最重要的結論</strong>:實測發現 <strong><a href="step0_session_config.json.html" target="_blank" rel="noreferrer">step0 凍結的泛靶點判準用錯了指標</a></strong>,若照原判準執行會<strong>把 306 個靶點全部判為泛靶點,整個分析歸零</strong>。本文件提出依實測校正(依 R6 明文記錄)。</blockquote><hr><h2>一、Step 3 是整條鏈的雜訊臨界點</h2><pre class="code-block"><code>306 個人類靶點 → 【Step 3 反查】 → 候選適應症
+                      ↑
+       一對多展開的最大放大點:單一靶點可關聯數百至數千個疾病</code></pre><p>實測:<strong>TNF 關聯 6,067 個疾病</strong>。若 306 個靶點各關聯數百疾病,樸素聚合會產生<strong>上萬筆化合物-疾病對</strong>。</p><blockquote><a href="step0_design_notes.md.html" target="_blank" rel="noreferrer">step0_design_notes.md §一</a> 說反向流程的失敗是「產出 200 個適應症、看起來豐碩、實際無資訊量」。<strong>Step 3 正是那個失敗會發生的地方。</strong></blockquote><hr><h2>二、前置實測 —— 四個發現</h2><h3>實測 1 — API 可用,R4 解除</h3><p>Open Targets GraphQL v4 <code>target(ensemblId).associatedDiseases</code> 正常回應,含 <code>score</code> 與 <code>datatypeScores</code>。<strong>config R4(「無直接靶點→疾病端點」)不成立,無需退回 KEGG/DisGeNET。</strong></p><h3>實測 2 — 🔴 凍結判準用錯指標(本文件最重要的發現)</h3><p>config <code>frozen_criteria.promiscuous_target.track_A_absolute</code> 定:<strong>關聯疾病數 &gt; 300 即為泛靶點</strong>。</p><p>實測各靶點的關聯疾病數:</p>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>靶點</th><th>關聯疾病數</th><th>依原判準</th></tr></thead><tbody><tr><td>TNF(先驗泛靶點)</td><td><strong>6,067</strong></td><td>泛靶點 ✓</td></tr><tr><td>CYP19A1(Aromatase)</td><td><strong>1,854</strong></td><td>泛靶點 ✗</td></tr><tr><td>F2(Prothrombin)</td><td><strong>1,484</strong></td><td>泛靶點 ✗</td></tr><tr><td>ALOX5</td><td><strong>670</strong></td><td>泛靶點 ✗</td></tr><tr><td>MAOA</td><td>536</td><td>泛靶點 ✗</td></tr><tr><td>PIM1</td><td>490</td><td>泛靶點 ✗</td></tr></tbody></table></div>
+<blockquote>🚨 <strong>每一個靶點都超過 300。</strong> 照原判準執行,<strong>306 個靶點全數被判為泛靶點,S1 條件永遠無法滿足,候選適應症歸零</strong> —— 分析直接失敗。</blockquote><p><strong>根本原因</strong>:Open Targets 的 <code>associatedDiseases.count</code> 包含<strong>大量近乎零分的極弱關聯</strong>(任何一篇文獻共同提及就算一筆)。<strong>它衡量的是「這個基因被研究的廣度」,不是「它的promiscuity」。</strong></p><h3>實測 3 — 正確的指標是「高分關聯數」</h3><p>同樣三個靶點,改看 <strong>score ≥ 0.3 的關聯數</strong>:</p>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>靶點</th><th>總關聯</th><th><strong>≥0.3</strong></th><th>≥0.4</th><th>≥0.5</th></tr></thead><tbody><tr><td><strong>TNF</strong>(泛靶點)</td><td>6,067</td><td><strong>39</strong></td><td>18</td><td>15</td></tr><tr><td>ALOX5</td><td>670</td><td><strong>19</strong></td><td>8</td><td>5</td></tr><tr><td>PIM1</td><td>490</td><td><strong>18</strong></td><td>3</td><td>2</td></tr></tbody></table></div>
+<blockquote><strong>這個指標有鑑別力</strong>:TNF(39)明顯高於 ALOX5(19)與 PIM1(18),符合生物學直覺。<br>而總數(6,067 vs 670 vs 490)雖然也排序正確,但<strong>絕對值全部遠超 300</strong>,門檻無法用。</blockquote><p><strong>校正方案(M11)</strong>:track_A 改為 <strong>「score ≥ 0.3 的關聯疾病數 &gt; 40」</strong>。</p><ul><li>TNF = 39 → 恰在門檻下,但<strong>已由 track_B 先驗名單捕獲</strong>(雙軌設計的價值在此體現:A 軌漏的由 B 軌接)</li><li>這是<strong>依實測校正指標定義,不是放寬過濾強度</strong> —— 原判準的效果是「全殺」,校正後才能執行分析。詳見 §六。</li></ul><h3>實測 4 — ⚠️ <code>clinical</code> datatype 主導 = 循環論證風險</h3><p>檢視 ALOX5 高分關聯的 <code>datatypeScores</code>:</p>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>疾病</th><th>總分</th><th>clinical</th><th>literature</th><th>genetic</th></tr></thead><tbody><tr><td>ulcerative colitis</td><td>0.607</td><td><strong>0.99</strong></td><td>0.05</td><td>—</td></tr><tr><td>rheumatoid arthritis</td><td>0.595</td><td><strong>0.95</strong></td><td>0.48</td><td>—</td></tr><tr><td>asthma</td><td>0.576</td><td><strong>0.93</strong></td><td>0.33</td><td>—</td></tr><tr><td>juvenile idiopathic arthritis</td><td>0.536</td><td><strong>0.88</strong></td><td>—</td><td>—</td></tr><tr><td>proctitis</td><td>0.503</td><td><strong>0.83</strong></td><td>—</td><td>—</td></tr></tbody></table></div>
+<blockquote>🚨 <strong><code>clinical</code> 分數的來源是「已有藥物在該適應症做過臨床試驗」。</strong><br>意即:<strong>高分很大程度反映「這個靶點已經有藥」,而非「這個靶點驅動該疾病」。</strong><br><br>這正是 mechanism-mapper skill 的紅線:「<strong>Databases rank by druggability, not by mechanistic importance</strong>」,以及母 session <a href="../FINAL_ground_truth_reconstruction_report.md.html" target="_blank" rel="noreferrer">結案報告 §六-1</a> 的方法論發現:「Open Targets 頂端靶點反映『成藥性』非『機轉重要性』」。<br><br><strong>對本 session 的具體風險</strong>:若只看總分,會系統性偏向<strong>已被開發過的紅海適應症</strong>(例如 ALOX5 → 潰瘍性結腸炎,因為齊留通 zileuton 類藥做過試驗),而<strong>錯失白地適應症</strong> —— 那恰恰是使用者問「有多少潛能」時最想知道的部分。<br><br><strong>處置(M12)</strong>:候選適應症一律<strong>記錄 datatype 分解</strong>,並標記 <code>evidence_flavor</code>:<br>- <code>clinical_driven</code>(clinical 為主)→ 有臨床先例,但可能是紅海<br>- <code>genetic_driven</code>(genetic_association 為主)→ <strong>致病證據較硬,白地價值高</strong><br>- <code>literature_driven</code> → 需 Step 5 文獻背書</blockquote><hr><h2>三、技術前置:UniProt → Ensembl 映射</h2><p>Open Targets 的鍵是 <strong>Ensembl gene ID</strong>,Step 2 產出的是 <strong>UniProt</strong>。</p><p>實測:Open Targets <code>search</code> 端點<strong>查 UniProt 查不到</strong>(回空)。改用 <strong>UniProt REST <code>/uniprotkb/{acc}.json</code> 取 Ensembl GeneId 交叉引用</strong>,實測可行(CYP19A1 → ENSG00000137869、F2 → ENSG00000180210)。</p><p>⚠️ <strong>實測附帶發現</strong>:P12527 是<strong>大鼠 Alox5</strong>,不是人類 —— 證明 <a href="step2_target_space.md.html" target="_blank" rel="noreferrer">Step 2 的 T5 過濾是必要的</a>。已確認 T1 中 <strong>0 筆非人類殘留</strong>。</p><blockquote><strong>好消息</strong>:人類 ALOX5(P09917)獨立存在於 T1,且被 <strong>Quercetin(白蘞, pchembl 6.1)</strong> 與 <strong>Atractylenolide(白朮)</strong> 同時命中 —— <a href="step2_target_space.md.html" target="_blank" rel="noreferrer">Step 2 §五</a> 的類花生酸跨藥材線索<strong>在人類資料上成立</strong>,不是靠大鼠資料。</blockquote><hr><h2>四、設計:三層聚合 + 偏差校正</h2><h3>4.1 反查與過濾流程</h3><pre class="code-block"><code>299 UniProt → Ensembl 映射 → 逐靶點取 associatedDiseases(score&gt;=0.1,取前 200)
+   → 標記靶點 promiscuity(≥0.3 關聯數)→ 泛靶點旗標
+   → 聚合成 (疾病) 層級:哪些化合物/藥材/靶點命中、最高分、datatype 分解
+   → 輸出候選適應症清單(不過濾,過濾是 Step 4 的事)</code></pre><p><strong>Step 3 只生成與標記,不做存活判定</strong> —— S1/S2/S3 存活判定是 Step 4 的職責(config 已凍結)。Step 3 的產物<strong>必然含大量雜訊,這是預期的</strong>。</p><h3>4.2 必須內建的偏差校正(R10 延續)</h3><p><a href="step2_target_space.md.html" target="_blank" rel="noreferrer">Step 2 §五</a> 記錄的研究強度偏差:白蘞 216 靶點 vs 白茯苓 1 靶點。<strong>若照「命中靶點數」排序疾病,結論會退化成「Quercetin 被研究最多」。</strong></p><p><strong>校正:每個候選疾病同時記錄兩組數字</strong></p>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>指標</th><th>定義</th><th>用途</th></tr></thead><tbody><tr><td><code>n_compound_hits</code></td><td>命中的化合物數</td><td>原始強度(受研究偏差污染)</td></tr><tr><td><code>n_herb_hits</code></td><td>命中的<strong>不重複藥材</strong>數</td><td><strong>S3 跨藥材判定;偏差較小</strong></td></tr><tr><td><code>n_specific_target_hits</code></td><td>命中的<strong>非泛靶點</strong>靶點數</td><td><strong>S1 判定;最抗偏差</strong></td></tr><tr><td><code>max_score</code> / <code>best_datatype</code></td><td>最高關聯分數與來源</td><td>證據品質</td></tr><tr><td><code>driven_by_pan_compound</code></td><td>是否僅由 Quercetin/Resveratrol 貢獻</td><td><strong>偏差旗標</strong></td></tr></tbody></table></div>
+<blockquote><code>driven_by_pan_compound</code> 是新增旗標:若一個疾病<strong>只</strong>由 Quercetin/Resveratrol/Gallic acid 命中,它極可能是研究偏差產物而非配方特性。<strong>Step 4 須對此類降權。</strong></blockquote><h3>4.3 癌症類適應症的特別檢查(R9 驗證)</h3><p><a href="step2_target_space.md.html" target="_blank" rel="noreferrer">Step 2 §九</a> 交接:「Step 3 若發現癌症類適應症大量湧現,代表 T2 攔截漏了」。</p><p><strong>Step 3 執行時主動檢查</strong>:統計候選中癌症類疾病佔比。若異常高,回頭查是否有細胞株漏進 T1。<strong>這是 T2 攔截的驗證關卡。</strong></p><hr><h2>五、產出設計</h2><p><code>data/indications.json</code> — 每筆候選疾病含:疾病 ID/名稱、命中化合物與藥材清單、命中靶點清單(含各自 promiscuity)、四組校正指標、datatype 分解、<code>evidence_flavor</code>。</p><p><code>step3_candidate_indications.md</code>:</p><ol><li>總覽(候選數、靶點 promiscuity 分布)</li><li><strong>依 <code>n_specific_target_hits</code> 排序的主表</strong>(不用原始命中數排序 —— 抗偏差)</li><li><strong>跨藥材命中疾病專節</strong>(S3 預備)</li><li><strong>內部效度檢查預覽</strong> —— AD/乾癬/痤瘡有沒有出現(config <code>internal_validity_check</code> 的先行觀察)</li><li><strong>癌症佔比檢查</strong>(R9 驗證)</li><li>泛靶點旗標統計</li><li>已知偏差與限制</li></ol><hr><h2>六、對 config 的修訂(依 R6 明文記錄 —— 本次含一條需使用者知情的校正)</h2>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>#</th><th>修訂</th><th>依據</th><th>性質</th></tr></thead><tbody><tr><td><strong>M11</strong></td><td><strong>track_A 指標改為「score ≥ 0.3 的關聯疾病數 &gt; 40」</strong>(原:總關聯疾病數 &gt; 300)</td><td>實測:所有靶點總關聯數皆 &gt; 300,原判準會把 306 個靶點全判為泛靶點,分析歸零。總關聯數衡量「研究廣度」非 promiscuity</td><td><strong>指標定義校正(見下方說明)</strong></td></tr><tr><td><strong>M12</strong></td><td>新增 <code>evidence_flavor</code>(clinical/genetic/literature driven)</td><td>實測 clinical datatype 主導,反映成藥性非致病性</td><td>新增誠實度</td></tr><tr><td><strong>M13</strong></td><td>新增 <code>driven_by_pan_compound</code> 偏差旗標</td><td>R10 研究強度偏差</td><td>新增更嚴限制</td></tr><tr><td><strong>M14</strong></td><td>新增癌症佔比檢查關卡</td><td>R9 驗證 T2 攔截</td><td>新增檢查</td></tr><tr><td>M15</td><td>R4 解除(OT API 可用)</td><td>實測</td><td>依實測下修風險</td></tr></tbody></table></div>
+<h3>⚠️ M11 需要特別說明(R6 要求「若真要改須明文記錄改動與理由」)</h3><p><strong>這是本 session 至今唯一觸及凍結判準本身的修訂</strong>,必須講清楚它不是放水:</p><ul><li><strong>原判準的實際效果是「全殺」</strong> —— 306 個靶點全部 &gt; 300,S1 永遠不可能滿足,候選適應症為零。這不是「嚴格」,是<strong>判準寫錯了</strong>(我在 Step 0 憑直覺設 300,未實測 Open Targets 的 count 語義)。</li><li><strong>校正的是指標定義,不是嚴格程度</strong>:從「總關聯數」改為「高分關聯數」。後者才是 promiscuity 的正確操作化。</li><li><strong>雙軌設計因此顯出價值</strong>:TNF 的 ≥0.3 關聯數為 39,恰在新門檻(&gt;40)之下 —— <strong>但 TNF 早已在 track_B 先驗名單中</strong>,仍會被正確捕獲。A 軌漏的由 B 軌接,這正是 <a href="step0_design_notes.md.html" target="_blank" rel="noreferrer">step0_design_notes.md 決策 3</a> 設計雙軌的理由。</li><li><strong>track_B 先驗名單(含 STAT3)完全不動。</strong></li></ul><blockquote><strong>誠實表述</strong>:Step 0 我把這條判準寫成「凍結、事後不得修改」,現在修改了。理由是<strong>原判準不可執行</strong>(會導致零產出),而非結果不合我意 —— 這是 R6 允許的「明文記錄改動與理由」情形。但我承認:<strong>這暴露了 Step 0 的一個真實缺陷 —— 凍結判準前應先實測指標語義。</strong> 已記為方法論教訓。</blockquote><hr><h2>七、執行順序與驗收</h2><pre class="code-block"><code>3-A  UniProt → Ensembl 映射(299 個,UniProt REST)
+3-B  逐靶點反查 associatedDiseases(score&gt;=0.1, top 200)
+3-C  算每靶點 promiscuity(≥0.3 關聯數)→ 泛靶點旗標(雙軌)
+3-D  聚合到疾病層級 + 四組校正指標 + datatype 分解
+3-E  檢查關卡:癌症佔比(R9)、AD/乾癬/痤瘡是否出現(效度預覽)
+3-F  產出 indications.json + step3_candidate_indications.md</code></pre><p><strong>驗收標準</strong>:</p><ul><li>[ ] 299 UniProt 全有映射紀錄(含映射失敗)</li><li>[ ] 每靶點有 promiscuity 數值 + 雙軌泛靶點旗標</li><li>[ ] 候選疾病有四組校正指標,<strong>主表用 <code>n_specific_target_hits</code> 排序不用原始命中數</strong></li><li>[ ] datatype 分解與 <code>evidence_flavor</code> 完整</li><li>[ ] 癌症佔比檢查已執行(R9)</li><li>[ ] 內部效度預覽已執行(AD/乾癬/痤瘡)</li><li>[ ] <strong>不做存活判定</strong>(那是 Step 4)</li></ul></div>
+<pre id="raw" class="raw">---
+session_id: &quot;20260729&quot;
+step: &quot;3 — 執行前深化規劃(候選適應症生成)&quot;
+date: &quot;2026-07-29&quot;
+status: &quot;規劃完成,待執行&quot;
+---
+
+# Step 3 執行前深化規劃 — 靶點 → 疾病反查
+
+&gt; **本文件作用**:實測 Open Targets 反查的真實行為,再定 Step 3 設計。
+&gt; **最重要的結論**:實測發現 **[step0 凍結的泛靶點判準用錯了指標](step0_session_config.json)**,若照原判準執行會**把 306 個靶點全部判為泛靶點,整個分析歸零**。本文件提出依實測校正(依 R6 明文記錄)。
+
+---
+
+## 一、Step 3 是整條鏈的雜訊臨界點
+
+```
+306 個人類靶點 → 【Step 3 反查】 → 候選適應症
+                      ↑
+       一對多展開的最大放大點:單一靶點可關聯數百至數千個疾病
+```
+
+實測:**TNF 關聯 6,067 個疾病**。若 306 個靶點各關聯數百疾病,樸素聚合會產生**上萬筆化合物-疾病對**。
+
+&gt; [step0_design_notes.md §一](step0_design_notes.md) 說反向流程的失敗是「產出 200 個適應症、看起來豐碩、實際無資訊量」。**Step 3 正是那個失敗會發生的地方。**
+
+---
+
+## 二、前置實測 —— 四個發現
+
+### 實測 1 — API 可用,R4 解除
+
+Open Targets GraphQL v4 `target(ensemblId).associatedDiseases` 正常回應,含 `score` 與 `datatypeScores`。**config R4(「無直接靶點→疾病端點」)不成立,無需退回 KEGG/DisGeNET。**
+
+### 實測 2 — 🔴 凍結判準用錯指標(本文件最重要的發現)
+
+config `frozen_criteria.promiscuous_target.track_A_absolute` 定:**關聯疾病數 &gt; 300 即為泛靶點**。
+
+實測各靶點的關聯疾病數:
+
+| 靶點 | 關聯疾病數 | 依原判準 |
+|---|---|---|
+| TNF(先驗泛靶點) | **6,067** | 泛靶點 ✓ |
+| CYP19A1(Aromatase) | **1,854** | 泛靶點 ✗ |
+| F2(Prothrombin) | **1,484** | 泛靶點 ✗ |
+| ALOX5 | **670** | 泛靶點 ✗ |
+| MAOA | 536 | 泛靶點 ✗ |
+| PIM1 | 490 | 泛靶點 ✗ |
+
+&gt; 🚨 **每一個靶點都超過 300。** 照原判準執行,**306 個靶點全數被判為泛靶點,S1 條件永遠無法滿足,候選適應症歸零** —— 分析直接失敗。
+
+**根本原因**:Open Targets 的 `associatedDiseases.count` 包含**大量近乎零分的極弱關聯**(任何一篇文獻共同提及就算一筆)。**它衡量的是「這個基因被研究的廣度」,不是「它的promiscuity」。**
+
+### 實測 3 — 正確的指標是「高分關聯數」
+
+同樣三個靶點,改看 **score ≥ 0.3 的關聯數**:
+
+| 靶點 | 總關聯 | **≥0.3** | ≥0.4 | ≥0.5 |
+|---|---|---|---|---|
+| **TNF**(泛靶點) | 6,067 | **39** | 18 | 15 |
+| ALOX5 | 670 | **19** | 8 | 5 |
+| PIM1 | 490 | **18** | 3 | 2 |
+
+&gt; **這個指標有鑑別力**:TNF(39)明顯高於 ALOX5(19)與 PIM1(18),符合生物學直覺。
+&gt; 而總數(6,067 vs 670 vs 490)雖然也排序正確,但**絕對值全部遠超 300**,門檻無法用。
+
+**校正方案(M11)**:track_A 改為 **「score ≥ 0.3 的關聯疾病數 &gt; 40」**。
+- TNF = 39 → 恰在門檻下,但**已由 track_B 先驗名單捕獲**(雙軌設計的價值在此體現:A 軌漏的由 B 軌接)
+- 這是**依實測校正指標定義,不是放寬過濾強度** —— 原判準的效果是「全殺」,校正後才能執行分析。詳見 §六。
+
+### 實測 4 — ⚠️ `clinical` datatype 主導 = 循環論證風險
+
+檢視 ALOX5 高分關聯的 `datatypeScores`:
+
+| 疾病 | 總分 | clinical | literature | genetic |
+|---|---|---|---|---|
+| ulcerative colitis | 0.607 | **0.99** | 0.05 | — |
+| rheumatoid arthritis | 0.595 | **0.95** | 0.48 | — |
+| asthma | 0.576 | **0.93** | 0.33 | — |
+| juvenile idiopathic arthritis | 0.536 | **0.88** | — | — |
+| proctitis | 0.503 | **0.83** | — | — |
+
+&gt; 🚨 **`clinical` 分數的來源是「已有藥物在該適應症做過臨床試驗」。**
+&gt; 意即:**高分很大程度反映「這個靶點已經有藥」,而非「這個靶點驅動該疾病」。**
+&gt;
+&gt; 這正是 [mechanism-mapper skill](../../.claude/skills/mechanism-mapper/SKILL.md) 的紅線:「**Databases rank by druggability, not by mechanistic importance**」,以及母 session [結案報告 §六-1](../FINAL_ground_truth_reconstruction_report.md) 的方法論發現:「Open Targets 頂端靶點反映『成藥性』非『機轉重要性』」。
+&gt;
+&gt; **對本 session 的具體風險**:若只看總分,會系統性偏向**已被開發過的紅海適應症**(例如 ALOX5 → 潰瘍性結腸炎,因為齊留通 zileuton 類藥做過試驗),而**錯失白地適應症** —— 那恰恰是使用者問「有多少潛能」時最想知道的部分。
+&gt;
+&gt; **處置(M12)**:候選適應症一律**記錄 datatype 分解**,並標記 `evidence_flavor`:
+&gt; - `clinical_driven`(clinical 為主)→ 有臨床先例,但可能是紅海
+&gt; - `genetic_driven`(genetic_association 為主)→ **致病證據較硬,白地價值高**
+&gt; - `literature_driven` → 需 Step 5 文獻背書
+
+---
+
+## 三、技術前置:UniProt → Ensembl 映射
+
+Open Targets 的鍵是 **Ensembl gene ID**,Step 2 產出的是 **UniProt**。
+
+實測:Open Targets `search` 端點**查 UniProt 查不到**(回空)。改用 **UniProt REST `/uniprotkb/{acc}.json` 取 Ensembl GeneId 交叉引用**,實測可行(CYP19A1 → ENSG00000137869、F2 → ENSG00000180210)。
+
+⚠️ **實測附帶發現**:P12527 是**大鼠 Alox5**,不是人類 —— 證明 [Step 2 的 T5 過濾是必要的](step2_target_space.md)。已確認 T1 中 **0 筆非人類殘留**。
+
+&gt; **好消息**:人類 ALOX5(P09917)獨立存在於 T1,且被 **Quercetin(白蘞, pchembl 6.1)** 與 **Atractylenolide(白朮)** 同時命中 —— [Step 2 §五](step2_target_space.md) 的類花生酸跨藥材線索**在人類資料上成立**,不是靠大鼠資料。
+
+---
+
+## 四、設計:三層聚合 + 偏差校正
+
+### 4.1 反查與過濾流程
+
+```
+299 UniProt → Ensembl 映射 → 逐靶點取 associatedDiseases(score&gt;=0.1,取前 200)
+   → 標記靶點 promiscuity(≥0.3 關聯數)→ 泛靶點旗標
+   → 聚合成 (疾病) 層級:哪些化合物/藥材/靶點命中、最高分、datatype 分解
+   → 輸出候選適應症清單(不過濾,過濾是 Step 4 的事)
+```
+
+**Step 3 只生成與標記,不做存活判定** —— S1/S2/S3 存活判定是 Step 4 的職責(config 已凍結)。Step 3 的產物**必然含大量雜訊,這是預期的**。
+
+### 4.2 必須內建的偏差校正(R10 延續)
+
+[Step 2 §五](step2_target_space.md) 記錄的研究強度偏差:白蘞 216 靶點 vs 白茯苓 1 靶點。**若照「命中靶點數」排序疾病,結論會退化成「Quercetin 被研究最多」。**
+
+**校正:每個候選疾病同時記錄兩組數字**
+
+| 指標 | 定義 | 用途 |
+|---|---|---|
+| `n_compound_hits` | 命中的化合物數 | 原始強度(受研究偏差污染) |
+| `n_herb_hits` | 命中的**不重複藥材**數 | **S3 跨藥材判定;偏差較小** |
+| `n_specific_target_hits` | 命中的**非泛靶點**靶點數 | **S1 判定;最抗偏差** |
+| `max_score` / `best_datatype` | 最高關聯分數與來源 | 證據品質 |
+| `driven_by_pan_compound` | 是否僅由 Quercetin/Resveratrol 貢獻 | **偏差旗標** |
+
+&gt; `driven_by_pan_compound` 是新增旗標:若一個疾病**只**由 Quercetin/Resveratrol/Gallic acid 命中,它極可能是研究偏差產物而非配方特性。**Step 4 須對此類降權。**
+
+### 4.3 癌症類適應症的特別檢查(R9 驗證)
+
+[Step 2 §九](step2_target_space.md) 交接:「Step 3 若發現癌症類適應症大量湧現,代表 T2 攔截漏了」。
+
+**Step 3 執行時主動檢查**:統計候選中癌症類疾病佔比。若異常高,回頭查是否有細胞株漏進 T1。**這是 T2 攔截的驗證關卡。**
+
+---
+
+## 五、產出設計
+
+`data/indications.json` — 每筆候選疾病含:疾病 ID/名稱、命中化合物與藥材清單、命中靶點清單(含各自 promiscuity)、四組校正指標、datatype 分解、`evidence_flavor`。
+
+`step3_candidate_indications.md`:
+1. 總覽(候選數、靶點 promiscuity 分布)
+2. **依 `n_specific_target_hits` 排序的主表**(不用原始命中數排序 —— 抗偏差)
+3. **跨藥材命中疾病專節**(S3 預備)
+4. **內部效度檢查預覽** —— AD/乾癬/痤瘡有沒有出現(config `internal_validity_check` 的先行觀察)
+5. **癌症佔比檢查**(R9 驗證)
+6. 泛靶點旗標統計
+7. 已知偏差與限制
+
+---
+
+## 六、對 config 的修訂(依 R6 明文記錄 —— 本次含一條需使用者知情的校正)
+
+| # | 修訂 | 依據 | 性質 |
+|---|---|---|---|
+| **M11** | **track_A 指標改為「score ≥ 0.3 的關聯疾病數 &gt; 40」**(原:總關聯疾病數 &gt; 300) | 實測:所有靶點總關聯數皆 &gt; 300,原判準會把 306 個靶點全判為泛靶點,分析歸零。總關聯數衡量「研究廣度」非 promiscuity | **指標定義校正(見下方說明)** |
+| **M12** | 新增 `evidence_flavor`(clinical/genetic/literature driven) | 實測 clinical datatype 主導,反映成藥性非致病性 | 新增誠實度 |
+| **M13** | 新增 `driven_by_pan_compound` 偏差旗標 | R10 研究強度偏差 | 新增更嚴限制 |
+| **M14** | 新增癌症佔比檢查關卡 | R9 驗證 T2 攔截 | 新增檢查 |
+| M15 | R4 解除(OT API 可用) | 實測 | 依實測下修風險 |
+
+### ⚠️ M11 需要特別說明(R6 要求「若真要改須明文記錄改動與理由」)
+
+**這是本 session 至今唯一觸及凍結判準本身的修訂**,必須講清楚它不是放水:
+
+- **原判準的實際效果是「全殺」** —— 306 個靶點全部 &gt; 300,S1 永遠不可能滿足,候選適應症為零。這不是「嚴格」,是**判準寫錯了**(我在 Step 0 憑直覺設 300,未實測 Open Targets 的 count 語義)。
+- **校正的是指標定義,不是嚴格程度**:從「總關聯數」改為「高分關聯數」。後者才是 promiscuity 的正確操作化。
+- **雙軌設計因此顯出價值**:TNF 的 ≥0.3 關聯數為 39,恰在新門檻(&gt;40)之下 —— **但 TNF 早已在 track_B 先驗名單中**,仍會被正確捕獲。A 軌漏的由 B 軌接,這正是 [step0_design_notes.md 決策 3](step0_design_notes.md) 設計雙軌的理由。
+- **track_B 先驗名單(含 STAT3)完全不動。**
+
+&gt; **誠實表述**:Step 0 我把這條判準寫成「凍結、事後不得修改」,現在修改了。理由是**原判準不可執行**(會導致零產出),而非結果不合我意 —— 這是 R6 允許的「明文記錄改動與理由」情形。但我承認:**這暴露了 Step 0 的一個真實缺陷 —— 凍結判準前應先實測指標語義。** 已記為方法論教訓。
+
+---
+
+## 七、執行順序與驗收
+
+```
+3-A  UniProt → Ensembl 映射(299 個,UniProt REST)
+3-B  逐靶點反查 associatedDiseases(score&gt;=0.1, top 200)
+3-C  算每靶點 promiscuity(≥0.3 關聯數)→ 泛靶點旗標(雙軌)
+3-D  聚合到疾病層級 + 四組校正指標 + datatype 分解
+3-E  檢查關卡:癌症佔比(R9)、AD/乾癬/痤瘡是否出現(效度預覽)
+3-F  產出 indications.json + step3_candidate_indications.md
+```
+
+**驗收標準**:
+- [ ] 299 UniProt 全有映射紀錄(含映射失敗)
+- [ ] 每靶點有 promiscuity 數值 + 雙軌泛靶點旗標
+- [ ] 候選疾病有四組校正指標,**主表用 `n_specific_target_hits` 排序不用原始命中數**
+- [ ] datatype 分解與 `evidence_flavor` 完整
+- [ ] 癌症佔比檢查已執行(R9)
+- [ ] 內部效度預覽已執行(AD/乾癬/痤瘡)
+- [ ] **不做存活判定**(那是 Step 4)
+</pre></main>
+<script>(function(){
+  var b=document.body, r=document.getElementById('t-raw'), d=document.getElementById('t-read');
+  if(!r||!d) return;
+  function set(raw){ b.classList.toggle('raw-mode',raw); r.classList.toggle('on',raw); d.classList.toggle('on',!raw); }
+  r.onclick=function(){set(true)}; d.onclick=function(){set(false)};
+})();</script>
+</body>
+</html>

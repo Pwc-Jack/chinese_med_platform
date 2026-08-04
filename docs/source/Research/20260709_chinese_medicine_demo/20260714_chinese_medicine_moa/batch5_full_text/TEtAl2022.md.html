@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TEtAl2022.md</title>
+<style>:root{--brand:#d04a02;--bg:#f5f4f2;--surface:#fff;--surface-2:#faf9f8;--border:#e8e6e3;
+  --border-strong:#d1cecb;--neutral-bg:#f0efed;--text:#2d2d2d;--text-2:#545454;--text-3:#8c8c8c;
+  --mono:"SF Mono","JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);line-height:1.6;
+  font-family:"Inter","PingFang TC","Microsoft JhengHei","Noto Sans TC",system-ui,sans-serif}
+header{background:var(--surface);border-bottom:1px solid var(--border);padding:14px 24px;
+  display:flex;align-items:center;gap:16px;flex-wrap:wrap;position:sticky;top:0;z-index:5}
+.tag{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--text-3)}
+h1.fname{margin:2px 0 0;font-size:17px;font-weight:650;word-break:break-all}
+.path{font-size:12px;color:var(--text-3);word-break:break-all;margin-top:3px}
+.spacer{margin-left:auto}
+a.btn,button.btn{display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:7px;
+  background:var(--brand);color:#fff;text-decoration:none;font-size:13px;font-weight:550;
+  white-space:nowrap;border:none;cursor:pointer;font-family:inherit}
+.seg{display:flex;border:1px solid var(--border-strong);border-radius:7px;overflow:hidden}
+.seg button{background:var(--surface);color:var(--text-2);border:none;padding:7px 14px;
+  font-size:13px;font-family:inherit;cursor:pointer}
+.seg button+button{border-left:1px solid var(--border)}
+.seg button.on{background:var(--brand);color:#fff}
+main{padding:28px 24px 64px;max-width:960px;margin:0 auto}
+.note{background:#fdf2e0;border:1px solid #f3d9a8;color:#8a5a00;border-radius:8px;
+  padding:11px 15px;font-size:13px;margin-bottom:18px}
+
+/* 原始碼檢視 */
+pre.raw{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:20px;
+  overflow-x:auto;font-size:12.5px;line-height:1.65;white-space:pre-wrap;word-break:break-word;
+  font-family:var(--mono)}
+
+/* 閱讀檢視（比照 app 的 .md-body） */
+.md-body{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:32px 36px}
+.md-body>:first-child{margin-top:0}
+.md-body h1{font-size:23px;margin:22px 0 10px}
+.md-body h2{font-size:18px;margin:22px 0 8px;padding-bottom:6px;border-bottom:1px solid var(--border)}
+.md-body h3{font-size:15.5px;margin:18px 0 6px}
+.md-body h4,.md-body h5,.md-body h6{font-size:14px;margin:14px 0 4px}
+.md-body p{margin:0 0 11px;color:var(--text-2)}
+.md-body ul,.md-body ol{margin:8px 0 12px;padding-left:24px;color:var(--text-2)}
+.md-body li{margin:4px 0}
+.md-body blockquote{border-left:3px solid var(--border-strong);margin:12px 0;padding:8px 16px;
+  color:var(--text-3);background:var(--surface-2);border-radius:0 8px 8px 0}
+.md-body hr{border:none;border-top:1px solid var(--border);margin:22px 0}
+.md-body a{color:var(--brand);text-decoration:underline}
+.md-body code{font-family:var(--mono);font-size:.88em;background:var(--neutral-bg);
+  padding:1px 5px;border-radius:4px}
+.md-body pre.code-block{background:#0f1729;color:#e6edf7;padding:14px 16px;border-radius:8px;
+  overflow:auto;font-family:var(--mono);font-size:12px;margin:12px 0;line-height:1.6}
+.md-body pre.code-block code{background:none;padding:0;color:inherit}
+.md-body .table-wrap{overflow-x:auto;margin:12px 0}
+.md-body table.tbl{width:100%;border-collapse:collapse;font-size:13px}
+.md-body table.tbl th,.md-body table.tbl td{border:1px solid var(--border);padding:7px 11px;
+  text-align:left;vertical-align:top}
+.md-body table.tbl th{background:var(--surface-2);font-weight:600;white-space:nowrap}
+.md-body table.tbl tr:nth-child(even) td{background:#fcfcfb}
+
+/* 兩種檢視切換 */
+body:not(.raw-mode) #raw{display:none}
+body.raw-mode #read{display:none}
+
+ul.files{list-style:none;padding:0;margin:0;background:var(--surface);
+  border:1px solid var(--border);border-radius:10px;overflow:hidden}
+ul.files li{border-bottom:1px solid var(--border)}
+ul.files li:last-child{border-bottom:none}
+ul.files a{display:flex;gap:12px;padding:11px 18px;text-decoration:none;color:var(--text);font-size:13.5px}
+ul.files a:hover{background:var(--bg)}
+ul.files .sz{margin-left:auto;color:var(--text-3);font-size:12px}</style>
+</head>
+<body>
+<header><div>
+      <div class="tag">來源檔案 · 4.4 KB</div>
+      <h1 class="fname">TEtAl2022.md</h1>
+      <div class="path">Research/20260709_chinese_medicine_demo/20260714_chinese_medicine_moa/batch5_full_text</div>
+    </div><div class="spacer"></div><div class="seg">
+      <button id="t-read" class="on" type="button">閱讀</button>
+      <button id="t-raw" type="button">原始碼</button>
+    </div><a class="btn" href="TEtAl2022.md" download>下載原始檔</a></header>
+<main>
+<div id="read" class="md-body"><hr><p>citation_key: "TEtAl2022"<br>title: "Aconitum coreanum Rapaics: Botany, traditional uses, phytochemistry, pharmacology, and toxicology"<br>authors: "Yin Tian-Peng, Yan Yuan-Feng, He Jian-Min"<br>year: 2022<br>doi: "10.1515/chem-2022-0235"<br>source: "De Gruyter (Open Chemistry) — genuinely open access (CC-BY 4.0, confirmed via Crossref license metadata and DOAJ listing), but the publisher site is behind an AWS WAF bot-protection challenge that blocks automated retrieval"<br>access_level: "abstract-only"<br>retrieved_date: "2026-07-14"</p><hr><h1>Aconitum coreanum Rapaics: Botany, traditional uses, phytochemistry, pharmacology, and toxicology</h1><p><strong>Journal:</strong> Open Chemistry, 2022, Vol. 20, Issue 1, pp. 1263-1282.<br><strong>DOI:</strong> 10.1515/chem-2022-0235<br><strong>License:</strong> CC-BY 4.0 (confirmed via Crossref metadata; journal is DOAJ-listed as fully open access)</p><h2>Access note</h2><p>This review article is confirmed genuinely open access (CC-BY 4.0, DOAJ-listed journal), but both the current (<code>degruyterbrill.com</code>) and legacy (<code>degruyter.com</code>) publisher URLs are protected by an AWS WAF bot-detection challenge (HTTP 202 with a JS challenge page) that could not be bypassed through standard fetch tools. No PMC deposit or third-party open-access mirror (Unpaywall's best OA location points back to the same protected publisher URL) was found. Only the abstract (retrieved via the Crossref API, which mirrors the publisher-supplied abstract) is reproduced below. For full text, manual browser retrieval from https://doi.org/10.1515/chem-2022-0235 is recommended.</p><h2>Abstract</h2><p>The present review summarizes the multifaceted uses and recent findings regarding the phytochemistry, traditional use, pharmacology, and toxicity of the extracts and compounds of <em>Aconitum coreanum</em> Rapaics (Ranunculaceae) for the first time, to facilitate further research and exploitation of these types of compounds and the utilization of <em>A. coreanum</em> plants. <em>A. coreanum</em> is one of the most important medicinal <em>Aconitum</em> species and has been traditionally and popularly used in China and other Asian countries for the treatment of headaches and migraines, Bi syndrome induced by wind, cold and dampness, and facial paralysis. Phytochemical studies have led to the isolation of 55 distinct small-molecule compounds from <em>A. coreanum</em>, most of which are diterpenoid alkaloids. Related pharmacological studies have focused primarily on the antiarrhythmic, anti-inflammatory, analgesic, and anticancer activities of <em>A. coreanum</em> and its derived drugs. Alkaloids have been demonstrated to be the main active ingredients in this plant. In particular, hetisine-type diterpenoid alkaloids (DAs), mainly Guan-fu base A and its analogues, which possess prominent antiarrhythmic effects, other effects, and hypotoxicity, could be regarded as the representative constituents of <em>A. coreanum</em>. Polysaccharides from <em>A. coreanum</em> also displayed broad bioactivities, demonstrating great potential for further research and exploitation. However, few current studies have examined the main active components in <em>A. coreanum</em> from different regions. In addition, most pharmacological studies on <em>A. coreanum</em> polysaccharides were carried out using crude or poorly characterized fractions. Finally, reliable analytical methods and deeper studies on the toxicity of the compounds from <em>A. coreanum</em> are needed to ensure the safe usage of these products.</p><h2>Relevance note (for 白附子 Baifuzi / Aconitum coreanum MoA synthesis)</h2><p>Note: <em>Aconitum coreanum</em> (Guanbaifu, 关白附) is a distinct botanical source sometimes conflated with 白附子 Baifuzi (which more commonly refers to <em>Typhonium giganteum</em>, see WEtAl2017) — the two are separate "Baifuzi" traditions (关白附 vs 禹白附) that should be kept distinct in the herb-MoA card. This review is the key phytochemistry/pharmacology anchor for the <em>Aconitum coreanum</em> (Guanbaifu) lineage: it catalogs 55 isolated compounds (predominantly diterpenoid alkaloids), identifies Guan-fu base A (a hetisine-type DA) as the representative antiarrhythmic/low-toxicity constituent, and explicitly flags anti-inflammatory and analgesic pharmacology plus bioactive polysaccharides as areas of interest — directly complementary to XEtAl2014 (KMPS-2E polysaccharide, anti-inflammatory/NF-κB mechanism) also covered in this fetch batch.</p><h2>Metadata (from Crossref)</h2><ul><li>Container: Open Chemistry, Walter de Gruyter GmbH</li><li>Published print: 2022-11-21</li><li>Reference count: 99</li><li>Journal is DOAJ-listed (fully open access)</li></ul></div>
+<pre id="raw" class="raw">---
+citation_key: &quot;TEtAl2022&quot;
+title: &quot;Aconitum coreanum Rapaics: Botany, traditional uses, phytochemistry, pharmacology, and toxicology&quot;
+authors: &quot;Yin Tian-Peng, Yan Yuan-Feng, He Jian-Min&quot;
+year: 2022
+doi: &quot;10.1515/chem-2022-0235&quot;
+source: &quot;De Gruyter (Open Chemistry) — genuinely open access (CC-BY 4.0, confirmed via Crossref license metadata and DOAJ listing), but the publisher site is behind an AWS WAF bot-protection challenge that blocks automated retrieval&quot;
+access_level: &quot;abstract-only&quot;
+retrieved_date: &quot;2026-07-14&quot;
+---
+
+# Aconitum coreanum Rapaics: Botany, traditional uses, phytochemistry, pharmacology, and toxicology
+
+**Journal:** Open Chemistry, 2022, Vol. 20, Issue 1, pp. 1263-1282.
+**DOI:** 10.1515/chem-2022-0235
+**License:** CC-BY 4.0 (confirmed via Crossref metadata; journal is DOAJ-listed as fully open access)
+
+## Access note
+
+This review article is confirmed genuinely open access (CC-BY 4.0, DOAJ-listed journal), but both the current (`degruyterbrill.com`) and legacy (`degruyter.com`) publisher URLs are protected by an AWS WAF bot-detection challenge (HTTP 202 with a JS challenge page) that could not be bypassed through standard fetch tools. No PMC deposit or third-party open-access mirror (Unpaywall's best OA location points back to the same protected publisher URL) was found. Only the abstract (retrieved via the Crossref API, which mirrors the publisher-supplied abstract) is reproduced below. For full text, manual browser retrieval from https://doi.org/10.1515/chem-2022-0235 is recommended.
+
+## Abstract
+
+The present review summarizes the multifaceted uses and recent findings regarding the phytochemistry, traditional use, pharmacology, and toxicity of the extracts and compounds of *Aconitum coreanum* Rapaics (Ranunculaceae) for the first time, to facilitate further research and exploitation of these types of compounds and the utilization of *A. coreanum* plants. *A. coreanum* is one of the most important medicinal *Aconitum* species and has been traditionally and popularly used in China and other Asian countries for the treatment of headaches and migraines, Bi syndrome induced by wind, cold and dampness, and facial paralysis. Phytochemical studies have led to the isolation of 55 distinct small-molecule compounds from *A. coreanum*, most of which are diterpenoid alkaloids. Related pharmacological studies have focused primarily on the antiarrhythmic, anti-inflammatory, analgesic, and anticancer activities of *A. coreanum* and its derived drugs. Alkaloids have been demonstrated to be the main active ingredients in this plant. In particular, hetisine-type diterpenoid alkaloids (DAs), mainly Guan-fu base A and its analogues, which possess prominent antiarrhythmic effects, other effects, and hypotoxicity, could be regarded as the representative constituents of *A. coreanum*. Polysaccharides from *A. coreanum* also displayed broad bioactivities, demonstrating great potential for further research and exploitation. However, few current studies have examined the main active components in *A. coreanum* from different regions. In addition, most pharmacological studies on *A. coreanum* polysaccharides were carried out using crude or poorly characterized fractions. Finally, reliable analytical methods and deeper studies on the toxicity of the compounds from *A. coreanum* are needed to ensure the safe usage of these products.
+
+## Relevance note (for 白附子 Baifuzi / Aconitum coreanum MoA synthesis)
+
+Note: *Aconitum coreanum* (Guanbaifu, 关白附) is a distinct botanical source sometimes conflated with 白附子 Baifuzi (which more commonly refers to *Typhonium giganteum*, see WEtAl2017) — the two are separate &quot;Baifuzi&quot; traditions (关白附 vs 禹白附) that should be kept distinct in the herb-MoA card. This review is the key phytochemistry/pharmacology anchor for the *Aconitum coreanum* (Guanbaifu) lineage: it catalogs 55 isolated compounds (predominantly diterpenoid alkaloids), identifies Guan-fu base A (a hetisine-type DA) as the representative antiarrhythmic/low-toxicity constituent, and explicitly flags anti-inflammatory and analgesic pharmacology plus bioactive polysaccharides as areas of interest — directly complementary to XEtAl2014 (KMPS-2E polysaccharide, anti-inflammatory/NF-κB mechanism) also covered in this fetch batch.
+
+## Metadata (from Crossref)
+
+- Container: Open Chemistry, Walter de Gruyter GmbH
+- Published print: 2022-11-21
+- Reference count: 99
+- Journal is DOAJ-listed (fully open access)
+</pre></main>
+<script>(function(){
+  var b=document.body, r=document.getElementById('t-raw'), d=document.getElementById('t-read');
+  if(!r||!d) return;
+  function set(raw){ b.classList.toggle('raw-mode',raw); r.classList.toggle('on',raw); d.classList.toggle('on',!raw); }
+  r.onclick=function(){set(true)}; d.onclick=function(){set(false)};
+})();</script>
+</body>
+</html>

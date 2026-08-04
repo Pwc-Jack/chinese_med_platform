@@ -1,0 +1,2940 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>target_to_pathway.json</title>
+<style>:root{--brand:#d04a02;--bg:#f5f4f2;--surface:#fff;--surface-2:#faf9f8;--border:#e8e6e3;
+  --border-strong:#d1cecb;--neutral-bg:#f0efed;--text:#2d2d2d;--text-2:#545454;--text-3:#8c8c8c;
+  --mono:"SF Mono","JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);line-height:1.6;
+  font-family:"Inter","PingFang TC","Microsoft JhengHei","Noto Sans TC",system-ui,sans-serif}
+header{background:var(--surface);border-bottom:1px solid var(--border);padding:14px 24px;
+  display:flex;align-items:center;gap:16px;flex-wrap:wrap;position:sticky;top:0;z-index:5}
+.tag{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--text-3)}
+h1.fname{margin:2px 0 0;font-size:17px;font-weight:650;word-break:break-all}
+.path{font-size:12px;color:var(--text-3);word-break:break-all;margin-top:3px}
+.spacer{margin-left:auto}
+a.btn,button.btn{display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:7px;
+  background:var(--brand);color:#fff;text-decoration:none;font-size:13px;font-weight:550;
+  white-space:nowrap;border:none;cursor:pointer;font-family:inherit}
+.seg{display:flex;border:1px solid var(--border-strong);border-radius:7px;overflow:hidden}
+.seg button{background:var(--surface);color:var(--text-2);border:none;padding:7px 14px;
+  font-size:13px;font-family:inherit;cursor:pointer}
+.seg button+button{border-left:1px solid var(--border)}
+.seg button.on{background:var(--brand);color:#fff}
+main{padding:28px 24px 64px;max-width:960px;margin:0 auto}
+.note{background:#fdf2e0;border:1px solid #f3d9a8;color:#8a5a00;border-radius:8px;
+  padding:11px 15px;font-size:13px;margin-bottom:18px}
+
+/* 原始碼檢視 */
+pre.raw{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:20px;
+  overflow-x:auto;font-size:12.5px;line-height:1.65;white-space:pre-wrap;word-break:break-word;
+  font-family:var(--mono)}
+
+/* 閱讀檢視（比照 app 的 .md-body） */
+.md-body{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:32px 36px}
+.md-body>:first-child{margin-top:0}
+.md-body h1{font-size:23px;margin:22px 0 10px}
+.md-body h2{font-size:18px;margin:22px 0 8px;padding-bottom:6px;border-bottom:1px solid var(--border)}
+.md-body h3{font-size:15.5px;margin:18px 0 6px}
+.md-body h4,.md-body h5,.md-body h6{font-size:14px;margin:14px 0 4px}
+.md-body p{margin:0 0 11px;color:var(--text-2)}
+.md-body ul,.md-body ol{margin:8px 0 12px;padding-left:24px;color:var(--text-2)}
+.md-body li{margin:4px 0}
+.md-body blockquote{border-left:3px solid var(--border-strong);margin:12px 0;padding:8px 16px;
+  color:var(--text-3);background:var(--surface-2);border-radius:0 8px 8px 0}
+.md-body hr{border:none;border-top:1px solid var(--border);margin:22px 0}
+.md-body a{color:var(--brand);text-decoration:underline}
+.md-body code{font-family:var(--mono);font-size:.88em;background:var(--neutral-bg);
+  padding:1px 5px;border-radius:4px}
+.md-body pre.code-block{background:#0f1729;color:#e6edf7;padding:14px 16px;border-radius:8px;
+  overflow:auto;font-family:var(--mono);font-size:12px;margin:12px 0;line-height:1.6}
+.md-body pre.code-block code{background:none;padding:0;color:inherit}
+.md-body .table-wrap{overflow-x:auto;margin:12px 0}
+.md-body table.tbl{width:100%;border-collapse:collapse;font-size:13px}
+.md-body table.tbl th,.md-body table.tbl td{border:1px solid var(--border);padding:7px 11px;
+  text-align:left;vertical-align:top}
+.md-body table.tbl th{background:var(--surface-2);font-weight:600;white-space:nowrap}
+.md-body table.tbl tr:nth-child(even) td{background:#fcfcfb}
+
+/* 兩種檢視切換 */
+body:not(.raw-mode) #raw{display:none}
+body.raw-mode #read{display:none}
+
+ul.files{list-style:none;padding:0;margin:0;background:var(--surface);
+  border:1px solid var(--border);border-radius:10px;overflow:hidden}
+ul.files li{border-bottom:1px solid var(--border)}
+ul.files li:last-child{border-bottom:none}
+ul.files a{display:flex;gap:12px;padding:11px 18px;text-decoration:none;color:var(--text);font-size:13.5px}
+ul.files a:hover{background:var(--bg)}
+ul.files .sz{margin-left:auto;color:var(--text-3);font-size:12px}</style>
+</head>
+<body>
+<header><div>
+      <div class="tag">來源檔案 · 33.6 KB</div>
+      <h1 class="fname">target_to_pathway.json</h1>
+      <div class="path">Research/20260709_chinese_medicine_demo/20260714_ad-pathogenesis-batch/data</div>
+    </div><div class="spacer"></div><a class="btn" href="target_to_pathway.json" download>下載原始檔</a></header>
+<main><pre class="raw">{
+  &quot;JAK1&quot;: [
+    &quot;hsa04621&quot;,
+    &quot;hsa04620&quot;,
+    &quot;hsa04151&quot;,
+    &quot;hsa04630&quot;,
+    &quot;hsa04658&quot;,
+    &quot;hsa04659&quot;
+  ],
+  &quot;TYK2&quot;: [
+    &quot;hsa04621&quot;,
+    &quot;hsa04620&quot;,
+    &quot;hsa04630&quot;,
+    &quot;hsa04658&quot;,
+    &quot;hsa04659&quot;
+  ],
+  &quot;TRAF3&quot;: [
+    &quot;hsa04621&quot;,
+    &quot;hsa04620&quot;,
+    &quot;hsa04657&quot;
+  ],
+  &quot;MFN2&quot;: [
+    &quot;hsa04621&quot;
+  ],
+  &quot;IL6&quot;: [
+    &quot;hsa04621&quot;,
+    &quot;hsa04620&quot;,
+    &quot;hsa04151&quot;,
+    &quot;hsa04630&quot;,
+    &quot;hsa04060&quot;,
+    &quot;hsa04659&quot;,
+    &quot;hsa04657&quot;,
+    &quot;hsa04640&quot;
+  ],
+  &quot;TNFAIP3&quot;: [
+    &quot;hsa04621&quot;,
+    &quot;hsa04657&quot;
+  ],
+  &quot;NFKBIA&quot;: [
+    &quot;hsa04621&quot;,
+    &quot;hsa04620&quot;,
+    &quot;hsa04658&quot;,
+    &quot;hsa04659&quot;,
+    &quot;hsa04657&quot;,
+    &quot;hsa04062&quot;
+  ],
+  &quot;NLRC4&quot;: [
+    &quot;hsa04621&quot;
+  ],
+  &quot;IL18&quot;: [
+    &quot;hsa04621&quot;,
+    &quot;hsa04060&quot;
+  ],
+  &quot;IL1B&quot;: [
+    &quot;hsa04621&quot;,
+    &quot;hsa04620&quot;,
+    &quot;hsa04060&quot;,
+    &quot;hsa04659&quot;,
+    &quot;hsa04657&quot;,
+    &quot;hsa04640&quot;,
+    &quot;hsa04750&quot;
+  ],
+  &quot;TRAF6&quot;: [
+    &quot;hsa04621&quot;,
+    &quot;hsa04620&quot;,
+    &quot;hsa04657&quot;
+  ],
+  &quot;IKBKG&quot;: [
+    &quot;hsa04621&quot;,
+    &quot;hsa04620&quot;,
+    &quot;hsa04151&quot;,
+    &quot;hsa04658&quot;,
+    &quot;hsa04659&quot;,
+    &quot;hsa04657&quot;,
+    &quot;hsa04062&quot;
+  ],
+  &quot;CHUK&quot;: [
+    &quot;hsa04621&quot;,
+    &quot;hsa04620&quot;,
+    &quot;hsa04151&quot;,
+    &quot;hsa04658&quot;,
+    &quot;hsa04659&quot;,
+    &quot;hsa04657&quot;,
+    &quot;hsa04062&quot;
+  ],
+  &quot;ITPR3&quot;: [
+    &quot;hsa04621&quot;,
+    &quot;hsa04915&quot;,
+    &quot;hsa04750&quot;
+  ],
+  &quot;CXCL8&quot;: [
+    &quot;hsa04621&quot;,
+    &quot;hsa04620&quot;,
+    &quot;hsa04060&quot;,
+    &quot;hsa04657&quot;,
+    &quot;hsa04062&quot;
+  ],
+  &quot;DNM1L&quot;: [
+    &quot;hsa04621&quot;
+  ],
+  &quot;SHARPIN&quot;: [
+    &quot;hsa04621&quot;
+  ],
+  &quot;IRGM&quot;: [
+    &quot;hsa04621&quot;
+  ],
+  &quot;TNF&quot;: [
+    &quot;hsa04621&quot;,
+    &quot;hsa04620&quot;,
+    &quot;hsa04060&quot;,
+    &quot;hsa04657&quot;,
+    &quot;hsa04640&quot;,
+    &quot;hsa04664&quot;
+  ],
+  &quot;NAMPT&quot;: [
+    &quot;hsa04621&quot;
+  ],
+  &quot;CCL5&quot;: [
+    &quot;hsa04621&quot;,
+    &quot;hsa04620&quot;,
+    &quot;hsa04060&quot;,
+    &quot;hsa04062&quot;
+  ],
+  &quot;HSP90AA1&quot;: [
+    &quot;hsa04621&quot;,
+    &quot;hsa04151&quot;,
+    &quot;hsa04659&quot;,
+    &quot;hsa04657&quot;,
+    &quot;hsa04915&quot;
+  ],
+  &quot;STAT2&quot;: [
+    &quot;hsa04621&quot;,
+    &quot;hsa04620&quot;,
+    &quot;hsa04630&quot;,
+    &quot;hsa04062&quot;
+  ],
+  &quot;TLR4&quot;: [
+    &quot;hsa04621&quot;,
+    &quot;hsa04620&quot;,
+    &quot;hsa04151&quot;,
+    &quot;hsa04613&quot;
+  ],
+  &quot;NFKB1&quot;: [
+    &quot;hsa04621&quot;,
+    &quot;hsa04620&quot;,
+    &quot;hsa04151&quot;,
+    &quot;hsa04658&quot;,
+    &quot;hsa04659&quot;,
+    &quot;hsa04657&quot;,
+    &quot;hsa04062&quot;,
+    &quot;hsa04613&quot;
+  ],
+  &quot;NLRP3&quot;: [
+    &quot;hsa04621&quot;
+  ],
+  &quot;JUN&quot;: [
+    &quot;hsa04621&quot;,
+    &quot;hsa04620&quot;,
+    &quot;hsa04658&quot;,
+    &quot;hsa04659&quot;,
+    &quot;hsa04657&quot;,
+    &quot;hsa04915&quot;
+  ],
+  &quot;CAMP&quot;: [
+    &quot;hsa04621&quot;,
+    &quot;hsa04613&quot;
+  ],
+  &quot;CCL2&quot;: [
+    &quot;hsa04621&quot;,
+    &quot;hsa04060&quot;,
+    &quot;hsa04657&quot;,
+    &quot;hsa04062&quot;
+  ],
+  &quot;CASP1&quot;: [
+    &quot;hsa04621&quot;,
+    &quot;hsa04613&quot;
+  ],
+  &quot;GSDMD&quot;: [
+    &quot;hsa04621&quot;,
+    &quot;hsa04613&quot;
+  ],
+  &quot;HSP90AB1&quot;: [
+    &quot;hsa04621&quot;,
+    &quot;hsa04151&quot;,
+    &quot;hsa04659&quot;,
+    &quot;hsa04657&quot;,
+    &quot;hsa04915&quot;
+  ],
+  &quot;NOD1&quot;: [
+    &quot;hsa04621&quot;
+  ],
+  &quot;IFNA1&quot;: [
+    &quot;hsa04621&quot;,
+    &quot;hsa04620&quot;,
+    &quot;hsa04151&quot;,
+    &quot;hsa04630&quot;,
+    &quot;hsa04060&quot;
+  ],
+  &quot;TXN&quot;: [
+    &quot;hsa04621&quot;
+  ],
+  &quot;NOD2&quot;: [
+    &quot;hsa04621&quot;
+  ],
+  &quot;STAT1&quot;: [
+    &quot;hsa04621&quot;,
+    &quot;hsa04620&quot;,
+    &quot;hsa04630&quot;,
+    &quot;hsa04658&quot;,
+    &quot;hsa04659&quot;,
+    &quot;hsa04062&quot;
+  ],
+  &quot;MAPK8&quot;: [
+    &quot;hsa04621&quot;,
+    &quot;hsa04620&quot;,
+    &quot;hsa04658&quot;,
+    &quot;hsa04659&quot;,
+    &quot;hsa04657&quot;,
+    &quot;hsa04664&quot;,
+    &quot;hsa04750&quot;
+  ],
+  &quot;CASP8&quot;: [
+    &quot;hsa04621&quot;,
+    &quot;hsa04620&quot;,
+    &quot;hsa04657&quot;
+  ],
+  &quot;IRAK4&quot;: [
+    &quot;hsa04621&quot;,
+    &quot;hsa04620&quot;
+  ],
+  &quot;CTSB&quot;: [
+    &quot;hsa04621&quot;
+  ],
+  &quot;MYD88&quot;: [
+    &quot;hsa04621&quot;,
+    &quot;hsa04620&quot;
+  ],
+  &quot;BCL2&quot;: [
+    &quot;hsa04621&quot;,
+    &quot;hsa04151&quot;,
+    &quot;hsa04630&quot;,
+    &quot;hsa04915&quot;
+  ],
+  &quot;NLRP1&quot;: [
+    &quot;hsa04621&quot;
+  ],
+  &quot;MAPK3&quot;: [
+    &quot;hsa04621&quot;,
+    &quot;hsa04620&quot;,
+    &quot;hsa04151&quot;,
+    &quot;hsa04658&quot;,
+    &quot;hsa04659&quot;,
+    &quot;hsa04657&quot;,
+    &quot;hsa04664&quot;,
+    &quot;hsa04062&quot;,
+    &quot;hsa04915&quot;,
+    &quot;hsa04613&quot;
+  ],
+  &quot;NLRX1&quot;: [
+    &quot;hsa04621&quot;
+  ],
+  &quot;CXCL1&quot;: [
+    &quot;hsa04621&quot;,
+    &quot;hsa04060&quot;,
+    &quot;hsa04657&quot;,
+    &quot;hsa04062&quot;
+  ],
+  &quot;RELA&quot;: [
+    &quot;hsa04621&quot;,
+    &quot;hsa04620&quot;,
+    &quot;hsa04151&quot;,
+    &quot;hsa04658&quot;,
+    &quot;hsa04659&quot;,
+    &quot;hsa04657&quot;,
+    &quot;hsa04062&quot;,
+    &quot;hsa04613&quot;
+  ],
+  &quot;IKBKB&quot;: [
+    &quot;hsa04621&quot;,
+    &quot;hsa04620&quot;,
+    &quot;hsa04151&quot;,
+    &quot;hsa04658&quot;,
+    &quot;hsa04659&quot;,
+    &quot;hsa04657&quot;,
+    &quot;hsa04062&quot;
+  ],
+  &quot;RHOA&quot;: [
+    &quot;hsa04621&quot;,
+    &quot;hsa04062&quot;
+  ],
+  &quot;STING1&quot;: [
+    &quot;hsa04621&quot;
+  ],
+  &quot;IRF7&quot;: [
+    &quot;hsa04621&quot;,
+    &quot;hsa04620&quot;
+  ],
+  &quot;TRAF2&quot;: [
+    &quot;hsa04621&quot;,
+    &quot;hsa04657&quot;
+  ],
+  &quot;IFNA2&quot;: [
+    &quot;hsa04621&quot;,
+    &quot;hsa04620&quot;,
+    &quot;hsa04151&quot;,
+    &quot;hsa04630&quot;,
+    &quot;hsa04060&quot;
+  ],
+  &quot;DEFA5&quot;: [
+    &quot;hsa04621&quot;
+  ],
+  &quot;IFNAR1&quot;: [
+    &quot;hsa04621&quot;,
+    &quot;hsa04620&quot;,
+    &quot;hsa04151&quot;,
+    &quot;hsa04630&quot;,
+    &quot;hsa04060&quot;
+  ],
+  &quot;TRPM2&quot;: [
+    &quot;hsa04621&quot;
+  ],
+  &quot;RIPK1&quot;: [
+    &quot;hsa04621&quot;,
+    &quot;hsa04620&quot;
+  ],
+  &quot;CARD18&quot;: [
+    &quot;hsa04621&quot;
+  ],
+  &quot;MAPK1&quot;: [
+    &quot;hsa04621&quot;,
+    &quot;hsa04620&quot;,
+    &quot;hsa04151&quot;,
+    &quot;hsa04658&quot;,
+    &quot;hsa04659&quot;,
+    &quot;hsa04657&quot;,
+    &quot;hsa04664&quot;,
+    &quot;hsa04062&quot;,
+    &quot;hsa04915&quot;,
+    &quot;hsa04613&quot;
+  ],
+  &quot;NLRP12&quot;: [
+    &quot;hsa04621&quot;
+  ],
+  &quot;OAS2&quot;: [
+    &quot;hsa04621&quot;
+  ],
+  &quot;IRF3&quot;: [
+    &quot;hsa04621&quot;,
+    &quot;hsa04620&quot;
+  ],
+  &quot;YWHAE&quot;: [
+    &quot;hsa04621&quot;,
+    &quot;hsa04151&quot;
+  ],
+  &quot;CXCL2&quot;: [
+    &quot;hsa04621&quot;,
+    &quot;hsa04060&quot;,
+    &quot;hsa04657&quot;,
+    &quot;hsa04062&quot;
+  ],
+  &quot;OAS3&quot;: [
+    &quot;hsa04621&quot;
+  ],
+  &quot;BCL2L1&quot;: [
+    &quot;hsa04621&quot;,
+    &quot;hsa04151&quot;,
+    &quot;hsa04630&quot;
+  ],
+  &quot;MAPK9&quot;: [
+    &quot;hsa04621&quot;,
+    &quot;hsa04620&quot;,
+    &quot;hsa04658&quot;,
+    &quot;hsa04659&quot;,
+    &quot;hsa04657&quot;,
+    &quot;hsa04664&quot;,
+    &quot;hsa04750&quot;
+  ],
+  &quot;CASR&quot;: [
+    &quot;hsa04621&quot;
+  ],
+  &quot;P2RX7&quot;: [
+    &quot;hsa04621&quot;,
+    &quot;hsa04080&quot;
+  ],
+  &quot;MEFV&quot;: [
+    &quot;hsa04621&quot;
+  ],
+  &quot;AIM2&quot;: [
+    &quot;hsa04621&quot;
+  ],
+  &quot;DEFB4A&quot;: [
+    &quot;hsa04621&quot;,
+    &quot;hsa04657&quot;
+  ],
+  &quot;OAS1&quot;: [
+    &quot;hsa04621&quot;
+  ],
+  &quot;MAP1LC3B&quot;: [
+    &quot;hsa04621&quot;
+  ],
+  &quot;GBP2&quot;: [
+    &quot;hsa04621&quot;
+  ],
+  &quot;MAPK14&quot;: [
+    &quot;hsa04621&quot;,
+    &quot;hsa04620&quot;,
+    &quot;hsa04658&quot;,
+    &quot;hsa04659&quot;,
+    &quot;hsa04657&quot;,
+    &quot;hsa04664&quot;,
+    &quot;hsa04750&quot;,
+    &quot;hsa04613&quot;
+  ],
+  &quot;GBP1&quot;: [
+    &quot;hsa04621&quot;
+  ],
+  &quot;CYBA&quot;: [
+    &quot;hsa04621&quot;,
+    &quot;hsa04613&quot;
+  ],
+  &quot;MAP1LC3A&quot;: [
+    &quot;hsa04621&quot;
+  ],
+  &quot;PKN1&quot;: [
+    &quot;hsa04621&quot;,
+    &quot;hsa04151&quot;
+  ],
+  &quot;CYBB&quot;: [
+    &quot;hsa04621&quot;,
+    &quot;hsa04613&quot;
+  ],
+  &quot;PLCB3&quot;: [
+    &quot;hsa04621&quot;,
+    &quot;hsa04062&quot;,
+    &quot;hsa04915&quot;,
+    &quot;hsa04750&quot;,
+    &quot;hsa04613&quot;
+  ],
+  &quot;TBK1&quot;: [
+    &quot;hsa04621&quot;,
+    &quot;hsa04620&quot;,
+    &quot;hsa04657&quot;
+  ],
+  &quot;BIRC3&quot;: [
+    &quot;hsa04621&quot;
+  ],
+  &quot;DEFB4B&quot;: [
+    &quot;hsa04621&quot;,
+    &quot;hsa04657&quot;
+  ],
+  &quot;RBCK1&quot;: [
+    &quot;hsa04621&quot;
+  ],
+  &quot;RNF31&quot;: [
+    &quot;hsa04621&quot;
+  ],
+  &quot;TXNIP&quot;: [
+    &quot;hsa04621&quot;
+  ],
+  &quot;XIAP&quot;: [
+    &quot;hsa04621&quot;
+  ],
+  &quot;TLR1&quot;: [
+    &quot;hsa04620&quot;
+  ],
+  &quot;IL12B&quot;: [
+    &quot;hsa04620&quot;,
+    &quot;hsa04630&quot;,
+    &quot;hsa04060&quot;,
+    &quot;hsa04658&quot;
+  ],
+  &quot;IL12A&quot;: [
+    &quot;hsa04620&quot;,
+    &quot;hsa04630&quot;,
+    &quot;hsa04060&quot;,
+    &quot;hsa04658&quot;
+  ],
+  &quot;TLR2&quot;: [
+    &quot;hsa04620&quot;,
+    &quot;hsa04151&quot;,
+    &quot;hsa04613&quot;
+  ],
+  &quot;CXCL10&quot;: [
+    &quot;hsa04620&quot;,
+    &quot;hsa04060&quot;,
+    &quot;hsa04657&quot;,
+    &quot;hsa04062&quot;
+  ],
+  &quot;CD86&quot;: [
+    &quot;hsa04620&quot;
+  ],
+  &quot;CD40&quot;: [
+    &quot;hsa04620&quot;,
+    &quot;hsa04060&quot;
+  ],
+  &quot;SPP1&quot;: [
+    &quot;hsa04620&quot;,
+    &quot;hsa04151&quot;
+  ],
+  &quot;AKT1&quot;: [
+    &quot;hsa04620&quot;,
+    &quot;hsa04151&quot;,
+    &quot;hsa04630&quot;,
+    &quot;hsa04664&quot;,
+    &quot;hsa04062&quot;,
+    &quot;hsa04915&quot;,
+    &quot;hsa04613&quot;
+  ],
+  &quot;FOS&quot;: [
+    &quot;hsa04620&quot;,
+    &quot;hsa04658&quot;,
+    &quot;hsa04659&quot;,
+    &quot;hsa04657&quot;,
+    &quot;hsa04915&quot;
+  ],
+  &quot;CXCL9&quot;: [
+    &quot;hsa04620&quot;,
+    &quot;hsa04060&quot;,
+    &quot;hsa04062&quot;
+  ],
+  &quot;PIK3CA&quot;: [
+    &quot;hsa04620&quot;,
+    &quot;hsa04151&quot;,
+    &quot;hsa04630&quot;,
+    &quot;hsa04664&quot;,
+    &quot;hsa04062&quot;,
+    &quot;hsa04915&quot;,
+    &quot;hsa04750&quot;,
+    &quot;hsa04613&quot;
+  ],
+  &quot;CD14&quot;: [
+    &quot;hsa04620&quot;,
+    &quot;hsa04640&quot;
+  ],
+  &quot;TLR5&quot;: [
+    &quot;hsa04620&quot;
+  ],
+  &quot;TLR9&quot;: [
+    &quot;hsa04620&quot;
+  ],
+  &quot;CD80&quot;: [
+    &quot;hsa04620&quot;
+  ],
+  &quot;TLR6&quot;: [
+    &quot;hsa04620&quot;
+  ],
+  &quot;TLR8&quot;: [
+    &quot;hsa04620&quot;,
+    &quot;hsa04613&quot;
+  ],
+  &quot;TOLLIP&quot;: [
+    &quot;hsa04620&quot;
+  ],
+  &quot;TLR3&quot;: [
+    &quot;hsa04620&quot;
+  ],
+  &quot;MAP2K3&quot;: [
+    &quot;hsa04620&quot;,
+    &quot;hsa04664&quot;,
+    &quot;hsa04750&quot;
+  ],
+  &quot;CCL3&quot;: [
+    &quot;hsa04620&quot;,
+    &quot;hsa04060&quot;,
+    &quot;hsa04062&quot;
+  ],
+  &quot;MAP2K1&quot;: [
+    &quot;hsa04620&quot;,
+    &quot;hsa04151&quot;,
+    &quot;hsa04664&quot;,
+    &quot;hsa04062&quot;,
+    &quot;hsa04915&quot;,
+    &quot;hsa04613&quot;
+  ],
+  &quot;CCL4L2&quot;: [
+    &quot;hsa04620&quot;,
+    &quot;hsa04060&quot;,
+    &quot;hsa04062&quot;
+  ],
+  &quot;MAP2K2&quot;: [
+    &quot;hsa04620&quot;,
+    &quot;hsa04151&quot;,
+    &quot;hsa04664&quot;,
+    &quot;hsa04915&quot;,
+    &quot;hsa04613&quot;
+  ],
+  &quot;MAP2K4&quot;: [
+    &quot;hsa04620&quot;,
+    &quot;hsa04664&quot;
+  ],
+  &quot;TLR7&quot;: [
+    &quot;hsa04620&quot;,
+    &quot;hsa04613&quot;
+  ],
+  &quot;CXCL11&quot;: [
+    &quot;hsa04620&quot;,
+    &quot;hsa04060&quot;,
+    &quot;hsa04062&quot;
+  ],
+  &quot;MAP3K8&quot;: [
+    &quot;hsa04620&quot;
+  ],
+  &quot;CTSK&quot;: [
+    &quot;hsa04620&quot;
+  ],
+  &quot;PIK3CD&quot;: [
+    &quot;hsa04620&quot;,
+    &quot;hsa04151&quot;,
+    &quot;hsa04630&quot;,
+    &quot;hsa04664&quot;,
+    &quot;hsa04062&quot;,
+    &quot;hsa04915&quot;,
+    &quot;hsa04750&quot;,
+    &quot;hsa04613&quot;
+  ],
+  &quot;PIK3R1&quot;: [
+    &quot;hsa04620&quot;,
+    &quot;hsa04151&quot;,
+    &quot;hsa04630&quot;,
+    &quot;hsa04664&quot;,
+    &quot;hsa04062&quot;,
+    &quot;hsa04915&quot;,
+    &quot;hsa04750&quot;,
+    &quot;hsa04613&quot;
+  ],
+  &quot;CCL4&quot;: [
+    &quot;hsa04620&quot;,
+    &quot;hsa04060&quot;,
+    &quot;hsa04062&quot;
+  ],
+  &quot;CCL3L3&quot;: [
+    &quot;hsa04620&quot;,
+    &quot;hsa04060&quot;,
+    &quot;hsa04062&quot;
+  ],
+  &quot;IL4R&quot;: [
+    &quot;hsa04151&quot;,
+    &quot;hsa04630&quot;,
+    &quot;hsa04060&quot;,
+    &quot;hsa04658&quot;,
+    &quot;hsa04659&quot;,
+    &quot;hsa04640&quot;
+  ],
+  &quot;JAK2&quot;: [
+    &quot;hsa04151&quot;,
+    &quot;hsa04630&quot;,
+    &quot;hsa04658&quot;,
+    &quot;hsa04659&quot;,
+    &quot;hsa04062&quot;
+  ],
+  &quot;JAK3&quot;: [
+    &quot;hsa04151&quot;,
+    &quot;hsa04630&quot;,
+    &quot;hsa04658&quot;,
+    &quot;hsa04659&quot;,
+    &quot;hsa04062&quot;
+  ],
+  &quot;IL6R&quot;: [
+    &quot;hsa04151&quot;,
+    &quot;hsa04630&quot;,
+    &quot;hsa04060&quot;,
+    &quot;hsa04659&quot;,
+    &quot;hsa04640&quot;
+  ],
+  &quot;IL7R&quot;: [
+    &quot;hsa04151&quot;,
+    &quot;hsa04630&quot;,
+    &quot;hsa04060&quot;,
+    &quot;hsa04640&quot;
+  ],
+  &quot;CREB5&quot;: [
+    &quot;hsa04151&quot;,
+    &quot;hsa04915&quot;
+  ],
+  &quot;IL2RA&quot;: [
+    &quot;hsa04151&quot;,
+    &quot;hsa04630&quot;,
+    &quot;hsa04060&quot;,
+    &quot;hsa04658&quot;,
+    &quot;hsa04659&quot;,
+    &quot;hsa04640&quot;
+  ],
+  &quot;RXRA&quot;: [
+    &quot;hsa04151&quot;,
+    &quot;hsa04659&quot;,
+    &quot;hsa04976&quot;
+  ],
+  &quot;IL2&quot;: [
+    &quot;hsa04151&quot;,
+    &quot;hsa04630&quot;,
+    &quot;hsa04060&quot;,
+    &quot;hsa04658&quot;,
+    &quot;hsa04659&quot;
+  ],
+  &quot;FGF2&quot;: [
+    &quot;hsa04151&quot;
+  ],
+  &quot;IL3&quot;: [
+    &quot;hsa04151&quot;,
+    &quot;hsa04630&quot;,
+    &quot;hsa04060&quot;,
+    &quot;hsa04640&quot;,
+    &quot;hsa04664&quot;
+  ],
+  &quot;PPP2R3C&quot;: [
+    &quot;hsa04151&quot;
+  ],
+  &quot;FASLG&quot;: [
+    &quot;hsa04151&quot;,
+    &quot;hsa04060&quot;
+  ],
+  &quot;IL4&quot;: [
+    &quot;hsa04151&quot;,
+    &quot;hsa04630&quot;,
+    &quot;hsa04060&quot;,
+    &quot;hsa04658&quot;,
+    &quot;hsa04659&quot;,
+    &quot;hsa04657&quot;,
+    &quot;hsa04640&quot;,
+    &quot;hsa04664&quot;
+  ],
+  &quot;IRS1&quot;: [
+    &quot;hsa04151&quot;
+  ],
+  &quot;ERBB3&quot;: [
+    &quot;hsa04151&quot;
+  ],
+  &quot;BCL2L11&quot;: [
+    &quot;hsa04151&quot;
+  ],
+  &quot;SYK&quot;: [
+    &quot;hsa04151&quot;,
+    &quot;hsa04664&quot;,
+    &quot;hsa04613&quot;
+  ],
+  &quot;NTRK1&quot;: [
+    &quot;hsa04151&quot;,
+    &quot;hsa04750&quot;
+  ],
+  &quot;ITGA9&quot;: [
+    &quot;hsa04151&quot;
+  ],
+  &quot;ITGA10&quot;: [
+    &quot;hsa04151&quot;
+  ],
+  &quot;TGFA&quot;: [
+    &quot;hsa04151&quot;,
+    &quot;hsa04915&quot;
+  ],
+  &quot;EGFR&quot;: [
+    &quot;hsa04151&quot;,
+    &quot;hsa04630&quot;,
+    &quot;hsa04915&quot;
+  ],
+  &quot;NGF&quot;: [
+    &quot;hsa04151&quot;,
+    &quot;hsa04060&quot;,
+    &quot;hsa04750&quot;
+  ],
+  &quot;BDNF&quot;: [
+    &quot;hsa04151&quot;
+  ],
+  &quot;COL4A1&quot;: [
+    &quot;hsa04151&quot;
+  ],
+  &quot;FGF9&quot;: [
+    &quot;hsa04151&quot;
+  ],
+  &quot;PRL&quot;: [
+    &quot;hsa04151&quot;,
+    &quot;hsa04630&quot;,
+    &quot;hsa04060&quot;,
+    &quot;hsa04080&quot;
+  ],
+  &quot;THBS1&quot;: [
+    &quot;hsa04151&quot;
+  ],
+  &quot;CREB3L2&quot;: [
+    &quot;hsa04151&quot;,
+    &quot;hsa04915&quot;
+  ],
+  &quot;ITGB4&quot;: [
+    &quot;hsa04151&quot;
+  ],
+  &quot;OSMR&quot;: [
+    &quot;hsa04151&quot;,
+    &quot;hsa04630&quot;,
+    &quot;hsa04060&quot;
+  ],
+  &quot;NRTN&quot;: [
+    &quot;hsa04151&quot;
+  ],
+  &quot;NTF3&quot;: [
+    &quot;hsa04151&quot;
+  ],
+  &quot;LAMA4&quot;: [
+    &quot;hsa04151&quot;
+  ],
+  &quot;THBS2&quot;: [
+    &quot;hsa04151&quot;
+  ],
+  &quot;TP53&quot;: [
+    &quot;hsa04151&quot;
+  ],
+  &quot;FGF10&quot;: [
+    &quot;hsa04151&quot;
+  ],
+  &quot;GNG12&quot;: [
+    &quot;hsa04151&quot;,
+    &quot;hsa04062&quot;
+  ],
+  &quot;MYB&quot;: [
+    &quot;hsa04151&quot;
+  ],
+  &quot;ARTN&quot;: [
+    &quot;hsa04151&quot;
+  ],
+  &quot;MCL1&quot;: [
+    &quot;hsa04151&quot;,
+    &quot;hsa04630&quot;
+  ],
+  &quot;THEM4&quot;: [
+    &quot;hsa04151&quot;
+  ],
+  &quot;EGF&quot;: [
+    &quot;hsa04151&quot;,
+    &quot;hsa04630&quot;
+  ],
+  &quot;CD19&quot;: [
+    &quot;hsa04151&quot;,
+    &quot;hsa04640&quot;
+  ],
+  &quot;INS&quot;: [
+    &quot;hsa04151&quot;
+  ],
+  &quot;NR4A1&quot;: [
+    &quot;hsa04151&quot;
+  ],
+  &quot;VEGFA&quot;: [
+    &quot;hsa04151&quot;
+  ],
+  &quot;GH1&quot;: [
+    &quot;hsa04151&quot;,
+    &quot;hsa04630&quot;,
+    &quot;hsa04060&quot;,
+    &quot;hsa04080&quot;
+  ],
+  &quot;SGK1&quot;: [
+    &quot;hsa04151&quot;
+  ],
+  &quot;COL6A6&quot;: [
+    &quot;hsa04151&quot;
+  ],
+  &quot;MTOR&quot;: [
+    &quot;hsa04151&quot;,
+    &quot;hsa04630&quot;,
+    &quot;hsa04659&quot;,
+    &quot;hsa04613&quot;
+  ],
+  &quot;NTF4&quot;: [
+    &quot;hsa04151&quot;
+  ],
+  &quot;ITGB1&quot;: [
+    &quot;hsa04151&quot;
+  ],
+  &quot;NOS3&quot;: [
+    &quot;hsa04151&quot;,
+    &quot;hsa04915&quot;
+  ],
+  &quot;PIK3CG&quot;: [
+    &quot;hsa04151&quot;,
+    &quot;hsa04062&quot;
+  ],
+  &quot;TNC&quot;: [
+    &quot;hsa04151&quot;
+  ],
+  &quot;IL7&quot;: [
+    &quot;hsa04151&quot;,
+    &quot;hsa04630&quot;,
+    &quot;hsa04060&quot;,
+    &quot;hsa04640&quot;
+  ],
+  &quot;NGFR&quot;: [
+    &quot;hsa04151&quot;,
+    &quot;hsa04060&quot;
+  ],
+  &quot;FN1&quot;: [
+    &quot;hsa04151&quot;
+  ],
+  &quot;OSM&quot;: [
+    &quot;hsa04151&quot;,
+    &quot;hsa04630&quot;,
+    &quot;hsa04060&quot;
+  ],
+  &quot;ANGPT2&quot;: [
+    &quot;hsa04151&quot;
+  ],
+  &quot;IGF1&quot;: [
+    &quot;hsa04151&quot;,
+    &quot;hsa04750&quot;
+  ],
+  &quot;COL6A5&quot;: [
+    &quot;hsa04151&quot;
+  ],
+  &quot;EPO&quot;: [
+    &quot;hsa04151&quot;,
+    &quot;hsa04630&quot;,
+    &quot;hsa04060&quot;,
+    &quot;hsa04640&quot;
+  ],
+  &quot;DDIT4&quot;: [
+    &quot;hsa04151&quot;
+  ],
+  &quot;KITLG&quot;: [
+    &quot;hsa04151&quot;,
+    &quot;hsa04640&quot;
+  ],
+  &quot;KDR&quot;: [
+    &quot;hsa04151&quot;
+  ],
+  &quot;FLT4&quot;: [
+    &quot;hsa04151&quot;
+  ],
+  &quot;ITGA6&quot;: [
+    &quot;hsa04151&quot;,
+    &quot;hsa04640&quot;
+  ],
+  &quot;KIT&quot;: [
+    &quot;hsa04151&quot;,
+    &quot;hsa04640&quot;
+  ],
+  &quot;ERBB2&quot;: [
+    &quot;hsa04151&quot;
+  ],
+  &quot;AREG&quot;: [
+    &quot;hsa04151&quot;
+  ],
+  &quot;GDNF&quot;: [
+    &quot;hsa04151&quot;
+  ],
+  &quot;FGF21&quot;: [
+    &quot;hsa04151&quot;
+  ],
+  &quot;VEGFC&quot;: [
+    &quot;hsa04151&quot;
+  ],
+  &quot;HRAS&quot;: [
+    &quot;hsa04151&quot;,
+    &quot;hsa04630&quot;,
+    &quot;hsa04664&quot;,
+    &quot;hsa04062&quot;,
+    &quot;hsa04915&quot;
+  ],
+  &quot;FLT1&quot;: [
+    &quot;hsa04151&quot;
+  ],
+  &quot;LAMA3&quot;: [
+    &quot;hsa04151&quot;
+  ],
+  &quot;PDGFRB&quot;: [
+    &quot;hsa04151&quot;,
+    &quot;hsa04630&quot;
+  ],
+  &quot;PRKAA1&quot;: [
+    &quot;hsa04151&quot;
+  ],
+  &quot;PTK2&quot;: [
+    &quot;hsa04151&quot;,
+    &quot;hsa04062&quot;
+  ],
+  &quot;RPS6&quot;: [
+    &quot;hsa04151&quot;
+  ],
+  &quot;FGFR2&quot;: [
+    &quot;hsa04151&quot;
+  ],
+  &quot;RAF1&quot;: [
+    &quot;hsa04151&quot;,
+    &quot;hsa04630&quot;,
+    &quot;hsa04664&quot;,
+    &quot;hsa04062&quot;,
+    &quot;hsa04915&quot;,
+    &quot;hsa04613&quot;
+  ],
+  &quot;CDKN1A&quot;: [
+    &quot;hsa04151&quot;,
+    &quot;hsa04630&quot;
+  ],
+  &quot;CCND1&quot;: [
+    &quot;hsa04151&quot;,
+    &quot;hsa04630&quot;
+  ],
+  &quot;IL2RG&quot;: [
+    &quot;hsa04151&quot;,
+    &quot;hsa04630&quot;,
+    &quot;hsa04060&quot;,
+    &quot;hsa04658&quot;,
+    &quot;hsa04659&quot;
+  ],
+  &quot;COL4A4&quot;: [
+    &quot;hsa04151&quot;
+  ],
+  &quot;PDGFD&quot;: [
+    &quot;hsa04151&quot;
+  ],
+  &quot;INSR&quot;: [
+    &quot;hsa04151&quot;
+  ],
+  &quot;FGFR1&quot;: [
+    &quot;hsa04151&quot;
+  ],
+  &quot;ITGA1&quot;: [
+    &quot;hsa04151&quot;,
+    &quot;hsa04640&quot;
+  ],
+  &quot;PRKCA&quot;: [
+    &quot;hsa04151&quot;,
+    &quot;hsa04664&quot;,
+    &quot;hsa04750&quot;,
+    &quot;hsa04613&quot;
+  ],
+  &quot;TEK&quot;: [
+    &quot;hsa04151&quot;
+  ],
+  &quot;COL6A3&quot;: [
+    &quot;hsa04151&quot;
+  ],
+  &quot;ITGA4&quot;: [
+    &quot;hsa04151&quot;,
+    &quot;hsa04640&quot;
+  ],
+  &quot;CCND2&quot;: [
+    &quot;hsa04151&quot;,
+    &quot;hsa04630&quot;
+  ],
+  &quot;EREG&quot;: [
+    &quot;hsa04151&quot;
+  ],
+  &quot;ATF6B&quot;: [
+    &quot;hsa04151&quot;,
+    &quot;hsa04915&quot;
+  ],
+  &quot;EIF4EBP1&quot;: [
+    &quot;hsa04151&quot;
+  ],
+  &quot;TNXB&quot;: [
+    &quot;hsa04151&quot;
+  ],
+  &quot;PCK1&quot;: [
+    &quot;hsa04151&quot;
+  ],
+  &quot;ITGA5&quot;: [
+    &quot;hsa04151&quot;,
+    &quot;hsa04640&quot;
+  ],
+  &quot;MAGI2&quot;: [
+    &quot;hsa04151&quot;
+  ],
+  &quot;PPP2R3B&quot;: [
+    &quot;hsa04151&quot;
+  ],
+  &quot;PDGFRA&quot;: [
+    &quot;hsa04151&quot;,
+    &quot;hsa04630&quot;
+  ],
+  &quot;EPHA2&quot;: [
+    &quot;hsa04151&quot;
+  ],
+  &quot;CCNE2&quot;: [
+    &quot;hsa04151&quot;
+  ],
+  &quot;FLT3LG&quot;: [
+    &quot;hsa04151&quot;,
+    &quot;hsa04640&quot;
+  ],
+  &quot;LPAR1&quot;: [
+    &quot;hsa04151&quot;,
+    &quot;hsa04080&quot;
+  ],
+  &quot;GHR&quot;: [
+    &quot;hsa04151&quot;,
+    &quot;hsa04630&quot;,
+    &quot;hsa04060&quot;,
+    &quot;hsa04080&quot;
+  ],
+  &quot;MDM2&quot;: [
+    &quot;hsa04151&quot;
+  ],
+  &quot;COL6A1&quot;: [
+    &quot;hsa04151&quot;
+  ],
+  &quot;COL6A2&quot;: [
+    &quot;hsa04151&quot;
+  ],
+  &quot;CSF3&quot;: [
+    &quot;hsa04151&quot;,
+    &quot;hsa04630&quot;,
+    &quot;hsa04060&quot;,
+    &quot;hsa04657&quot;,
+    &quot;hsa04640&quot;
+  ],
+  &quot;EPOR&quot;: [
+    &quot;hsa04151&quot;,
+    &quot;hsa04630&quot;,
+    &quot;hsa04060&quot;,
+    &quot;hsa04640&quot;
+  ],
+  &quot;HGF&quot;: [
+    &quot;hsa04151&quot;
+  ],
+  &quot;LAMA2&quot;: [
+    &quot;hsa04151&quot;
+  ],
+  &quot;PGF&quot;: [
+    &quot;hsa04151&quot;
+  ],
+  &quot;THBS3&quot;: [
+    &quot;hsa04151&quot;
+  ],
+  &quot;COMP&quot;: [
+    &quot;hsa04151&quot;
+  ],
+  &quot;CREB1&quot;: [
+    &quot;hsa04151&quot;,
+    &quot;hsa04915&quot;
+  ],
+  &quot;ATF2&quot;: [
+    &quot;hsa04151&quot;,
+    &quot;hsa04915&quot;
+  ],
+  &quot;ATF4&quot;: [
+    &quot;hsa04151&quot;,
+    &quot;hsa04915&quot;
+  ],
+  &quot;CSF1&quot;: [
+    &quot;hsa04151&quot;,
+    &quot;hsa04060&quot;,
+    &quot;hsa04640&quot;
+  ],
+  &quot;ITGA2B&quot;: [
+    &quot;hsa04151&quot;,
+    &quot;hsa04640&quot;,
+    &quot;hsa04613&quot;
+  ],
+  &quot;NTRK2&quot;: [
+    &quot;hsa04151&quot;
+  ],
+  &quot;PDGFC&quot;: [
+    &quot;hsa04151&quot;
+  ],
+  &quot;RPTOR&quot;: [
+    &quot;hsa04151&quot;
+  ],
+  &quot;ERBB4&quot;: [
+    &quot;hsa04151&quot;
+  ],
+  &quot;IL13&quot;: [
+    &quot;hsa04630&quot;,
+    &quot;hsa04060&quot;,
+    &quot;hsa04658&quot;,
+    &quot;hsa04657&quot;,
+    &quot;hsa04664&quot;
+  ],
+  &quot;IL31RA&quot;: [
+    &quot;hsa04630&quot;,
+    &quot;hsa04060&quot;
+  ],
+  &quot;IL22&quot;: [
+    &quot;hsa04630&quot;,
+    &quot;hsa04060&quot;,
+    &quot;hsa04659&quot;
+  ],
+  &quot;CSF2RB&quot;: [
+    &quot;hsa04630&quot;,
+    &quot;hsa04060&quot;
+  ],
+  &quot;IL22RA2&quot;: [
+    &quot;hsa04630&quot;
+  ],
+  &quot;CSF2&quot;: [
+    &quot;hsa04630&quot;,
+    &quot;hsa04060&quot;,
+    &quot;hsa04657&quot;,
+    &quot;hsa04640&quot;,
+    &quot;hsa04664&quot;
+  ],
+  &quot;IL15&quot;: [
+    &quot;hsa04630&quot;,
+    &quot;hsa04060&quot;
+  ],
+  &quot;STAT6&quot;: [
+    &quot;hsa04630&quot;,
+    &quot;hsa04658&quot;,
+    &quot;hsa04659&quot;
+  ],
+  &quot;IL31&quot;: [
+    &quot;hsa04630&quot;,
+    &quot;hsa04060&quot;
+  ],
+  &quot;IL5&quot;: [
+    &quot;hsa04630&quot;,
+    &quot;hsa04060&quot;,
+    &quot;hsa04658&quot;,
+    &quot;hsa04657&quot;,
+    &quot;hsa04640&quot;,
+    &quot;hsa04664&quot;
+  ],
+  &quot;STAT3&quot;: [
+    &quot;hsa04630&quot;,
+    &quot;hsa04659&quot;,
+    &quot;hsa04062&quot;
+  ],
+  &quot;SOCS1&quot;: [
+    &quot;hsa04630&quot;
+  ],
+  &quot;IL23A&quot;: [
+    &quot;hsa04630&quot;,
+    &quot;hsa04060&quot;,
+    &quot;hsa04659&quot;
+  ],
+  &quot;TSLP&quot;: [
+    &quot;hsa04630&quot;,
+    &quot;hsa04060&quot;
+  ],
+  &quot;PTPN2&quot;: [
+    &quot;hsa04630&quot;
+  ],
+  &quot;IL5RA&quot;: [
+    &quot;hsa04630&quot;,
+    &quot;hsa04060&quot;,
+    &quot;hsa04640&quot;
+  ],
+  &quot;IL15RA&quot;: [
+    &quot;hsa04630&quot;,
+    &quot;hsa04060&quot;
+  ],
+  &quot;IL6ST&quot;: [
+    &quot;hsa04630&quot;,
+    &quot;hsa04060&quot;,
+    &quot;hsa04659&quot;
+  ],
+  &quot;IL10&quot;: [
+    &quot;hsa04630&quot;,
+    &quot;hsa04060&quot;
+  ],
+  &quot;IFNG&quot;: [
+    &quot;hsa04630&quot;,
+    &quot;hsa04060&quot;,
+    &quot;hsa04658&quot;,
+    &quot;hsa04659&quot;,
+    &quot;hsa04657&quot;
+  ],
+  &quot;IL21&quot;: [
+    &quot;hsa04630&quot;,
+    &quot;hsa04060&quot;,
+    &quot;hsa04659&quot;
+  ],
+  &quot;IFNGR1&quot;: [
+    &quot;hsa04630&quot;,
+    &quot;hsa04060&quot;,
+    &quot;hsa04658&quot;,
+    &quot;hsa04659&quot;
+  ],
+  &quot;IL26&quot;: [
+    &quot;hsa04630&quot;,
+    &quot;hsa04060&quot;
+  ],
+  &quot;IL19&quot;: [
+    &quot;hsa04630&quot;,
+    &quot;hsa04060&quot;
+  ],
+  &quot;IL20RA&quot;: [
+    &quot;hsa04630&quot;,
+    &quot;hsa04060&quot;
+  ],
+  &quot;PTPN6&quot;: [
+    &quot;hsa04630&quot;
+  ],
+  &quot;LEP&quot;: [
+    &quot;hsa04630&quot;,
+    &quot;hsa04060&quot;,
+    &quot;hsa04080&quot;
+  ],
+  &quot;IL9&quot;: [
+    &quot;hsa04630&quot;,
+    &quot;hsa04060&quot;
+  ],
+  &quot;SOCS3&quot;: [
+    &quot;hsa04630&quot;
+  ],
+  &quot;CISH&quot;: [
+    &quot;hsa04630&quot;
+  ],
+  &quot;IL10RA&quot;: [
+    &quot;hsa04630&quot;,
+    &quot;hsa04060&quot;
+  ],
+  &quot;IL9R&quot;: [
+    &quot;hsa04630&quot;,
+    &quot;hsa04060&quot;,
+    &quot;hsa04640&quot;
+  ],
+  &quot;IL22RA1&quot;: [
+    &quot;hsa04630&quot;,
+    &quot;hsa04060&quot;
+  ],
+  &quot;IL24&quot;: [
+    &quot;hsa04630&quot;,
+    &quot;hsa04060&quot;
+  ],
+  &quot;IL13RA1&quot;: [
+    &quot;hsa04630&quot;,
+    &quot;hsa04060&quot;
+  ],
+  &quot;IFNK&quot;: [
+    &quot;hsa04630&quot;,
+    &quot;hsa04060&quot;
+  ],
+  &quot;IL27&quot;: [
+    &quot;hsa04630&quot;,
+    &quot;hsa04060&quot;,
+    &quot;hsa04659&quot;
+  ],
+  &quot;LIF&quot;: [
+    &quot;hsa04630&quot;,
+    &quot;hsa04060&quot;
+  ],
+  &quot;STAT5A&quot;: [
+    &quot;hsa04630&quot;,
+    &quot;hsa04658&quot;,
+    &quot;hsa04659&quot;
+  ],
+  &quot;IL20&quot;: [
+    &quot;hsa04630&quot;,
+    &quot;hsa04060&quot;
+  ],
+  &quot;LEPR&quot;: [
+    &quot;hsa04630&quot;,
+    &quot;hsa04060&quot;,
+    &quot;hsa04080&quot;
+  ],
+  &quot;IL21R&quot;: [
+    &quot;hsa04630&quot;,
+    &quot;hsa04060&quot;,
+    &quot;hsa04659&quot;
+  ],
+  &quot;IL12RB1&quot;: [
+    &quot;hsa04630&quot;,
+    &quot;hsa04060&quot;,
+    &quot;hsa04658&quot;,
+    &quot;hsa04659&quot;
+  ],
+  &quot;SOCS6&quot;: [
+    &quot;hsa04630&quot;
+  ],
+  &quot;STAT5B&quot;: [
+    &quot;hsa04630&quot;,
+    &quot;hsa04658&quot;,
+    &quot;hsa04659&quot;,
+    &quot;hsa04062&quot;
+  ],
+  &quot;SOCS2&quot;: [
+    &quot;hsa04630&quot;
+  ],
+  &quot;IFNL1&quot;: [
+    &quot;hsa04630&quot;,
+    &quot;hsa04060&quot;
+  ],
+  &quot;AOX1&quot;: [
+    &quot;hsa04630&quot;
+  ],
+  &quot;IL12RB2&quot;: [
+    &quot;hsa04630&quot;,
+    &quot;hsa04060&quot;,
+    &quot;hsa04658&quot;
+  ],
+  &quot;FHL1&quot;: [
+    &quot;hsa04630&quot;
+  ],
+  &quot;IL11&quot;: [
+    &quot;hsa04630&quot;,
+    &quot;hsa04060&quot;,
+    &quot;hsa04640&quot;
+  ],
+  &quot;IL13RA2&quot;: [
+    &quot;hsa04630&quot;,
+    &quot;hsa04060&quot;
+  ],
+  &quot;IL27RA&quot;: [
+    &quot;hsa04630&quot;,
+    &quot;hsa04060&quot;,
+    &quot;hsa04659&quot;
+  ],
+  &quot;CRLF2&quot;: [
+    &quot;hsa04630&quot;,
+    &quot;hsa04060&quot;
+  ],
+  &quot;SOCS5&quot;: [
+    &quot;hsa04630&quot;
+  ],
+  &quot;IL20RB&quot;: [
+    &quot;hsa04630&quot;,
+    &quot;hsa04060&quot;
+  ],
+  &quot;STAT4&quot;: [
+    &quot;hsa04630&quot;,
+    &quot;hsa04658&quot;
+  ],
+  &quot;GFAP&quot;: [
+    &quot;hsa04630&quot;
+  ],
+  &quot;IL10RB&quot;: [
+    &quot;hsa04630&quot;,
+    &quot;hsa04060&quot;
+  ],
+  &quot;TNFSF4&quot;: [
+    &quot;hsa04060&quot;
+  ],
+  &quot;IL18RAP&quot;: [
+    &quot;hsa04060&quot;
+  ],
+  &quot;IL1RL1&quot;: [
+    &quot;hsa04060&quot;
+  ],
+  &quot;IL18R1&quot;: [
+    &quot;hsa04060&quot;
+  ],
+  &quot;TNFRSF4&quot;: [
+    &quot;hsa04060&quot;
+  ],
+  &quot;TNFSF18&quot;: [
+    &quot;hsa04060&quot;
+  ],
+  &quot;TNFRSF6B&quot;: [
+    &quot;hsa04060&quot;
+  ],
+  &quot;TNFRSF11A&quot;: [
+    &quot;hsa04060&quot;
+  ],
+  &quot;IL1RL2&quot;: [
+    &quot;hsa04060&quot;
+  ],
+  &quot;IL17A&quot;: [
+    &quot;hsa04060&quot;,
+    &quot;hsa04659&quot;,
+    &quot;hsa04657&quot;
+  ],
+  &quot;IL1R1&quot;: [
+    &quot;hsa04060&quot;,
+    &quot;hsa04659&quot;,
+    &quot;hsa04640&quot;,
+    &quot;hsa04750&quot;
+  ],
+  &quot;IL33&quot;: [
+    &quot;hsa04060&quot;
+  ],
+  &quot;CCR7&quot;: [
+    &quot;hsa04060&quot;,
+    &quot;hsa04062&quot;
+  ],
+  &quot;CCR4&quot;: [
+    &quot;hsa04060&quot;,
+    &quot;hsa04062&quot;
+  ],
+  &quot;IL1A&quot;: [
+    &quot;hsa04060&quot;,
+    &quot;hsa04640&quot;
+  ],
+  &quot;IL1RAP&quot;: [
+    &quot;hsa04060&quot;,
+    &quot;hsa04659&quot;,
+    &quot;hsa04750&quot;
+  ],
+  &quot;IL36G&quot;: [
+    &quot;hsa04060&quot;
+  ],
+  &quot;CCL26&quot;: [
+    &quot;hsa04060&quot;,
+    &quot;hsa04062&quot;
+  ],
+  &quot;IL1RN&quot;: [
+    &quot;hsa04060&quot;
+  ],
+  &quot;IL36RN&quot;: [
+    &quot;hsa04060&quot;
+  ],
+  &quot;TGFB2&quot;: [
+    &quot;hsa04060&quot;
+  ],
+  &quot;IL17C&quot;: [
+    &quot;hsa04060&quot;,
+    &quot;hsa04657&quot;
+  ],
+  &quot;EDA&quot;: [
+    &quot;hsa04060&quot;
+  ],
+  &quot;TNFRSF8&quot;: [
+    &quot;hsa04060&quot;
+  ],
+  &quot;IL17RA&quot;: [
+    &quot;hsa04060&quot;,
+    &quot;hsa04657&quot;
+  ],
+  &quot;CXCR4&quot;: [
+    &quot;hsa04060&quot;,
+    &quot;hsa04062&quot;
+  ],
+  &quot;CCL17&quot;: [
+    &quot;hsa04060&quot;,
+    &quot;hsa04657&quot;,
+    &quot;hsa04062&quot;
+  ],
+  &quot;CD4&quot;: [
+    &quot;hsa04060&quot;,
+    &quot;hsa04658&quot;,
+    &quot;hsa04659&quot;,
+    &quot;hsa04640&quot;
+  ],
+  &quot;TGFB1&quot;: [
+    &quot;hsa04060&quot;,
+    &quot;hsa04659&quot;
+  ],
+  &quot;BMP4&quot;: [
+    &quot;hsa04060&quot;
+  ],
+  &quot;EDAR&quot;: [
+    &quot;hsa04060&quot;
+  ],
+  &quot;CCL22&quot;: [
+    &quot;hsa04060&quot;,
+    &quot;hsa04062&quot;
+  ],
+  &quot;IL17RE&quot;: [
+    &quot;hsa04060&quot;,
+    &quot;hsa04657&quot;
+  ],
+  &quot;IL36A&quot;: [
+    &quot;hsa04060&quot;
+  ],
+  &quot;INHBB&quot;: [
+    &quot;hsa04060&quot;
+  ],
+  &quot;CCL24&quot;: [
+    &quot;hsa04060&quot;,
+    &quot;hsa04062&quot;
+  ],
+  &quot;CCL27&quot;: [
+    &quot;hsa04060&quot;,
+    &quot;hsa04062&quot;
+  ],
+  &quot;CXCR5&quot;: [
+    &quot;hsa04060&quot;,
+    &quot;hsa04062&quot;
+  ],
+  &quot;IL16&quot;: [
+    &quot;hsa04060&quot;
+  ],
+  &quot;IL37&quot;: [
+    &quot;hsa04060&quot;
+  ],
+  &quot;CCL20&quot;: [
+    &quot;hsa04060&quot;,
+    &quot;hsa04657&quot;,
+    &quot;hsa04062&quot;
+  ],
+  &quot;TGFBR1&quot;: [
+    &quot;hsa04060&quot;,
+    &quot;hsa04659&quot;
+  ],
+  &quot;CCL11&quot;: [
+    &quot;hsa04060&quot;,
+    &quot;hsa04657&quot;,
+    &quot;hsa04062&quot;
+  ],
+  &quot;CCL18&quot;: [
+    &quot;hsa04060&quot;,
+    &quot;hsa04062&quot;
+  ],
+  &quot;CCL28&quot;: [
+    &quot;hsa04060&quot;,
+    &quot;hsa04062&quot;
+  ],
+  &quot;IL25&quot;: [
+    &quot;hsa04060&quot;,
+    &quot;hsa04657&quot;
+  ],
+  &quot;CXCL12&quot;: [
+    &quot;hsa04060&quot;,
+    &quot;hsa04062&quot;
+  ],
+  &quot;TNFSF13B&quot;: [
+    &quot;hsa04060&quot;
+  ],
+  &quot;CXCR3&quot;: [
+    &quot;hsa04060&quot;,
+    &quot;hsa04062&quot;
+  ],
+  &quot;ACVR1C&quot;: [
+    &quot;hsa04060&quot;
+  ],
+  &quot;PF4&quot;: [
+    &quot;hsa04060&quot;,
+    &quot;hsa04062&quot;
+  ],
+  &quot;TNFRSF12A&quot;: [
+    &quot;hsa04060&quot;
+  ],
+  &quot;CCR2&quot;: [
+    &quot;hsa04060&quot;,
+    &quot;hsa04062&quot;
+  ],
+  &quot;CX3CL1&quot;: [
+    &quot;hsa04060&quot;,
+    &quot;hsa04062&quot;
+  ],
+  &quot;CD40LG&quot;: [
+    &quot;hsa04060&quot;
+  ],
+  &quot;CCR3&quot;: [
+    &quot;hsa04060&quot;,
+    &quot;hsa04062&quot;
+  ],
+  &quot;IL34&quot;: [
+    &quot;hsa04060&quot;
+  ],
+  &quot;TNFSF14&quot;: [
+    &quot;hsa04060&quot;
+  ],
+  &quot;CXCL13&quot;: [
+    &quot;hsa04060&quot;,
+    &quot;hsa04062&quot;
+  ],
+  &quot;CX3CR1&quot;: [
+    &quot;hsa04060&quot;,
+    &quot;hsa04062&quot;
+  ],
+  &quot;IL32&quot;: [
+    &quot;hsa04060&quot;
+  ],
+  &quot;TNFRSF18&quot;: [
+    &quot;hsa04060&quot;
+  ],
+  &quot;TNFSF8&quot;: [
+    &quot;hsa04060&quot;
+  ],
+  &quot;CCL21&quot;: [
+    &quot;hsa04060&quot;,
+    &quot;hsa04062&quot;
+  ],
+  &quot;IL17F&quot;: [
+    &quot;hsa04060&quot;,
+    &quot;hsa04659&quot;,
+    &quot;hsa04657&quot;
+  ],
+  &quot;IL1F10&quot;: [
+    &quot;hsa04060&quot;
+  ],
+  &quot;TNFSF12&quot;: [
+    &quot;hsa04060&quot;
+  ],
+  &quot;FAS&quot;: [
+    &quot;hsa04060&quot;
+  ],
+  &quot;CCR5&quot;: [
+    &quot;hsa04060&quot;,
+    &quot;hsa04062&quot;
+  ],
+  &quot;TNFSF13&quot;: [
+    &quot;hsa04060&quot;
+  ],
+  &quot;CCR8&quot;: [
+    &quot;hsa04060&quot;,
+    &quot;hsa04062&quot;
+  ],
+  &quot;TNFSF10&quot;: [
+    &quot;hsa04060&quot;
+  ],
+  &quot;CCL1&quot;: [
+    &quot;hsa04060&quot;,
+    &quot;hsa04062&quot;
+  ],
+  &quot;TNFRSF9&quot;: [
+    &quot;hsa04060&quot;
+  ],
+  &quot;TNFRSF1A&quot;: [
+    &quot;hsa04060&quot;
+  ],
+  &quot;CCL13&quot;: [
+    &quot;hsa04060&quot;,
+    &quot;hsa04062&quot;
+  ],
+  &quot;CCR10&quot;: [
+    &quot;hsa04060&quot;,
+    &quot;hsa04062&quot;
+  ],
+  &quot;TNFRSF14&quot;: [
+    &quot;hsa04060&quot;
+  ],
+  &quot;CCL8&quot;: [
+    &quot;hsa04060&quot;,
+    &quot;hsa04062&quot;
+  ],
+  &quot;LTA&quot;: [
+    &quot;hsa04060&quot;
+  ],
+  &quot;PPBP&quot;: [
+    &quot;hsa04060&quot;,
+    &quot;hsa04062&quot;
+  ],
+  &quot;CXCR2&quot;: [
+    &quot;hsa04060&quot;,
+    &quot;hsa04062&quot;
+  ],
+  &quot;CCR1&quot;: [
+    &quot;hsa04060&quot;,
+    &quot;hsa04062&quot;
+  ],
+  &quot;CXCR1&quot;: [
+    &quot;hsa04060&quot;,
+    &quot;hsa04062&quot;
+  ],
+  &quot;CXCL14&quot;: [
+    &quot;hsa04060&quot;,
+    &quot;hsa04062&quot;
+  ],
+  &quot;CCL25&quot;: [
+    &quot;hsa04060&quot;,
+    &quot;hsa04062&quot;
+  ],
+  &quot;LTBR&quot;: [
+    &quot;hsa04060&quot;
+  ],
+  &quot;TNFSF11&quot;: [
+    &quot;hsa04060&quot;
+  ],
+  &quot;TNFRSF1B&quot;: [
+    &quot;hsa04060&quot;
+  ],
+  &quot;CCL23&quot;: [
+    &quot;hsa04060&quot;,
+    &quot;hsa04062&quot;
+  ],
+  &quot;IL17D&quot;: [
+    &quot;hsa04060&quot;,
+    &quot;hsa04657&quot;
+  ],
+  &quot;CCL7&quot;: [
+    &quot;hsa04060&quot;,
+    &quot;hsa04657&quot;,
+    &quot;hsa04062&quot;
+  ],
+  &quot;CD27&quot;: [
+    &quot;hsa04060&quot;
+  ],
+  &quot;CCL19&quot;: [
+    &quot;hsa04060&quot;,
+    &quot;hsa04062&quot;
+  ],
+  &quot;CXCL5&quot;: [
+    &quot;hsa04060&quot;,
+    &quot;hsa04657&quot;,
+    &quot;hsa04062&quot;
+  ],
+  &quot;CCR6&quot;: [
+    &quot;hsa04060&quot;,
+    &quot;hsa04062&quot;
+  ],
+  &quot;CXCL16&quot;: [
+    &quot;hsa04060&quot;,
+    &quot;hsa04062&quot;
+  ],
+  &quot;ACKR3&quot;: [
+    &quot;hsa04060&quot;
+  ],
+  &quot;BMP2&quot;: [
+    &quot;hsa04060&quot;
+  ],
+  &quot;LTB&quot;: [
+    &quot;hsa04060&quot;
+  ],
+  &quot;TGFB3&quot;: [
+    &quot;hsa04060&quot;
+  ],
+  &quot;TNFRSF13B&quot;: [
+    &quot;hsa04060&quot;
+  ],
+  &quot;TNFSF15&quot;: [
+    &quot;hsa04060&quot;
+  ],
+  &quot;INHBE&quot;: [
+    &quot;hsa04060&quot;
+  ],
+  &quot;TNFRSF25&quot;: [
+    &quot;hsa04060&quot;
+  ],
+  &quot;CXCR6&quot;: [
+    &quot;hsa04060&quot;,
+    &quot;hsa04062&quot;
+  ],
+  &quot;CD70&quot;: [
+    &quot;hsa04060&quot;
+  ],
+  &quot;CXCL17&quot;: [
+    &quot;hsa04060&quot;
+  ],
+  &quot;GDF10&quot;: [
+    &quot;hsa04060&quot;
+  ],
+  &quot;TNFRSF10C&quot;: [
+    &quot;hsa04060&quot;
+  ],
+  &quot;CXCL6&quot;: [
+    &quot;hsa04060&quot;,
+    &quot;hsa04657&quot;,
+    &quot;hsa04062&quot;
+  ],
+  &quot;IL17RB&quot;: [
+    &quot;hsa04060&quot;,
+    &quot;hsa04657&quot;
+  ],
+  &quot;BMP7&quot;: [
+    &quot;hsa04060&quot;
+  ],
+  &quot;PRKCQ&quot;: [
+    &quot;hsa04658&quot;,
+    &quot;hsa04659&quot;,
+    &quot;hsa04750&quot;
+  ],
+  &quot;RUNX3&quot;: [
+    &quot;hsa04658&quot;
+  ],
+  &quot;GATA3&quot;: [
+    &quot;hsa04658&quot;,
+    &quot;hsa04659&quot;
+  ],
+  &quot;CD247&quot;: [
+    &quot;hsa04658&quot;,
+    &quot;hsa04659&quot;
+  ],
+  &quot;TBX21&quot;: [
+    &quot;hsa04658&quot;,
+    &quot;hsa04659&quot;
+  ],
+  &quot;NOTCH2&quot;: [
+    &quot;hsa04658&quot;
+  ],
+  &quot;HLA-DRB5&quot;: [
+    &quot;hsa04658&quot;,
+    &quot;hsa04659&quot;,
+    &quot;hsa04640&quot;
+  ],
+  &quot;HLA-DPA1&quot;: [
+    &quot;hsa04658&quot;,
+    &quot;hsa04659&quot;,
+    &quot;hsa04640&quot;
+  ],
+  &quot;NFATC1&quot;: [
+    &quot;hsa04658&quot;,
+    &quot;hsa04659&quot;
+  ],
+  &quot;HLA-DRB1&quot;: [
+    &quot;hsa04658&quot;,
+    &quot;hsa04659&quot;,
+    &quot;hsa04640&quot;
+  ],
+  &quot;LCK&quot;: [
+    &quot;hsa04658&quot;,
+    &quot;hsa04659&quot;
+  ],
+  &quot;HLA-DPB1&quot;: [
+    &quot;hsa04658&quot;,
+    &quot;hsa04659&quot;,
+    &quot;hsa04640&quot;
+  ],
+  &quot;NFATC2&quot;: [
+    &quot;hsa04658&quot;,
+    &quot;hsa04659&quot;
+  ],
+  &quot;PLCG1&quot;: [
+    &quot;hsa04658&quot;,
+    &quot;hsa04659&quot;,
+    &quot;hsa04664&quot;,
+    &quot;hsa04062&quot;,
+    &quot;hsa04750&quot;,
+    &quot;hsa04613&quot;
+  ],
+  &quot;HLA-DMA&quot;: [
+    &quot;hsa04658&quot;,
+    &quot;hsa04659&quot;,
+    &quot;hsa04640&quot;
+  ],
+  &quot;HLA-DRA&quot;: [
+    &quot;hsa04658&quot;,
+    &quot;hsa04659&quot;,
+    &quot;hsa04640&quot;
+  ],
+  &quot;HLA-DQB2&quot;: [
+    &quot;hsa04658&quot;,
+    &quot;hsa04659&quot;,
+    &quot;hsa04640&quot;
+  ],
+  &quot;CD3G&quot;: [
+    &quot;hsa04658&quot;,
+    &quot;hsa04659&quot;,
+    &quot;hsa04640&quot;
+  ],
+  &quot;HLA-DQA1&quot;: [
+    &quot;hsa04658&quot;,
+    &quot;hsa04659&quot;,
+    &quot;hsa04640&quot;
+  ],
+  &quot;JAG1&quot;: [
+    &quot;hsa04658&quot;
+  ],
+  &quot;HLA-DOA&quot;: [
+    &quot;hsa04658&quot;,
+    &quot;hsa04659&quot;,
+    &quot;hsa04640&quot;
+  ],
+  &quot;ZAP70&quot;: [
+    &quot;hsa04658&quot;,
+    &quot;hsa04659&quot;
+  ],
+  &quot;CD3E&quot;: [
+    &quot;hsa04658&quot;,
+    &quot;hsa04659&quot;,
+    &quot;hsa04640&quot;
+  ],
+  &quot;NOTCH1&quot;: [
+    &quot;hsa04658&quot;
+  ],
+  &quot;RBPJ&quot;: [
+    &quot;hsa04658&quot;
+  ],
+  &quot;PPP3CA&quot;: [
+    &quot;hsa04658&quot;,
+    &quot;hsa04659&quot;
+  ],
+  &quot;AHR&quot;: [
+    &quot;hsa04659&quot;
+  ],
+  &quot;RXRB&quot;: [
+    &quot;hsa04659&quot;
+  ],
+  &quot;RARA&quot;: [
+    &quot;hsa04659&quot;,
+    &quot;hsa04915&quot;
+  ],
+  &quot;RXRG&quot;: [
+    &quot;hsa04659&quot;
+  ],
+  &quot;IRF4&quot;: [
+    &quot;hsa04659&quot;
+  ],
+  &quot;RORC&quot;: [
+    &quot;hsa04659&quot;
+  ],
+  &quot;SMAD3&quot;: [
+    &quot;hsa04659&quot;
+  ],
+  &quot;RORA&quot;: [
+    &quot;hsa04659&quot;
+  ],
+  &quot;FOXP3&quot;: [
+    &quot;hsa04659&quot;
+  ],
+  &quot;HIF1A&quot;: [
+    &quot;hsa04659&quot;
+  ],
+  &quot;SMAD2&quot;: [
+    &quot;hsa04659&quot;
+  ],
+  &quot;MMP3&quot;: [
+    &quot;hsa04657&quot;
+  ],
+  &quot;MMP1&quot;: [
+    &quot;hsa04657&quot;
+  ],
+  &quot;MMP13&quot;: [
+    &quot;hsa04657&quot;
+  ],
+  &quot;S100A7&quot;: [
+    &quot;hsa04657&quot;
+  ],
+  &quot;S100A7A&quot;: [
+    &quot;hsa04657&quot;
+  ],
+  &quot;TRAF3IP2&quot;: [
+    &quot;hsa04657&quot;
+  ],
+  &quot;S100A8&quot;: [
+    &quot;hsa04657&quot;
+  ],
+  &quot;MUC5AC&quot;: [
+    &quot;hsa04657&quot;
+  ],
+  &quot;CASP3&quot;: [
+    &quot;hsa04657&quot;
+  ],
+  &quot;S100A9&quot;: [
+    &quot;hsa04657&quot;
+  ],
+  &quot;PTGS2&quot;: [
+    &quot;hsa04657&quot;
+  ],
+  &quot;MMP9&quot;: [
+    &quot;hsa04657&quot;,
+    &quot;hsa04915&quot;
+  ],
+  &quot;TRADD&quot;: [
+    &quot;hsa04657&quot;
+  ],
+  &quot;CEBPB&quot;: [
+    &quot;hsa04657&quot;
+  ],
+  &quot;JUND&quot;: [
+    &quot;hsa04657&quot;
+  ],
+  &quot;LCN2&quot;: [
+    &quot;hsa04657&quot;
+  ],
+  &quot;FOSL1&quot;: [
+    &quot;hsa04657&quot;
+  ],
+  &quot;FOSB&quot;: [
+    &quot;hsa04657&quot;
+  ],
+  &quot;FCER2&quot;: [
+    &quot;hsa04640&quot;
+  ],
+  &quot;CD1A&quot;: [
+    &quot;hsa04640&quot;
+  ],
+  &quot;CD8A&quot;: [
+    &quot;hsa04640&quot;
+  ],
+  &quot;CD5&quot;: [
+    &quot;hsa04640&quot;
+  ],
+  &quot;CD44&quot;: [
+    &quot;hsa04640&quot;
+  ],
+  &quot;CD55&quot;: [
+    &quot;hsa04640&quot;
+  ],
+  &quot;CD2&quot;: [
+    &quot;hsa04640&quot;
+  ],
+  &quot;ITGAM&quot;: [
+    &quot;hsa04640&quot;,
+    &quot;hsa04613&quot;
+  ],
+  &quot;CD38&quot;: [
+    &quot;hsa04640&quot;
+  ],
+  &quot;CD24&quot;: [
+    &quot;hsa04640&quot;
+  ],
+  &quot;MME&quot;: [
+    &quot;hsa04640&quot;
+  ],
+  &quot;CR1&quot;: [
+    &quot;hsa04640&quot;,
+    &quot;hsa04613&quot;
+  ],
+  &quot;CD34&quot;: [
+    &quot;hsa04640&quot;
+  ],
+  &quot;CD36&quot;: [
+    &quot;hsa04640&quot;
+  ],
+  &quot;CD1C&quot;: [
+    &quot;hsa04640&quot;
+  ],
+  &quot;CD1B&quot;: [
+    &quot;hsa04640&quot;
+  ],
+  &quot;CD1D&quot;: [
+    &quot;hsa04640&quot;
+  ],
+  &quot;CD9&quot;: [
+    &quot;hsa04640&quot;
+  ],
+  &quot;CD59&quot;: [
+    &quot;hsa04640&quot;
+  ],
+  &quot;ANPEP&quot;: [
+    &quot;hsa04640&quot;
+  ],
+  &quot;CD7&quot;: [
+    &quot;hsa04640&quot;
+  ],
+  &quot;FCGR1A&quot;: [
+    &quot;hsa04640&quot;,
+    &quot;hsa04613&quot;
+  ],
+  &quot;TFRC&quot;: [
+    &quot;hsa04640&quot;
+  ],
+  &quot;MS4A1&quot;: [
+    &quot;hsa04640&quot;
+  ],
+  &quot;DNTT&quot;: [
+    &quot;hsa04640&quot;
+  ],
+  &quot;CD37&quot;: [
+    &quot;hsa04640&quot;
+  ],
+  &quot;INPP5D&quot;: [
+    &quot;hsa04664&quot;
+  ],
+  &quot;BTK&quot;: [
+    &quot;hsa04664&quot;
+  ],
+  &quot;FCER1A&quot;: [
+    &quot;hsa04664&quot;
+  ],
+  &quot;MS4A2&quot;: [
+    &quot;hsa04664&quot;
+  ],
+  &quot;FYN&quot;: [
+    &quot;hsa04664&quot;
+  ],
+  &quot;ALOX5&quot;: [
+    &quot;hsa04664&quot;
+  ],
+  &quot;LYN&quot;: [
+    &quot;hsa04664&quot;,
+    &quot;hsa04062&quot;
+  ],
+  &quot;FCER1G&quot;: [
+    &quot;hsa04664&quot;
+  ],
+  &quot;PLA2G4A&quot;: [
+    &quot;hsa04664&quot;,
+    &quot;hsa04750&quot;
+  ],
+  &quot;PLA2G4B&quot;: [
+    &quot;hsa04664&quot;,
+    &quot;hsa04750&quot;
+  ],
+  &quot;PLA2G4D&quot;: [
+    &quot;hsa04664&quot;,
+    &quot;hsa04750&quot;
+  ],
+  &quot;ROCK1&quot;: [
+    &quot;hsa04062&quot;
+  ],
+  &quot;NCF1&quot;: [
+    &quot;hsa04062&quot;,
+    &quot;hsa04613&quot;
+  ],
+  &quot;CDC42&quot;: [
+    &quot;hsa04062&quot;
+  ],
+  &quot;ADCY1&quot;: [
+    &quot;hsa04062&quot;,
+    &quot;hsa04915&quot;,
+    &quot;hsa04976&quot;,
+    &quot;hsa04750&quot;
+  ],
+  &quot;ITK&quot;: [
+    &quot;hsa04062&quot;
+  ],
+  &quot;SRC&quot;: [
+    &quot;hsa04062&quot;,
+    &quot;hsa04915&quot;,
+    &quot;hsa04750&quot;,
+    &quot;hsa04613&quot;
+  ],
+  &quot;ROCK2&quot;: [
+    &quot;hsa04062&quot;
+  ],
+  &quot;WAS&quot;: [
+    &quot;hsa04062&quot;
+  ],
+  &quot;BRAF&quot;: [
+    &quot;hsa04062&quot;
+  ],
+  &quot;GNAI1&quot;: [
+    &quot;hsa04062&quot;,
+    &quot;hsa04915&quot;
+  ],
+  &quot;RAP1B&quot;: [
+    &quot;hsa04062&quot;
+  ],
+  &quot;GRK2&quot;: [
+    &quot;hsa04062&quot;
+  ],
+  &quot;KRT24&quot;: [
+    &quot;hsa04915&quot;
+  ],
+  &quot;OPRM1&quot;: [
+    &quot;hsa04915&quot;,
+    &quot;hsa04080&quot;
+  ],
+  &quot;KRT14&quot;: [
+    &quot;hsa04915&quot;
+  ],
+  &quot;MMP2&quot;: [
+    &quot;hsa04915&quot;
+  ],
+  &quot;KRT9&quot;: [
+    &quot;hsa04915&quot;
+  ],
+  &quot;KRT10&quot;: [
+    &quot;hsa04915&quot;
+  ],
+  &quot;POMC&quot;: [
+    &quot;hsa04915&quot;,
+    &quot;hsa04080&quot;
+  ],
+  &quot;ESR1&quot;: [
+    &quot;hsa04915&quot;
+  ],
+  &quot;KRT16&quot;: [
+    &quot;hsa04915&quot;
+  ],
+  &quot;SP1&quot;: [
+    &quot;hsa04915&quot;
+  ],
+  &quot;KRT17&quot;: [
+    &quot;hsa04915&quot;
+  ],
+  &quot;CALML5&quot;: [
+    &quot;hsa04915&quot;,
+    &quot;hsa04750&quot;
+  ],
+  &quot;KRT19&quot;: [
+    &quot;hsa04915&quot;
+  ],
+  &quot;KRT23&quot;: [
+    &quot;hsa04915&quot;
+  ],
+  &quot;HSPA1A&quot;: [
+    &quot;hsa04915&quot;
+  ],
+  &quot;CTSD&quot;: [
+    &quot;hsa04915&quot;
+  ],
+  &quot;HSPA1L&quot;: [
+    &quot;hsa04915&quot;
+  ],
+  &quot;KRT15&quot;: [
+    &quot;hsa04915&quot;
+  ],
+  &quot;KRT33A&quot;: [
+    &quot;hsa04915&quot;
+  ],
+  &quot;KRT31&quot;: [
+    &quot;hsa04915&quot;
+  ],
+  &quot;KRT34&quot;: [
+    &quot;hsa04915&quot;
+  ],
+  &quot;ESR2&quot;: [
+    &quot;hsa04915&quot;
+  ],
+  &quot;GPER1&quot;: [
+    &quot;hsa04915&quot;
+  ],
+  &quot;HBEGF&quot;: [
+    &quot;hsa04915&quot;
+  ],
+  &quot;HSPA6&quot;: [
+    &quot;hsa04915&quot;
+  ],
+  &quot;KRT33B&quot;: [
+    &quot;hsa04915&quot;
+  ],
+  &quot;ATP1B1&quot;: [
+    &quot;hsa04976&quot;
+  ],
+  &quot;SLC10A1&quot;: [
+    &quot;hsa04976&quot;
+  ],
+  &quot;CA2&quot;: [
+    &quot;hsa04976&quot;
+  ],
+  &quot;AQP9&quot;: [
+    &quot;hsa04976&quot;,
+    &quot;hsa04613&quot;
+  ],
+  &quot;SLC2A1&quot;: [
+    &quot;hsa04976&quot;
+  ],
+  &quot;CFTR&quot;: [
+    &quot;hsa04976&quot;
+  ],
+  &quot;UGT1A9&quot;: [
+    &quot;hsa04976&quot;
+  ],
+  &quot;ABCB1&quot;: [
+    &quot;hsa04976&quot;
+  ],
+  &quot;NR1H4&quot;: [
+    &quot;hsa04976&quot;
+  ],
+  &quot;CYP3A4&quot;: [
+    &quot;hsa04976&quot;
+  ],
+  &quot;ATP1A2&quot;: [
+    &quot;hsa04976&quot;
+  ],
+  &quot;HMGCR&quot;: [
+    &quot;hsa04976&quot;
+  ],
+  &quot;ABCG2&quot;: [
+    &quot;hsa04976&quot;
+  ],
+  &quot;AQP4&quot;: [
+    &quot;hsa04976&quot;
+  ],
+  &quot;AQP8&quot;: [
+    &quot;hsa04976&quot;
+  ],
+  &quot;SLC22A8&quot;: [
+    &quot;hsa04976&quot;
+  ],
+  &quot;NR3C1&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;HRH1&quot;: [
+    &quot;hsa04080&quot;,
+    &quot;hsa04750&quot;
+  ],
+  &quot;CHRM3&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;TACR1&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;TRPV1&quot;: [
+    &quot;hsa04080&quot;,
+    &quot;hsa04750&quot;
+  ],
+  &quot;CNR1&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;HRH2&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;GRIK4&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;OPRK1&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;S1PR1&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;S1PR4&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;S1PR5&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;HRH4&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;CNR2&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;KISS1R&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;OPRD1&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;P2RX3&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;TAAR8&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;F2RL1&quot;: [
+    &quot;hsa04080&quot;,
+    &quot;hsa04750&quot;
+  ],
+  &quot;PLG&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;OPRL1&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;ADRB1&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;ADORA2A&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;ADORA1&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;ADORA2B&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;ADORA3&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;ADRA2A&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;ADRA2B&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;ADRA2C&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;GABRA1&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;GABRA2&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;GABRA3&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;GABRA4&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;GABRA5&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;GABRA6&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;GABRB1&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;GABRB2&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;GABRB3&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;GABRD&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;GABRE&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;GABRG1&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;GABRG2&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;GABRG3&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;GABRP&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;GABRQ&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;VIP&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;GRM6&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;GRIK3&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;EDN1&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;ADM&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;MC1R&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;MTNR1A&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;MTNR1B&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;CRH&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;TAC1&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;GLP1R&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;AVP&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;TSPO&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;LTB4R&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;S1PR2&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;CYSLTR1&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;NMB&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;APLN&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;AGTR1&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;GHRL&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;GRPR&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;ADRB2&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;ADCYAP1&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;FPR2&quot;: [
+    &quot;hsa04080&quot;,
+    &quot;hsa04613&quot;
+  ],
+  &quot;KNG1&quot;: [
+    &quot;hsa04080&quot;,
+    &quot;hsa04750&quot;
+  ],
+  &quot;NPS&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;NPSR1&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;PRSS3&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;OXT&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;PDYN&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;C3&quot;: [
+    &quot;hsa04080&quot;,
+    &quot;hsa04613&quot;
+  ],
+  &quot;BDKRB1&quot;: [
+    &quot;hsa04080&quot;,
+    &quot;hsa04750&quot;
+  ],
+  &quot;GAL&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;SLURP1&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;C3AR1&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;DRD2&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;FPR1&quot;: [
+    &quot;hsa04080&quot;,
+    &quot;hsa04613&quot;
+  ],
+  &quot;GCG&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;NPY&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;PTGDR&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;CTSG&quot;: [
+    &quot;hsa04080&quot;,
+    &quot;hsa04613&quot;
+  ],
+  &quot;SST&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;CALCRL&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;CALCR&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;HTR1A&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;SPX&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;TACR2&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;PGRMC2&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;CALCA&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;GLRB&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;PTGER3&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;PTH&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;GRP&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;NTS&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;CHRNA7&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;C5AR1&quot;: [
+    &quot;hsa04080&quot;,
+    &quot;hsa04613&quot;
+  ],
+  &quot;HRH3&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;CYSLTR2&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;HTR5A&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;PTGFR&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;C5&quot;: [
+    &quot;hsa04080&quot;,
+    &quot;hsa04613&quot;
+  ],
+  &quot;GRIN2B&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;HTR7&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;GNRH1&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;HTR2A&quot;: [
+    &quot;hsa04080&quot;,
+    &quot;hsa04750&quot;
+  ],
+  &quot;AGT&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;GRIA4&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;TBXA2R&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;CRHR1&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;EDNRA&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;P2RY1&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;PTAFR&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;PTH2&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;SSTR1&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;SSTR4&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;UCN&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;PTGER4&quot;: [
+    &quot;hsa04080&quot;,
+    &quot;hsa04750&quot;
+  ],
+  &quot;CGA&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;EDNRB&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;GIP&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;GRIK2&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;GRIK5&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;HCRT&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;NMBR&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;CHRNA9&quot;: [
+    &quot;hsa04080&quot;
+  ],
+  &quot;TRPV3&quot;: [
+    &quot;hsa04750&quot;
+  ],
+  &quot;TRPA1&quot;: [
+    &quot;hsa04750&quot;
+  ],
+  &quot;TRPV4&quot;: [
+    &quot;hsa04750&quot;
+  ],
+  &quot;ASIC3&quot;: [
+    &quot;hsa04750&quot;
+  ],
+  &quot;TRPM8&quot;: [
+    &quot;hsa04750&quot;
+  ],
+  &quot;ALOX12&quot;: [
+    &quot;hsa04750&quot;
+  ],
+  &quot;CAMK2G&quot;: [
+    &quot;hsa04750&quot;
+  ],
+  &quot;CYP2J2&quot;: [
+    &quot;hsa04750&quot;
+  ],
+  &quot;PLA2G6&quot;: [
+    &quot;hsa04750&quot;
+  ],
+  &quot;NCF4&quot;: [
+    &quot;hsa04613&quot;
+  ],
+  &quot;H3-7&quot;: [
+    &quot;hsa04613&quot;
+  ],
+  &quot;ITGB2&quot;: [
+    &quot;hsa04613&quot;
+  ],
+  &quot;ITGAL&quot;: [
+    &quot;hsa04613&quot;
+  ],
+  &quot;SELP&quot;: [
+    &quot;hsa04613&quot;
+  ],
+  &quot;H4C1&quot;: [
+    &quot;hsa04613&quot;
+  ],
+  &quot;H4C11&quot;: [
+    &quot;hsa04613&quot;
+  ],
+  &quot;H4C12&quot;: [
+    &quot;hsa04613&quot;
+  ],
+  &quot;H4C13&quot;: [
+    &quot;hsa04613&quot;
+  ],
+  &quot;H4C14&quot;: [
+    &quot;hsa04613&quot;
+  ],
+  &quot;H4C15&quot;: [
+    &quot;hsa04613&quot;
+  ],
+  &quot;H4C16&quot;: [
+    &quot;hsa04613&quot;
+  ],
+  &quot;H4C2&quot;: [
+    &quot;hsa04613&quot;
+  ],
+  &quot;H4C3&quot;: [
+    &quot;hsa04613&quot;
+  ],
+  &quot;H4C4&quot;: [
+    &quot;hsa04613&quot;
+  ],
+  &quot;H4C5&quot;: [
+    &quot;hsa04613&quot;
+  ],
+  &quot;H4C6&quot;: [
+    &quot;hsa04613&quot;
+  ],
+  &quot;H4C8&quot;: [
+    &quot;hsa04613&quot;
+  ],
+  &quot;H4C9&quot;: [
+    &quot;hsa04613&quot;
+  ],
+  &quot;SELPLG&quot;: [
+    &quot;hsa04613&quot;
+  ],
+  &quot;HMGB1&quot;: [
+    &quot;hsa04613&quot;
+  ],
+  &quot;AGER&quot;: [
+    &quot;hsa04613&quot;
+  ],
+  &quot;HDAC3&quot;: [
+    &quot;hsa04613&quot;
+  ],
+  &quot;HDAC6&quot;: [
+    &quot;hsa04613&quot;
+  ],
+  &quot;MPO&quot;: [
+    &quot;hsa04613&quot;
+  ],
+  &quot;CLEC7A&quot;: [
+    &quot;hsa04613&quot;
+  ],
+  &quot;H2AX&quot;: [
+    &quot;hsa04613&quot;
+  ],
+  &quot;FCGR2A&quot;: [
+    &quot;hsa04613&quot;
+  ],
+  &quot;HDAC1&quot;: [
+    &quot;hsa04613&quot;
+  ],
+  &quot;ELANE&quot;: [
+    &quot;hsa04613&quot;
+  ],
+  &quot;FCGR3B&quot;: [
+    &quot;hsa04613&quot;
+  ],
+  &quot;H2AZ1&quot;: [
+    &quot;hsa04613&quot;
+  ],
+  &quot;H2AZ2&quot;: [
+    &quot;hsa04613&quot;
+  ],
+  &quot;ACTB&quot;: [
+    &quot;hsa04613&quot;
+  ],
+  &quot;FCGR3A&quot;: [
+    &quot;hsa04613&quot;
+  ],
+  &quot;HDAC9&quot;: [
+    &quot;hsa04613&quot;
+  ]
+}</pre></main>
+
+</body>
+</html>

@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KonishiEtAl2002.md</title>
+<style>:root{--brand:#d04a02;--bg:#f5f4f2;--surface:#fff;--surface-2:#faf9f8;--border:#e8e6e3;
+  --border-strong:#d1cecb;--neutral-bg:#f0efed;--text:#2d2d2d;--text-2:#545454;--text-3:#8c8c8c;
+  --mono:"SF Mono","JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);line-height:1.6;
+  font-family:"Inter","PingFang TC","Microsoft JhengHei","Noto Sans TC",system-ui,sans-serif}
+header{background:var(--surface);border-bottom:1px solid var(--border);padding:14px 24px;
+  display:flex;align-items:center;gap:16px;flex-wrap:wrap;position:sticky;top:0;z-index:5}
+.tag{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--text-3)}
+h1.fname{margin:2px 0 0;font-size:17px;font-weight:650;word-break:break-all}
+.path{font-size:12px;color:var(--text-3);word-break:break-all;margin-top:3px}
+.spacer{margin-left:auto}
+a.btn,button.btn{display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:7px;
+  background:var(--brand);color:#fff;text-decoration:none;font-size:13px;font-weight:550;
+  white-space:nowrap;border:none;cursor:pointer;font-family:inherit}
+.seg{display:flex;border:1px solid var(--border-strong);border-radius:7px;overflow:hidden}
+.seg button{background:var(--surface);color:var(--text-2);border:none;padding:7px 14px;
+  font-size:13px;font-family:inherit;cursor:pointer}
+.seg button+button{border-left:1px solid var(--border)}
+.seg button.on{background:var(--brand);color:#fff}
+main{padding:28px 24px 64px;max-width:960px;margin:0 auto}
+.note{background:#fdf2e0;border:1px solid #f3d9a8;color:#8a5a00;border-radius:8px;
+  padding:11px 15px;font-size:13px;margin-bottom:18px}
+
+/* 原始碼檢視 */
+pre.raw{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:20px;
+  overflow-x:auto;font-size:12.5px;line-height:1.65;white-space:pre-wrap;word-break:break-word;
+  font-family:var(--mono)}
+
+/* 閱讀檢視（比照 app 的 .md-body） */
+.md-body{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:32px 36px}
+.md-body>:first-child{margin-top:0}
+.md-body h1{font-size:23px;margin:22px 0 10px}
+.md-body h2{font-size:18px;margin:22px 0 8px;padding-bottom:6px;border-bottom:1px solid var(--border)}
+.md-body h3{font-size:15.5px;margin:18px 0 6px}
+.md-body h4,.md-body h5,.md-body h6{font-size:14px;margin:14px 0 4px}
+.md-body p{margin:0 0 11px;color:var(--text-2)}
+.md-body ul,.md-body ol{margin:8px 0 12px;padding-left:24px;color:var(--text-2)}
+.md-body li{margin:4px 0}
+.md-body blockquote{border-left:3px solid var(--border-strong);margin:12px 0;padding:8px 16px;
+  color:var(--text-3);background:var(--surface-2);border-radius:0 8px 8px 0}
+.md-body hr{border:none;border-top:1px solid var(--border);margin:22px 0}
+.md-body a{color:var(--brand);text-decoration:underline}
+.md-body code{font-family:var(--mono);font-size:.88em;background:var(--neutral-bg);
+  padding:1px 5px;border-radius:4px}
+.md-body pre.code-block{background:#0f1729;color:#e6edf7;padding:14px 16px;border-radius:8px;
+  overflow:auto;font-family:var(--mono);font-size:12px;margin:12px 0;line-height:1.6}
+.md-body pre.code-block code{background:none;padding:0;color:inherit}
+.md-body .table-wrap{overflow-x:auto;margin:12px 0}
+.md-body table.tbl{width:100%;border-collapse:collapse;font-size:13px}
+.md-body table.tbl th,.md-body table.tbl td{border:1px solid var(--border);padding:7px 11px;
+  text-align:left;vertical-align:top}
+.md-body table.tbl th{background:var(--surface-2);font-weight:600;white-space:nowrap}
+.md-body table.tbl tr:nth-child(even) td{background:#fcfcfb}
+
+/* 兩種檢視切換 */
+body:not(.raw-mode) #raw{display:none}
+body.raw-mode #read{display:none}
+
+ul.files{list-style:none;padding:0;margin:0;background:var(--surface);
+  border:1px solid var(--border);border-radius:10px;overflow:hidden}
+ul.files li{border-bottom:1px solid var(--border)}
+ul.files li:last-child{border-bottom:none}
+ul.files a{display:flex;gap:12px;padding:11px 18px;text-decoration:none;color:var(--text);font-size:13.5px}
+ul.files a:hover{background:var(--bg)}
+ul.files .sz{margin-left:auto;color:var(--text-3);font-size:12px}</style>
+</head>
+<body>
+<header><div>
+      <div class="tag">來源檔案 · 9.1 KB</div>
+      <h1 class="fname">KonishiEtAl2002.md</h1>
+      <div class="path">Research/20260709_chinese_medicine_demo/20260714_ad-pathogenesis-batch/batch6_full_text</div>
+    </div><div class="spacer"></div><div class="seg">
+      <button id="t-read" class="on" type="button">閱讀</button>
+      <button id="t-raw" type="button">原始碼</button>
+    </div><a class="btn" href="KonishiEtAl2002.md" download>下載原始檔</a></header>
+<main>
+<div id="read" class="md-body"><hr><p>citation_key: "KonishiEtAl2002"<br>title: "IL-18 contributes to the spontaneous development of atopic dermatitis-like inflammatory skin lesion independently of IgE/stat6 under specific pathogen-free conditions"<br>authors: "Konishi H, Tsutsui H, Murakami T, Yumikura-Futatsugi S, Yamanaka K, Tanaka M, Iwakura Y, Suzuki N, Takeda K, Akira S, Nakanishi K, Mizutani H"<br>year: 2002<br>doi: "10.1073/pnas.152337799"<br>source: "PubMed Central (PMC123258); Proceedings of the National Academy of Sciences (PNAS), publicly viewable full text"<br>access_level: "full-text-html"<br>retrieved_date: "2026-07-14"</p><hr><h1>IL-18 contributes to the spontaneous development of atopic dermatitis-like inflammatory skin lesion independently of IgE/stat6 under specific pathogen-free conditions</h1><blockquote>Note on this note: this file is a structured research summary (not a verbatim reproduction) of the publicly-viewable PMC copy of this article, organized to preserve the paper's key findings, mouse models, and quantitative results for downstream synthesis. Consult the original article (DOI above) via institutional access for exact wording.</blockquote><h2>Abstract / Summary</h2><p>AD is a pruritic inflammatory skin disease. Because IL-18 directly stimulates T cells and mast cells to release AD-associated molecules, Th2 cytokines, and histamine, this study investigated whether IL-18 could induce AD-like inflammatory skin disease using two transgenic mouse lines: <strong>KIL-18Tg</strong> (keratinocyte-specific overexpression of mature IL-18) and <strong>KCASP1Tg</strong> (keratinocyte-specific overexpression of caspase-1, which activates endogenous IL-18). Both lines spontaneously developed relapsing dermatitis with mastocytosis and Th2-cytokine accumulation, accompanied by systemic IgE and histamine elevation. Stat6-deficient KCASP1Tg had undetectable IgE but manifested the same degree of cutaneous change, whereas IL-18-deficient KCASP1Tg evaded dermatitis entirely — indicating IL-18 causes the skin changes independently of the IgE/stat6 axis. KIL-18Tg and IL-1-deficient KCASP1Tg both took longer to develop lesions than KCASP1Tg, indicating AD-like inflammation is <em>initiated</em> by IL-18 overrelease and <em>accelerated</em> by IL-1.</p><h2>Background</h2><p>Activated T cells, basophils, and mast cells are thought central to AD. The classical mechanism is allergen/antigen-specific IgE cross-linking FcεR on basophils/mast cells (an "acquired-type" allergic response). The authors had previously shown an IgE-independent pathway: IL-18 (with IL-3) directly stimulates basophils/mast cells to release mediators in vitro (an "innate-type" allergic response), and IL-18 can also strongly stimulate both IFN-γ and IL-4 from T cells independent of TCR engagement, and induces polyclonal IgE production in a CD4+ T cell/stat6/IL-4-dependent manner when administered to normal mice. IL-18, like IL-1β, is stored as an inactive precursor and activated by caspase-1. The authors had previously shown that KCASP1Tg mice (keratinocyte-specific caspase-1 overexpression) spontaneously release active IL-18, partly produce IgE, and develop chronic dermatitis under specific-pathogen-free (SPF) conditions. Because caspase-1 also activates IL-1β, this study aimed to isolate IL-18's specific contribution by generating KIL-18Tg mice (overexpressing mature IL-18 alone, bypassing caspase-1/IL-1β activation) and comparing phenotypes.</p><h2>Methods (summary)</h2><p>The mouse mature IL-18 cDNA was ligated to the human keratin-14 (K14) promoter (driving basal keratinocyte-specific expression) plus a rabbit β-globin intron and K14 polyadenylation signal; the construct was injected into fertilized C57BL/6 eggs, yielding two transgenic IL-18 lines (KIL-18Tg) out of 50 founders. Comparator lines: KCASP1Tg (from prior work), stat6-deficient KCASP1Tg, IL-18-deficient KCASP1Tg, and IL-1α/β-double-knockout KCASP1Tg. Assays included Northern blotting (transgene/tissue-specificity), an IL-18 bioactivity assay (IFN-γ induction in the IL-18-responsive LNK cell line), flow cytometry (thymic/splenic lymphocyte subsets, CD40L expression), histology, ELISA for serum Ig/cytokines, and quantification of skin-scratching frequency, histamine levels, and a composite AD-associated skin/immune parameter score, tracked longitudinally under SPF housing.</p><h2>Results</h2><p><strong>Both transgenic lines developed AD-like disease, but with different kinetics.</strong> KCASP1Tg manifested skin disease within 8 weeks; KIL-18Tg took much longer (~6 months), despite KIL-18Tg having persistently <em>higher</em> serum IL-18 levels than KCASP1Tg from birth — indicating that speed of onset is not simply proportional to IL-18 level, and implicating an accelerating co-factor. Both transgene lines were skin-restricted (not detected in liver, kidney, colon, lung, brain, or spleen), and serum IL-18 from both lines was confirmed biologically active (induced IFN-γ in LNK cells). Downstream cytokines IL-4, IL-13, and IFN-γ were undetectable directly in serum by ELISA.</p><p><strong>Immune phenotype:</strong> Thymic T-cell development was largely intact in both lines, but splenic T-cell proportion was reduced relative to wild-type (WT), while CD4:CD8 ratio and B-cell proportion were preserved. Splenic neutrophils (Gr-1+Mac-1+) were markedly elevated in both transgenic lines, more so after disease onset than before — consistent with a possible GM-CSF-mediated mechanism (T cells can produce GM-CSF in response to IL-18). Both IgE and IgG1 were markedly elevated in both lines. Freshly isolated splenic CD4+ T cells from both lines produced more IL-3/IL-4/IL-5 and less IFN-γ than WT upon anti-CD3 stimulation (a Th2-skewed profile), and showed a 3-fold increase in CD40L-expressing CD4+ T cells (CD40L being required for IgE class-switching) — together indicating IL-18 drives spontaneous Th2 deviation and CD40L upregulation independent of exogenous antigen.</p><p><strong>Histology:</strong> KCASP1Tg showed severe erosive dermatitis by 8 weeks, progressing through re-epithelialization/lichenoid change to acanthosis, papillomatosis, intercellular edema, and parakeratotic scale-crust. KIL-18Tg showed later-onset, initially focal periocular lesions extending to face/head/trunk, histologically similar but distinct in some respects (detailed figure-based comparisons in the original text).</p><p><strong>IgE/stat6-independence (key finding):</strong> Stat6-deficient KCASP1Tg had undetectable IgE and very low IgG1, plus significantly reduced mast-cell accumulation and plasma histamine vs. KCASP1Tg — yet cutaneous changes began at almost the same time as in KCASP1Tg, demonstrating that high IL-18 alone (without IgE/stat6/Th2-humoral signaling) is sufficient to trigger the skin lesion, even though stat6/IL-4 signaling does amplify mast-cell accumulation and histamine levels. Conversely, IL-18-deficient KCASP1Tg (on a caspase-1-overexpressing background) showed neither skin-scratching nor dermatitis at 6 months, despite low-but-detectable serum IgE/IgG1 — confirming IL-18 (not IgE) is the primary driver of the skin phenotype. A significant relationship was found between mast-cell number and histamine level (P&lt;0.05), though not between either measure and the presence of scratching behavior specifically, suggesting a histamine threshold model for itch induction, with other mediators (e.g., leukotrienes) possibly also contributing.</p><p><strong>IL-1 as an accelerator:</strong> Since KIL-18Tg (no caspase-1/IL-1β overexpression) developed disease much later than KCASP1Tg despite higher IL-18, the authors tested IL-1α/β-double-knockout KCASP1Tg, which — like KIL-18Tg — showed delayed onset and milder histopathology than KCASP1Tg. This indicates IL-1 (co-released via the same caspase-1 pathway) accelerates, but is not required to initiate, IL-18-driven disease.</p><h2>Discussion / Conclusion</h2><p>The authors conclude that IL-18 overrelease in skin is sufficient to <em>initiate</em> AD-like inflammatory disease — featuring frequent scratching, elevated plasma histamine, mast-cell accumulation, high serum IgE, and a face-to-trunk/extremity lesion distribution resembling human AD — <strong>independent of allergen-specific IgE and independent of the stat6 signaling axis</strong>, challenging the then-prevailing view that allergen-specific IgE is essential for atopic phenotypes. IL-1, co-released with IL-18 via the shared caspase-1 activation pathway, was found to <em>accelerate</em> (but not to be required for) disease onset. The authors propose a conceptual classification of allergic responses into an "IgE/stat6-dependent acquired type" and an "IL-18-dependent innate type," and suggest this axis may inform understanding of AD pathogenesis and future therapeutics for chronic inflammatory skin disease. The two transgenic models (KIL-18Tg, KCASP1Tg) and their genetic crosses (stat6-KO, IL-18-KO, IL-1α/β-KO backgrounds) are presented as tools for dissecting IgE-independent, innate-immune-driven mechanisms in atopic skin disease.</p><h2>Notes for downstream synthesis</h2><p>This is an older (2002), foundational mechanistic/animal-model paper establishing an IL-18-driven, IgE/stat6-independent pathway to AD-like skin inflammation — relevant as historical context for the innate-immune/cytokine-driven arm of AD pathogenesis, complementing the more recent human GWAS (Budu-Aggrey et al. 2023, which lists <em>IL18RAP</em> among AD-associated loci) and transcriptomic (Grieco et al. 2025) evidence in this batch.</p></div>
+<pre id="raw" class="raw">---
+citation_key: &quot;KonishiEtAl2002&quot;
+title: &quot;IL-18 contributes to the spontaneous development of atopic dermatitis-like inflammatory skin lesion independently of IgE/stat6 under specific pathogen-free conditions&quot;
+authors: &quot;Konishi H, Tsutsui H, Murakami T, Yumikura-Futatsugi S, Yamanaka K, Tanaka M, Iwakura Y, Suzuki N, Takeda K, Akira S, Nakanishi K, Mizutani H&quot;
+year: 2002
+doi: &quot;10.1073/pnas.152337799&quot;
+source: &quot;PubMed Central (PMC123258); Proceedings of the National Academy of Sciences (PNAS), publicly viewable full text&quot;
+access_level: &quot;full-text-html&quot;
+retrieved_date: &quot;2026-07-14&quot;
+---
+
+# IL-18 contributes to the spontaneous development of atopic dermatitis-like inflammatory skin lesion independently of IgE/stat6 under specific pathogen-free conditions
+
+&gt; Note on this note: this file is a structured research summary (not a verbatim reproduction) of the publicly-viewable PMC copy of this article, organized to preserve the paper's key findings, mouse models, and quantitative results for downstream synthesis. Consult the original article (DOI above) via institutional access for exact wording.
+
+## Abstract / Summary
+
+AD is a pruritic inflammatory skin disease. Because IL-18 directly stimulates T cells and mast cells to release AD-associated molecules, Th2 cytokines, and histamine, this study investigated whether IL-18 could induce AD-like inflammatory skin disease using two transgenic mouse lines: **KIL-18Tg** (keratinocyte-specific overexpression of mature IL-18) and **KCASP1Tg** (keratinocyte-specific overexpression of caspase-1, which activates endogenous IL-18). Both lines spontaneously developed relapsing dermatitis with mastocytosis and Th2-cytokine accumulation, accompanied by systemic IgE and histamine elevation. Stat6-deficient KCASP1Tg had undetectable IgE but manifested the same degree of cutaneous change, whereas IL-18-deficient KCASP1Tg evaded dermatitis entirely — indicating IL-18 causes the skin changes independently of the IgE/stat6 axis. KIL-18Tg and IL-1-deficient KCASP1Tg both took longer to develop lesions than KCASP1Tg, indicating AD-like inflammation is *initiated* by IL-18 overrelease and *accelerated* by IL-1.
+
+## Background
+
+Activated T cells, basophils, and mast cells are thought central to AD. The classical mechanism is allergen/antigen-specific IgE cross-linking FcεR on basophils/mast cells (an &quot;acquired-type&quot; allergic response). The authors had previously shown an IgE-independent pathway: IL-18 (with IL-3) directly stimulates basophils/mast cells to release mediators in vitro (an &quot;innate-type&quot; allergic response), and IL-18 can also strongly stimulate both IFN-γ and IL-4 from T cells independent of TCR engagement, and induces polyclonal IgE production in a CD4+ T cell/stat6/IL-4-dependent manner when administered to normal mice. IL-18, like IL-1β, is stored as an inactive precursor and activated by caspase-1. The authors had previously shown that KCASP1Tg mice (keratinocyte-specific caspase-1 overexpression) spontaneously release active IL-18, partly produce IgE, and develop chronic dermatitis under specific-pathogen-free (SPF) conditions. Because caspase-1 also activates IL-1β, this study aimed to isolate IL-18's specific contribution by generating KIL-18Tg mice (overexpressing mature IL-18 alone, bypassing caspase-1/IL-1β activation) and comparing phenotypes.
+
+## Methods (summary)
+
+The mouse mature IL-18 cDNA was ligated to the human keratin-14 (K14) promoter (driving basal keratinocyte-specific expression) plus a rabbit β-globin intron and K14 polyadenylation signal; the construct was injected into fertilized C57BL/6 eggs, yielding two transgenic IL-18 lines (KIL-18Tg) out of 50 founders. Comparator lines: KCASP1Tg (from prior work), stat6-deficient KCASP1Tg, IL-18-deficient KCASP1Tg, and IL-1α/β-double-knockout KCASP1Tg. Assays included Northern blotting (transgene/tissue-specificity), an IL-18 bioactivity assay (IFN-γ induction in the IL-18-responsive LNK cell line), flow cytometry (thymic/splenic lymphocyte subsets, CD40L expression), histology, ELISA for serum Ig/cytokines, and quantification of skin-scratching frequency, histamine levels, and a composite AD-associated skin/immune parameter score, tracked longitudinally under SPF housing.
+
+## Results
+
+**Both transgenic lines developed AD-like disease, but with different kinetics.** KCASP1Tg manifested skin disease within 8 weeks; KIL-18Tg took much longer (~6 months), despite KIL-18Tg having persistently *higher* serum IL-18 levels than KCASP1Tg from birth — indicating that speed of onset is not simply proportional to IL-18 level, and implicating an accelerating co-factor. Both transgene lines were skin-restricted (not detected in liver, kidney, colon, lung, brain, or spleen), and serum IL-18 from both lines was confirmed biologically active (induced IFN-γ in LNK cells). Downstream cytokines IL-4, IL-13, and IFN-γ were undetectable directly in serum by ELISA.
+
+**Immune phenotype:** Thymic T-cell development was largely intact in both lines, but splenic T-cell proportion was reduced relative to wild-type (WT), while CD4:CD8 ratio and B-cell proportion were preserved. Splenic neutrophils (Gr-1+Mac-1+) were markedly elevated in both transgenic lines, more so after disease onset than before — consistent with a possible GM-CSF-mediated mechanism (T cells can produce GM-CSF in response to IL-18). Both IgE and IgG1 were markedly elevated in both lines. Freshly isolated splenic CD4+ T cells from both lines produced more IL-3/IL-4/IL-5 and less IFN-γ than WT upon anti-CD3 stimulation (a Th2-skewed profile), and showed a 3-fold increase in CD40L-expressing CD4+ T cells (CD40L being required for IgE class-switching) — together indicating IL-18 drives spontaneous Th2 deviation and CD40L upregulation independent of exogenous antigen.
+
+**Histology:** KCASP1Tg showed severe erosive dermatitis by 8 weeks, progressing through re-epithelialization/lichenoid change to acanthosis, papillomatosis, intercellular edema, and parakeratotic scale-crust. KIL-18Tg showed later-onset, initially focal periocular lesions extending to face/head/trunk, histologically similar but distinct in some respects (detailed figure-based comparisons in the original text).
+
+**IgE/stat6-independence (key finding):** Stat6-deficient KCASP1Tg had undetectable IgE and very low IgG1, plus significantly reduced mast-cell accumulation and plasma histamine vs. KCASP1Tg — yet cutaneous changes began at almost the same time as in KCASP1Tg, demonstrating that high IL-18 alone (without IgE/stat6/Th2-humoral signaling) is sufficient to trigger the skin lesion, even though stat6/IL-4 signaling does amplify mast-cell accumulation and histamine levels. Conversely, IL-18-deficient KCASP1Tg (on a caspase-1-overexpressing background) showed neither skin-scratching nor dermatitis at 6 months, despite low-but-detectable serum IgE/IgG1 — confirming IL-18 (not IgE) is the primary driver of the skin phenotype. A significant relationship was found between mast-cell number and histamine level (P&lt;0.05), though not between either measure and the presence of scratching behavior specifically, suggesting a histamine threshold model for itch induction, with other mediators (e.g., leukotrienes) possibly also contributing.
+
+**IL-1 as an accelerator:** Since KIL-18Tg (no caspase-1/IL-1β overexpression) developed disease much later than KCASP1Tg despite higher IL-18, the authors tested IL-1α/β-double-knockout KCASP1Tg, which — like KIL-18Tg — showed delayed onset and milder histopathology than KCASP1Tg. This indicates IL-1 (co-released via the same caspase-1 pathway) accelerates, but is not required to initiate, IL-18-driven disease.
+
+## Discussion / Conclusion
+
+The authors conclude that IL-18 overrelease in skin is sufficient to *initiate* AD-like inflammatory disease — featuring frequent scratching, elevated plasma histamine, mast-cell accumulation, high serum IgE, and a face-to-trunk/extremity lesion distribution resembling human AD — **independent of allergen-specific IgE and independent of the stat6 signaling axis**, challenging the then-prevailing view that allergen-specific IgE is essential for atopic phenotypes. IL-1, co-released with IL-18 via the shared caspase-1 activation pathway, was found to *accelerate* (but not to be required for) disease onset. The authors propose a conceptual classification of allergic responses into an &quot;IgE/stat6-dependent acquired type&quot; and an &quot;IL-18-dependent innate type,&quot; and suggest this axis may inform understanding of AD pathogenesis and future therapeutics for chronic inflammatory skin disease. The two transgenic models (KIL-18Tg, KCASP1Tg) and their genetic crosses (stat6-KO, IL-18-KO, IL-1α/β-KO backgrounds) are presented as tools for dissecting IgE-independent, innate-immune-driven mechanisms in atopic skin disease.
+
+## Notes for downstream synthesis
+This is an older (2002), foundational mechanistic/animal-model paper establishing an IL-18-driven, IgE/stat6-independent pathway to AD-like skin inflammation — relevant as historical context for the innate-immune/cytokine-driven arm of AD pathogenesis, complementing the more recent human GWAS (Budu-Aggrey et al. 2023, which lists *IL18RAP* among AD-associated loci) and transcriptomic (Grieco et al. 2025) evidence in this batch.
+</pre></main>
+<script>(function(){
+  var b=document.body, r=document.getElementById('t-raw'), d=document.getElementById('t-read');
+  if(!r||!d) return;
+  function set(raw){ b.classList.toggle('raw-mode',raw); r.classList.toggle('on',raw); d.classList.toggle('on',!raw); }
+  r.onclick=function(){set(true)}; d.onclick=function(){set(false)};
+})();</script>
+</body>
+</html>

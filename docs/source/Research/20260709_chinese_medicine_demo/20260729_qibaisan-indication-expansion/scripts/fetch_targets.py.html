@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>fetch_targets.py</title>
+<style>:root{--brand:#d04a02;--bg:#f5f4f2;--surface:#fff;--surface-2:#faf9f8;--border:#e8e6e3;
+  --border-strong:#d1cecb;--neutral-bg:#f0efed;--text:#2d2d2d;--text-2:#545454;--text-3:#8c8c8c;
+  --mono:"SF Mono","JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);line-height:1.6;
+  font-family:"Inter","PingFang TC","Microsoft JhengHei","Noto Sans TC",system-ui,sans-serif}
+header{background:var(--surface);border-bottom:1px solid var(--border);padding:14px 24px;
+  display:flex;align-items:center;gap:16px;flex-wrap:wrap;position:sticky;top:0;z-index:5}
+.tag{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--text-3)}
+h1.fname{margin:2px 0 0;font-size:17px;font-weight:650;word-break:break-all}
+.path{font-size:12px;color:var(--text-3);word-break:break-all;margin-top:3px}
+.spacer{margin-left:auto}
+a.btn,button.btn{display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:7px;
+  background:var(--brand);color:#fff;text-decoration:none;font-size:13px;font-weight:550;
+  white-space:nowrap;border:none;cursor:pointer;font-family:inherit}
+.seg{display:flex;border:1px solid var(--border-strong);border-radius:7px;overflow:hidden}
+.seg button{background:var(--surface);color:var(--text-2);border:none;padding:7px 14px;
+  font-size:13px;font-family:inherit;cursor:pointer}
+.seg button+button{border-left:1px solid var(--border)}
+.seg button.on{background:var(--brand);color:#fff}
+main{padding:28px 24px 64px;max-width:960px;margin:0 auto}
+.note{background:#fdf2e0;border:1px solid #f3d9a8;color:#8a5a00;border-radius:8px;
+  padding:11px 15px;font-size:13px;margin-bottom:18px}
+
+/* 原始碼檢視 */
+pre.raw{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:20px;
+  overflow-x:auto;font-size:12.5px;line-height:1.65;white-space:pre-wrap;word-break:break-word;
+  font-family:var(--mono)}
+
+/* 閱讀檢視（比照 app 的 .md-body） */
+.md-body{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:32px 36px}
+.md-body>:first-child{margin-top:0}
+.md-body h1{font-size:23px;margin:22px 0 10px}
+.md-body h2{font-size:18px;margin:22px 0 8px;padding-bottom:6px;border-bottom:1px solid var(--border)}
+.md-body h3{font-size:15.5px;margin:18px 0 6px}
+.md-body h4,.md-body h5,.md-body h6{font-size:14px;margin:14px 0 4px}
+.md-body p{margin:0 0 11px;color:var(--text-2)}
+.md-body ul,.md-body ol{margin:8px 0 12px;padding-left:24px;color:var(--text-2)}
+.md-body li{margin:4px 0}
+.md-body blockquote{border-left:3px solid var(--border-strong);margin:12px 0;padding:8px 16px;
+  color:var(--text-3);background:var(--surface-2);border-radius:0 8px 8px 0}
+.md-body hr{border:none;border-top:1px solid var(--border);margin:22px 0}
+.md-body a{color:var(--brand);text-decoration:underline}
+.md-body code{font-family:var(--mono);font-size:.88em;background:var(--neutral-bg);
+  padding:1px 5px;border-radius:4px}
+.md-body pre.code-block{background:#0f1729;color:#e6edf7;padding:14px 16px;border-radius:8px;
+  overflow:auto;font-family:var(--mono);font-size:12px;margin:12px 0;line-height:1.6}
+.md-body pre.code-block code{background:none;padding:0;color:inherit}
+.md-body .table-wrap{overflow-x:auto;margin:12px 0}
+.md-body table.tbl{width:100%;border-collapse:collapse;font-size:13px}
+.md-body table.tbl th,.md-body table.tbl td{border:1px solid var(--border);padding:7px 11px;
+  text-align:left;vertical-align:top}
+.md-body table.tbl th{background:var(--surface-2);font-weight:600;white-space:nowrap}
+.md-body table.tbl tr:nth-child(even) td{background:#fcfcfb}
+
+/* 兩種檢視切換 */
+body:not(.raw-mode) #raw{display:none}
+body.raw-mode #read{display:none}
+
+ul.files{list-style:none;padding:0;margin:0;background:var(--surface);
+  border:1px solid var(--border);border-radius:10px;overflow:hidden}
+ul.files li{border-bottom:1px solid var(--border)}
+ul.files li:last-child{border-bottom:none}
+ul.files a{display:flex;gap:12px;padding:11px 18px;text-decoration:none;color:var(--text);font-size:13.5px}
+ul.files a:hover{background:var(--bg)}
+ul.files .sz{margin-left:auto;color:var(--text-3);font-size:12px}</style>
+</head>
+<body>
+<header><div>
+      <div class="tag">來源檔案 · 6.2 KB</div>
+      <h1 class="fname">fetch_targets.py</h1>
+      <div class="path">Research/20260709_chinese_medicine_demo/20260729_qibaisan-indication-expansion/scripts</div>
+    </div><div class="spacer"></div><a class="btn" href="fetch_targets.py" download>下載原始檔</a></header>
+<main><pre class="raw">#!/usr/bin/env python3
+&quot;&quot;&quot;Step 2 — 靶點譜。ChEMBL activity -&gt; target,依權威 target_type 分 T1-T4,依 pchembl 分 E1-E4。
+設計依據 step2_plan.md(前置實測發現細胞株/CYP 污染)。可重跑,有快取。&quot;&quot;&quot;
+import requests, json, os, time, sys
+from collections import defaultdict
+
+BASE = os.path.dirname(__file__)
+OUT  = os.path.join(BASE, &quot;..&quot;, &quot;data&quot;)
+CACHE= os.path.join(OUT, &quot;_target_cache.json&quot;)
+CH   = &quot;https://www.ebi.ac.uk/chembl/api/data&quot;
+
+ADMET_KEYS = (&quot;cytochrome p450&quot;,&quot;abcb1&quot;,&quot;abcg2&quot;,&quot;abcc&quot;,&quot;udp-glucuronosyltransferase&quot;,
+              &quot;sulfotransferase&quot;,&quot;p-glycoprotein&quot;,&quot;translocase&quot;,&quot;carboxylesterase&quot;,
+              &quot;monoamine oxidase&quot; )  # MAO 邊界:留 T1 但標記
+ADMET_STRICT = (&quot;cytochrome p450&quot;,&quot;abcb1&quot;,&quot;abcg2&quot;,&quot;abcc&quot;,&quot;udp-glucuronosyltransferase&quot;,
+                &quot;sulfotransferase&quot;,&quot;p-glycoprotein&quot;,&quot;atp-dependent translocase&quot;,&quot;carboxylesterase&quot;)
+
+def get(url, params, tries=3, timeout=90):
+    for i in range(tries):
+        try:
+            r = requests.get(url, params=params, timeout=timeout)
+            if r.status_code == 200: return r.json()
+        except Exception:
+            pass
+        time.sleep(1.5*(i+1))
+    return None
+
+def load_cache():
+    if os.path.exists(CACHE):
+        return json.load(open(CACHE))
+    return {}
+
+def classify(tinfo, pref):
+    &quot;&quot;&quot;依 ChEMBL 權威 target_type 分 T1-T4。&quot;&quot;&quot;
+    ttype = (tinfo or {}).get(&quot;target_type&quot;) or &quot;&quot;
+    p = (pref or &quot;&quot;).lower()
+    if ttype in (&quot;CELL-LINE&quot;,&quot;ORGANISM&quot;,&quot;TISSUE&quot;,&quot;NO TARGET&quot;,&quot;UNCHECKED&quot;) or not ttype:
+        return &quot;T2&quot; if ttype in (&quot;CELL-LINE&quot;,&quot;TISSUE&quot;) else (&quot;T2&quot; if ttype==&quot;ORGANISM&quot; else &quot;T4&quot;)
+    if ttype in (&quot;UNKNOWN&quot;,&quot;NON-MOLECULAR&quot;): return &quot;T4&quot;
+    if any(k in p for k in ADMET_STRICT): return &quot;T3&quot;
+    if ttype in (&quot;SINGLE PROTEIN&quot;,&quot;PROTEIN COMPLEX&quot;,&quot;PROTEIN FAMILY&quot;,&quot;PROTEIN-PROTEIN INTERACTION&quot;,
+                 &quot;CHIMERIC PROTEIN&quot;,&quot;PROTEIN NUCLEIC-ACID COMPLEX&quot;,&quot;SELECTIVITY GROUP&quot;):
+        return &quot;T1&quot;
+    return &quot;T4&quot;
+
+def grade(pch):
+    if pch is None: return &quot;E4&quot;
+    if pch &gt;= 6: return &quot;E1&quot;
+    if pch &gt;= 5: return &quot;E2&quot;
+    return &quot;E3&quot;
+
+def main():
+    comps = json.load(open(os.path.join(OUT,&quot;compounds.json&quot;)))[&quot;compounds&quot;]
+    inc = [c for c in comps if c[&quot;status&quot;]==&quot;included&quot; and c.get(&quot;chembl_id&quot;)]
+    noch= [c for c in comps if c[&quot;status&quot;]==&quot;included&quot; and not c.get(&quot;chembl_id&quot;)]
+    cache = load_cache()
+
+    pairs = defaultdict(lambda: {&quot;acts&quot;:[], &quot;pchembl&quot;:[], &quot;types&quot;:set(), &quot;actions&quot;:set()})
+    meta  = {}
+    per_compound_total = {}
+
+    for c in inc:
+        j = get(f&quot;{CH}/activity&quot;, {&quot;molecule_chembl_id&quot;:c[&quot;chembl_id&quot;],&quot;format&quot;:&quot;json&quot;,&quot;limit&quot;:1000})
+        acts = (j or {}).get(&quot;activities&quot;, [])
+        per_compound_total[c[&quot;name&quot;]] = len(acts)
+        for a in acts:
+            tid = a.get(&quot;target_chembl_id&quot;)
+            if not tid: continue
+            k = (c[&quot;name&quot;], tid)
+            pairs[k][&quot;acts&quot;].append(a.get(&quot;standard_type&quot;))
+            if a.get(&quot;pchembl_value&quot;):
+                try: pairs[k][&quot;pchembl&quot;].append(float(a[&quot;pchembl_value&quot;]))
+                except: pass
+            if a.get(&quot;standard_type&quot;): pairs[k][&quot;types&quot;].add(a[&quot;standard_type&quot;])
+            at = a.get(&quot;action_type&quot;)
+            if isinstance(at, dict): at = at.get(&quot;action_type&quot;) or at.get(&quot;parent_type&quot;)
+            if at: pairs[k][&quot;actions&quot;].add(str(at))
+            meta[tid] = {&quot;pref&quot;: a.get(&quot;target_pref_name&quot;), &quot;org&quot;: a.get(&quot;target_organism&quot;)}
+        print(f&quot;  act {c['herb_zh']:5s} {c['name'][:28]:29s} n={len(acts)}&quot;, flush=True)
+        time.sleep(0.3)
+
+    # 靶點分類(查權威 target_type)
+    tids = sorted(meta.keys())
+    print(f&quot;\n  unique targets to classify: {len(tids)}&quot;, flush=True)
+    for i,tid in enumerate(tids):
+        if tid in cache: continue
+        j = get(f&quot;{CH}/target/{tid}&quot;, {&quot;format&quot;:&quot;json&quot;}, timeout=60)
+        if j:
+            comps_ = j.get(&quot;target_components&quot;) or []
+            up = comps_[0].get(&quot;accession&quot;) if comps_ else None
+            cache[tid] = {&quot;target_type&quot;: j.get(&quot;target_type&quot;),
+                          &quot;pref_name&quot;: j.get(&quot;pref_name&quot;),
+                          &quot;organism&quot;: j.get(&quot;organism&quot;),
+                          &quot;uniprot&quot;: up}
+        else:
+            cache[tid] = {&quot;target_type&quot;: None, &quot;pref_name&quot;: meta[tid][&quot;pref&quot;],
+                          &quot;organism&quot;: meta[tid][&quot;org&quot;], &quot;uniprot&quot;: None}
+        if i % 25 == 0:
+            json.dump(cache, open(CACHE,&quot;w&quot;), indent=1)
+            print(f&quot;    classified {i}/{len(tids)}&quot;, flush=True)
+        time.sleep(0.12)
+    json.dump(cache, open(CACHE,&quot;w&quot;), indent=1)
+
+    herb_of = {c[&quot;name&quot;]: c[&quot;herb_zh&quot;] for c in comps}
+    rows=[]
+    for (cname, tid), v in pairs.items():
+        ti = cache.get(tid, {})
+        pref = ti.get(&quot;pref_name&quot;) or meta[tid][&quot;pref&quot;]
+        tier = classify(ti, pref)
+        best = max(v[&quot;pchembl&quot;]) if v[&quot;pchembl&quot;] else None
+        rows.append({
+            &quot;compound&quot;: cname, &quot;herb_zh&quot;: herb_of.get(cname),
+            &quot;target_chembl_id&quot;: tid, &quot;target_pref_name&quot;: pref,
+            &quot;target_type&quot;: ti.get(&quot;target_type&quot;), &quot;organism&quot;: ti.get(&quot;organism&quot;) or meta[tid][&quot;org&quot;],
+            &quot;uniprot&quot;: ti.get(&quot;uniprot&quot;),
+            &quot;tier&quot;: tier, &quot;evidence_grade&quot;: grade(best),
+            &quot;best_pchembl&quot;: best, &quot;n_activities&quot;: len(v[&quot;acts&quot;]),
+            &quot;activity_types&quot;: sorted(x for x in v[&quot;types&quot;] if x),
+            &quot;action_type&quot;: sorted(v[&quot;actions&quot;]) or None,
+        })
+
+    out = {&quot;rows&quot;: rows,
+           &quot;compounds_queried&quot;: len(inc),
+           &quot;compounds_without_chembl&quot;: [c[&quot;name&quot;] for c in noch],
+           &quot;per_compound_activity_total&quot;: per_compound_total}
+    json.dump(out, open(os.path.join(OUT,&quot;targets.json&quot;),&quot;w&quot;), indent=2, ensure_ascii=False)
+
+    from collections import Counter
+    print(&quot;\n=== TIER ===&quot;, Counter(r[&quot;tier&quot;] for r in rows))
+    print(&quot;=== GRADE(T1 only) ===&quot;, Counter(r[&quot;evidence_grade&quot;] for r in rows if r[&quot;tier&quot;]==&quot;T1&quot;))
+    t1=[r for r in rows if r[&quot;tier&quot;]==&quot;T1&quot;]
+    print(f&quot;T1 pairs={len(t1)} unique T1 targets={len(set(r['target_chembl_id'] for r in t1))}&quot;)
+    print(f&quot;T1 with uniprot={sum(1 for r in t1 if r['uniprot'])}&quot;)
+    print(&quot;\nper-herb T1 unique targets:&quot;)
+    hb=defaultdict(set)
+    for r in t1: hb[r[&quot;herb_zh&quot;]].add(r[&quot;target_chembl_id&quot;])
+    for h,s in sorted(hb.items(), key=lambda x:-len(x[1])): print(f&quot;   {h:6s} {len(s)}&quot;)
+    print(&quot;\nSaved -&gt; data/targets.json&quot;)
+
+if __name__ == &quot;__main__&quot;:
+    main()
+</pre></main>
+
+</body>
+</html>

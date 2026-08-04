@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PLAN.md</title>
+<style>:root{--brand:#d04a02;--bg:#f5f4f2;--surface:#fff;--surface-2:#faf9f8;--border:#e8e6e3;
+  --border-strong:#d1cecb;--neutral-bg:#f0efed;--text:#2d2d2d;--text-2:#545454;--text-3:#8c8c8c;
+  --mono:"SF Mono","JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);line-height:1.6;
+  font-family:"Inter","PingFang TC","Microsoft JhengHei","Noto Sans TC",system-ui,sans-serif}
+header{background:var(--surface);border-bottom:1px solid var(--border);padding:14px 24px;
+  display:flex;align-items:center;gap:16px;flex-wrap:wrap;position:sticky;top:0;z-index:5}
+.tag{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--text-3)}
+h1.fname{margin:2px 0 0;font-size:17px;font-weight:650;word-break:break-all}
+.path{font-size:12px;color:var(--text-3);word-break:break-all;margin-top:3px}
+.spacer{margin-left:auto}
+a.btn,button.btn{display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:7px;
+  background:var(--brand);color:#fff;text-decoration:none;font-size:13px;font-weight:550;
+  white-space:nowrap;border:none;cursor:pointer;font-family:inherit}
+.seg{display:flex;border:1px solid var(--border-strong);border-radius:7px;overflow:hidden}
+.seg button{background:var(--surface);color:var(--text-2);border:none;padding:7px 14px;
+  font-size:13px;font-family:inherit;cursor:pointer}
+.seg button+button{border-left:1px solid var(--border)}
+.seg button.on{background:var(--brand);color:#fff}
+main{padding:28px 24px 64px;max-width:960px;margin:0 auto}
+.note{background:#fdf2e0;border:1px solid #f3d9a8;color:#8a5a00;border-radius:8px;
+  padding:11px 15px;font-size:13px;margin-bottom:18px}
+
+/* 原始碼檢視 */
+pre.raw{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:20px;
+  overflow-x:auto;font-size:12.5px;line-height:1.65;white-space:pre-wrap;word-break:break-word;
+  font-family:var(--mono)}
+
+/* 閱讀檢視（比照 app 的 .md-body） */
+.md-body{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:32px 36px}
+.md-body>:first-child{margin-top:0}
+.md-body h1{font-size:23px;margin:22px 0 10px}
+.md-body h2{font-size:18px;margin:22px 0 8px;padding-bottom:6px;border-bottom:1px solid var(--border)}
+.md-body h3{font-size:15.5px;margin:18px 0 6px}
+.md-body h4,.md-body h5,.md-body h6{font-size:14px;margin:14px 0 4px}
+.md-body p{margin:0 0 11px;color:var(--text-2)}
+.md-body ul,.md-body ol{margin:8px 0 12px;padding-left:24px;color:var(--text-2)}
+.md-body li{margin:4px 0}
+.md-body blockquote{border-left:3px solid var(--border-strong);margin:12px 0;padding:8px 16px;
+  color:var(--text-3);background:var(--surface-2);border-radius:0 8px 8px 0}
+.md-body hr{border:none;border-top:1px solid var(--border);margin:22px 0}
+.md-body a{color:var(--brand);text-decoration:underline}
+.md-body code{font-family:var(--mono);font-size:.88em;background:var(--neutral-bg);
+  padding:1px 5px;border-radius:4px}
+.md-body pre.code-block{background:#0f1729;color:#e6edf7;padding:14px 16px;border-radius:8px;
+  overflow:auto;font-family:var(--mono);font-size:12px;margin:12px 0;line-height:1.6}
+.md-body pre.code-block code{background:none;padding:0;color:inherit}
+.md-body .table-wrap{overflow-x:auto;margin:12px 0}
+.md-body table.tbl{width:100%;border-collapse:collapse;font-size:13px}
+.md-body table.tbl th,.md-body table.tbl td{border:1px solid var(--border);padding:7px 11px;
+  text-align:left;vertical-align:top}
+.md-body table.tbl th{background:var(--surface-2);font-weight:600;white-space:nowrap}
+.md-body table.tbl tr:nth-child(even) td{background:#fcfcfb}
+
+/* 兩種檢視切換 */
+body:not(.raw-mode) #raw{display:none}
+body.raw-mode #read{display:none}
+
+ul.files{list-style:none;padding:0;margin:0;background:var(--surface);
+  border:1px solid var(--border);border-radius:10px;overflow:hidden}
+ul.files li{border-bottom:1px solid var(--border)}
+ul.files li:last-child{border-bottom:none}
+ul.files a{display:flex;gap:12px;padding:11px 18px;text-decoration:none;color:var(--text);font-size:13.5px}
+ul.files a:hover{background:var(--bg)}
+ul.files .sz{margin-left:auto;color:var(--text-3);font-size:12px}</style>
+</head>
+<body>
+<header><div>
+      <div class="tag">來源檔案 · 7.9 KB</div>
+      <h1 class="fname">PLAN.md</h1>
+      <div class="path">Research/20260709_chinese_medicine_demo/20260714_chinese_medicine_moa</div>
+    </div><div class="spacer"></div><div class="seg">
+      <button id="t-read" class="on" type="button">閱讀</button>
+      <button id="t-raw" type="button">原始碼</button>
+    </div><a class="btn" href="PLAN.md" download>下載原始檔</a></header>
+<main>
+<div id="read" class="md-body"><h1>Task B 六味藥完整化 — 執行計畫書</h1><blockquote><strong>Session</strong>: <code>20260714_taskB_herbs_moa</code><br><strong>建立日</strong>: 2026-07-14<br><strong>狀態</strong>: ✅ 已完成(見 <code>FINAL_taskB_v2_report.md</code>)<br><strong>補記說明</strong>: 本計畫書為事後補寫(2026-07-15),session 本身已於 2026-07-14 執行完畢。內容依 <code>batch0_session_config.json/.md</code>、<code>batch6_recall_comparison.md</code>、<code>batch6_mechanism_map.md</code>、<code>FINAL_taskB_v2_report.md</code> 等實際產出回填,如實反映當時的範疇界定與決策,不追加執行後才知道的「事後諸葛」判斷。<br><strong>命名承接</strong>: 檔名格式已由原本沿用 <a href="../20260708_baizhi-phellopterin-moa/index.html" target="_blank" rel="noreferrer">20260708_baizhi-phellopterin-moa</a> 的 step0–step7,統一改為與同日另兩份 session(<code>20260714_ad-pathogenesis-batch</code>、<code>20260714_ad-moa-batch</code>)一致的 batch0–batch7 格式(2026-07-15 補記時同步更名)。內容仍是獨立的六味藥文獻回顧管線(標準 <code>/research</code> 9 步 pipeline 子集),與該二 session 給前端 pathway-landscape human-in-the-loop 用的交付物性質不同、彼此無關,僅檔名前綴一致。</blockquote><hr><h2>0. 這個 Session 為什麼存在</h2><p>承接 <a href="../PLAN_taskAB_execution.md.html" target="_blank" rel="noreferrer">PLAN_taskAB_execution.md</a> 「階段三:B 全五味」與 <a href="../TASK_B_remaining4_moa_and_recall.md.html" target="_blank" rel="noreferrer">TASK_B_remaining4_moa_and_recall.md</a>(2026-07-08 產出)。</p><p>2026-07-08 當天 Task B 五味藥的完成度並不一致:</p>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>藥材</th><th>2026-07-08 深度</th><th>問題</th></tr></thead><tbody><tr><td>白芷</td><td>✅ 完整 pipeline(search→screen→export→fulltext→sota)</td><td>已是 POC 規格,但 fulltext 因 Bash/WebFetch 網路層暫時受限,實際只做到<strong>摘要深度</strong>,非真全文</td></tr><tr><td>白朮/白芨/白蘞/白茯苓</td><td>🟡 僅摘要層(PubMed search + 摘要萃取機制句)</td><td>未做 screen/export/fulltext,深度不足以支撐「更優解」與「引用是否真的對題」的查核</td></tr><tr><td>白附子/細辛</td><td>❌ 未跑</td><td>依 Word 文件私有配方決策判定「純賦形劑,無藥理活性」,直接排除</td></tr></tbody></table></div>
+<p>本 session 的任務是<strong>把這個不一致的完成度拉平</strong>,同時處理一個新發現的疑點:白附子/細辛「純賦形劑」的判定從未被真正查證過,只是沿用文件既有說法。</p><hr><h2>1. 研究範疇(六味藥清單 + 目標深度)</h2>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>藥材</th><th>化合物(PICO Intervention)</th><th>前次深度</th><th>本次目標</th><th>GT 來源</th></tr></thead><tbody><tr><td>白朮</td><td>Atractylenolide III</td><td>摘要層</td><td>升級→完整 pipeline</td><td>Word §2 有列</td></tr><tr><td>白芨</td><td>coelonin / militarine</td><td>摘要層</td><td>升級→完整 pipeline</td><td>Word §2 有列</td></tr><tr><td>白蘞</td><td>gallic acid / catechin / Ampelopsis 萃取(EEAJ)</td><td>摘要層</td><td>升級→完整 pipeline</td><td>Word §2 有列</td></tr><tr><td>白茯苓</td><td>Pachymic acid</td><td>摘要層</td><td>升級→完整 pipeline</td><td>Word §2 有列</td></tr><tr><td>白附子</td><td>待查(禹白附/关白附兩品種皆查)</td><td>未跑(判定賦形劑)</td><td>重新查證 + 補跑完整 pipeline</td><td>Word §2 未列,➕新增探索</td></tr><tr><td>細辛</td><td>待查(methyleugenol 等已知成分)</td><td>未跑(判定賦形劑)</td><td>重新查證 + 補跑完整 pipeline</td><td>Word §2 未列,➕新增探索</td></tr></tbody></table></div>
+<p><strong>白芷不在本次範疇內</strong>——已是完整 pipeline 規格(POC 本身),不重跑;僅在 §5 STAT 收斂假說與 recall 對照中作橫向引用。</p><h2>2. PICO 模板(六味藥共用結構)</h2>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>PICO</th><th>填法</th></tr></thead><tbody><tr><td>Population</td><td>Keratinocytes, mast cells, murine AD/inflammatory skin models</td></tr><tr><td>Intervention</td><td>各藥材的<strong>化合物名</strong>(非藥材名本身)——用藥材名會搜到藥典綜述而非分子機制論文,是 Task B 最容易翻車的點</td></tr><tr><td>Comparison</td><td>Vehicle / untreated control</td></tr><tr><td>Outcome</td><td>分子標的 + 方向(抑制/活化)+ 下游路徑 + 影響的 cytokine</td></tr><tr><td>Setting</td><td>In-vitro + in-vivo(mouse)</td></tr><tr><td>Timeframe</td><td>2010–2026</td></tr></tbody></table></div>
+<h2>3. 三層 MoA 驗證設計(承 PLAN_taskAB_execution.md)</h2>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>層</th><th>內容</th><th>本 session 執行範圍</th></tr></thead><tbody><tr><td>第 1 層 文獻</td><td>search→screen→export→fulltext→sota,機制句逐句從 Results 萃取</td><td>✅ 六味藥全數執行,52 篇搜到、38 篇機制論文納入、18 篇全文精讀</td></tr><tr><td>第 2 層 資料庫(ChEMBL)</td><td>化合物-靶點結構化活性交叉核對</td><td>⚠️ <strong>僅對 4 個原有核心化合物</strong>(Atractylenolide III、coelonin、Pachymic acid、gallic acid)執行;白附子/細辛的化合物未納入這一層查核</td></tr><tr><td>第 3 層 docking</td><td>化合物 3D × 靶點蛋白 3D 分子對接</td><td>❌ 不執行(見 <a href="../REPORT_layer3_docking.md.html" target="_blank" rel="noreferrer">REPORT_layer3_docking.md</a>,全案唯一狀態是「設計文件,POC 階段不實作」,六味藥與白芷皆未做)</td></tr></tbody></table></div>
+<h2>4. Recall 驗證設計</h2><ul><li><strong>Ground truth</strong>:<code>Mechanism of chronic inflammatory skin diseases.docx §2</code>,僅涵蓋白朮/白芨/白蘞/白茯苓(共 8 條原子化 claim)。</li><li><strong>白附子/細辛不適用 recall</strong>:兩者不在 Word §2 原始範圍內,改採「是否應納入配方 documented MoA」的質性立場評估(機制證據 × 毒性證據並陳),而非量化 recall。</li><li><strong>判定量尺</strong>:✅ 完整命中 / ⚠️ 部分命中(含全文才揭露的跨組織外推等「誠實下修」情形)/ ❌ 未命中。</li><li><strong>前次基準</strong>:2026-07-08 摘要層 = 75% 嚴格 / 100% 寬鬆(4 味合計)。</li></ul><h2>5. 預期產出</h2><ol><li><code>batch0</code>–<code>batch6</code>:六味藥合併的 search→screen→export→fulltext→sota→recall 標準管線產物。</li><li><code>batch6_mechanism_map.md</code>:含 Layer-2 ChEMBL 交叉核對表。</li><li><code>batch6_sota_review.md</code>:主題式綜述,含「STAT 家族跨藥材收斂假說」(白芷起點,本次驗證是否擴展到第 3 味)。</li><li><code>paper_outline.md</code>:六味合一版論文大綱。</li><li><code>batch7_per_herb_outlines/</code>:七篇單味藥論文大綱(六味新跑 + 白芷一篇,白芷該篇明確排除引用 <code>20260708_baizhi-phellopterin-moa/</code> 內部原始檔案,定位為引用稽核而非重跑)。</li><li><code>FINAL_taskB_v2_report.md</code>:結案報告,取代/補充 <code>../TASK_B_remaining4_moa_and_recall.md</code> 的摘要層版本。</li></ol><h2>6. 風險與緩解</h2>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>風險</th><th>影響</th><th>緩解</th></tr></thead><tbody><tr><td>WebFetch 對長全文做「摘要化」(這正是白芷 POC 當時受限的原因)</td><td>機制表細節(如 GT-white茯苓的心肌 vs. 皮膚模型差異)會被摘要層蓋掉</td><td>高分文獻務必確認走 PDF fallback,拿到真全文 Results;18 篇全文皆存檔於 <code>batch5_full_text/</code> 可回查</td></tr><tr><td>白附子/細辛的「純賦形劑」判定若真的重新查證後仍找不到文獻</td><td>白做工</td><td>先花小成本重新查證(WebSearch),確認兩者皆有真實文獻後才啟動完整 pipeline,避免對真正的賦形劑做無意義的深度萃取</td></tr><tr><td>中藥天然物在 ChEMBL 覆蓋率低,Layer-2 可能查無結果</td><td>誤以為 pipeline 失敗</td><td>誠實回報 0/4 curated mechanism 紀錄為「資料庫覆蓋稀疏」而非「機制不成立」,不強行湊配佐證(見 <code>batch6_mechanism_map.md</code> Layer-2 誠實結論)</td></tr><tr><td>白附子/细辛涉及真實毒性(烏頭鹼、safrole、馬兜鈴酸類似物)</td><td>若只呈現正面機制,報告會誤導安全性判斷</td><td>毒性證據與機制證據並陳,明確標註「納入判斷需專業(藥師/毒理)複核」,非僅憑 pipeline 產出下定論</td></tr></tbody></table></div>
+<h2>7. 完成狀態(2026-07-14 結案)</h2><ul><li>[x] 白朮/白芨/白蘞/白茯苓 升級為完整 pipeline;嚴格 recall 75%→87.5%(8 條中 1 條由 ⚠️→✅、1 條 ⚠️→✅、1 條誠實下修 ✅→⚠️,淨 +1)</li><li>[x] 白附子/細辛 重新查證,推翻「純賦形劑」判定;白附子<strong>不建議</strong>列入 documented MoA(品種身分問題 + 促發炎方向 + 心臟毒性),細辛<strong>有條件納入</strong>(唯一直接 AD 動物模型證據,但需毒性揭露)</li><li>[x] Layer-2 ChEMBL 交叉核對(僅原 4 化合物,2 條有效佐證)</li><li>[x] STAT 家族跨藥材收斂假說由白芷+白朮兩味擴展到白蘞第 3 味(Ampelopsis 萃取抑 STAT3 + gallic acid 上調 SOCS3)</li><li>[ ] Layer-3 docking:未執行,設計文件保留供未來啟用</li><li>[ ] 白芷原始 GT 種子論文(ChenEtAl2022、LeeEtAl2012)補真全文:仍停留在摘要深度,本 session 未觸碰(明確排除範圍)</li><li>[ ] 白附子/細辛的化合物 Layer-2 ChEMBL 交叉核對:未執行</li></ul><hr><p>Files: <code>PLAN.md</code>(本檔)| 上游:<code>../PLAN_taskAB_execution.md</code>、<code>../TASK_B_remaining4_moa_and_recall.md</code> | 下游:<code>batch0_session_config.md/.json</code>、<code>FINAL_taskB_v2_report.md</code></p></div>
+<pre id="raw" class="raw"># Task B 六味藥完整化 — 執行計畫書
+
+&gt; **Session**: `20260714_taskB_herbs_moa`
+&gt; **建立日**: 2026-07-14
+&gt; **狀態**: ✅ 已完成(見 `FINAL_taskB_v2_report.md`)
+&gt; **補記說明**: 本計畫書為事後補寫(2026-07-15),session 本身已於 2026-07-14 執行完畢。內容依 `batch0_session_config.json/.md`、`batch6_recall_comparison.md`、`batch6_mechanism_map.md`、`FINAL_taskB_v2_report.md` 等實際產出回填,如實反映當時的範疇界定與決策,不追加執行後才知道的「事後諸葛」判斷。
+&gt; **命名承接**: 檔名格式已由原本沿用 [20260708_baizhi-phellopterin-moa](../20260708_baizhi-phellopterin-moa/) 的 step0–step7,統一改為與同日另兩份 session(`20260714_ad-pathogenesis-batch`、`20260714_ad-moa-batch`)一致的 batch0–batch7 格式(2026-07-15 補記時同步更名)。內容仍是獨立的六味藥文獻回顧管線(標準 `/research` 9 步 pipeline 子集),與該二 session 給前端 pathway-landscape human-in-the-loop 用的交付物性質不同、彼此無關,僅檔名前綴一致。
+
+---
+
+## 0. 這個 Session 為什麼存在
+
+承接 [PLAN_taskAB_execution.md](../PLAN_taskAB_execution.md) 「階段三:B 全五味」與 [TASK_B_remaining4_moa_and_recall.md](../TASK_B_remaining4_moa_and_recall.md)(2026-07-08 產出)。
+
+2026-07-08 當天 Task B 五味藥的完成度並不一致:
+
+| 藥材 | 2026-07-08 深度 | 問題 |
+|---|---|---|
+| 白芷 | ✅ 完整 pipeline(search→screen→export→fulltext→sota) | 已是 POC 規格,但 fulltext 因 Bash/WebFetch 網路層暫時受限,實際只做到**摘要深度**,非真全文 |
+| 白朮/白芨/白蘞/白茯苓 | 🟡 僅摘要層(PubMed search + 摘要萃取機制句) | 未做 screen/export/fulltext,深度不足以支撐「更優解」與「引用是否真的對題」的查核 |
+| 白附子/細辛 | ❌ 未跑 | 依 Word 文件私有配方決策判定「純賦形劑,無藥理活性」,直接排除 |
+
+本 session 的任務是**把這個不一致的完成度拉平**,同時處理一個新發現的疑點:白附子/細辛「純賦形劑」的判定從未被真正查證過,只是沿用文件既有說法。
+
+---
+
+## 1. 研究範疇(六味藥清單 + 目標深度)
+
+| 藥材 | 化合物(PICO Intervention) | 前次深度 | 本次目標 | GT 來源 |
+|---|---|---|---|---|
+| 白朮 | Atractylenolide III | 摘要層 | 升級→完整 pipeline | Word §2 有列 |
+| 白芨 | coelonin / militarine | 摘要層 | 升級→完整 pipeline | Word §2 有列 |
+| 白蘞 | gallic acid / catechin / Ampelopsis 萃取(EEAJ) | 摘要層 | 升級→完整 pipeline | Word §2 有列 |
+| 白茯苓 | Pachymic acid | 摘要層 | 升級→完整 pipeline | Word §2 有列 |
+| 白附子 | 待查(禹白附/关白附兩品種皆查) | 未跑(判定賦形劑) | 重新查證 + 補跑完整 pipeline | Word §2 未列,➕新增探索 |
+| 細辛 | 待查(methyleugenol 等已知成分) | 未跑(判定賦形劑) | 重新查證 + 補跑完整 pipeline | Word §2 未列,➕新增探索 |
+
+**白芷不在本次範疇內**——已是完整 pipeline 規格(POC 本身),不重跑;僅在 §5 STAT 收斂假說與 recall 對照中作橫向引用。
+
+## 2. PICO 模板(六味藥共用結構)
+
+| PICO | 填法 |
+|---|---|
+| Population | Keratinocytes, mast cells, murine AD/inflammatory skin models |
+| Intervention | 各藥材的**化合物名**(非藥材名本身)——用藥材名會搜到藥典綜述而非分子機制論文,是 Task B 最容易翻車的點 |
+| Comparison | Vehicle / untreated control |
+| Outcome | 分子標的 + 方向(抑制/活化)+ 下游路徑 + 影響的 cytokine |
+| Setting | In-vitro + in-vivo(mouse) |
+| Timeframe | 2010–2026 |
+
+## 3. 三層 MoA 驗證設計(承 PLAN_taskAB_execution.md)
+
+| 層 | 內容 | 本 session 執行範圍 |
+|---|---|---|
+| 第 1 層 文獻 | search→screen→export→fulltext→sota,機制句逐句從 Results 萃取 | ✅ 六味藥全數執行,52 篇搜到、38 篇機制論文納入、18 篇全文精讀 |
+| 第 2 層 資料庫(ChEMBL) | 化合物-靶點結構化活性交叉核對 | ⚠️ **僅對 4 個原有核心化合物**(Atractylenolide III、coelonin、Pachymic acid、gallic acid)執行;白附子/細辛的化合物未納入這一層查核 |
+| 第 3 層 docking | 化合物 3D × 靶點蛋白 3D 分子對接 | ❌ 不執行(見 [REPORT_layer3_docking.md](../REPORT_layer3_docking.md),全案唯一狀態是「設計文件,POC 階段不實作」,六味藥與白芷皆未做) |
+
+## 4. Recall 驗證設計
+
+- **Ground truth**:`Mechanism of chronic inflammatory skin diseases.docx §2`,僅涵蓋白朮/白芨/白蘞/白茯苓(共 8 條原子化 claim)。
+- **白附子/細辛不適用 recall**:兩者不在 Word §2 原始範圍內,改採「是否應納入配方 documented MoA」的質性立場評估(機制證據 × 毒性證據並陳),而非量化 recall。
+- **判定量尺**:✅ 完整命中 / ⚠️ 部分命中(含全文才揭露的跨組織外推等「誠實下修」情形)/ ❌ 未命中。
+- **前次基準**:2026-07-08 摘要層 = 75% 嚴格 / 100% 寬鬆(4 味合計)。
+
+## 5. 預期產出
+
+1. `batch0`–`batch6`:六味藥合併的 search→screen→export→fulltext→sota→recall 標準管線產物。
+2. `batch6_mechanism_map.md`:含 Layer-2 ChEMBL 交叉核對表。
+3. `batch6_sota_review.md`:主題式綜述,含「STAT 家族跨藥材收斂假說」(白芷起點,本次驗證是否擴展到第 3 味)。
+4. `paper_outline.md`:六味合一版論文大綱。
+5. `batch7_per_herb_outlines/`:七篇單味藥論文大綱(六味新跑 + 白芷一篇,白芷該篇明確排除引用 `20260708_baizhi-phellopterin-moa/` 內部原始檔案,定位為引用稽核而非重跑)。
+6. `FINAL_taskB_v2_report.md`:結案報告,取代/補充 `../TASK_B_remaining4_moa_and_recall.md` 的摘要層版本。
+
+## 6. 風險與緩解
+
+| 風險 | 影響 | 緩解 |
+|---|---|---|
+| WebFetch 對長全文做「摘要化」(這正是白芷 POC 當時受限的原因) | 機制表細節(如 GT-white茯苓的心肌 vs. 皮膚模型差異)會被摘要層蓋掉 | 高分文獻務必確認走 PDF fallback,拿到真全文 Results;18 篇全文皆存檔於 `batch5_full_text/` 可回查 |
+| 白附子/細辛的「純賦形劑」判定若真的重新查證後仍找不到文獻 | 白做工 | 先花小成本重新查證(WebSearch),確認兩者皆有真實文獻後才啟動完整 pipeline,避免對真正的賦形劑做無意義的深度萃取 |
+| 中藥天然物在 ChEMBL 覆蓋率低,Layer-2 可能查無結果 | 誤以為 pipeline 失敗 | 誠實回報 0/4 curated mechanism 紀錄為「資料庫覆蓋稀疏」而非「機制不成立」,不強行湊配佐證(見 `batch6_mechanism_map.md` Layer-2 誠實結論) |
+| 白附子/细辛涉及真實毒性(烏頭鹼、safrole、馬兜鈴酸類似物) | 若只呈現正面機制,報告會誤導安全性判斷 | 毒性證據與機制證據並陳,明確標註「納入判斷需專業(藥師/毒理)複核」,非僅憑 pipeline 產出下定論 |
+
+## 7. 完成狀態(2026-07-14 結案)
+
+- [x] 白朮/白芨/白蘞/白茯苓 升級為完整 pipeline;嚴格 recall 75%→87.5%(8 條中 1 條由 ⚠️→✅、1 條 ⚠️→✅、1 條誠實下修 ✅→⚠️,淨 +1)
+- [x] 白附子/細辛 重新查證,推翻「純賦形劑」判定;白附子**不建議**列入 documented MoA(品種身分問題 + 促發炎方向 + 心臟毒性),細辛**有條件納入**(唯一直接 AD 動物模型證據,但需毒性揭露)
+- [x] Layer-2 ChEMBL 交叉核對(僅原 4 化合物,2 條有效佐證)
+- [x] STAT 家族跨藥材收斂假說由白芷+白朮兩味擴展到白蘞第 3 味(Ampelopsis 萃取抑 STAT3 + gallic acid 上調 SOCS3)
+- [ ] Layer-3 docking:未執行,設計文件保留供未來啟用
+- [ ] 白芷原始 GT 種子論文(ChenEtAl2022、LeeEtAl2012)補真全文:仍停留在摘要深度,本 session 未觸碰(明確排除範圍)
+- [ ] 白附子/細辛的化合物 Layer-2 ChEMBL 交叉核對:未執行
+
+---
+Files: `PLAN.md`(本檔)| 上游:`../PLAN_taskAB_execution.md`、`../TASK_B_remaining4_moa_and_recall.md` | 下游:`batch0_session_config.md/.json`、`FINAL_taskB_v2_report.md`
+</pre></main>
+<script>(function(){
+  var b=document.body, r=document.getElementById('t-raw'), d=document.getElementById('t-read');
+  if(!r||!d) return;
+  function set(raw){ b.classList.toggle('raw-mode',raw); r.classList.toggle('on',raw); d.classList.toggle('on',!raw); }
+  r.onclick=function(){set(true)}; d.onclick=function(){set(false)};
+})();</script>
+</body>
+</html>

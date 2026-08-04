@@ -1,0 +1,1055 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>supplementary_scored.json</title>
+<style>:root{--brand:#d04a02;--bg:#f5f4f2;--surface:#fff;--surface-2:#faf9f8;--border:#e8e6e3;
+  --border-strong:#d1cecb;--neutral-bg:#f0efed;--text:#2d2d2d;--text-2:#545454;--text-3:#8c8c8c;
+  --mono:"SF Mono","JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);line-height:1.6;
+  font-family:"Inter","PingFang TC","Microsoft JhengHei","Noto Sans TC",system-ui,sans-serif}
+header{background:var(--surface);border-bottom:1px solid var(--border);padding:14px 24px;
+  display:flex;align-items:center;gap:16px;flex-wrap:wrap;position:sticky;top:0;z-index:5}
+.tag{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--text-3)}
+h1.fname{margin:2px 0 0;font-size:17px;font-weight:650;word-break:break-all}
+.path{font-size:12px;color:var(--text-3);word-break:break-all;margin-top:3px}
+.spacer{margin-left:auto}
+a.btn,button.btn{display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:7px;
+  background:var(--brand);color:#fff;text-decoration:none;font-size:13px;font-weight:550;
+  white-space:nowrap;border:none;cursor:pointer;font-family:inherit}
+.seg{display:flex;border:1px solid var(--border-strong);border-radius:7px;overflow:hidden}
+.seg button{background:var(--surface);color:var(--text-2);border:none;padding:7px 14px;
+  font-size:13px;font-family:inherit;cursor:pointer}
+.seg button+button{border-left:1px solid var(--border)}
+.seg button.on{background:var(--brand);color:#fff}
+main{padding:28px 24px 64px;max-width:960px;margin:0 auto}
+.note{background:#fdf2e0;border:1px solid #f3d9a8;color:#8a5a00;border-radius:8px;
+  padding:11px 15px;font-size:13px;margin-bottom:18px}
+
+/* 原始碼檢視 */
+pre.raw{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:20px;
+  overflow-x:auto;font-size:12.5px;line-height:1.65;white-space:pre-wrap;word-break:break-word;
+  font-family:var(--mono)}
+
+/* 閱讀檢視（比照 app 的 .md-body） */
+.md-body{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:32px 36px}
+.md-body>:first-child{margin-top:0}
+.md-body h1{font-size:23px;margin:22px 0 10px}
+.md-body h2{font-size:18px;margin:22px 0 8px;padding-bottom:6px;border-bottom:1px solid var(--border)}
+.md-body h3{font-size:15.5px;margin:18px 0 6px}
+.md-body h4,.md-body h5,.md-body h6{font-size:14px;margin:14px 0 4px}
+.md-body p{margin:0 0 11px;color:var(--text-2)}
+.md-body ul,.md-body ol{margin:8px 0 12px;padding-left:24px;color:var(--text-2)}
+.md-body li{margin:4px 0}
+.md-body blockquote{border-left:3px solid var(--border-strong);margin:12px 0;padding:8px 16px;
+  color:var(--text-3);background:var(--surface-2);border-radius:0 8px 8px 0}
+.md-body hr{border:none;border-top:1px solid var(--border);margin:22px 0}
+.md-body a{color:var(--brand);text-decoration:underline}
+.md-body code{font-family:var(--mono);font-size:.88em;background:var(--neutral-bg);
+  padding:1px 5px;border-radius:4px}
+.md-body pre.code-block{background:#0f1729;color:#e6edf7;padding:14px 16px;border-radius:8px;
+  overflow:auto;font-family:var(--mono);font-size:12px;margin:12px 0;line-height:1.6}
+.md-body pre.code-block code{background:none;padding:0;color:inherit}
+.md-body .table-wrap{overflow-x:auto;margin:12px 0}
+.md-body table.tbl{width:100%;border-collapse:collapse;font-size:13px}
+.md-body table.tbl th,.md-body table.tbl td{border:1px solid var(--border);padding:7px 11px;
+  text-align:left;vertical-align:top}
+.md-body table.tbl th{background:var(--surface-2);font-weight:600;white-space:nowrap}
+.md-body table.tbl tr:nth-child(even) td{background:#fcfcfb}
+
+/* 兩種檢視切換 */
+body:not(.raw-mode) #raw{display:none}
+body.raw-mode #read{display:none}
+
+ul.files{list-style:none;padding:0;margin:0;background:var(--surface);
+  border:1px solid var(--border);border-radius:10px;overflow:hidden}
+ul.files li{border-bottom:1px solid var(--border)}
+ul.files li:last-child{border-bottom:none}
+ul.files a{display:flex;gap:12px;padding:11px 18px;text-decoration:none;color:var(--text);font-size:13.5px}
+ul.files a:hover{background:var(--bg)}
+ul.files .sz{margin-left:auto;color:var(--text-3);font-size:12px}</style>
+</head>
+<body>
+<header><div>
+      <div class="tag">來源檔案 · 32.6 KB</div>
+      <h1 class="fname">supplementary_scored.json</h1>
+      <div class="path">Research/20260709_chinese_medicine_demo/20260714_ad-pathogenesis-batch/data</div>
+    </div><div class="spacer"></div><a class="btn" href="supplementary_scored.json" download>下載原始檔</a></header>
+<main><pre class="raw">[
+  {
+    &quot;id&quot;: &quot;supp_001&quot;,
+    &quot;title&quot;: &quot;Thymic Stromal Lymphopoietin and IL7R Variants are Associated with Persistent Atopic Dermatitis&quot;,
+    &quot;authors&quot;: [
+      &quot;Ronald Berna&quot;,
+      &quot;Nandita Mitra&quot;,
+      &quot;Carolyn Lou&quot;,
+      &quot;Joy Wan&quot;,
+      &quot;Ole Hoffstad&quot;,
+      &quot;Bradley Wubbenhorst&quot;,
+      &quot;Katherine L Nathanson&quot;,
+      &quot;David J Margolis&quot;
+    ],
+    &quot;year&quot;: 2020,
+    &quot;journal&quot;: &quot;Journal of Investigative Dermatology&quot;,
+    &quot;doi&quot;: &quot;10.1016/j.jid.2020.05.119&quot;,
+    &quot;pubmed_id&quot;: &quot;32712161&quot;,
+    &quot;url&quot;: &quot;https://pmc.ncbi.nlm.nih.gov/articles/PMC7855148/&quot;,
+    &quot;source&quot;: &quot;supplementary_search_2026-07-14&quot;,
+    &quot;found_via&quot;: &quot;Batch6 whitespace/emerging supplementary search&quot;,
+    &quot;citation_network&quot;: {
+      &quot;in_degree&quot;: 0,
+      &quot;out_degree&quot;: 0,
+      &quot;is_hub&quot;: false,
+      &quot;cluster&quot;: &quot;supplementary&quot;
+    },
+    &quot;screening&quot;: {
+      &quot;relevance&quot;: 5,
+      &quot;quality&quot;: 4,
+      &quot;recency_impact&quot;: 4,
+      &quot;composite&quot;: 4.5,
+      &quot;rationale&quot;: &quot;Shows IL7R genetic variants (component of the TSLP receptor heterodimer with TSLPR/CRLF2) modulate AD persistence; variants lowering TSLP mRNA correlate with disease persistence, directly tying IL7R to the TSLP-keratinocyte-Th2 axis.&quot;,
+      &quot;zone_relevant&quot;: &quot;whitespace&quot;,
+      &quot;tier&quot;: 1,
+      &quot;manually_included&quot;: true,
+      &quot;supplementary_search&quot;: true
+    },
+    &quot;gene&quot;: &quot;IL7R&quot;
+  },
+  {
+    &quot;id&quot;: &quot;supp_002&quot;,
+    &quot;title&quot;: &quot;The role of thymic stromal lymphopoietin in the immunopathogenesis of atopic dermatitis&quot;,
+    &quot;authors&quot;: [
+      &quot;S P Jariwala&quot;,
+      &quot;E Abrams&quot;,
+      &quot;A Benson&quot;,
+      &quot;J Fodeman&quot;,
+      &quot;T Zheng&quot;
+    ],
+    &quot;year&quot;: 2011,
+    &quot;journal&quot;: &quot;Clinical &amp; Experimental Allergy&quot;,
+    &quot;doi&quot;: &quot;10.1111/j.1365-2222.2011.03797.x&quot;,
+    &quot;pubmed_id&quot;: &quot;21672057&quot;,
+    &quot;url&quot;: &quot;https://pubmed.ncbi.nlm.nih.gov/21672057/&quot;,
+    &quot;source&quot;: &quot;supplementary_search_2026-07-14&quot;,
+    &quot;found_via&quot;: &quot;Batch6 whitespace/emerging supplementary search&quot;,
+    &quot;citation_network&quot;: {
+      &quot;in_degree&quot;: 0,
+      &quot;out_degree&quot;: 0,
+      &quot;is_hub&quot;: false,
+      &quot;cluster&quot;: &quot;supplementary&quot;
+    },
+    &quot;screening&quot;: {
+      &quot;relevance&quot;: 4,
+      &quot;quality&quot;: 4,
+      &quot;recency_impact&quot;: 2,
+      &quot;composite&quot;: 3.6,
+      &quot;rationale&quot;: &quot;Mechanistic review of TSLP (IL7R's obligate signaling partner via IL-7Ralpha/TSLPR heterodimer) driving myeloid dendritic cell and NKT cell activation and Th2 polarization in AD skin.&quot;,
+      &quot;zone_relevant&quot;: &quot;whitespace&quot;,
+      &quot;tier&quot;: 3,
+      &quot;manually_included&quot;: true,
+      &quot;supplementary_search&quot;: true
+    },
+    &quot;gene&quot;: &quot;IL7R&quot;
+  },
+  {
+    &quot;id&quot;: &quot;supp_003&quot;,
+    &quot;title&quot;: &quot;The Role of TSLP in Atopic Dermatitis: From Pathogenetic Molecule to Therapeutical Target&quot;,
+    &quot;authors&quot;: [
+      &quot;Jialiang Luo&quot;,
+      &quot;Zhengyumeng Zhu&quot;,
+      &quot;Yumeng Zhai&quot;,
+      &quot;Junxiang Zeng&quot;,
+      &quot;Lei Li&quot;,
+      &quot;Di Wang&quot;,
+      &quot;Fan Deng&quot;,
+      &quot;Bo Chang&quot;,
+      &quot;Jia Zhou&quot;,
+      &quot;Ledong Sun&quot;
+    ],
+    &quot;year&quot;: 2023,
+    &quot;journal&quot;: &quot;Mediators of Inflammation&quot;,
+    &quot;doi&quot;: &quot;10.1155/2023/7697699&quot;,
+    &quot;pubmed_id&quot;: &quot;37096155&quot;,
+    &quot;url&quot;: &quot;https://pmc.ncbi.nlm.nih.gov/articles/PMC10122597/&quot;,
+    &quot;source&quot;: &quot;supplementary_search_2026-07-14&quot;,
+    &quot;found_via&quot;: &quot;Batch6 whitespace/emerging supplementary search&quot;,
+    &quot;citation_network&quot;: {
+      &quot;in_degree&quot;: 0,
+      &quot;out_degree&quot;: 0,
+      &quot;is_hub&quot;: false,
+      &quot;cluster&quot;: &quot;supplementary&quot;
+    },
+    &quot;screening&quot;: {
+      &quot;relevance&quot;: 4,
+      &quot;quality&quot;: 4,
+      &quot;recency_impact&quot;: 4,
+      &quot;composite&quot;: 4.0,
+      &quot;rationale&quot;: &quot;Keratinocyte-secreted TSLP (signaling through IL-7Ralpha/IL7R) activates dendritic cells and mast cells, upregulates OX40L, and drives Th2 polarization plus ILC2/basophil engagement in AD pathogenesis.&quot;,
+      &quot;zone_relevant&quot;: &quot;whitespace&quot;,
+      &quot;tier&quot;: 2,
+      &quot;manually_included&quot;: true,
+      &quot;supplementary_search&quot;: true
+    },
+    &quot;gene&quot;: &quot;IL7R&quot;
+  },
+  {
+    &quot;id&quot;: &quot;supp_004&quot;,
+    &quot;title&quot;: &quot;A functional IL-6 receptor (IL6R) variant is a risk factor for persistent atopic dermatitis&quot;,
+    &quot;authors&quot;: [
+      &quot;Jorge Esparza-Gordillo&quot;,
+      &quot;Heidi Schaarschmidt&quot;,
+      &quot;Liming Liang&quot;,
+      &quot;William Cookson&quot;,
+      &quot;Anja Bauerfeind&quot;,
+      &quot;Min-Ae Lee-Kirsch&quot;,
+      &quot;Katja Nemat&quot;,
+      &quot;John Henderson&quot;,
+      &quot;Lavinia Paternoster&quot;,
+      &quot;John I Harper&quot;,
+      &quot;Elisabeth Mangold&quot;,
+      &quot;Markus M Nothen&quot;,
+      &quot;Franz Ruschendorf&quot;,
+      &quot;Tamara Kerscher&quot;,
+      &quot;Ingo Marenholz&quot;,
+      &quot;Anja Matanovic&quot;,
+      &quot;Susanne Lau&quot;,
+      &quot;Thomas Keil&quot;,
+      &quot;Carl-Peter Bauer&quot;,
+      &quot;Michael Kurek&quot;,
+      &quot;Andrzej Ciechanowicz&quot;,
+      &quot;Milan Macek&quot;,
+      &quot;Andre Franke&quot;,
+      &quot;Michael Kabesch&quot;,
+      &quot;Norbert Hubner&quot;,
+      &quot;Goncalo Abecasis&quot;,
+      &quot;Stephan Weidinger&quot;,
+      &quot;Miriam Moffatt&quot;,
+      &quot;Young-Ae Lee&quot;
+    ],
+    &quot;year&quot;: 2013,
+    &quot;journal&quot;: &quot;Journal of Allergy and Clinical Immunology&quot;,
+    &quot;doi&quot;: &quot;10.1016/j.jaci.2013.01.057&quot;,
+    &quot;pubmed_id&quot;: &quot;23582566&quot;,
+    &quot;url&quot;: &quot;https://pubmed.ncbi.nlm.nih.gov/23582566/&quot;,
+    &quot;source&quot;: &quot;supplementary_search_2026-07-14&quot;,
+    &quot;found_via&quot;: &quot;Batch6 whitespace/emerging supplementary search&quot;,
+    &quot;citation_network&quot;: {
+      &quot;in_degree&quot;: 0,
+      &quot;out_degree&quot;: 0,
+      &quot;is_hub&quot;: false,
+      &quot;cluster&quot;: &quot;supplementary&quot;
+    },
+    &quot;screening&quot;: {
+      &quot;relevance&quot;: 4,
+      &quot;quality&quot;: 3,
+      &quot;recency_impact&quot;: 3,
+      &quot;composite&quot;: 3.5,
+      &quot;rationale&quot;: &quot;IL6R Asp358Ala functional variant raises soluble IL-6 receptor levels, shifting IL-6 toward trans-signaling and predisposing to persistent (vs transient) AD; identifies the specific receptor mechanism rather than just genetic association.&quot;,
+      &quot;zone_relevant&quot;: &quot;whitespace&quot;,
+      &quot;tier&quot;: 3,
+      &quot;manually_included&quot;: true,
+      &quot;supplementary_search&quot;: true
+    },
+    &quot;gene&quot;: &quot;IL6R&quot;
+  },
+  {
+    &quot;id&quot;: &quot;supp_005&quot;,
+    &quot;title&quot;: &quot;Genetically proxied IL-6 receptor inhibition is associated with increased risk of atopic dermatitis&quot;,
+    &quot;authors&quot;: [
+      &quot;Sizheng Steven Zhao&quot;,
+      &quot;Zenas Z N Yiu&quot;
+    ],
+    &quot;year&quot;: 2024,
+    &quot;journal&quot;: &quot;Journal of Allergy and Clinical Immunology&quot;,
+    &quot;doi&quot;: &quot;10.1016/j.jaci.2024.05.016&quot;,
+    &quot;pubmed_id&quot;: &quot;38801923&quot;,
+    &quot;url&quot;: &quot;https://www.jacionline.org/article/S0091-6749(24)00554-2/fulltext&quot;,
+    &quot;source&quot;: &quot;supplementary_search_2026-07-14&quot;,
+    &quot;found_via&quot;: &quot;Batch6 whitespace/emerging supplementary search&quot;,
+    &quot;citation_network&quot;: {
+      &quot;in_degree&quot;: 0,
+      &quot;out_degree&quot;: 0,
+      &quot;is_hub&quot;: false,
+      &quot;cluster&quot;: &quot;supplementary&quot;
+    },
+    &quot;screening&quot;: {
+      &quot;relevance&quot;: 5,
+      &quot;quality&quot;: 4,
+      &quot;recency_impact&quot;: 5,
+      &quot;composite&quot;: 4.7,
+      &quot;rationale&quot;: &quot;Mendelian randomization using IL6R SNPs as proxies for pharmacological IL-6R inhibition shows blocking IL6R increases AD risk, implicating IL-6R signaling causally (not just associatively) in AD susceptibility across multi-ancestry cohorts.&quot;,
+      &quot;zone_relevant&quot;: &quot;whitespace&quot;,
+      &quot;tier&quot;: 1,
+      &quot;manually_included&quot;: true,
+      &quot;supplementary_search&quot;: true
+    },
+    &quot;gene&quot;: &quot;IL6R&quot;
+  },
+  {
+    &quot;id&quot;: &quot;supp_006&quot;,
+    &quot;title&quot;: &quot;RNase 7 and Th cytokines synergistically increase the secretion of interleukin-6 from keratinocytes&quot;,
+    &quot;authors&quot;: [
+      &quot;Shruti Chopra&quot;,
+      &quot;Janine Siegl&quot;,
+      &quot;Verena Kopfnagel&quot;,
+      &quot;Sylvia Dreyer&quot;,
+      &quot;Franziska Rademacher&quot;,
+      &quot;Juliane Lokau&quot;,
+      &quot;Christoph Garbers&quot;,
+      &quot;Jurgen Harder&quot;,
+      &quot;Thomas Werfel&quot;,
+      &quot;Katinka Dohner&quot;
+    ],
+    &quot;year&quot;: 2025,
+    &quot;journal&quot;: &quot;Scientific Reports&quot;,
+    &quot;doi&quot;: &quot;10.1038/s41598-025-04403-8&quot;,
+    &quot;pubmed_id&quot;: &quot;40461723&quot;,
+    &quot;url&quot;: &quot;https://pmc.ncbi.nlm.nih.gov/articles/PMC12134212/&quot;,
+    &quot;source&quot;: &quot;supplementary_search_2026-07-14&quot;,
+    &quot;found_via&quot;: &quot;Batch6 whitespace/emerging supplementary search&quot;,
+    &quot;citation_network&quot;: {
+      &quot;in_degree&quot;: 0,
+      &quot;out_degree&quot;: 0,
+      &quot;is_hub&quot;: false,
+      &quot;cluster&quot;: &quot;supplementary&quot;
+    },
+    &quot;screening&quot;: {
+      &quot;relevance&quot;: 4,
+      &quot;quality&quot;: 4,
+      &quot;recency_impact&quot;: 5,
+      &quot;composite&quot;: 4.2,
+      &quot;rationale&quot;: &quot;Direct keratinocyte mechanism paper: antimicrobial protein RNase 7 (elevated in AD lesional skin) triggers keratinocyte IL-6 release, which induces IL-24 via STAT3; Th-cytokine pre-stimulation amplifies IL-6 secretion, connecting keratinocyte biology to IL-6/IL6R signaling in inflamed skin.&quot;,
+      &quot;zone_relevant&quot;: &quot;whitespace&quot;,
+      &quot;tier&quot;: 2,
+      &quot;manually_included&quot;: true,
+      &quot;supplementary_search&quot;: true
+    },
+    &quot;gene&quot;: &quot;IL6R&quot;
+  },
+  {
+    &quot;id&quot;: &quot;supp_007&quot;,
+    &quot;title&quot;: &quot;IL-18 contributes to the spontaneous development of atopic dermatitis-like inflammatory skin lesion independently of IgE/stat6 under specific pathogen-free conditions&quot;,
+    &quot;authors&quot;: [
+      &quot;Hiroshi Konishi&quot;,
+      &quot;Hiroko Tsutsui&quot;,
+      &quot;Takaaki Murakami&quot;,
+      &quot;Shizue Yumikura-Futatsugi&quot;,
+      &quot;Kei-Ichi Yamanaka&quot;,
+      &quot;Minoru Tanaka&quot;,
+      &quot;Yohichiro Iwakura&quot;,
+      &quot;Noboru Suzuki&quot;,
+      &quot;Kiyoshi Takeda&quot;,
+      &quot;Shizuo Akira&quot;,
+      &quot;Kenji Nakanishi&quot;,
+      &quot;Hitoshi Mizutani&quot;
+    ],
+    &quot;year&quot;: 2002,
+    &quot;journal&quot;: &quot;Proceedings of the National Academy of Sciences U.S.A.&quot;,
+    &quot;doi&quot;: &quot;10.1073/pnas.152337799&quot;,
+    &quot;pubmed_id&quot;: &quot;12151598&quot;,
+    &quot;url&quot;: &quot;https://pubmed.ncbi.nlm.nih.gov/12151598/&quot;,
+    &quot;source&quot;: &quot;supplementary_search_2026-07-14&quot;,
+    &quot;found_via&quot;: &quot;Batch6 whitespace/emerging supplementary search&quot;,
+    &quot;citation_network&quot;: {
+      &quot;in_degree&quot;: 0,
+      &quot;out_degree&quot;: 0,
+      &quot;is_hub&quot;: false,
+      &quot;cluster&quot;: &quot;supplementary&quot;
+    },
+    &quot;screening&quot;: {
+      &quot;relevance&quot;: 4,
+      &quot;quality&quot;: 4,
+      &quot;recency_impact&quot;: 3,
+      &quot;composite&quot;: 3.8,
+      &quot;rationale&quot;: &quot;Foundational mechanism paper: IL-18 (ligand for IL18R1/IL18RAP heterodimer) directly activates T cells and mast cells to release Th2 cytokines and histamine, causing AD-like skin lesions independent of the IgE/Stat6 pathway; IL-18-deficient mice are protected.&quot;,
+      &quot;zone_relevant&quot;: &quot;whitespace&quot;,
+      &quot;tier&quot;: 3,
+      &quot;manually_included&quot;: true,
+      &quot;supplementary_search&quot;: true
+    },
+    &quot;gene&quot;: &quot;IL18R1&quot;
+  },
+  {
+    &quot;id&quot;: &quot;supp_008&quot;,
+    &quot;title&quot;: &quot;Enhanced Expression of IL-18 and IL-18BP in Plasma of Patients with Eczema: Altered Expression of IL-18BP and IL-18 Receptor on Mast Cells&quot;,
+    &quot;authors&quot;: [
+      &quot;Yalin Hu&quot;,
+      &quot;Junling Wang&quot;,
+      &quot;Huiyun Zhang&quot;,
+      &quot;Hua Xie&quot;,
+      &quot;Weiwei Song&quot;,
+      &quot;Qijun Jiang&quot;,
+      &quot;Nan Zhao&quot;,
+      &quot;Shaoheng He&quot;
+    ],
+    &quot;year&quot;: 2017,
+    &quot;journal&quot;: &quot;Mediators of Inflammation&quot;,
+    &quot;doi&quot;: &quot;10.1155/2017/3090782&quot;,
+    &quot;pubmed_id&quot;: &quot;28839348&quot;,
+    &quot;url&quot;: &quot;https://pmc.ncbi.nlm.nih.gov/articles/PMC5559929/&quot;,
+    &quot;source&quot;: &quot;supplementary_search_2026-07-14&quot;,
+    &quot;found_via&quot;: &quot;Batch6 whitespace/emerging supplementary search&quot;,
+    &quot;citation_network&quot;: {
+      &quot;in_degree&quot;: 0,
+      &quot;out_degree&quot;: 0,
+      &quot;is_hub&quot;: false,
+      &quot;cluster&quot;: &quot;supplementary&quot;
+    },
+    &quot;screening&quot;: {
+      &quot;relevance&quot;: 4,
+      &quot;quality&quot;: 3,
+      &quot;recency_impact&quot;: 3,
+      &quot;composite&quot;: 3.5,
+      &quot;rationale&quot;: &quot;Human eczema patient data showing an imbalance between IL-18 and IL-18BP with altered IL18R1 (IL-18 receptor) expression specifically on mast cells, directly linking the IL18R1 gene product to mast-cell-mediated skin inflammation.&quot;,
+      &quot;zone_relevant&quot;: &quot;whitespace&quot;,
+      &quot;tier&quot;: 3,
+      &quot;manually_included&quot;: true,
+      &quot;supplementary_search&quot;: true
+    },
+    &quot;gene&quot;: &quot;IL18R1&quot;
+  },
+  {
+    &quot;id&quot;: &quot;supp_009&quot;,
+    &quot;title&quot;: &quot;IL-18 in atopic dermatitis-a multifaceted driver of skin inflammation&quot;,
+    &quot;authors&quot;: [
+      &quot;Lukas Bahler&quot;,
+      &quot;Stefanie Scharli&quot;,
+      &quot;Fabian Luther&quot;,
+      &quot;Nicole L Bertschi&quot;,
+      &quot;Yuliya Skabytska&quot;,
+      &quot;Ben Roediger&quot;,
+      &quot;Christoph Schlapbach&quot;
+    ],
+    &quot;year&quot;: 2025,
+    &quot;journal&quot;: &quot;Journal of Allergy and Clinical Immunology&quot;,
+    &quot;doi&quot;: &quot;10.1016/j.jaci.2025.07.025&quot;,
+    &quot;pubmed_id&quot;: &quot;40783003&quot;,
+    &quot;url&quot;: &quot;https://www.jacionline.org/article/S0091-6749(25)00843-7/fulltext&quot;,
+    &quot;source&quot;: &quot;supplementary_search_2026-07-14&quot;,
+    &quot;found_via&quot;: &quot;Batch6 whitespace/emerging supplementary search&quot;,
+    &quot;citation_network&quot;: {
+      &quot;in_degree&quot;: 0,
+      &quot;out_degree&quot;: 0,
+      &quot;is_hub&quot;: false,
+      &quot;cluster&quot;: &quot;supplementary&quot;
+    },
+    &quot;screening&quot;: {
+      &quot;relevance&quot;: 4,
+      &quot;quality&quot;: 4,
+      &quot;recency_impact&quot;: 5,
+      &quot;composite&quot;: 4.2,
+      &quot;rationale&quot;: &quot;2025 JACI review: elevated IL-18 in AD skin and serum positively correlates with disease severity, type 2 immune response, and barrier impairment; covers IL-18/IL18R1 signaling across keratinocytes, mast cells, and T cells, plus genetic associations and biomarker potential.&quot;,
+      &quot;zone_relevant&quot;: &quot;whitespace&quot;,
+      &quot;tier&quot;: 2,
+      &quot;manually_included&quot;: true,
+      &quot;supplementary_search&quot;: true
+    },
+    &quot;gene&quot;: &quot;IL18R1&quot;
+  },
+  {
+    &quot;id&quot;: &quot;supp_010&quot;,
+    &quot;title&quot;: &quot;A Narrative Review of the IL-18 and IL-37 Implications in the Pathogenesis of Atopic Dermatitis and Psoriasis: Prospective Treatment Targets&quot;,
+    &quot;authors&quot;: [
+      &quot;Lluis Rusinol&quot;,
+      &quot;Lluis Puig&quot;
+    ],
+    &quot;year&quot;: 2024,
+    &quot;journal&quot;: &quot;International Journal of Molecular Sciences&quot;,
+    &quot;doi&quot;: &quot;10.3390/ijms25158437&quot;,
+    &quot;pubmed_id&quot;: &quot;39126010&quot;,
+    &quot;url&quot;: &quot;https://pmc.ncbi.nlm.nih.gov/articles/PMC11312859/&quot;,
+    &quot;source&quot;: &quot;supplementary_search_2026-07-14&quot;,
+    &quot;found_via&quot;: &quot;Batch6 whitespace/emerging supplementary search&quot;,
+    &quot;citation_network&quot;: {
+      &quot;in_degree&quot;: 0,
+      &quot;out_degree&quot;: 0,
+      &quot;is_hub&quot;: false,
+      &quot;cluster&quot;: &quot;supplementary&quot;
+    },
+    &quot;screening&quot;: {
+      &quot;relevance&quot;: 4,
+      &quot;quality&quot;: 4,
+      &quot;recency_impact&quot;: 4,
+      &quot;composite&quot;: 4.0,
+      &quot;rationale&quot;: &quot;Describes IL-18 (via IL18R1) as essential for AD-like dermatitis, activating mast cells and basophils to produce Th2 cytokines (IL-4, IL-13) while amplifying keratinocyte chemokine expression (CXCL9/10/11) that recruits Th1 cells.&quot;,
+      &quot;zone_relevant&quot;: &quot;whitespace&quot;,
+      &quot;tier&quot;: 2,
+      &quot;manually_included&quot;: true,
+      &quot;supplementary_search&quot;: true
+    },
+    &quot;gene&quot;: &quot;IL18R1&quot;
+  },
+  {
+    &quot;id&quot;: &quot;supp_011&quot;,
+    &quot;title&quot;: &quot;A Promoter Polymorphism of the Vitamin D Metabolism Gene Cyp24a1 is Associated with Severe Atopic Dermatitis in Adults&quot;,
+    &quot;authors&quot;: [
+      &quot;Jana Hallau&quot;,
+      &quot;Lutz Hamann&quot;,
+      &quot;Ralf R Schumann&quot;,
+      &quot;Margitta Worm&quot;,
+      &quot;Guido Heine&quot;
+    ],
+    &quot;year&quot;: 2016,
+    &quot;journal&quot;: &quot;Acta Dermato-Venereologica&quot;,
+    &quot;doi&quot;: &quot;10.2340/00015555-2226&quot;,
+    &quot;pubmed_id&quot;: &quot;26315479&quot;,
+    &quot;url&quot;: &quot;https://pubmed.ncbi.nlm.nih.gov/26315479/&quot;,
+    &quot;source&quot;: &quot;supplementary_search_2026-07-14&quot;,
+    &quot;found_via&quot;: &quot;Batch6 whitespace/emerging supplementary search&quot;,
+    &quot;citation_network&quot;: {
+      &quot;in_degree&quot;: 0,
+      &quot;out_degree&quot;: 0,
+      &quot;is_hub&quot;: false,
+      &quot;cluster&quot;: &quot;supplementary&quot;
+    },
+    &quot;screening&quot;: {
+      &quot;relevance&quot;: 4,
+      &quot;quality&quot;: 3,
+      &quot;recency_impact&quot;: 3,
+      &quot;composite&quot;: 3.5,
+      &quot;rationale&quot;: &quot;The CYP24A1 rs2248359-major C allele (promoter polymorphism affecting the vitamin-D-inactivating enzyme) is over-represented in AD patients, more pronounced in severe AD, tying CYP24A1-driven vitamin D catabolism to disease severity.&quot;,
+      &quot;zone_relevant&quot;: &quot;whitespace&quot;,
+      &quot;tier&quot;: 3,
+      &quot;manually_included&quot;: true,
+      &quot;supplementary_search&quot;: true
+    },
+    &quot;gene&quot;: &quot;CYP24A1&quot;
+  },
+  {
+    &quot;id&quot;: &quot;supp_012&quot;,
+    &quot;title&quot;: &quot;Association Between VDR and CYP24A1 Polymorphisms, Atopic Dermatitis, and Biochemical Lipid and Vitamin D Profiles in Spanish Population: Case-Control Study&quot;,
+    &quot;authors&quot;: [
+      &quot;Ricardo Gonzalez-Tarancon&quot;,
+      &quot;Nuria Goni-Ros&quot;,
+      &quot;Elvira Salvador-Ruperez&quot;,
+      &quot;Angela Hernandez-Martin&quot;,
+      &quot;Silvia Izquierdo-Alvarez&quot;,
+      &quot;Jose Puzo-Foncillas&quot;,
+      &quot;Yolanda Gilaberte-Calzada&quot;
+    ],
+    &quot;year&quot;: 2023,
+    &quot;journal&quot;: &quot;JMIR Dermatology&quot;,
+    &quot;doi&quot;: &quot;10.2196/39567&quot;,
+    &quot;pubmed_id&quot;: &quot;37632926&quot;,
+    &quot;url&quot;: &quot;https://pmc.ncbi.nlm.nih.gov/articles/PMC10337012/&quot;,
+    &quot;source&quot;: &quot;supplementary_search_2026-07-14&quot;,
+    &quot;found_via&quot;: &quot;Batch6 whitespace/emerging supplementary search&quot;,
+    &quot;citation_network&quot;: {
+      &quot;in_degree&quot;: 0,
+      &quot;out_degree&quot;: 0,
+      &quot;is_hub&quot;: false,
+      &quot;cluster&quot;: &quot;supplementary&quot;
+    },
+    &quot;screening&quot;: {
+      &quot;relevance&quot;: 4,
+      &quot;quality&quot;: 3,
+      &quot;recency_impact&quot;: 4,
+      &quot;composite&quot;: 3.7,
+      &quot;rationale&quot;: &quot;Case-control study linking CYP24A1 SNPs (rs2296241, rs2248359) to altered lipid/vitamin D biochemical profiles in AD patients, providing a metabolic (not just genetic-association) link between CYP24A1 activity and disease-associated phenotype.&quot;,
+      &quot;zone_relevant&quot;: &quot;whitespace&quot;,
+      &quot;tier&quot;: 3,
+      &quot;manually_included&quot;: true,
+      &quot;supplementary_search&quot;: true
+    },
+    &quot;gene&quot;: &quot;CYP24A1&quot;
+  },
+  {
+    &quot;id&quot;: &quot;supp_013&quot;,
+    &quot;title&quot;: &quot;Transcriptomic Profiling of Lesional and Perilesional Skin in Atopic Dermatitis Suggests Barrier Dysfunction, Inflammatory Activation, and Alterations to Vitamin D Metabolism&quot;,
+    &quot;authors&quot;: [
+      &quot;Teresa Grieco&quot;,
+      &quot;Giovanni Paolino&quot;,
+      &quot;Elisa Moliterni&quot;,
+      &quot;Camilla Chello&quot;,
+      &quot;Alvise Sernicola&quot;,
+      &quot;Colin Gerard Egan&quot;,
+      &quot;Mariangela Morelli&quot;,
+      &quot;Fabrizio Nannipieri&quot;,
+      &quot;Santina Battaglia&quot;,
+      &quot;Marina Accoto&quot;,
+      &quot;Erika Tirotta&quot;,
+      &quot;Silvia Trasciatti&quot;,
+      &quot;Silvano Bonaretti&quot;,
+      &quot;Giovanni Pellacani&quot;,
+      &quot;Stefano Calvieri&quot;
+    ],
+    &quot;year&quot;: 2025,
+    &quot;journal&quot;: &quot;International Journal of Molecular Sciences&quot;,
+    &quot;doi&quot;: &quot;10.3390/ijms26136152&quot;,
+    &quot;pubmed_id&quot;: &quot;40649943&quot;,
+    &quot;url&quot;: &quot;https://pmc.ncbi.nlm.nih.gov/articles/PMC12249519/&quot;,
+    &quot;source&quot;: &quot;supplementary_search_2026-07-14&quot;,
+    &quot;found_via&quot;: &quot;Batch6 whitespace/emerging supplementary search&quot;,
+    &quot;citation_network&quot;: {
+      &quot;in_degree&quot;: 0,
+      &quot;out_degree&quot;: 0,
+      &quot;is_hub&quot;: false,
+      &quot;cluster&quot;: &quot;supplementary&quot;
+    },
+    &quot;screening&quot;: {
+      &quot;relevance&quot;: 5,
+      &quot;quality&quot;: 4,
+      &quot;recency_impact&quot;: 5,
+      &quot;composite&quot;: 4.7,
+      &quot;rationale&quot;: &quot;Skin transcriptomics show CYP27B1 and CYP24A1 (vitamin D activating/inactivating enzymes) both upregulated ~3.5-3.7 fold in lesional AD skin, directly demonstrating CYP24A1 dysregulation at the tissue level in human AD lesions.&quot;,
+      &quot;zone_relevant&quot;: &quot;whitespace&quot;,
+      &quot;tier&quot;: 1,
+      &quot;manually_included&quot;: true,
+      &quot;supplementary_search&quot;: true
+    },
+    &quot;gene&quot;: &quot;CYP24A1&quot;
+  },
+  {
+    &quot;id&quot;: &quot;supp_014&quot;,
+    &quot;title&quot;: &quot;An OX-Tra'Ordinary Tale: The Role of OX40 and OX40L in Atopic Dermatitis&quot;,
+    &quot;authors&quot;: [
+      &quot;Kaviyon Sadrolashrafi&quot;,
+      &quot;Lily Guo&quot;,
+      &quot;Robin Kikuchi&quot;,
+      &quot;Audrey Hao&quot;,
+      &quot;Rebecca K Yamamoto&quot;,
+      &quot;Hannah C Tolson&quot;,
+      &quot;Sara N Bilimoria&quot;,
+      &quot;Danielle K Yee&quot;,
+      &quot;April W Armstrong&quot;
+    ],
+    &quot;year&quot;: 2024,
+    &quot;journal&quot;: &quot;Cells&quot;,
+    &quot;doi&quot;: &quot;10.3390/cells13070587&quot;,
+    &quot;pubmed_id&quot;: &quot;38607026&quot;,
+    &quot;url&quot;: &quot;https://pmc.ncbi.nlm.nih.gov/articles/PMC11011471/&quot;,
+    &quot;source&quot;: &quot;supplementary_search_2026-07-14&quot;,
+    &quot;found_via&quot;: &quot;Batch6 whitespace/emerging supplementary search&quot;,
+    &quot;citation_network&quot;: {
+      &quot;in_degree&quot;: 0,
+      &quot;out_degree&quot;: 0,
+      &quot;is_hub&quot;: false,
+      &quot;cluster&quot;: &quot;supplementary&quot;
+    },
+    &quot;screening&quot;: {
+      &quot;relevance&quot;: 5,
+      &quot;quality&quot;: 5,
+      &quot;recency_impact&quot;: 5,
+      &quot;composite&quot;: 5.0,
+      &quot;rationale&quot;: &quot;Comprehensive mechanism review: OX40L (TNFSF4) on antigen-presenting/dendritic cells ligates OX40 on T cells, driving proliferation/survival of Th2 (and Th1, Th17, Th22) cells and their cytokine output (IL-4, IL-5, IL-13, IL-31) in AD.&quot;,
+      &quot;zone_relevant&quot;: &quot;emerging&quot;,
+      &quot;tier&quot;: 1,
+      &quot;manually_included&quot;: true,
+      &quot;supplementary_search&quot;: true
+    },
+    &quot;gene&quot;: &quot;TNFSF4/OX40L&quot;
+  },
+  {
+    &quot;id&quot;: &quot;supp_015&quot;,
+    &quot;title&quot;: &quot;OX40L-OX40 Signaling in Atopic Dermatitis&quot;,
+    &quot;authors&quot;: [
+      &quot;Masutaka Furue&quot;,
+      &quot;Mihoko Furue&quot;
+    ],
+    &quot;year&quot;: 2021,
+    &quot;journal&quot;: &quot;Journal of Clinical Medicine&quot;,
+    &quot;doi&quot;: &quot;10.3390/jcm10122578&quot;,
+    &quot;pubmed_id&quot;: &quot;34208041&quot;,
+    &quot;url&quot;: &quot;https://pmc.ncbi.nlm.nih.gov/articles/PMC8230615/&quot;,
+    &quot;source&quot;: &quot;supplementary_search_2026-07-14&quot;,
+    &quot;found_via&quot;: &quot;Batch6 whitespace/emerging supplementary search&quot;,
+    &quot;citation_network&quot;: {
+      &quot;in_degree&quot;: 0,
+      &quot;out_degree&quot;: 0,
+      &quot;is_hub&quot;: false,
+      &quot;cluster&quot;: &quot;supplementary&quot;
+    },
+    &quot;screening&quot;: {
+      &quot;relevance&quot;: 4,
+      &quot;quality&quot;: 4,
+      &quot;recency_impact&quot;: 3,
+      &quot;composite&quot;: 3.8,
+      &quot;rationale&quot;: &quot;Describes how barrier-disrupted keratinocytes produce TSLP/IL-33, which induce dendritic cells to express OX40L; OX40L then engages OX40 on skin-homing memory T cells to sustain Th2-dominant inflammation.&quot;,
+      &quot;zone_relevant&quot;: &quot;emerging&quot;,
+      &quot;tier&quot;: 3,
+      &quot;manually_included&quot;: true,
+      &quot;supplementary_search&quot;: true
+    },
+    &quot;gene&quot;: &quot;TNFSF4/OX40L&quot;
+  },
+  {
+    &quot;id&quot;: &quot;supp_016&quot;,
+    &quot;title&quot;: &quot;Phase 2b randomized clinical trial of amlitelimab, an anti-OX40 ligand antibody, in patients with moderate-to-severe atopic dermatitis&quot;,
+    &quot;authors&quot;: [
+      &quot;Stephan Weidinger&quot;,
+      &quot;Andrew Blauvelt&quot;,
+      &quot;Kim A Papp&quot;,
+      &quot;Adam Reich&quot;,
+      &quot;Chih-Hung Lee&quot;,
+      &quot;Margitta Worm&quot;,
+      &quot;Charles Lynde&quot;,
+      &quot;Yoko Kataoka&quot;,
+      &quot;Peter Foley&quot;,
+      &quot;Xiaodan Wei&quot;,
+      &quot;Wanling Wong&quot;,
+      &quot;Anne-Catherine Solente&quot;,
+      &quot;Christine Weber&quot;,
+      &quot;Samuel Adelman&quot;,
+      &quot;Sonya Davey&quot;,
+      &quot;Fabrice Hurbin&quot;,
+      &quot;Natalie Rynkiewicz&quot;,
+      &quot;Karl Yen&quot;,
+      &quot;John T O'Malley&quot;,
+      &quot;Charlotte Bernigaud&quot;
+    ],
+    &quot;year&quot;: 2025,
+    &quot;journal&quot;: &quot;Journal of Allergy and Clinical Immunology&quot;,
+    &quot;doi&quot;: &quot;10.1016/j.jaci.2024.10.031&quot;,
+    &quot;pubmed_id&quot;: &quot;39522654&quot;,
+    &quot;url&quot;: &quot;https://www.jacionline.org/article/S0091-6749(24)01175-8/fulltext&quot;,
+    &quot;source&quot;: &quot;supplementary_search_2026-07-14&quot;,
+    &quot;found_via&quot;: &quot;Batch6 whitespace/emerging supplementary search&quot;,
+    &quot;citation_network&quot;: {
+      &quot;in_degree&quot;: 0,
+      &quot;out_degree&quot;: 0,
+      &quot;is_hub&quot;: false,
+      &quot;cluster&quot;: &quot;supplementary&quot;
+    },
+    &quot;screening&quot;: {
+      &quot;relevance&quot;: 5,
+      &quot;quality&quot;: 5,
+      &quot;recency_impact&quot;: 5,
+      &quot;composite&quot;: 5.0,
+      &quot;rationale&quot;: &quot;STREAM-AD phase 2b RCT: anti-OX40L (TNFSF4) antibody amlitelimab significantly reduces EASI and AD biomarkers versus placebo, with durable responses maintained after treatment discontinuation, providing early clinical-stage evidence for the OX40L target.&quot;,
+      &quot;zone_relevant&quot;: &quot;emerging&quot;,
+      &quot;tier&quot;: 1,
+      &quot;manually_included&quot;: true,
+      &quot;supplementary_search&quot;: true
+    },
+    &quot;gene&quot;: &quot;TNFSF4/OX40L&quot;
+  },
+  {
+    &quot;id&quot;: &quot;supp_017&quot;,
+    &quot;title&quot;: &quot;An Anti-OX40 Antibody to Treat Moderate-to-Severe Atopic Dermatitis: A Multicentre, Double-Blind, Placebo-Controlled Phase 2b Study&quot;,
+    &quot;authors&quot;: [
+      &quot;Emma Guttman-Yassky&quot;,
+      &quot;Eric L Simpson&quot;,
+      &quot;Kristian Reich&quot;,
+      &quot;Kenji Kabashima&quot;,
+      &quot;Ken Igawa&quot;,
+      &quot;Tetsuya Suzuki&quot;,
+      &quot;Hirotaka Mano&quot;,
+      &quot;Takeshi Matsui&quot;,
+      &quot;Ehsanollah Esfandiari&quot;,
+      &quot;Masutaka Furue&quot;
+    ],
+    &quot;year&quot;: 2024,
+    &quot;journal&quot;: &quot;Advances in Therapy&quot;,
+    &quot;doi&quot;: &quot;10.1007/s12325-023-02755-z&quot;,
+    &quot;pubmed_id&quot;: &quot;38185777&quot;,
+    &quot;url&quot;: &quot;https://pubmed.ncbi.nlm.nih.gov/38185777/&quot;,
+    &quot;source&quot;: &quot;supplementary_search_2026-07-14&quot;,
+    &quot;found_via&quot;: &quot;Batch6 whitespace/emerging supplementary search&quot;,
+    &quot;citation_network&quot;: {
+      &quot;in_degree&quot;: 0,
+      &quot;out_degree&quot;: 0,
+      &quot;is_hub&quot;: false,
+      &quot;cluster&quot;: &quot;supplementary&quot;
+    },
+    &quot;screening&quot;: {
+      &quot;relevance&quot;: 5,
+      &quot;quality&quot;: 5,
+      &quot;recency_impact&quot;: 4,
+      &quot;composite&quot;: 4.8,
+      &quot;rationale&quot;: &quot;Phase 2b RCT of rocatinlimab (anti-OX40 receptor, the OX40L binding partner) shows significant improvement in AD severity/pruritus by rebalancing pathogenic T-cell activity; complements amlitelimab data as early clinical-stage evidence for the OX40-OX40L axis.&quot;,
+      &quot;zone_relevant&quot;: &quot;emerging&quot;,
+      &quot;tier&quot;: 1,
+      &quot;manually_included&quot;: true,
+      &quot;supplementary_search&quot;: true
+    },
+    &quot;gene&quot;: &quot;TNFSF4/OX40L&quot;
+  },
+  {
+    &quot;id&quot;: &quot;supp_018&quot;,
+    &quot;title&quot;: &quot;Skin-specific expression of IL-33 activates group 2 innate lymphoid cells and elicits atopic dermatitis-like inflammation in mice&quot;,
+    &quot;authors&quot;: [
+      &quot;Yasutomo Imai&quot;,
+      &quot;Koubun Yasuda&quot;,
+      &quot;Yoshiko Sakaguchi&quot;,
+      &quot;Takashi Haneda&quot;,
+      &quot;Hitoshi Mizutani&quot;,
+      &quot;Tomohiro Yoshimoto&quot;,
+      &quot;Kenji Nakanishi&quot;,
+      &quot;Kiyofumi Yamanishi&quot;
+    ],
+    &quot;year&quot;: 2013,
+    &quot;journal&quot;: &quot;Proceedings of the National Academy of Sciences U.S.A.&quot;,
+    &quot;doi&quot;: &quot;10.1073/pnas.1307321110&quot;,
+    &quot;pubmed_id&quot;: &quot;23918359&quot;,
+    &quot;url&quot;: &quot;https://pubmed.ncbi.nlm.nih.gov/23918359/&quot;,
+    &quot;source&quot;: &quot;supplementary_search_2026-07-14&quot;,
+    &quot;found_via&quot;: &quot;Batch6 whitespace/emerging supplementary search&quot;,
+    &quot;citation_network&quot;: {
+      &quot;in_degree&quot;: 0,
+      &quot;out_degree&quot;: 0,
+      &quot;is_hub&quot;: false,
+      &quot;cluster&quot;: &quot;supplementary&quot;
+    },
+    &quot;screening&quot;: {
+      &quot;relevance&quot;: 5,
+      &quot;quality&quot;: 4,
+      &quot;recency_impact&quot;: 3,
+      &quot;composite&quot;: 4.3,
+      &quot;rationale&quot;: &quot;Landmark causal mechanism paper: keratinocyte-specific IL-33 overexpression (K14 promoter) activates ST2+ (IL1RL1+) ILC2s that produce IL-5/IL-13, directly causing spontaneous AD-like skin inflammation with eosinophilia in mice.&quot;,
+      &quot;zone_relevant&quot;: &quot;emerging&quot;,
+      &quot;tier&quot;: 2,
+      &quot;manually_included&quot;: true,
+      &quot;supplementary_search&quot;: true
+    },
+    &quot;gene&quot;: &quot;IL1RL1/ST2&quot;
+  },
+  {
+    &quot;id&quot;: &quot;supp_019&quot;,
+    &quot;title&quot;: &quot;IL-33: a novel danger signal system in atopic dermatitis&quot;,
+    &quot;authors&quot;: [
+      &quot;Ferda Cevikbas&quot;,
+      &quot;Martin Steinhoff&quot;
+    ],
+    &quot;year&quot;: 2012,
+    &quot;journal&quot;: &quot;Journal of Investigative Dermatology&quot;,
+    &quot;doi&quot;: &quot;10.1038/jid.2012.66&quot;,
+    &quot;pubmed_id&quot;: &quot;22499037&quot;,
+    &quot;url&quot;: &quot;https://pubmed.ncbi.nlm.nih.gov/22499037/&quot;,
+    &quot;source&quot;: &quot;supplementary_search_2026-07-14&quot;,
+    &quot;found_via&quot;: &quot;Batch6 whitespace/emerging supplementary search&quot;,
+    &quot;citation_network&quot;: {
+      &quot;in_degree&quot;: 0,
+      &quot;out_degree&quot;: 0,
+      &quot;is_hub&quot;: false,
+      &quot;cluster&quot;: &quot;supplementary&quot;
+    },
+    &quot;screening&quot;: {
+      &quot;relevance&quot;: 4,
+      &quot;quality&quot;: 4,
+      &quot;recency_impact&quot;: 3,
+      &quot;composite&quot;: 3.8,
+      &quot;rationale&quot;: &quot;Describes IL-33 as an epithelial alarmin released by damaged keratinocytes, binding ST2 (IL1RL1) on mast cells and Th2 cells to activate NF-kB signaling and perpetuate Th2-driven AD inflammation.&quot;,
+      &quot;zone_relevant&quot;: &quot;emerging&quot;,
+      &quot;tier&quot;: 3,
+      &quot;manually_included&quot;: true,
+      &quot;supplementary_search&quot;: true
+    },
+    &quot;gene&quot;: &quot;IL1RL1/ST2&quot;
+  },
+  {
+    &quot;id&quot;: &quot;supp_020&quot;,
+    &quot;title&quot;: &quot;Regulatory Mechanisms of IL-33-ST2-Mediated Allergic Inflammation&quot;,
+    &quot;authors&quot;: [
+      &quot;Hiroaki Takatori&quot;,
+      &quot;Sohei Makita&quot;,
+      &quot;Takashi Ito&quot;,
+      &quot;Ayako Matsuki&quot;,
+      &quot;Hiroshi Nakajima&quot;
+    ],
+    &quot;year&quot;: 2018,
+    &quot;journal&quot;: &quot;Frontiers in Immunology&quot;,
+    &quot;doi&quot;: &quot;10.3389/fimmu.2018.02004&quot;,
+    &quot;pubmed_id&quot;: &quot;30233590&quot;,
+    &quot;url&quot;: &quot;https://pmc.ncbi.nlm.nih.gov/articles/PMC6131616/&quot;,
+    &quot;source&quot;: &quot;supplementary_search_2026-07-14&quot;,
+    &quot;found_via&quot;: &quot;Batch6 whitespace/emerging supplementary search&quot;,
+    &quot;citation_network&quot;: {
+      &quot;in_degree&quot;: 0,
+      &quot;out_degree&quot;: 0,
+      &quot;is_hub&quot;: false,
+      &quot;cluster&quot;: &quot;supplementary&quot;
+    },
+    &quot;screening&quot;: {
+      &quot;relevance&quot;: 4,
+      &quot;quality&quot;: 4,
+      &quot;recency_impact&quot;: 4,
+      &quot;composite&quot;: 4.0,
+      &quot;rationale&quot;: &quot;Reviews how epithelial/endothelial-derived IL-33 activates ILC2s via ST2 to drive IL-5/IL-13 production, plus the regulatory brakes (Treg, mast cells) on this pathway; foundational for the IL1RL1/ST2-ILC2-alarmin axis cited in AD.&quot;,
+      &quot;zone_relevant&quot;: &quot;emerging&quot;,
+      &quot;tier&quot;: 2,
+      &quot;manually_included&quot;: true,
+      &quot;supplementary_search&quot;: true
+    },
+    &quot;gene&quot;: &quot;IL1RL1/ST2&quot;
+  },
+  {
+    &quot;id&quot;: &quot;supp_021&quot;,
+    &quot;title&quot;: &quot;IL-33-primed NLRP3 inflammasome in basophils drives IL-1beta production and initiates atopic dermatitis inflammation&quot;,
+    &quot;authors&quot;: [
+      &quot;Yoshitaka Gunji&quot;,
+      &quot;Takayoshi Matsumura&quot;,
+      &quot;Tadayoshi Karasawa&quot;,
+      &quot;Takanori Komada&quot;,
+      &quot;Chintogtokh Baatarjav&quot;,
+      &quot;Satoko Komori&quot;,
+      &quot;Hidetoshi Aizawa&quot;,
+      &quot;Yoshiko Mizushina&quot;,
+      &quot;Hidetoshi Tsuda&quot;,
+      &quot;Kensuke Miyake&quot;,
+      &quot;Takashi Maruyama&quot;,
+      &quot;Tsukasa Ohmori&quot;,
+      &quot;Hajime Karasuyama&quot;,
+      &quot;Masafumi Takahashi&quot;
+    ],
+    &quot;year&quot;: 2025,
+    &quot;journal&quot;: &quot;Cell Death Discovery&quot;,
+    &quot;doi&quot;: &quot;10.1038/s41420-025-02630-6&quot;,
+    &quot;pubmed_id&quot;: &quot;40715049&quot;,
+    &quot;url&quot;: &quot;https://pmc.ncbi.nlm.nih.gov/articles/PMC12297455/&quot;,
+    &quot;source&quot;: &quot;supplementary_search_2026-07-14&quot;,
+    &quot;found_via&quot;: &quot;Batch6 whitespace/emerging supplementary search&quot;,
+    &quot;citation_network&quot;: {
+      &quot;in_degree&quot;: 0,
+      &quot;out_degree&quot;: 0,
+      &quot;is_hub&quot;: false,
+      &quot;cluster&quot;: &quot;supplementary&quot;
+    },
+    &quot;screening&quot;: {
+      &quot;relevance&quot;: 4,
+      &quot;quality&quot;: 4,
+      &quot;recency_impact&quot;: 5,
+      &quot;composite&quot;: 4.2,
+      &quot;rationale&quot;: &quot;Recent (2025) mechanism paper: IL-33/ST2 signaling primes the NLRP3 inflammasome in basophils via NF-kB/p38 MAPK, driving IL-1beta release that recruits neutrophils and initiates AD skin inflammation - a newer downstream node of the ST2 axis.&quot;,
+      &quot;zone_relevant&quot;: &quot;emerging&quot;,
+      &quot;tier&quot;: 2,
+      &quot;manually_included&quot;: true,
+      &quot;supplementary_search&quot;: true
+    },
+    &quot;gene&quot;: &quot;IL1RL1/ST2&quot;
+  },
+  {
+    &quot;id&quot;: &quot;supp_022&quot;,
+    &quot;title&quot;: &quot;European and multi-ancestry genome-wide association meta-analysis of atopic dermatitis highlights importance of systemic immune regulation&quot;,
+    &quot;authors&quot;: [
+      &quot;Ashley Budu-Aggrey&quot;,
+      &quot;Anna Kilanowski&quot;,
+      &quot;Maria K Sobczyk&quot;,
+      &quot;Suyash S Shringarpure&quot;,
+      &quot;Ruth Mitchell&quot;,
+      &quot;Kadri Reis&quot;,
+      &quot;Anu Reigo&quot;,
+      &quot;Reedik Magi&quot;,
+      &quot;Mari Nelis&quot;,
+      &quot;Nao Tanaka&quot;,
+      &quot;Ben M Brumpton&quot;,
+      &quot;Laurent F Thomas&quot;,
+      &quot;Pol Sole-Navais&quot;,
+      &quot;Christopher Flatley&quot;,
+      &quot;Antonio Espuela-Ortiz&quot;,
+      &quot;Esther Herrera-Luis&quot;,
+      &quot;Jesus V T Lominchar&quot;,
+      &quot;Jette Bork-Jensen&quot;,
+      &quot;Ingo Marenholz&quot;,
+      &quot;et al.&quot;
+    ],
+    &quot;year&quot;: 2023,
+    &quot;journal&quot;: &quot;Nature Communications&quot;,
+    &quot;doi&quot;: &quot;10.1038/s41467-023-41180-2&quot;,
+    &quot;pubmed_id&quot;: &quot;37794016&quot;,
+    &quot;url&quot;: &quot;https://pmc.ncbi.nlm.nih.gov/articles/PMC10550990/&quot;,
+    &quot;source&quot;: &quot;supplementary_search_2026-07-14&quot;,
+    &quot;found_via&quot;: &quot;Batch6 whitespace/emerging supplementary search&quot;,
+    &quot;citation_network&quot;: {
+      &quot;in_degree&quot;: 0,
+      &quot;out_degree&quot;: 0,
+      &quot;is_hub&quot;: false,
+      &quot;cluster&quot;: &quot;supplementary&quot;
+    },
+    &quot;screening&quot;: {
+      &quot;relevance&quot;: 5,
+      &quot;quality&quot;: 5,
+      &quot;recency_impact&quot;: 5,
+      &quot;composite&quot;: 5.0,
+      &quot;rationale&quot;: &quot;Large multi-ancestry AD GWAS identifies rs9247 near INPP5D as a novel cross-population risk locus. Genetic-association evidence (not cell-type mechanism); pair with the SHIP1 functional papers below for mechanism.&quot;,
+      &quot;zone_relevant&quot;: &quot;emerging&quot;,
+      &quot;tier&quot;: 1,
+      &quot;manually_included&quot;: true,
+      &quot;supplementary_search&quot;: true
+    },
+    &quot;gene&quot;: &quot;INPP5D&quot;
+  },
+  {
+    &quot;id&quot;: &quot;supp_023&quot;,
+    &quot;title&quot;: &quot;Lineage-specific regulation of allergic airway inflammation by the lipid phosphatase Src homology 2 domain-containing inositol 5-phosphatase (SHIP-1)&quot;,
+    &quot;authors&quot;: [
+      &quot;Matthew J Gold&quot;,
+      &quot;Michael R Hughes&quot;,
+      &quot;Frann Antignano&quot;,
+      &quot;Jeremy A Hirota&quot;,
+      &quot;Colby Zaph&quot;,
+      &quot;Kelly M McNagny&quot;
+    ],
+    &quot;year&quot;: 2015,
+    &quot;journal&quot;: &quot;Journal of Allergy and Clinical Immunology&quot;,
+    &quot;doi&quot;: &quot;10.1016/j.jaci.2015.01.019&quot;,
+    &quot;pubmed_id&quot;: &quot;25746967&quot;,
+    &quot;url&quot;: &quot;https://www.jacionline.org/article/S0091-6749(15)00109-8/pdf&quot;,
+    &quot;source&quot;: &quot;supplementary_search_2026-07-14&quot;,
+    &quot;found_via&quot;: &quot;Batch6 whitespace/emerging supplementary search&quot;,
+    &quot;citation_network&quot;: {
+      &quot;in_degree&quot;: 0,
+      &quot;out_degree&quot;: 0,
+      &quot;is_hub&quot;: false,
+      &quot;cluster&quot;: &quot;supplementary&quot;
+    },
+    &quot;screening&quot;: {
+      &quot;relevance&quot;: 3,
+      &quot;quality&quot;: 4,
+      &quot;recency_impact&quot;: 3,
+      &quot;composite&quot;: 3.3,
+      &quot;rationale&quot;: &quot;Functional mechanism for INPP5D's gene product SHIP1: lineage-specific deletion in T cells or dendritic cells skews the allergic response away from Th2 toward Th1, protecting against allergic airway inflammation. Mouse airway model (not skin), used here as the best available cell-type-resolved mechanism for SHIP1/PI3K-pathway regulation of Th2 responses; extrapolated to AD given shared Th2 biology.&quot;,
+      &quot;zone_relevant&quot;: &quot;emerging&quot;,
+      &quot;tier&quot;: 3,
+      &quot;manually_included&quot;: true,
+      &quot;supplementary_search&quot;: true
+    },
+    &quot;gene&quot;: &quot;INPP5D&quot;
+  },
+  {
+    &quot;id&quot;: &quot;supp_024&quot;,
+    &quot;title&quot;: &quot;Selective deletion of SHIP-1 in hematopoietic cells in mice leads to severe lung inflammation involving ILC2 cells&quot;,
+    &quot;authors&quot;: [
+      &quot;Xujun Ye&quot;,
+      &quot;Fengrui Zhang&quot;,
+      &quot;Li Zhou&quot;,
+      &quot;Yadong Wei&quot;,
+      &quot;Li Zhang&quot;,
+      &quot;Lihui Wang&quot;,
+      &quot;Haiying Tang&quot;,
+      &quot;Zi Chen&quot;,
+      &quot;William G Kerr&quot;,
+      &quot;Tao Zheng&quot;,
+      &quot;Zhou Zhu&quot;
+    ],
+    &quot;year&quot;: 2021,
+    &quot;journal&quot;: &quot;Scientific Reports&quot;,
+    &quot;doi&quot;: &quot;10.1038/s41598-021-88677-8&quot;,
+    &quot;pubmed_id&quot;: &quot;33911168&quot;,
+    &quot;url&quot;: &quot;https://pmc.ncbi.nlm.nih.gov/articles/PMC8080607/&quot;,
+    &quot;source&quot;: &quot;supplementary_search_2026-07-14&quot;,
+    &quot;found_via&quot;: &quot;Batch6 whitespace/emerging supplementary search&quot;,
+    &quot;citation_network&quot;: {
+      &quot;in_degree&quot;: 0,
+      &quot;out_degree&quot;: 0,
+      &quot;is_hub&quot;: false,
+      &quot;cluster&quot;: &quot;supplementary&quot;
+    },
+    &quot;screening&quot;: {
+      &quot;relevance&quot;: 3,
+      &quot;quality&quot;: 4,
+      &quot;recency_impact&quot;: 4,
+      &quot;composite&quot;: 3.5,
+      &quot;rationale&quot;: &quot;SHIP-1 (INPP5D) deletion in hematopoietic cells causes uncontrolled PI3K activity and expansion of IL-5/IL-13-producing ILC2s, causing severe lung inflammation; shows SHIP1 restrains the same ILC2/type-2-cytokine axis implicated in AD (IL1RL1/ST2 zone), though again in a lung rather than skin model.&quot;,
+      &quot;zone_relevant&quot;: &quot;emerging&quot;,
+      &quot;tier&quot;: 3,
+      &quot;manually_included&quot;: true,
+      &quot;supplementary_search&quot;: true
+    },
+    &quot;gene&quot;: &quot;INPP5D&quot;
+  }
+]</pre></main>
+
+</body>
+</html>

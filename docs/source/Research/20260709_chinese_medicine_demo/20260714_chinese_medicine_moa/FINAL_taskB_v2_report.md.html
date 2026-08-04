@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FINAL_taskB_v2_report.md</title>
+<style>:root{--brand:#d04a02;--bg:#f5f4f2;--surface:#fff;--surface-2:#faf9f8;--border:#e8e6e3;
+  --border-strong:#d1cecb;--neutral-bg:#f0efed;--text:#2d2d2d;--text-2:#545454;--text-3:#8c8c8c;
+  --mono:"SF Mono","JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);line-height:1.6;
+  font-family:"Inter","PingFang TC","Microsoft JhengHei","Noto Sans TC",system-ui,sans-serif}
+header{background:var(--surface);border-bottom:1px solid var(--border);padding:14px 24px;
+  display:flex;align-items:center;gap:16px;flex-wrap:wrap;position:sticky;top:0;z-index:5}
+.tag{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--text-3)}
+h1.fname{margin:2px 0 0;font-size:17px;font-weight:650;word-break:break-all}
+.path{font-size:12px;color:var(--text-3);word-break:break-all;margin-top:3px}
+.spacer{margin-left:auto}
+a.btn,button.btn{display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:7px;
+  background:var(--brand);color:#fff;text-decoration:none;font-size:13px;font-weight:550;
+  white-space:nowrap;border:none;cursor:pointer;font-family:inherit}
+.seg{display:flex;border:1px solid var(--border-strong);border-radius:7px;overflow:hidden}
+.seg button{background:var(--surface);color:var(--text-2);border:none;padding:7px 14px;
+  font-size:13px;font-family:inherit;cursor:pointer}
+.seg button+button{border-left:1px solid var(--border)}
+.seg button.on{background:var(--brand);color:#fff}
+main{padding:28px 24px 64px;max-width:960px;margin:0 auto}
+.note{background:#fdf2e0;border:1px solid #f3d9a8;color:#8a5a00;border-radius:8px;
+  padding:11px 15px;font-size:13px;margin-bottom:18px}
+
+/* 原始碼檢視 */
+pre.raw{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:20px;
+  overflow-x:auto;font-size:12.5px;line-height:1.65;white-space:pre-wrap;word-break:break-word;
+  font-family:var(--mono)}
+
+/* 閱讀檢視（比照 app 的 .md-body） */
+.md-body{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:32px 36px}
+.md-body>:first-child{margin-top:0}
+.md-body h1{font-size:23px;margin:22px 0 10px}
+.md-body h2{font-size:18px;margin:22px 0 8px;padding-bottom:6px;border-bottom:1px solid var(--border)}
+.md-body h3{font-size:15.5px;margin:18px 0 6px}
+.md-body h4,.md-body h5,.md-body h6{font-size:14px;margin:14px 0 4px}
+.md-body p{margin:0 0 11px;color:var(--text-2)}
+.md-body ul,.md-body ol{margin:8px 0 12px;padding-left:24px;color:var(--text-2)}
+.md-body li{margin:4px 0}
+.md-body blockquote{border-left:3px solid var(--border-strong);margin:12px 0;padding:8px 16px;
+  color:var(--text-3);background:var(--surface-2);border-radius:0 8px 8px 0}
+.md-body hr{border:none;border-top:1px solid var(--border);margin:22px 0}
+.md-body a{color:var(--brand);text-decoration:underline}
+.md-body code{font-family:var(--mono);font-size:.88em;background:var(--neutral-bg);
+  padding:1px 5px;border-radius:4px}
+.md-body pre.code-block{background:#0f1729;color:#e6edf7;padding:14px 16px;border-radius:8px;
+  overflow:auto;font-family:var(--mono);font-size:12px;margin:12px 0;line-height:1.6}
+.md-body pre.code-block code{background:none;padding:0;color:inherit}
+.md-body .table-wrap{overflow-x:auto;margin:12px 0}
+.md-body table.tbl{width:100%;border-collapse:collapse;font-size:13px}
+.md-body table.tbl th,.md-body table.tbl td{border:1px solid var(--border);padding:7px 11px;
+  text-align:left;vertical-align:top}
+.md-body table.tbl th{background:var(--surface-2);font-weight:600;white-space:nowrap}
+.md-body table.tbl tr:nth-child(even) td{background:#fcfcfb}
+
+/* 兩種檢視切換 */
+body:not(.raw-mode) #raw{display:none}
+body.raw-mode #read{display:none}
+
+ul.files{list-style:none;padding:0;margin:0;background:var(--surface);
+  border:1px solid var(--border);border-radius:10px;overflow:hidden}
+ul.files li{border-bottom:1px solid var(--border)}
+ul.files li:last-child{border-bottom:none}
+ul.files a{display:flex;gap:12px;padding:11px 18px;text-decoration:none;color:var(--text);font-size:13.5px}
+ul.files a:hover{background:var(--bg)}
+ul.files .sz{margin-left:auto;color:var(--text-3);font-size:12px}</style>
+</head>
+<body>
+<header><div>
+      <div class="tag">來源檔案 · 6.3 KB</div>
+      <h1 class="fname">FINAL_taskB_v2_report.md</h1>
+      <div class="path">Research/20260709_chinese_medicine_demo/20260714_chinese_medicine_moa</div>
+    </div><div class="spacer"></div><div class="seg">
+      <button id="t-read" class="on" type="button">閱讀</button>
+      <button id="t-raw" type="button">原始碼</button>
+    </div><a class="btn" href="FINAL_taskB_v2_report.md" download>下載原始檔</a></header>
+<main>
+<div id="read" class="md-body"><hr><p>session_id: "20260714_taskB_herbs_moa"<br>date: "2026-07-14"<br>status: "complete"<br>supersedes: "../TASK_B_remaining4_moa_and_recall.md (2026-07-08 摘要層版本,4 味藥部分)"</p><hr><h1>Task B v2 結案報告 — 六味藥完整化(2026-07-14)</h1><blockquote>承接 2026-07-08 <a href="../FINAL_ground_truth_reconstruction_report.md.html" target="_blank" rel="noreferrer">結案報告</a> 的 Task B 部分。白芷 POC 已是完整深度不重跑;白朮/白芨/白蘞/白茯苓 從摘要層升級到全文深度;白附子/細辛 重新查證後補做完整 pipeline(原判定「純賦形劑」不成立)。</blockquote><hr><h2>一、這次做了什麼</h2>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>項目</th><th>2026-07-08</th><th>2026-07-14</th></tr></thead><tbody><tr><td>白芷</td><td>✅ 完整 pipeline(44%/78% recall)</td><td>不重跑,沿用</td></tr><tr><td>白朮/白芨/白蘞/白茯苓</td><td>🟡 摘要層(PubMed search + 摘要萃取,75%/100% recall)</td><td>✅ 升級為完整 pipeline(search→screen→export→fulltext→sota,52 篇搜到、38 篇機制論文納入、18 篇全文精讀)</td></tr><tr><td>白附子/細辛</td><td>❌ 判定「純賦形劑」未跑</td><td>✅ 重新查證(推翻原判定)+ 補做完整 pipeline</td></tr></tbody></table></div>
+<p>Session:<code>20260714_taskB_herbs_moa/</code>,檔名格式已從原本沿用白芷 session 的 step0–step6,統一改為與同日 <code>ad-pathogenesis-batch</code>/<code>ad-moa-batch</code> 一致的 batch0–batch7(2026-07-15 補記時同步更名;內容仍為獨立的六味藥文獻回顧管線,與該二 session 的前端 pathway-landscape 交付物無關)。</p><hr><h2>二、四味藥 Recall:75% → 87.5%(嚴格),全文深度確實有幫助</h2>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>藥材</th><th>前次(摘要層)</th><th>本次(全文層)</th><th>變化</th></tr></thead><tbody><tr><td>白朮</td><td>⚠️ 部分</td><td>✅ 完整</td><td><strong>升級</strong>——找回被誤引的真源文獻</td></tr><tr><td>白芨</td><td>✅ 完整</td><td>✅ 完整</td><td>維持,深度加強</td></tr><tr><td>白蘞</td><td>✅ 完整</td><td>✅ 完整</td><td>維持,證據等級由綜述→直接 AD 動物模型</td></tr><tr><td>白茯苓</td><td>✅✅ 兩條皆完整</td><td>✅+⚠️</td><td><strong>一條升級、一條誠實下修</strong>(見下)</td></tr><tr><td><strong>合計嚴格 recall</strong></td><td><strong>75% (6/8)</strong></td><td><strong>87.5% (7/8)</strong></td><td><strong>+12.5pt</strong></td></tr><tr><td><strong>合計寬鬆 recall</strong></td><td>100% (8/8)</td><td>100% (8/8)</td><td>持平,零漏掉</td></tr></tbody></table></div>
+<h2>三、三個查證發現(比對原始版本後找到的錯誤/缺口)</h2><ol><li><strong>白朮引用錯誤,已更正</strong>:2026-07-08 版本引用 PMID 35114907、35280674 支持「ATL III 抑制 TSLP 誘導肥大細胞」的宣稱——查證後這兩篇分別是「潰瘍性結腸炎」與「非酒精性脂肪肝」論文,完全不提 TSLP。<strong>真正原始文獻是 PMID 28545868</strong>(Yoou et al. 2017),已抓到全文並在機制表更正,且被另一篇綜述(ZEtAl2023)獨立引用佐證。</li><li><strong>白蘞的一篇「完美吻合」論文其實已被撤回</strong>:PMID 27274634(2016 年 12 月撤回,撤回公告 PMID 27904295)已排除,未列入機制表。</li><li><strong>白茯苓的 cytokine 機制證據其實來自心肌細胞,非皮膚模型</strong>:PMID 25936656(IL-1/IL-6/TNF-α via ERK1/2, p38)實驗對象是 H9c2 心肌細胞——全文精讀後誠實把這條從 ✅ 下修為 ⚠️,這是全文深度的「負向修正」,證明深度不是只把數字堆高,也能揪出摘要層看不出的跨組織外推。</li></ol><h2>四、白附子/細辛:重新查證後的明確立場</h2><p>兩味藥不在 Word §2 原始範圍,2026-07-08 判定「純賦形劑」——本次查證推翻此說(兩者皆有真實抗發炎文獻),但深入之後的結論是<strong>兩味藥待遇不同</strong>:</p><ul><li><strong>白附子:不建議</strong>列入 documented anti-inflammatory MoA 主張。藥典標準品種(禹白附)的代表成分其實是<strong>促發炎</strong>(NF-κB 活化);唯一乾淨的抗發炎機制屬於另一個植物來源(关白附),兩者非同一品種;零皮膚證據;且关白附含烏頭鹼類心臟毒性成分。</li><li><strong>細辛:有條件納入,但毒性揭露是前提</strong>。是六味藥中<strong>唯一有直接 AD 動物模型證據</strong>的新增藥材(雖為複方,BS012 = 細辛+桔梗+肉桂,降 TSLP/IL-4/IL-17),機制方向與配方一致。但活性成分與 safrole(肝毒/致癌)、馬兜鈴酸類似物(腎毒)高度重疊,傳統劑量上限「不過錢」很可能是毒性考量。若納入,劑量/製法(水煎劑可大幅降低 safrole)與毒性揭露必須跟機制敘述同等顯著呈現。</li></ul><h2>五、最重要的新發現:STAT 家族跨藥材假說,從 2 味擴展到 3 味</h2><p>2026-07-08 報告已提出「白芷 Phellopterin 抑 STAT3 + 白朮 ATL III 下調 pSTAT6」的兩味藥線索。本次全文精讀後,<strong>白蘞的 Ampelopsis 萃取物也被發現獨立抑制 STAT3</strong>(BakEtAl2023),外加白蘞 gallic acid 上調 STAT/JAK 通路負調控子 SOCS3——這是 Word §2 逐藥材分列時完全看不出、只有橫向整合才浮現的結構性假說:</p><p><strong>白芷(STAT3)+ 白朮(STAT3/5/6)+ 白蘞(STAT3 + SOCS3)= BHLA-18 至少三味核心藥材獨立收斂到 STAT 訊號家族</strong>,方向與臨床 AD 的 JAK/STAT 抑制劑(dupilumab 下游機制、外用 JAK 抑制劑)一致。這是本次 Task B 完整化最有價值的產出。</p><h2>六、Layer 2 資料庫交叉驗證(ChEMBL)</h2><p>對 4 個核心化合物(Atractylenolide III、coelonin、Pachymic acid、gallic acid)查詢 ChEMBL:0/4 有完整策展的 mechanism 紀錄(確認中藥天然物在 ChEMBL 覆蓋率本來就稀疏,誠實回報,非造假湊數)。但找到 2 條真實佐證:Atractylenolide III 有 HMC1 肥大細胞 + 5-LOX/COX-1 活性紀錄(佐證機轉表的肥大細胞機制);Pachymic acid 有 phospholipase A2 活性紀錄(佐證 LTB4 路徑)。</p><h2>七、與今天稍早 <code>20260714_ad-moa-batch</code>(西藥 MoA)的關係</h2><p><strong>依使用者決定,<code>20260714_ad-moa-batch</code> 保留不變</strong>,作為獨立有價值的西藥競品/機轉分析資產。本 session(<code>20260714_taskB_herbs_moa</code>)是完全獨立的中藥材 Task B 完整化工作,兩者互不取代、各自成立。</p><h2>八、產出檔案</h2><p><code>batch0_session_config.*</code>, <code>batch2_raw_papers.json</code>, <code>batch3_shortlist.json</code> / <code>batch3_screening_results.md</code>, <code>batch4_citation_keys.md</code> / <code>batch4_references_apa.md</code> / <code>batch4_references.bib</code>, <code>batch5_full_text/</code>(18 篇), <code>batch6_mechanism_map.md/.json</code>(21 列機轉表), <code>batch6_recall_comparison.md</code>(逐條 GT 比對 + 白附子/細辛評估), <code>batch6_sota_review.md</code>(主題綜述), <code>batch6_knowledge_graph.canvas</code>。</p><hr><h2>九、待辦</h2><ul><li>[ ] 若要對外(業務簡報)使用,細辛/白附子的毒性揭露段落<strong>不可省略</strong></li><li>[ ] 白附子/細辛的立場評估建議請專業人士(藥師/毒理背景)複核,尤其是「是否納入配方」這個判斷不應只憑 pipeline 產出</li><li>[ ] 可考慮把 Task A(三疾病機轉)也做一次同等的全文深度升級,目前仍是 2026-07-08 的摘要層版本(67%/100% recall)</li></ul></div>
+<pre id="raw" class="raw">---
+session_id: &quot;20260714_taskB_herbs_moa&quot;
+date: &quot;2026-07-14&quot;
+status: &quot;complete&quot;
+supersedes: &quot;../TASK_B_remaining4_moa_and_recall.md (2026-07-08 摘要層版本,4 味藥部分)&quot;
+---
+
+# Task B v2 結案報告 — 六味藥完整化(2026-07-14)
+
+&gt; 承接 2026-07-08 [結案報告](../FINAL_ground_truth_reconstruction_report.md) 的 Task B 部分。白芷 POC 已是完整深度不重跑;白朮/白芨/白蘞/白茯苓 從摘要層升級到全文深度;白附子/細辛 重新查證後補做完整 pipeline(原判定「純賦形劑」不成立)。
+
+---
+
+## 一、這次做了什麼
+
+| 項目 | 2026-07-08 | 2026-07-14 |
+|---|---|---|
+| 白芷 | ✅ 完整 pipeline(44%/78% recall) | 不重跑,沿用 |
+| 白朮/白芨/白蘞/白茯苓 | 🟡 摘要層(PubMed search + 摘要萃取,75%/100% recall) | ✅ 升級為完整 pipeline(search→screen→export→fulltext→sota,52 篇搜到、38 篇機制論文納入、18 篇全文精讀) |
+| 白附子/細辛 | ❌ 判定「純賦形劑」未跑 | ✅ 重新查證(推翻原判定)+ 補做完整 pipeline |
+
+Session:`20260714_taskB_herbs_moa/`,檔名格式已從原本沿用白芷 session 的 step0–step6,統一改為與同日 `ad-pathogenesis-batch`/`ad-moa-batch` 一致的 batch0–batch7(2026-07-15 補記時同步更名;內容仍為獨立的六味藥文獻回顧管線,與該二 session 的前端 pathway-landscape 交付物無關)。
+
+---
+
+## 二、四味藥 Recall:75% → 87.5%(嚴格),全文深度確實有幫助
+
+| 藥材 | 前次(摘要層) | 本次(全文層) | 變化 |
+|---|---|---|---|
+| 白朮 | ⚠️ 部分 | ✅ 完整 | **升級**——找回被誤引的真源文獻 |
+| 白芨 | ✅ 完整 | ✅ 完整 | 維持,深度加強 |
+| 白蘞 | ✅ 完整 | ✅ 完整 | 維持,證據等級由綜述→直接 AD 動物模型 |
+| 白茯苓 | ✅✅ 兩條皆完整 | ✅+⚠️ | **一條升級、一條誠實下修**(見下) |
+| **合計嚴格 recall** | **75% (6/8)** | **87.5% (7/8)** | **+12.5pt** |
+| **合計寬鬆 recall** | 100% (8/8) | 100% (8/8) | 持平,零漏掉 |
+
+## 三、三個查證發現(比對原始版本後找到的錯誤/缺口)
+
+1. **白朮引用錯誤,已更正**:2026-07-08 版本引用 PMID 35114907、35280674 支持「ATL III 抑制 TSLP 誘導肥大細胞」的宣稱——查證後這兩篇分別是「潰瘍性結腸炎」與「非酒精性脂肪肝」論文,完全不提 TSLP。**真正原始文獻是 PMID 28545868**(Yoou et al. 2017),已抓到全文並在機制表更正,且被另一篇綜述(ZEtAl2023)獨立引用佐證。
+2. **白蘞的一篇「完美吻合」論文其實已被撤回**:PMID 27274634(2016 年 12 月撤回,撤回公告 PMID 27904295)已排除,未列入機制表。
+3. **白茯苓的 cytokine 機制證據其實來自心肌細胞,非皮膚模型**:PMID 25936656(IL-1/IL-6/TNF-α via ERK1/2, p38)實驗對象是 H9c2 心肌細胞——全文精讀後誠實把這條從 ✅ 下修為 ⚠️,這是全文深度的「負向修正」,證明深度不是只把數字堆高,也能揪出摘要層看不出的跨組織外推。
+
+## 四、白附子/細辛:重新查證後的明確立場
+
+兩味藥不在 Word §2 原始範圍,2026-07-08 判定「純賦形劑」——本次查證推翻此說(兩者皆有真實抗發炎文獻),但深入之後的結論是**兩味藥待遇不同**:
+
+- **白附子:不建議**列入 documented anti-inflammatory MoA 主張。藥典標準品種(禹白附)的代表成分其實是**促發炎**(NF-κB 活化);唯一乾淨的抗發炎機制屬於另一個植物來源(关白附),兩者非同一品種;零皮膚證據;且关白附含烏頭鹼類心臟毒性成分。
+- **細辛:有條件納入,但毒性揭露是前提**。是六味藥中**唯一有直接 AD 動物模型證據**的新增藥材(雖為複方,BS012 = 細辛+桔梗+肉桂,降 TSLP/IL-4/IL-17),機制方向與配方一致。但活性成分與 safrole(肝毒/致癌)、馬兜鈴酸類似物(腎毒)高度重疊,傳統劑量上限「不過錢」很可能是毒性考量。若納入,劑量/製法(水煎劑可大幅降低 safrole)與毒性揭露必須跟機制敘述同等顯著呈現。
+
+## 五、最重要的新發現:STAT 家族跨藥材假說,從 2 味擴展到 3 味
+
+2026-07-08 報告已提出「白芷 Phellopterin 抑 STAT3 + 白朮 ATL III 下調 pSTAT6」的兩味藥線索。本次全文精讀後,**白蘞的 Ampelopsis 萃取物也被發現獨立抑制 STAT3**(BakEtAl2023),外加白蘞 gallic acid 上調 STAT/JAK 通路負調控子 SOCS3——這是 Word §2 逐藥材分列時完全看不出、只有橫向整合才浮現的結構性假說:
+
+**白芷(STAT3)+ 白朮(STAT3/5/6)+ 白蘞(STAT3 + SOCS3)= BHLA-18 至少三味核心藥材獨立收斂到 STAT 訊號家族**,方向與臨床 AD 的 JAK/STAT 抑制劑(dupilumab 下游機制、外用 JAK 抑制劑)一致。這是本次 Task B 完整化最有價值的產出。
+
+## 六、Layer 2 資料庫交叉驗證(ChEMBL)
+
+對 4 個核心化合物(Atractylenolide III、coelonin、Pachymic acid、gallic acid)查詢 ChEMBL:0/4 有完整策展的 mechanism 紀錄(確認中藥天然物在 ChEMBL 覆蓋率本來就稀疏,誠實回報,非造假湊數)。但找到 2 條真實佐證:Atractylenolide III 有 HMC1 肥大細胞 + 5-LOX/COX-1 活性紀錄(佐證機轉表的肥大細胞機制);Pachymic acid 有 phospholipase A2 活性紀錄(佐證 LTB4 路徑)。
+
+## 七、與今天稍早 `20260714_ad-moa-batch`(西藥 MoA)的關係
+
+**依使用者決定,`20260714_ad-moa-batch` 保留不變**,作為獨立有價值的西藥競品/機轉分析資產。本 session(`20260714_taskB_herbs_moa`)是完全獨立的中藥材 Task B 完整化工作,兩者互不取代、各自成立。
+
+## 八、產出檔案
+
+`batch0_session_config.*`, `batch2_raw_papers.json`, `batch3_shortlist.json` / `batch3_screening_results.md`, `batch4_citation_keys.md` / `batch4_references_apa.md` / `batch4_references.bib`, `batch5_full_text/`(18 篇), `batch6_mechanism_map.md/.json`(21 列機轉表), `batch6_recall_comparison.md`(逐條 GT 比對 + 白附子/細辛評估), `batch6_sota_review.md`(主題綜述), `batch6_knowledge_graph.canvas`。
+
+---
+
+## 九、待辦
+
+- [ ] 若要對外(業務簡報)使用,細辛/白附子的毒性揭露段落**不可省略**
+- [ ] 白附子/細辛的立場評估建議請專業人士(藥師/毒理背景)複核,尤其是「是否納入配方」這個判斷不應只憑 pipeline 產出
+- [ ] 可考慮把 Task A(三疾病機轉)也做一次同等的全文深度升級,目前仍是 2026-07-08 的摘要層版本(67%/100% recall)
+</pre></main>
+<script>(function(){
+  var b=document.body, r=document.getElementById('t-raw'), d=document.getElementById('t-read');
+  if(!r||!d) return;
+  function set(raw){ b.classList.toggle('raw-mode',raw); r.classList.toggle('on',raw); d.classList.toggle('on',!raw); }
+  r.onclick=function(){set(true)}; d.onclick=function(){set(false)};
+})();</script>
+</body>
+</html>

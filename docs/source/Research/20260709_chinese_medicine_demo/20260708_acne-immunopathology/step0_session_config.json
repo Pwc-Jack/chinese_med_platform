@@ -1,0 +1,69 @@
+{
+  "session_id": "20260708c",
+  "topic": "Immunopathology of acne: Th1/Th17 response, C. acnes TLR-2 signaling, sebocyte- and keratinocyte-driven cytokines",
+  "topic_original": "免疫機轉重建 — 痤瘡(Task A A-Acne)",
+  "topic_slug": "acne-immunopathology",
+  "timestamp": "2026-07-08T11:30:00+08:00",
+  "current_step": 6,
+  "project_context": {
+    "role": "階段二 Task A 第三病(A-Acne);產出痤瘡細胞×cytokine 機轉表列",
+    "ground_truth": "Mechanism of chronic inflammatory skin diseases.docx §1 Acne",
+    "parent_plan": "10_Research/PLAN_taskAB_execution.md",
+    "opentargets_disease_id": "MONDO_0011438",
+    "opentargets_note": "Open Targets 痤瘡地圖為荷爾蒙/皮脂導向(AR/RAR/MMP),不供免疫軸;紅海免疫軸由文獻承擔",
+    "redsea_axes": [
+      "Th1: IL-12/STAT4/IFN-gamma",
+      "Th17: IL-6/TGF-beta/IL-1beta",
+      "innate: C.acnes TLR-2/4 -> IL-8/IL-6/IL-1a/TNF-a/GM-CSF/MMP-9"
+    ],
+    "whitespace_targets": [
+      "MMP1",
+      "MMP13",
+      "FST",
+      "TGFB2",
+      "AR"
+    ],
+    "status": "A-Acne 跑通至 Step6;recall 嚴格75%/寬鬆100%零漏;全文補強待 NCBI 恢復"
+  },
+  "pico": {
+    "population": "Pilosebaceous unit cells in acne lesions: sebocytes, keratinocytes, CD4+ Th1/Th17 cells, CD8+ T cells, macrophages, mast cells",
+    "intervention": "Cutibacterium acnes-triggered innate (TLR-2/4) and adaptive (Th1/Th17) inflammatory signaling",
+    "comparison": "Non-lesional skin / early vs late acne lesions",
+    "outcome": "Which cell is induced by whom and secretes which cytokines — cell x inducer x cytokine mapping",
+    "setting": "Human acne lesional skin, in-vitro sebocyte/keratinocyte/monocyte studies",
+    "timeframe": "2015-2026"
+  },
+  "source_urls": [],
+  "queries": [
+    {
+      "id": "Q1",
+      "strategy": "Core: acne immune cells",
+      "query": "acne vulgaris Cutibacterium acnes Th1 Th17 sebocyte keratinocyte cytokine",
+      "rationale": "Direct hit on acne cellular immune mechanism"
+    },
+    {
+      "id": "Q2",
+      "strategy": "Review",
+      "query": "acne immunology skin immune processes review cytokine",
+      "rationale": "Reviews structuring acne cell-cytokine landscape (targets Word-cited Jin 2023 review)"
+    },
+    {
+      "id": "Q3",
+      "strategy": "Mechanism: cellular source (扛重)",
+      "query": "Cutibacterium acnes TLR-2 monocyte IL-12 STAT4 IFN-gamma Th1 sebocyte IL-6 TGF-beta IL-1beta Th17",
+      "rationale": "Carries the 紅海 immune axis that Open Targets does not supply — the exact Word §1 acne mechanism"
+    },
+    {
+      "id": "Q4",
+      "strategy": "Innate keratinocyte",
+      "query": "acne keratinocyte TLR-2 TLR-4 IL-8 IL-6 IL-1alpha TNF-alpha GM-CSF MMP-9",
+      "rationale": "Innate axis: C. acnes activates keratinocyte inflammatory mediators"
+    },
+    {
+      "id": "Q5",
+      "strategy": "Whitespace: MMP / hormone-inflammation",
+      "query": "acne matrix metalloproteinase MMP follistatin androgen sebocyte inflammation",
+      "rationale": "掃 Open Targets 白地(MMP/FST/AR)— Word 未強調,找更優解"
+    }
+  ]
+}

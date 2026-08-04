@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>step0_session_config.json</title>
+<style>:root{--brand:#d04a02;--bg:#f5f4f2;--surface:#fff;--surface-2:#faf9f8;--border:#e8e6e3;
+  --border-strong:#d1cecb;--neutral-bg:#f0efed;--text:#2d2d2d;--text-2:#545454;--text-3:#8c8c8c;
+  --mono:"SF Mono","JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);line-height:1.6;
+  font-family:"Inter","PingFang TC","Microsoft JhengHei","Noto Sans TC",system-ui,sans-serif}
+header{background:var(--surface);border-bottom:1px solid var(--border);padding:14px 24px;
+  display:flex;align-items:center;gap:16px;flex-wrap:wrap;position:sticky;top:0;z-index:5}
+.tag{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--text-3)}
+h1.fname{margin:2px 0 0;font-size:17px;font-weight:650;word-break:break-all}
+.path{font-size:12px;color:var(--text-3);word-break:break-all;margin-top:3px}
+.spacer{margin-left:auto}
+a.btn,button.btn{display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:7px;
+  background:var(--brand);color:#fff;text-decoration:none;font-size:13px;font-weight:550;
+  white-space:nowrap;border:none;cursor:pointer;font-family:inherit}
+.seg{display:flex;border:1px solid var(--border-strong);border-radius:7px;overflow:hidden}
+.seg button{background:var(--surface);color:var(--text-2);border:none;padding:7px 14px;
+  font-size:13px;font-family:inherit;cursor:pointer}
+.seg button+button{border-left:1px solid var(--border)}
+.seg button.on{background:var(--brand);color:#fff}
+main{padding:28px 24px 64px;max-width:960px;margin:0 auto}
+.note{background:#fdf2e0;border:1px solid #f3d9a8;color:#8a5a00;border-radius:8px;
+  padding:11px 15px;font-size:13px;margin-bottom:18px}
+
+/* 原始碼檢視 */
+pre.raw{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:20px;
+  overflow-x:auto;font-size:12.5px;line-height:1.65;white-space:pre-wrap;word-break:break-word;
+  font-family:var(--mono)}
+
+/* 閱讀檢視（比照 app 的 .md-body） */
+.md-body{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:32px 36px}
+.md-body>:first-child{margin-top:0}
+.md-body h1{font-size:23px;margin:22px 0 10px}
+.md-body h2{font-size:18px;margin:22px 0 8px;padding-bottom:6px;border-bottom:1px solid var(--border)}
+.md-body h3{font-size:15.5px;margin:18px 0 6px}
+.md-body h4,.md-body h5,.md-body h6{font-size:14px;margin:14px 0 4px}
+.md-body p{margin:0 0 11px;color:var(--text-2)}
+.md-body ul,.md-body ol{margin:8px 0 12px;padding-left:24px;color:var(--text-2)}
+.md-body li{margin:4px 0}
+.md-body blockquote{border-left:3px solid var(--border-strong);margin:12px 0;padding:8px 16px;
+  color:var(--text-3);background:var(--surface-2);border-radius:0 8px 8px 0}
+.md-body hr{border:none;border-top:1px solid var(--border);margin:22px 0}
+.md-body a{color:var(--brand);text-decoration:underline}
+.md-body code{font-family:var(--mono);font-size:.88em;background:var(--neutral-bg);
+  padding:1px 5px;border-radius:4px}
+.md-body pre.code-block{background:#0f1729;color:#e6edf7;padding:14px 16px;border-radius:8px;
+  overflow:auto;font-family:var(--mono);font-size:12px;margin:12px 0;line-height:1.6}
+.md-body pre.code-block code{background:none;padding:0;color:inherit}
+.md-body .table-wrap{overflow-x:auto;margin:12px 0}
+.md-body table.tbl{width:100%;border-collapse:collapse;font-size:13px}
+.md-body table.tbl th,.md-body table.tbl td{border:1px solid var(--border);padding:7px 11px;
+  text-align:left;vertical-align:top}
+.md-body table.tbl th{background:var(--surface-2);font-weight:600;white-space:nowrap}
+.md-body table.tbl tr:nth-child(even) td{background:#fcfcfb}
+
+/* 兩種檢視切換 */
+body:not(.raw-mode) #raw{display:none}
+body.raw-mode #read{display:none}
+
+ul.files{list-style:none;padding:0;margin:0;background:var(--surface);
+  border:1px solid var(--border);border-radius:10px;overflow:hidden}
+ul.files li{border-bottom:1px solid var(--border)}
+ul.files li:last-child{border-bottom:none}
+ul.files a{display:flex;gap:12px;padding:11px 18px;text-decoration:none;color:var(--text);font-size:13.5px}
+ul.files a:hover{background:var(--bg)}
+ul.files .sz{margin-left:auto;color:var(--text-3);font-size:12px}</style>
+</head>
+<body>
+<header><div>
+      <div class="tag">來源檔案 · 14.7 KB</div>
+      <h1 class="fname">step0_session_config.json</h1>
+      <div class="path">Research/20260709_chinese_medicine_demo/20260729_qibaisan-indication-expansion</div>
+    </div><div class="spacer"></div><a class="btn" href="step0_session_config.json" download>下載原始檔</a></header>
+<main><pre class="raw">{
+  &quot;session_id&quot;: &quot;20260729&quot;,
+  &quot;topic&quot;: &quot;Qi-Bai-San (七白散) reverse indication expansion: from the seven-herb compound pool to target space to candidate indications&quot;,
+  &quot;topic_original&quot;: &quot;七白散反向適應症探索 — 根據七味藥的化合物,反推這個配方到底可能可以治療什麼適應症(有多少潛能)&quot;,
+  &quot;topic_slug&quot;: &quot;qibaisan-indication-expansion&quot;,
+  &quot;timestamp&quot;: &quot;2026-07-29T00:00:00+08:00&quot;,
+  &quot;current_step&quot;: 0,
+  &quot;direction&quot;: &quot;reverse&quot;,
+
+  &quot;project_context&quot;: {
+    &quot;role&quot;: &quot;反向流程 — 母 session 為正向(疾病→機轉→藥材定位),本 session 為反向(配方→化合物→靶點→適應症)&quot;,
+    &quot;parent_session&quot;: &quot;10_Research/20260709_chinese_medicine_demo&quot;,
+    &quot;parent_plan&quot;: &quot;10_Research/20260709_chinese_medicine_demo/20260729_qibaisan-indication-expansion/PLAN.md&quot;,
+    &quot;design_notes&quot;: &quot;step0_design_notes.md&quot;,
+    &quot;ground_truth&quot;: null,
+    &quot;ground_truth_note&quot;: &quot;本 session 無 ground truth 文件可比對(母 session 有 Word 文件當 GT)。這是探索性分析,紀律來自事前承諾的數值判準,而非事後 recall 比對。禁止發明 recall 指標 —— 呼應 mechanism-mapper skill 的 'No ground-truth grading' 規則。&quot;,
+    &quot;inherits_from&quot;: {
+      &quot;compound_moa&quot;: &quot;母 session Task B 已建的 5 味藥核心化合物 MoA(白朮/白芨/白蘞/白茯苓/白芷)&quot;,
+      &quot;disease_axes&quot;: &quot;母 session Task A 已建的 3 疾病致病軸(AD/乾癬/痤瘡),本 session 用作內部效度檢查的對照組&quot;,
+      &quot;scripts&quot;: &quot;20260630_atopic-dermatitis-pathway-landscape/scripts/fetch_moa_direction.py (ChEMBL action_type 查抑制/活化方向)&quot;
+    }
+  },
+
+  &quot;formula&quot;: {
+    &quot;name_zh&quot;: &quot;七白散&quot;,
+    &quot;name_pinyin&quot;: &quot;Qi-Bai-San&quot;,
+    &quot;herb_count&quot;: 7,
+    &quot;herbs&quot;: [
+      {
+        &quot;zh&quot;: &quot;白朮&quot;,
+        &quot;latin&quot;: &quot;Atractylodes macrocephala&quot;,
+        &quot;parent_session_status&quot;: &quot;done&quot;,
+        &quot;known_compounds&quot;: [&quot;Atractylenolide III&quot;],
+        &quot;action&quot;: &quot;inherit_and_expand&quot;
+      },
+      {
+        &quot;zh&quot;: &quot;白芨&quot;,
+        &quot;latin&quot;: &quot;Bletilla striata&quot;,
+        &quot;parent_session_status&quot;: &quot;done&quot;,
+        &quot;known_compounds&quot;: [&quot;coelonin&quot;, &quot;militarine&quot;],
+        &quot;action&quot;: &quot;inherit_and_expand&quot;
+      },
+      {
+        &quot;zh&quot;: &quot;白蘞&quot;,
+        &quot;latin&quot;: &quot;Ampelopsis japonica&quot;,
+        &quot;parent_session_status&quot;: &quot;done&quot;,
+        &quot;known_compounds&quot;: [&quot;gallic acid&quot;],
+        &quot;action&quot;: &quot;inherit_and_expand&quot;
+      },
+      {
+        &quot;zh&quot;: &quot;白茯苓&quot;,
+        &quot;latin&quot;: &quot;Poria cocos / Wolfiporia extensa&quot;,
+        &quot;parent_session_status&quot;: &quot;done&quot;,
+        &quot;known_compounds&quot;: [&quot;Pachymic acid&quot;],
+        &quot;action&quot;: &quot;inherit_and_expand&quot;
+      },
+      {
+        &quot;zh&quot;: &quot;白芷&quot;,
+        &quot;latin&quot;: &quot;Angelica dahurica&quot;,
+        &quot;parent_session_status&quot;: &quot;done_poc_deepest&quot;,
+        &quot;known_compounds&quot;: [&quot;Phellopterin&quot;, &quot;Imperatorin&quot;],
+        &quot;action&quot;: &quot;inherit_and_expand&quot;
+      },
+      {
+        &quot;zh&quot;: &quot;白附子&quot;,
+        &quot;latin&quot;: &quot;Typhonium giganteum&quot;,
+        &quot;parent_session_status&quot;: &quot;never_run&quot;,
+        &quot;known_compounds&quot;: [],
+        &quot;action&quot;: &quot;build_new&quot;,
+        &quot;parent_exclusion_reason&quot;: &quot;母 session 標為賦形劑(C3 配方決策)故不跑&quot;,
+        &quot;reinclusion_rationale&quot;: &quot;「賦形劑」是配方決策(原方作者意圖),非化合物事實。反向探索問的是化合物潛能,依原作者意圖預先排除等於在畫潛能空間前先閹割它。配方角色屬 C3 不重建,化合物藥理屬 C1 照跑。&quot;
+      },
+      {
+        &quot;zh&quot;: &quot;細辛&quot;,
+        &quot;latin&quot;: &quot;Asarum spp. (A. heterotropoides / A. sieboldii)&quot;,
+        &quot;parent_session_status&quot;: &quot;never_run&quot;,
+        &quot;known_compounds&quot;: [],
+        &quot;action&quot;: &quot;build_new_with_safety_section&quot;,
+        &quot;parent_exclusion_reason&quot;: &quot;母 session 標為賦形劑(C3 配方決策)故不跑&quot;,
+        &quot;reinclusion_rationale&quot;: &quot;同白附子&quot;,
+        &quot;safety_flag&quot;: &quot;MANDATORY&quot;,
+        &quot;safety_note&quot;: &quot;含馬兜鈴酸(aristolochic acid,腎毒性/致癌性)風險 + asarone(肝毒性)。任何細辛相關適應症建議必須併列安全性註記,且須單獨成節,不得埋入表格。此為真實監管議題,非形式警語。&quot;
+      }
+    ]
+  },
+
+  &quot;pico&quot;: {
+    &quot;population&quot;: null,
+    &quot;population_note&quot;: &quot;刻意不預設疾病。反向流程一旦把 P 寫死為某疾病,答案就被寫死了 —— 這是本 session 與母 session 最根本的紀律差異。疾病是本流程的『輸出』不是『輸入』。&quot;,
+    &quot;intervention&quot;: &quot;七白散七味藥的活性化合物集合(compound pool,集合層級而非單一化合物)&quot;,
+    &quot;comparison&quot;: &quot;泛靶點背景分布(promiscuous-target background) —— 反向流程特有的對照組:一個適應症要算數,必須顯著優於『任何抗發炎方都會命中』的背景&quot;,
+    &quot;outcome&quot;: &quot;候選適應症清單 + 理據等級(A 已知 / B 有機轉理據 / C in-silico 假設 / D 已刷除),非 cytokine&quot;,
+    &quot;outcome_note&quot;: &quot;母 session 五個 config 的 O 都是 cytokine/pathway。本 session 的 cytokine 是中間變數不是終點。&quot;,
+    &quot;setting&quot;: &quot;公開資料庫(PubChem/ChEMBL/Open Targets)+ 已發表文獻;in-vitro 與 in-vivo 機轉層&quot;,
+    &quot;timeframe&quot;: &quot;2000-2026&quot;
+  },
+
+  &quot;frozen_criteria&quot;: {
+    &quot;_note&quot;: &quot;以下所有判準於 Step 0 凍結,在看到任何資料前定案。無 GT 的探索性分析,紀律唯一來源是事前承諾。任何後續修改須明文記錄(見 risk_register.R6),不得靜默調整。&quot;,
+
+    &quot;promiscuous_target&quot;: {
+      &quot;definition&quot;: &quot;關聯到極多疾病的靶點;抑制它幾乎對所有發炎疾病都『有關』,因此對『這個方特別適合治什麼』零鑑別力&quot;,
+      &quot;rule&quot;: &quot;雙軌,任一觸發即標記為泛靶點&quot;,
+      &quot;track_A_absolute&quot;: {
+        &quot;metric&quot;: &quot;Open Targets 該靶點的關聯疾病數&quot;,
+        &quot;threshold&quot;: 300,
+        &quot;operator&quot;: &quot;&gt;&quot;,
+        &quot;rationale&quot;: &quot;客觀可查,不依賴主觀名單&quot;
+      },
+      &quot;track_B_prior&quot;: {
+        &quot;metric&quot;: &quot;預先列名的已知泛發炎節點&quot;,
+        &quot;list&quot;: [&quot;TNF&quot;, &quot;IL6&quot;, &quot;IL1B&quot;, &quot;NFKB1&quot;, &quot;RELA&quot;, &quot;STAT3&quot;, &quot;PTGS2&quot;, &quot;NOS2&quot;, &quot;MAPK1&quot;, &quot;MAPK3&quot;, &quot;AKT1&quot;, &quot;TP53&quot;, &quot;CASP3&quot;],
+        &quot;frozen&quot;: true,
+        &quot;rationale&quot;: &quot;防禦 A 軌在資料抓取失敗時失守&quot;,
+        &quot;stat3_deliberate_inclusion&quot;: &quot;STAT3 列入泛靶點是刻意的,且代價明確:母 session 最得意的『STAT 家族共通標靶』跨藥材假說(白芷 Phellopterin 抑 STAT3 + 白朮 ATL III 下調 pSTAT6)因此無法單獨支撐任何新適應症。若不這樣做,STAT3 會把數十種 STAT3 相關疾病(癌症/自體免疫/纖維化)全拉進候選,產出華麗但無意義的表。同一條證據在正向脈絡(已知是皮膚病,問哪味藥打得中)有效,在反向脈絡(問能治什麼病)是雜訊源。&quot;
+      }
+    },
+
+    &quot;indication_survival&quot;: {
+      &quot;_note&quot;: &quot;候選適應症須滿足至少一條方可存活至 Step 5;僅靠泛靶點單點命中一律刷除&quot;,
+      &quot;S1_specific_target&quot;: {
+        &quot;condition&quot;: &quot;命中該病 &gt;=1 個非泛靶點靶點,且 Open Targets association score &gt;= 0.3&quot;,
+        &quot;threshold&quot;: 0.3
+      },
+      &quot;S2_multi_compound&quot;: {
+        &quot;condition&quot;: &quot;&gt;=3 個不同化合物命中該病同一條致病軸(即使個別是泛靶點 —— 協同性本身是訊號)&quot;,
+        &quot;threshold&quot;: 3
+      },
+      &quot;S3_cross_herb&quot;: {
+        &quot;condition&quot;: &quot;&gt;=2 味不同藥材的化合物命中該病,且須落在特異靶點上&quot;,
+        &quot;threshold&quot;: 2,
+        &quot;rationale&quot;: &quot;呼應母 session 的跨藥材假說邏輯&quot;
+      },
+      &quot;on_rejection&quot;: &quot;記入 D 級並附刷除理由,不做靜默截斷(no silent truncation)&quot;
+    },
+
+    &quot;internal_validity_check&quot;: {
+      &quot;_note&quot;: &quot;本 session 唯一的客觀效度錨點(因無 GT)。門檻事前定死,跑完不得放寬。&quot;,
+      &quot;control_indications&quot;: [&quot;atopic dermatitis&quot;, &quot;psoriasis&quot;, &quot;acne vulgaris&quot;],
+      &quot;control_source&quot;: &quot;母 session Task A 已證,且母 session 已證五味藥對這三病有 MoA 理據&quot;,
+      &quot;pass&quot;: &quot;3/3 進入 A/B 級 → 正常繼續&quot;,
+      &quot;partial&quot;: &quot;2/3 進入 → 繼續,但 step6 須專節說明漏掉者的原因&quot;,
+      &quot;fail&quot;: &quot;&lt;=1/3 進入 → 方法失效,停止產出適應症建議,改寫失敗分析報告&quot;,
+      &quot;fail_threshold&quot;: 1
+    },
+
+    &quot;compound_inclusion&quot;: {
+      &quot;_note&quot;: &quot;反向流程第一個雜訊入口。照單全收會混入無藥理活性的植化學成分(醣類/常見脂肪酸),其靶點全是代謝酵素,產生大批假適應症。&quot;,
+      &quot;include_if_any&quot;: {
+        &quot;C1_literature&quot;: &quot;有該化合物的藥理/活性文獻(非僅成分鑑定)&quot;,
+        &quot;C2_chembl&quot;: &quot;ChEMBL 有 &gt;=1 筆 bioactivity 紀錄&quot;,
+        &quot;C3_inherited&quot;: &quot;母 session 已建的核心化合物&quot;
+      },
+      &quot;exclude&quot;: &quot;僅出現於成分分析(phytochemical profiling)而無任何活性紀錄者&quot;,
+      &quot;on_exclusion&quot;: &quot;記入 excluded_compounds 並附理由,不靜默丟棄&quot;
+    },
+
+    &quot;evidence_separation&quot;: {
+      &quot;_note&quot;: &quot;紅線同母 session REPORT_layer3_docking.md §5&quot;,
+      &quot;measured&quot;: &quot;ChEMBL/文獻實測活性 → 證據欄&quot;,
+      &quot;predicted&quot;: &quot;SwissTargetPrediction 等預測靶點 → 假設欄,標記 'in-silico 假設,待實驗'&quot;,
+      &quot;rule&quot;: &quot;兩者分欄不混寫;預測絕不進已驗證欄&quot;
+    }
+  },
+
+  &quot;queries&quot;: {
+    &quot;_note&quot;: &quot;與母 session 的結構差異:母 session 的 5 條 query 是主引擎(search→screen→fulltext 全靠它);本 session Step 1-3 是資料庫驅動(PubChem/ChEMBL/Open Targets),query 僅在兩處用到。故此處按用途分組,不寫死通用 5 條。&quot;,
+
+    &quot;stage1_compound_discovery&quot;: {
+      &quot;purpose&quot;: &quot;Step 1 補漏 —— 白附子/細辛無現成化合物清單(母 session 從未跑過這兩味)&quot;,
+      &quot;queries&quot;: [
+        {
+          &quot;id&quot;: &quot;C-BFZ-1&quot;,
+          &quot;herb&quot;: &quot;白附子&quot;,
+          &quot;query&quot;: &quot;\&quot;Typhonium giganteum\&quot; AND (constituent OR compound OR phytochemical OR isolation)&quot;,
+          &quot;rationale&quot;: &quot;成分鑑定 —— 建化合物池&quot;
+        },
+        {
+          &quot;id&quot;: &quot;C-BFZ-2&quot;,
+          &quot;herb&quot;: &quot;白附子&quot;,
+          &quot;query&quot;: &quot;\&quot;Typhonium giganteum\&quot; AND (anti-inflammatory OR pharmacology OR bioactivity OR cytokine)&quot;,
+          &quot;rationale&quot;: &quot;藥理活性 —— 過納入門檻 C1&quot;
+        },
+        {
+          &quot;id&quot;: &quot;C-XX-1&quot;,
+          &quot;herb&quot;: &quot;細辛&quot;,
+          &quot;query&quot;: &quot;(\&quot;Asarum heterotropoides\&quot; OR \&quot;Asarum sieboldii\&quot; OR Asarum) AND (constituent OR compound OR essential oil OR phytochemical)&quot;,
+          &quot;rationale&quot;: &quot;成分鑑定;細辛多品種,查詢須涵蓋&quot;
+        },
+        {
+          &quot;id&quot;: &quot;C-XX-2&quot;,
+          &quot;herb&quot;: &quot;細辛&quot;,
+          &quot;query&quot;: &quot;(asarone OR \&quot;Asarum\&quot;) AND (anti-inflammatory OR pharmacology OR bioactivity OR mechanism)&quot;,
+          &quot;rationale&quot;: &quot;藥理活性&quot;
+        },
+        {
+          &quot;id&quot;: &quot;C-XX-SAFETY&quot;,
+          &quot;herb&quot;: &quot;細辛&quot;,
+          &quot;query&quot;: &quot;Asarum AND (\&quot;aristolochic acid\&quot; OR nephrotoxicity OR hepatotoxicity OR safety OR toxicity)&quot;,
+          &quot;rationale&quot;: &quot;強制安全性查詢 —— 對應 herbs[].safety_flag=MANDATORY,不可略過&quot;
+        },
+        {
+          &quot;id&quot;: &quot;C-EXPAND&quot;,
+          &quot;herb&quot;: &quot;五味已建藥材&quot;,
+          &quot;query&quot;: &quot;&lt;herb_latin&gt; AND (constituent OR \&quot;active compound\&quot; OR phytochemical) NOT review&quot;,
+          &quot;rationale&quot;: &quot;模板 —— 逐味擴充母 session 只建了 1-2 個化合物的池&quot;
+        }
+      ]
+    },
+
+    &quot;stage5_pathogenesis_backing&quot;: {
+      &quot;purpose&quot;: &quot;Step 5 對存活候選適應症跑正向 pathogenesis 背書&quot;,
+      &quot;queries_predefined&quot;: false,
+      &quot;reason&quot;: &quot;候選疾病要 Step 3-4 跑完才知道,無法預先寫死。假裝現在就能寫出是自欺。&quot;,
+      &quot;template&quot;: &quot;&lt;disease&gt; AND (pathogenesis OR immunopathology) AND (&lt;hit_target&gt; OR cytokine) AND (cell OR mechanism)&quot;,
+      &quot;executor&quot;: &quot;mechanism-mapper skill, pathogenesis mode&quot;,
+      &quot;rule&quot;: &quot;每條致病軸須附 PMID(同母 session 紀律)&quot;
+    }
+  },
+
+  &quot;asset_classification&quot;: {
+    &quot;_note&quot;: &quot;沿用母 session PLAN_reconstruct_ground_truth.md §1 的 C1/C2/C3 紀律,但對象不同:母 session 分類 GT 文件內容,本 session 分類產出&quot;,
+    &quot;C1_public_reconstructible&quot;: [&quot;化合物-靶點-疾病關聯(公開資料庫 + 文獻)&quot;, &quot;白附子/細辛的化合物藥理&quot;],
+    &quot;C2_public_non_academic&quot;: [&quot;適應症的市場/競品/專利狀態 —— 本 session OUT&quot;],
+    &quot;C3_private&quot;: [&quot;七白散配方比例/炮製/劑量&quot;, &quot;「白附子/細辛作賦形劑」的配方決策&quot;],
+    &quot;boundary_note&quot;: &quot;白附子/細辛的『配方角色』是 C3(不重建),但『化合物藥理』是 C1(照跑)。母 session 把兩者綁定而整味排除,PLAN §三 修正此點。&quot;
+  },
+
+  &quot;risk_register&quot;: {
+    &quot;R1&quot;: {&quot;risk&quot;: &quot;泛靶點淹沒&quot;, &quot;trigger&quot;: &quot;Step 3 候選 &gt; 100 個&quot;, &quot;response&quot;: &quot;雙軌判準;若仍 &gt;100,收緊 S1 閾值至 0.5 並記錄&quot;},
+    &quot;R2&quot;: {&quot;risk&quot;: &quot;白附子/細辛化合物資料稀缺&quot;, &quot;trigger&quot;: &quot;Step 1 該兩味 &lt; 3 個合格化合物&quot;, &quot;response&quot;: &quot;誠實記為資料缺口,不用近緣種或屬級資料頂替(會製造假精確)&quot;},
+    &quot;R3&quot;: {&quot;risk&quot;: &quot;ChEMBL 對中藥化合物查無紀錄&quot;, &quot;trigger&quot;: &quot;母 session 已預警(REPORT_layer3_docking.md §1)&quot;, &quot;response&quot;: &quot;落到 SwissTargetPrediction 預測欄,分欄標記不混入實測&quot;},
+    &quot;R4&quot;: {&quot;risk&quot;: &quot;Open Targets 無直接靶點→疾病端點&quot;, &quot;trigger&quot;: &quot;Step 3 技術阻塞&quot;, &quot;response&quot;: &quot;改用 target-disease association 查詢後聚合;仍不通則記為技術限制並改用 KEGG/DisGeNET&quot;},
+    &quot;R5&quot;: {&quot;risk&quot;: &quot;內部效度檢查失敗&quot;, &quot;trigger&quot;: &quot;&lt;=1/3 對照適應症進 A/B 級&quot;, &quot;response&quot;: &quot;按 internal_validity_check.fail 停止產出建議,改寫失敗分析(預先承諾,非失敗藉口)&quot;},
+    &quot;R6&quot;: {&quot;risk&quot;: &quot;執行者事後放寬判準&quot;, &quot;trigger&quot;: &quot;任何『這個雖是泛靶點但很有趣所以留下』的念頭&quot;, &quot;response&quot;: &quot;判準已凍結;Step 4 若真要改須明文記錄改動與理由,不得靜默修改。無 GT 分析最大偏誤來源是執行者本人。&quot;}
+  },
+
+  &quot;scope&quot;: {
+    &quot;in&quot;: [&quot;七味藥化合物池&quot;, &quot;靶點譜(實測+預測分欄)&quot;, &quot;候選適應症生成&quot;, &quot;泛靶點過濾&quot;, &quot;機轉背書&quot;, &quot;分級總表&quot;],
+    &quot;out&quot;: [&quot;docking 實跑(除非另行要求)&quot;, &quot;臨床試驗設計&quot;, &quot;劑量/PK/生體可用率&quot;, &quot;複方配伍理論&quot;, &quot;市場分析&quot;],
+    &quot;hard_limit&quot;: &quot;本 session 輸出『值得研究的方向』,非『可以拿來治病』。機轉層適應症假設,不是臨床建議。&quot;
+  },
+
+  &quot;deliverables&quot;: {
+    &quot;step0&quot;: [&quot;step0_session_config.json&quot;, &quot;step0_design_notes.md&quot;],
+    &quot;step1&quot;: [&quot;step1_compound_pool.md&quot;, &quot;data/compounds.json&quot;],
+    &quot;step2&quot;: [&quot;step2_target_space.md&quot;, &quot;data/targets.json&quot;],
+    &quot;step3&quot;: [&quot;step3_candidate_indications.md&quot;, &quot;data/indications.json&quot;],
+    &quot;step4&quot;: [&quot;step4_filtered_shortlist.md&quot;],
+    &quot;step5&quot;: [&quot;step5_moa_disease_crosswalk.md&quot;],
+    &quot;step6&quot;: [&quot;step6_indication_landscape.md&quot;],
+    &quot;step7_optional&quot;: [&quot;paper_outline.md&quot;]
+  },
+
+  &quot;checkpoints&quot;: {
+    &quot;CP0&quot;: {&quot;after&quot;: &quot;step0&quot;, &quot;gate&quot;: &quot;使用者核准凍結判準(特別是泛靶點名單含 STAT3 的取捨)&quot;, &quot;status&quot;: &quot;pending&quot;},
+    &quot;CP1&quot;: {&quot;after&quot;: &quot;step1&quot;, &quot;gate&quot;: &quot;化合物池覆蓋度,特別是新跑的白附子/細辛&quot;, &quot;status&quot;: &quot;pending&quot;},
+    &quot;CP2&quot;: {&quot;after&quot;: &quot;step4&quot;, &quot;gate&quot;: &quot;過濾強度是否合理(過鬆=雜訊淹沒;過嚴=潛能被砍)&quot;, &quot;status&quot;: &quot;pending&quot;}
+  }
+}
+</pre></main>
+
+</body>
+</html>

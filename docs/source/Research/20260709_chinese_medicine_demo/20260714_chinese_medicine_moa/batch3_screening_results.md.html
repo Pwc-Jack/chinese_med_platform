@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>batch3_screening_results.md</title>
+<style>:root{--brand:#d04a02;--bg:#f5f4f2;--surface:#fff;--surface-2:#faf9f8;--border:#e8e6e3;
+  --border-strong:#d1cecb;--neutral-bg:#f0efed;--text:#2d2d2d;--text-2:#545454;--text-3:#8c8c8c;
+  --mono:"SF Mono","JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);line-height:1.6;
+  font-family:"Inter","PingFang TC","Microsoft JhengHei","Noto Sans TC",system-ui,sans-serif}
+header{background:var(--surface);border-bottom:1px solid var(--border);padding:14px 24px;
+  display:flex;align-items:center;gap:16px;flex-wrap:wrap;position:sticky;top:0;z-index:5}
+.tag{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--text-3)}
+h1.fname{margin:2px 0 0;font-size:17px;font-weight:650;word-break:break-all}
+.path{font-size:12px;color:var(--text-3);word-break:break-all;margin-top:3px}
+.spacer{margin-left:auto}
+a.btn,button.btn{display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:7px;
+  background:var(--brand);color:#fff;text-decoration:none;font-size:13px;font-weight:550;
+  white-space:nowrap;border:none;cursor:pointer;font-family:inherit}
+.seg{display:flex;border:1px solid var(--border-strong);border-radius:7px;overflow:hidden}
+.seg button{background:var(--surface);color:var(--text-2);border:none;padding:7px 14px;
+  font-size:13px;font-family:inherit;cursor:pointer}
+.seg button+button{border-left:1px solid var(--border)}
+.seg button.on{background:var(--brand);color:#fff}
+main{padding:28px 24px 64px;max-width:960px;margin:0 auto}
+.note{background:#fdf2e0;border:1px solid #f3d9a8;color:#8a5a00;border-radius:8px;
+  padding:11px 15px;font-size:13px;margin-bottom:18px}
+
+/* 原始碼檢視 */
+pre.raw{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:20px;
+  overflow-x:auto;font-size:12.5px;line-height:1.65;white-space:pre-wrap;word-break:break-word;
+  font-family:var(--mono)}
+
+/* 閱讀檢視（比照 app 的 .md-body） */
+.md-body{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:32px 36px}
+.md-body>:first-child{margin-top:0}
+.md-body h1{font-size:23px;margin:22px 0 10px}
+.md-body h2{font-size:18px;margin:22px 0 8px;padding-bottom:6px;border-bottom:1px solid var(--border)}
+.md-body h3{font-size:15.5px;margin:18px 0 6px}
+.md-body h4,.md-body h5,.md-body h6{font-size:14px;margin:14px 0 4px}
+.md-body p{margin:0 0 11px;color:var(--text-2)}
+.md-body ul,.md-body ol{margin:8px 0 12px;padding-left:24px;color:var(--text-2)}
+.md-body li{margin:4px 0}
+.md-body blockquote{border-left:3px solid var(--border-strong);margin:12px 0;padding:8px 16px;
+  color:var(--text-3);background:var(--surface-2);border-radius:0 8px 8px 0}
+.md-body hr{border:none;border-top:1px solid var(--border);margin:22px 0}
+.md-body a{color:var(--brand);text-decoration:underline}
+.md-body code{font-family:var(--mono);font-size:.88em;background:var(--neutral-bg);
+  padding:1px 5px;border-radius:4px}
+.md-body pre.code-block{background:#0f1729;color:#e6edf7;padding:14px 16px;border-radius:8px;
+  overflow:auto;font-family:var(--mono);font-size:12px;margin:12px 0;line-height:1.6}
+.md-body pre.code-block code{background:none;padding:0;color:inherit}
+.md-body .table-wrap{overflow-x:auto;margin:12px 0}
+.md-body table.tbl{width:100%;border-collapse:collapse;font-size:13px}
+.md-body table.tbl th,.md-body table.tbl td{border:1px solid var(--border);padding:7px 11px;
+  text-align:left;vertical-align:top}
+.md-body table.tbl th{background:var(--surface-2);font-weight:600;white-space:nowrap}
+.md-body table.tbl tr:nth-child(even) td{background:#fcfcfb}
+
+/* 兩種檢視切換 */
+body:not(.raw-mode) #raw{display:none}
+body.raw-mode #read{display:none}
+
+ul.files{list-style:none;padding:0;margin:0;background:var(--surface);
+  border:1px solid var(--border);border-radius:10px;overflow:hidden}
+ul.files li{border-bottom:1px solid var(--border)}
+ul.files li:last-child{border-bottom:none}
+ul.files a{display:flex;gap:12px;padding:11px 18px;text-decoration:none;color:var(--text);font-size:13.5px}
+ul.files a:hover{background:var(--bg)}
+ul.files .sz{margin-left:auto;color:var(--text-3);font-size:12px}</style>
+</head>
+<body>
+<header><div>
+      <div class="tag">來源檔案 · 9.0 KB</div>
+      <h1 class="fname">batch3_screening_results.md</h1>
+      <div class="path">Research/20260709_chinese_medicine_demo/20260714_chinese_medicine_moa</div>
+    </div><div class="spacer"></div><div class="seg">
+      <button id="t-read" class="on" type="button">閱讀</button>
+      <button id="t-raw" type="button">原始碼</button>
+    </div><a class="btn" href="batch3_screening_results.md" download>下載原始檔</a></header>
+<main>
+<div id="read" class="md-body"><hr><p>session_id: "20260714_taskB_herbs_moa"<br>batch: 3<br>date: "2026-07-14"<br>status: complete</p><hr><h1>Batch 3 — 六味藥文獻篩選結果</h1><blockquote>52 篇去重複後論文,38 篇機制論文納入,4 篇排除(含 1 篇 2016 年已撤回論文),10 篇安全性/毒性論文(白附子/細辛)獨立保留,不計入機制篩選門檻。</blockquote><h2>⚠️ 三個重要查證發現(比對原始 2026-07-08 摘要層版本)</h2><ol><li><strong>白朮的原始引用 PMID 錯誤</strong>:2026-07-08 版本引用 PMID 35114907、35280674 支持「ATL III 下調 pSTAT6/MDM2 抑制 TSLP 誘導肥大細胞」的宣稱,但兩篇論文查證後分別是「潰瘍性結腸炎」與「非酒精性脂肪肝」論文,完全不提 TSLP/pSTAT6/MDM2。<strong>真正的原始文獻是 PMID 28545868</strong>(Yoou et al. 2017),已更正。</li><li><strong>白蘞有一篇看似完美吻合的論文其實已被撤回</strong>:PMID 27274634(Ampelopsis japonica 抑制角質細胞發炎反應)2016 年 12 月已撤回(撤回公告 PMID 27904295),已標記排除,不列入機制表。</li><li><strong>白茯苓 Pachymic acid 的 cytokine 機制證據其實來自心肌細胞模型,非皮膚模型</strong>:PMID 25936656(IL-1/IL-6/TNF-α via ERK1/2, p38)實驗對象是 H9c2 心肌細胞,不是角質細胞——這是跨組織外推,已在機制表誠實標註,非皮膚特異證據。</li></ol><h2>各藥材機制論文數</h2>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>藥材</th><th>機制論文(納入)</th><th>排除</th><th>安全性論文</th></tr></thead><tbody><tr><td>白朮 (Baizhu, Atractylodes macrocephala)</td><td>5</td><td>0</td><td>0</td></tr><tr><td>白朮 (Baizhu, related species Atractylodes japonica)</td><td>1</td><td>0</td><td>0</td></tr><tr><td>白芨 (Baiji, Bletilla striata)</td><td>4</td><td>0</td><td>0</td></tr><tr><td>白茯苓 (Baifuling, Poria cocos)</td><td>6</td><td>0</td><td>0</td></tr><tr><td>白蘞 (Bailian, Ampelopsis japonica)</td><td>13</td><td>1</td><td>0</td></tr><tr><td>白附子 Baifuzi</td><td>3</td><td>1</td><td>2</td></tr><tr><td>細辛 Xixin</td><td>6</td><td>2</td><td>8</td></tr></tbody></table></div>
+<h2>納入論文清單(依 composite 排序)</h2>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>藥材</th><th>化合物</th><th>Title</th><th>Year</th><th>Composite</th><th>PMID</th></tr></thead><tbody><tr><td>白蘞 (Bailian,</td><td>Ampelopsis brevipeduncul…</td><td>Effect of Ampelopsis brevipedunculata (Maxim.) Tr…</td><td>2023</td><td><strong>4.7</strong></td><td>37823139</td></tr><tr><td>白蘞 (Bailian,</td><td>EEAJ (Ampelopsis japonic…</td><td>Anti-inflammatory Effects of Ampelopsis Japonica …</td><td>2022</td><td><strong>4.5</strong></td><td>35907172</td></tr><tr><td>白蘞 (Bailian,</td><td>gallic acid</td><td>Gallic Acid Ameliorates Atopic Dermatitis-Like Sk…</td><td>2021</td><td><strong>4.5</strong></td><td>34815684</td></tr><tr><td>白朮 (Baizhu,</td><td>Atractylenolide III</td><td>Ameliorative effect of atractylenolide III in the…</td><td>2017</td><td><strong>4.3</strong></td><td>28545868</td></tr><tr><td>白芨 (Baiji, B</td><td>Coelonin</td><td>Coelonin, an Anti-Inflammation Active Component o…</td><td>2019</td><td><strong>4.3</strong></td><td>31500401</td></tr><tr><td>白蘞 (Bailian,</td><td>catechin (synthetic deri…</td><td>Anti-inflammatory effects of new catechin derivat…</td><td>2019</td><td><strong>4.3</strong></td><td>30582907</td></tr><tr><td>白朮 (Baizhu,</td><td>Atractylenolide III (cla…</td><td>Chemical Constitution, Pharmacological Effects an…</td><td>2023</td><td><strong>4.2</strong></td><td>37241729</td></tr><tr><td>白蘞 (Bailian,</td><td>gallic acid</td><td>Anti-inflammatory effect of gallic acid on HaCaT …</td><td>2023</td><td><strong>4.2</strong></td><td>None</td></tr><tr><td>白蘞 (Bailian,</td><td>catechin (broader compou…</td><td>Anti-inflammatory and antioxidant properties of C…</td><td>2025</td><td><strong>4.2</strong></td><td>39827243</td></tr><tr><td>細辛 Xixin</td><td>Asarum sieboldii (combin…</td><td>Exploring the Metabolic Effects of a Herbal Remed…</td><td>2024</td><td><strong>4.2</strong></td><td>None</td></tr><tr><td>細辛 Xixin</td><td>Asarum (genus, essential…</td><td>Effect of molecular distillation on the anti-infl…</td><td>2023</td><td><strong>4.2</strong></td><td>None</td></tr><tr><td>白茯苓 (Baifuli</td><td>Pachymic acid (and dehyd…</td><td>Influence of traditional Chinese anti-inflammator…</td><td>2003</td><td><strong>4.1</strong></td><td>14604471</td></tr><tr><td>白蘞 (Bailian,</td><td>gallic acid</td><td>Gallic acid diminishes pro-inflammatory interfero…</td><td>2023</td><td><strong>4.0</strong></td><td>36754913</td></tr><tr><td>細辛 Xixin</td><td>Asarum heterotropoides v…</td><td>Anti-Inflammatory Lignans from the Roots of Asaru…</td><td>2022</td><td><strong>4.0</strong></td><td>35502747</td></tr><tr><td>白芨 (Baiji, B</td><td>Militarine</td><td>Advances in militarine: Pharmacology, synthesis, …</td><td>2024</td><td><strong>3.95</strong></td><td>38293334</td></tr><tr><td>白蘞 (Bailian,</td><td>gallic acid</td><td>Gallic Acid Alleviates Psoriasis Keratinization a…</td><td>2024</td><td><strong>3.9</strong></td><td>None</td></tr><tr><td>白蘞 (Bailian,</td><td>EGCG (catechin, broader …</td><td>Mechanistic Evaluation of EGCG against Atopic Der…</td><td>2024</td><td><strong>3.9</strong></td><td>None</td></tr><tr><td>白芨 (Baiji, B</td><td>Coelonin (within whole-e…</td><td>Anti-Inflammatory Effect Fraction of Bletilla str…</td><td>2021</td><td><strong>3.8</strong></td><td>33776576</td></tr><tr><td>白芨 (Baiji, B</td><td>Militarine</td><td>Role of Militarine in PM2.5-Induced BV-2 Cell Dam…</td><td>2021</td><td><strong>3.8</strong></td><td>33675461</td></tr><tr><td>白蘞 (Bailian,</td><td>gallic acid</td><td>Gallic acid inhibits the expression of keratin 16…</td><td>2018</td><td><strong>3.8</strong></td><td>30293051</td></tr><tr><td>白蘞 (Bailian,</td><td>Ampelopsis brevipeduncul…</td><td>Inhibitory effect of ethanol extract of Ampelopsi…</td><td>2019</td><td><strong>3.8</strong></td><td>30953820</td></tr><tr><td>白茯苓 (Baifuli</td><td>Poria cocos bark extract…</td><td>Regulatory T Cell Induced by Poria cocos Bark Exe…</td><td>2016</td><td><strong>3.8</strong></td><td>27445434</td></tr><tr><td>白附子 Baifuzi</td><td>禹白附 / Typhonium giganteu…</td><td>Typhonium giganteum Lectin Exerts A Pro-Inflammat…</td><td>2017</td><td><strong>3.8</strong></td><td>28880234</td></tr><tr><td>白茯苓 (Baifuli</td><td>Pachymic acid</td><td>Pachymic acid suppresses the inflammatory respons…</td><td>2023</td><td><strong>3.7</strong></td><td>37657246</td></tr><tr><td>白朮 (Baizhu,</td><td>Atractylenolide III</td><td>Blockade of IL-6 Secretion Pathway by the Sesquit…</td><td>2011</td><td><strong>3.6</strong></td><td>21302967</td></tr><tr><td>白朮 (Baizhu,</td><td>Atractylenolide III</td><td>Atractylenolide I and atractylenolide III inhibit…</td><td>2007</td><td><strong>3.6</strong></td><td>17221938</td></tr><tr><td>細辛 Xixin</td><td>Asarum sieboldii (= Asia…</td><td>Asiasari sieboldii suppresses inflammatory mediat…</td><td>2012</td><td><strong>3.6</strong></td><td>21711123</td></tr><tr><td>白朮 (Baizhu,</td><td>Atractylenolide III</td><td>Atractylenolide-III suppresses lipopolysaccharide…</td><td>2021</td><td><strong>3.5</strong></td><td>34765767</td></tr><tr><td>白蘞 (Bailian,</td><td>gallic acid</td><td>Gallic acid: Pharmacological activities and molec…</td><td>2021</td><td><strong>3.5</strong></td><td>33212373</td></tr><tr><td>白茯苓 (Baifuli</td><td>Pachymic acid (review)</td><td>Pharmacological profiles and therapeutic applicat…</td><td>2022</td><td><strong>3.5</strong></td><td>35978941</td></tr><tr><td>白附子 Baifuzi</td><td>关白附 / Aconitum coreanum …</td><td>Aconitum coreanum Rapaics: Botany, traditional us…</td><td>2022</td><td><strong>3.5</strong></td><td>None</td></tr><tr><td>細辛 Xixin</td><td>Asarum heterotropoides v…</td><td>Chemical Constituents from the Roots and Rhizomes…</td><td>2017</td><td><strong>3.5</strong></td><td>28098805</td></tr><tr><td>細辛 Xixin</td><td>Asarum sieboldii - essen…</td><td>Exploring the Potential Effects and Mechanisms of…</td><td>2022</td><td><strong>3.5</strong></td><td>None</td></tr><tr><td>白蘞 (Bailian,</td><td>catechin (review, broade…</td><td>A review of catechins and their use in atopic der…</td><td>2024</td><td><strong>3.4</strong></td><td>None</td></tr><tr><td>白茯苓 (Baifuli</td><td>Pachymic acid</td><td>Pachymic acid protects H9c2 cardiomyocytes from l…</td><td>2015</td><td><strong>3.3</strong></td><td>25936656</td></tr><tr><td>白附子 Baifuzi</td><td>关白附 / Aconitum coreanum …</td><td>A RG-II Type Polysaccharide Purified from Aconitu…</td><td>2014</td><td><strong>3.3</strong></td><td>24927178</td></tr><tr><td>白茯苓 (Baifuli</td><td>Pachymic acid</td><td>Pachymic acid inhibits inflammation and cell apop…</td><td>2021</td><td><strong>3.2</strong></td><td>34476927</td></tr><tr><td>白朮 (Baizhu,</td><td>Atractylenolide III (co-…</td><td>Effects of the rhizomes of Atractylodes japonica …</td><td>2012</td><td><strong>3.1</strong></td><td>23212643</td></tr></tbody></table></div>
+<h2>排除論文(含撤回)</h2>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>藥材</th><th>Title</th><th>排除原因</th></tr></thead><tbody><tr><td>白蘞 (Bailian,</td><td>Ampelopsis japonica Makino Extract Inhibits the I…</td><td>Exclude (RETRACTED)</td></tr><tr><td>白附子 Baifuzi</td><td>[Pharmacological Effects of Different Prepared Ty…</td><td>exclude_below_threshold - real anti-inflammatory pharmacology confirmed but general phenotypic endpoints only, not AD/skin-relevant, low-impact source</td></tr><tr><td>細辛 Xixin</td><td>Protective effect of Asarum extract in rats with …</td><td>exclude_below_threshold - real finding but species-unspecified and non-dermatologic model</td></tr><tr><td>細辛 Xixin</td><td>[Identification based on HPLC and anti-inflammato…</td><td>exclude_below_threshold - in silico prediction only, unvalidated</td></tr></tbody></table></div>
+<h2>白附子/細辛安全性文獻(獨立保留,不計入機制篩選)</h2>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>藥材</th><th>Title</th><th>發現</th></tr></thead><tbody><tr><td>白附子 Baifuzi</td><td>Aconitum coreanum Rapaics: Botany, traditional uses, p…</td><td>SAFETY FINDING: A. coreanum contains aconitine-type C19 diester-diter…</td></tr><tr><td>白附子 Baifuzi</td><td>Irritant contact dermatitis caused by needle-like calc…</td><td>SAFETY FINDING (extrapolated, NOT Typhonium-specific): This paper doc…</td></tr><tr><td>細辛 Xixin</td><td>Effect of molecular distillation on the anti-inflammat…</td><td>SAFETY FINDING: Crude and heavy fractions of Asarum essential oil cau…</td></tr><tr><td>細辛 Xixin</td><td>Reduction of safrole and methyleugenol in Asari radix …</td><td>SAFETY FINDING: Safrole and methyleugenol (potential hepatocarcinogen…</td></tr><tr><td>細辛 Xixin</td><td>Quantitative Determination and Toxicity Evaluation of …</td><td>SAFETY FINDING: Xixin is the only Aristolochia-family (Aristolochiace…</td></tr><tr><td>細辛 Xixin</td><td>Medicinally Used Asarum Species: High-Resolution LC-MS…</td><td>SAFETY FINDING: Across 38 Asarum samples, 16 aristolochic acid (AA) a…</td></tr><tr><td>細辛 Xixin</td><td>Pharmacokinetic Study of Safrole and Methyl Eugenol af…</td><td>SAFETY FINDING: Developed and validated a rapid (4.5 min) GC-MS metho…</td></tr><tr><td>細辛 Xixin</td><td>Long-term oral administration of Asarum heterotropoide…</td><td>SAFETY FINDING (nuanced/reassuring but caveated): Long-term oral admi…</td></tr><tr><td>細辛 Xixin</td><td>Integrative transcriptomics and metabolomics analyses …</td><td>SAFETY FINDING: RNA-seq (434 differentially expressed genes) and GC-M…</td></tr><tr><td>細辛 Xixin</td><td>Evaluating the toxicity of the roots of Asarum heterot…</td><td>SAFETY FINDING (reassuring for decoction form specifically): Ames tes…</td></tr></tbody></table></div>
+<hr><p>Files / 檔案: <code>batch3_screening_results.md</code>, <code>batch3_shortlist.json</code><br>Next / 下一步: Batch 4 — 匯出引用</p></div>
+<pre id="raw" class="raw">---
+session_id: &quot;20260714_taskB_herbs_moa&quot;
+batch: 3
+date: &quot;2026-07-14&quot;
+status: complete
+---
+
+# Batch 3 — 六味藥文獻篩選結果
+
+&gt; 52 篇去重複後論文,38 篇機制論文納入,4 篇排除(含 1 篇 2016 年已撤回論文),10 篇安全性/毒性論文(白附子/細辛)獨立保留,不計入機制篩選門檻。
+
+## ⚠️ 三個重要查證發現(比對原始 2026-07-08 摘要層版本)
+
+1. **白朮的原始引用 PMID 錯誤**:2026-07-08 版本引用 PMID 35114907、35280674 支持「ATL III 下調 pSTAT6/MDM2 抑制 TSLP 誘導肥大細胞」的宣稱,但兩篇論文查證後分別是「潰瘍性結腸炎」與「非酒精性脂肪肝」論文,完全不提 TSLP/pSTAT6/MDM2。**真正的原始文獻是 PMID 28545868**(Yoou et al. 2017),已更正。
+2. **白蘞有一篇看似完美吻合的論文其實已被撤回**:PMID 27274634(Ampelopsis japonica 抑制角質細胞發炎反應)2016 年 12 月已撤回(撤回公告 PMID 27904295),已標記排除,不列入機制表。
+3. **白茯苓 Pachymic acid 的 cytokine 機制證據其實來自心肌細胞模型,非皮膚模型**:PMID 25936656(IL-1/IL-6/TNF-α via ERK1/2, p38)實驗對象是 H9c2 心肌細胞,不是角質細胞——這是跨組織外推,已在機制表誠實標註,非皮膚特異證據。
+
+## 各藥材機制論文數
+
+| 藥材 | 機制論文(納入) | 排除 | 安全性論文 |
+|---|---|---|---|
+| 白朮 (Baizhu, Atractylodes macrocephala) | 5 | 0 | 0 |
+| 白朮 (Baizhu, related species Atractylodes japonica) | 1 | 0 | 0 |
+| 白芨 (Baiji, Bletilla striata) | 4 | 0 | 0 |
+| 白茯苓 (Baifuling, Poria cocos) | 6 | 0 | 0 |
+| 白蘞 (Bailian, Ampelopsis japonica) | 13 | 1 | 0 |
+| 白附子 Baifuzi | 3 | 1 | 2 |
+| 細辛 Xixin | 6 | 2 | 8 |
+
+## 納入論文清單(依 composite 排序)
+
+| 藥材 | 化合物 | Title | Year | Composite | PMID |
+|---|---|---|---|---|---|
+| 白蘞 (Bailian, | Ampelopsis brevipeduncul… | Effect of Ampelopsis brevipedunculata (Maxim.) Tr… | 2023 | **4.7** | 37823139 |
+| 白蘞 (Bailian, | EEAJ (Ampelopsis japonic… | Anti-inflammatory Effects of Ampelopsis Japonica … | 2022 | **4.5** | 35907172 |
+| 白蘞 (Bailian, | gallic acid | Gallic Acid Ameliorates Atopic Dermatitis-Like Sk… | 2021 | **4.5** | 34815684 |
+| 白朮 (Baizhu,  | Atractylenolide III | Ameliorative effect of atractylenolide III in the… | 2017 | **4.3** | 28545868 |
+| 白芨 (Baiji, B | Coelonin | Coelonin, an Anti-Inflammation Active Component o… | 2019 | **4.3** | 31500401 |
+| 白蘞 (Bailian, | catechin (synthetic deri… | Anti-inflammatory effects of new catechin derivat… | 2019 | **4.3** | 30582907 |
+| 白朮 (Baizhu,  | Atractylenolide III (cla… | Chemical Constitution, Pharmacological Effects an… | 2023 | **4.2** | 37241729 |
+| 白蘞 (Bailian, | gallic acid | Anti-inflammatory effect of gallic acid on HaCaT … | 2023 | **4.2** | None |
+| 白蘞 (Bailian, | catechin (broader compou… | Anti-inflammatory and antioxidant properties of C… | 2025 | **4.2** | 39827243 |
+| 細辛 Xixin | Asarum sieboldii (combin… | Exploring the Metabolic Effects of a Herbal Remed… | 2024 | **4.2** | None |
+| 細辛 Xixin | Asarum (genus, essential… | Effect of molecular distillation on the anti-infl… | 2023 | **4.2** | None |
+| 白茯苓 (Baifuli | Pachymic acid (and dehyd… | Influence of traditional Chinese anti-inflammator… | 2003 | **4.1** | 14604471 |
+| 白蘞 (Bailian, | gallic acid | Gallic acid diminishes pro-inflammatory interfero… | 2023 | **4.0** | 36754913 |
+| 細辛 Xixin | Asarum heterotropoides v… | Anti-Inflammatory Lignans from the Roots of Asaru… | 2022 | **4.0** | 35502747 |
+| 白芨 (Baiji, B | Militarine | Advances in militarine: Pharmacology, synthesis, … | 2024 | **3.95** | 38293334 |
+| 白蘞 (Bailian, | gallic acid | Gallic Acid Alleviates Psoriasis Keratinization a… | 2024 | **3.9** | None |
+| 白蘞 (Bailian, | EGCG (catechin, broader … | Mechanistic Evaluation of EGCG against Atopic Der… | 2024 | **3.9** | None |
+| 白芨 (Baiji, B | Coelonin (within whole-e… | Anti-Inflammatory Effect Fraction of Bletilla str… | 2021 | **3.8** | 33776576 |
+| 白芨 (Baiji, B | Militarine | Role of Militarine in PM2.5-Induced BV-2 Cell Dam… | 2021 | **3.8** | 33675461 |
+| 白蘞 (Bailian, | gallic acid | Gallic acid inhibits the expression of keratin 16… | 2018 | **3.8** | 30293051 |
+| 白蘞 (Bailian, | Ampelopsis brevipeduncul… | Inhibitory effect of ethanol extract of Ampelopsi… | 2019 | **3.8** | 30953820 |
+| 白茯苓 (Baifuli | Poria cocos bark extract… | Regulatory T Cell Induced by Poria cocos Bark Exe… | 2016 | **3.8** | 27445434 |
+| 白附子 Baifuzi | 禹白附 / Typhonium giganteu… | Typhonium giganteum Lectin Exerts A Pro-Inflammat… | 2017 | **3.8** | 28880234 |
+| 白茯苓 (Baifuli | Pachymic acid | Pachymic acid suppresses the inflammatory respons… | 2023 | **3.7** | 37657246 |
+| 白朮 (Baizhu,  | Atractylenolide III | Blockade of IL-6 Secretion Pathway by the Sesquit… | 2011 | **3.6** | 21302967 |
+| 白朮 (Baizhu,  | Atractylenolide III | Atractylenolide I and atractylenolide III inhibit… | 2007 | **3.6** | 17221938 |
+| 細辛 Xixin | Asarum sieboldii (= Asia… | Asiasari sieboldii suppresses inflammatory mediat… | 2012 | **3.6** | 21711123 |
+| 白朮 (Baizhu,  | Atractylenolide III | Atractylenolide-III suppresses lipopolysaccharide… | 2021 | **3.5** | 34765767 |
+| 白蘞 (Bailian, | gallic acid | Gallic acid: Pharmacological activities and molec… | 2021 | **3.5** | 33212373 |
+| 白茯苓 (Baifuli | Pachymic acid (review) | Pharmacological profiles and therapeutic applicat… | 2022 | **3.5** | 35978941 |
+| 白附子 Baifuzi | 关白附 / Aconitum coreanum … | Aconitum coreanum Rapaics: Botany, traditional us… | 2022 | **3.5** | None |
+| 細辛 Xixin | Asarum heterotropoides v… | Chemical Constituents from the Roots and Rhizomes… | 2017 | **3.5** | 28098805 |
+| 細辛 Xixin | Asarum sieboldii - essen… | Exploring the Potential Effects and Mechanisms of… | 2022 | **3.5** | None |
+| 白蘞 (Bailian, | catechin (review, broade… | A review of catechins and their use in atopic der… | 2024 | **3.4** | None |
+| 白茯苓 (Baifuli | Pachymic acid | Pachymic acid protects H9c2 cardiomyocytes from l… | 2015 | **3.3** | 25936656 |
+| 白附子 Baifuzi | 关白附 / Aconitum coreanum … | A RG-II Type Polysaccharide Purified from Aconitu… | 2014 | **3.3** | 24927178 |
+| 白茯苓 (Baifuli | Pachymic acid | Pachymic acid inhibits inflammation and cell apop… | 2021 | **3.2** | 34476927 |
+| 白朮 (Baizhu,  | Atractylenolide III (co-… | Effects of the rhizomes of Atractylodes japonica … | 2012 | **3.1** | 23212643 |
+
+## 排除論文(含撤回)
+
+| 藥材 | Title | 排除原因 |
+|---|---|---|
+| 白蘞 (Bailian, | Ampelopsis japonica Makino Extract Inhibits the I… | Exclude (RETRACTED) |
+| 白附子 Baifuzi | [Pharmacological Effects of Different Prepared Ty… | exclude_below_threshold - real anti-inflammatory pharmacology confirmed but general phenotypic endpoints only, not AD/skin-relevant, low-impact source |
+| 細辛 Xixin | Protective effect of Asarum extract in rats with … | exclude_below_threshold - real finding but species-unspecified and non-dermatologic model |
+| 細辛 Xixin | [Identification based on HPLC and anti-inflammato… | exclude_below_threshold - in silico prediction only, unvalidated |
+
+## 白附子/細辛安全性文獻(獨立保留,不計入機制篩選)
+
+| 藥材 | Title | 發現 |
+|---|---|---|
+| 白附子 Baifuzi | Aconitum coreanum Rapaics: Botany, traditional uses, p… | SAFETY FINDING: A. coreanum contains aconitine-type C19 diester-diter… |
+| 白附子 Baifuzi | Irritant contact dermatitis caused by needle-like calc… | SAFETY FINDING (extrapolated, NOT Typhonium-specific): This paper doc… |
+| 細辛 Xixin | Effect of molecular distillation on the anti-inflammat… | SAFETY FINDING: Crude and heavy fractions of Asarum essential oil cau… |
+| 細辛 Xixin | Reduction of safrole and methyleugenol in Asari radix … | SAFETY FINDING: Safrole and methyleugenol (potential hepatocarcinogen… |
+| 細辛 Xixin | Quantitative Determination and Toxicity Evaluation of … | SAFETY FINDING: Xixin is the only Aristolochia-family (Aristolochiace… |
+| 細辛 Xixin | Medicinally Used Asarum Species: High-Resolution LC-MS… | SAFETY FINDING: Across 38 Asarum samples, 16 aristolochic acid (AA) a… |
+| 細辛 Xixin | Pharmacokinetic Study of Safrole and Methyl Eugenol af… | SAFETY FINDING: Developed and validated a rapid (4.5 min) GC-MS metho… |
+| 細辛 Xixin | Long-term oral administration of Asarum heterotropoide… | SAFETY FINDING (nuanced/reassuring but caveated): Long-term oral admi… |
+| 細辛 Xixin | Integrative transcriptomics and metabolomics analyses … | SAFETY FINDING: RNA-seq (434 differentially expressed genes) and GC-M… |
+| 細辛 Xixin | Evaluating the toxicity of the roots of Asarum heterot… | SAFETY FINDING (reassuring for decoction form specifically): Ames tes… |
+
+---
+Files / 檔案: `batch3_screening_results.md`, `batch3_shortlist.json`
+Next / 下一步: Batch 4 — 匯出引用</pre></main>
+<script>(function(){
+  var b=document.body, r=document.getElementById('t-raw'), d=document.getElementById('t-read');
+  if(!r||!d) return;
+  function set(raw){ b.classList.toggle('raw-mode',raw); r.classList.toggle('on',raw); d.classList.toggle('on',!raw); }
+  r.onclick=function(){set(true)}; d.onclick=function(){set(false)};
+})();</script>
+</body>
+</html>

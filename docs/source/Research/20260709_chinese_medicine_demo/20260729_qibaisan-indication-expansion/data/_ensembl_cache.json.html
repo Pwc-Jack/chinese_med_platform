@@ -1,0 +1,1280 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>_ensembl_cache.json</title>
+<style>:root{--brand:#d04a02;--bg:#f5f4f2;--surface:#fff;--surface-2:#faf9f8;--border:#e8e6e3;
+  --border-strong:#d1cecb;--neutral-bg:#f0efed;--text:#2d2d2d;--text-2:#545454;--text-3:#8c8c8c;
+  --mono:"SF Mono","JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);line-height:1.6;
+  font-family:"Inter","PingFang TC","Microsoft JhengHei","Noto Sans TC",system-ui,sans-serif}
+header{background:var(--surface);border-bottom:1px solid var(--border);padding:14px 24px;
+  display:flex;align-items:center;gap:16px;flex-wrap:wrap;position:sticky;top:0;z-index:5}
+.tag{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--text-3)}
+h1.fname{margin:2px 0 0;font-size:17px;font-weight:650;word-break:break-all}
+.path{font-size:12px;color:var(--text-3);word-break:break-all;margin-top:3px}
+.spacer{margin-left:auto}
+a.btn,button.btn{display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:7px;
+  background:var(--brand);color:#fff;text-decoration:none;font-size:13px;font-weight:550;
+  white-space:nowrap;border:none;cursor:pointer;font-family:inherit}
+.seg{display:flex;border:1px solid var(--border-strong);border-radius:7px;overflow:hidden}
+.seg button{background:var(--surface);color:var(--text-2);border:none;padding:7px 14px;
+  font-size:13px;font-family:inherit;cursor:pointer}
+.seg button+button{border-left:1px solid var(--border)}
+.seg button.on{background:var(--brand);color:#fff}
+main{padding:28px 24px 64px;max-width:960px;margin:0 auto}
+.note{background:#fdf2e0;border:1px solid #f3d9a8;color:#8a5a00;border-radius:8px;
+  padding:11px 15px;font-size:13px;margin-bottom:18px}
+
+/* 原始碼檢視 */
+pre.raw{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:20px;
+  overflow-x:auto;font-size:12.5px;line-height:1.65;white-space:pre-wrap;word-break:break-word;
+  font-family:var(--mono)}
+
+/* 閱讀檢視（比照 app 的 .md-body） */
+.md-body{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:32px 36px}
+.md-body>:first-child{margin-top:0}
+.md-body h1{font-size:23px;margin:22px 0 10px}
+.md-body h2{font-size:18px;margin:22px 0 8px;padding-bottom:6px;border-bottom:1px solid var(--border)}
+.md-body h3{font-size:15.5px;margin:18px 0 6px}
+.md-body h4,.md-body h5,.md-body h6{font-size:14px;margin:14px 0 4px}
+.md-body p{margin:0 0 11px;color:var(--text-2)}
+.md-body ul,.md-body ol{margin:8px 0 12px;padding-left:24px;color:var(--text-2)}
+.md-body li{margin:4px 0}
+.md-body blockquote{border-left:3px solid var(--border-strong);margin:12px 0;padding:8px 16px;
+  color:var(--text-3);background:var(--surface-2);border-radius:0 8px 8px 0}
+.md-body hr{border:none;border-top:1px solid var(--border);margin:22px 0}
+.md-body a{color:var(--brand);text-decoration:underline}
+.md-body code{font-family:var(--mono);font-size:.88em;background:var(--neutral-bg);
+  padding:1px 5px;border-radius:4px}
+.md-body pre.code-block{background:#0f1729;color:#e6edf7;padding:14px 16px;border-radius:8px;
+  overflow:auto;font-family:var(--mono);font-size:12px;margin:12px 0;line-height:1.6}
+.md-body pre.code-block code{background:none;padding:0;color:inherit}
+.md-body .table-wrap{overflow-x:auto;margin:12px 0}
+.md-body table.tbl{width:100%;border-collapse:collapse;font-size:13px}
+.md-body table.tbl th,.md-body table.tbl td{border:1px solid var(--border);padding:7px 11px;
+  text-align:left;vertical-align:top}
+.md-body table.tbl th{background:var(--surface-2);font-weight:600;white-space:nowrap}
+.md-body table.tbl tr:nth-child(even) td{background:#fcfcfb}
+
+/* 兩種檢視切換 */
+body:not(.raw-mode) #raw{display:none}
+body.raw-mode #read{display:none}
+
+ul.files{list-style:none;padding:0;margin:0;background:var(--surface);
+  border:1px solid var(--border);border-radius:10px;overflow:hidden}
+ul.files li{border-bottom:1px solid var(--border)}
+ul.files li:last-child{border-bottom:none}
+ul.files a{display:flex;gap:12px;padding:11px 18px;text-decoration:none;color:var(--text);font-size:13.5px}
+ul.files a:hover{background:var(--bg)}
+ul.files .sz{margin-left:auto;color:var(--text-3);font-size:12px}</style>
+</head>
+<body>
+<header><div>
+      <div class="tag">來源檔案 · 19.5 KB</div>
+      <h1 class="fname">_ensembl_cache.json</h1>
+      <div class="path">Research/20260709_chinese_medicine_demo/20260729_qibaisan-indication-expansion/data</div>
+    </div><div class="spacer"></div><a class="btn" href="_ensembl_cache.json" download>下載原始檔</a></header>
+<main><pre class="raw">{
+ &quot;B2RXH2&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000235268&quot;,
+  &quot;gene&quot;: &quot;KDM4E&quot;
+ },
+ &quot;O00141&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000118515&quot;,
+  &quot;gene&quot;: &quot;SGK1&quot;
+ },
+ &quot;O00167&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000064655&quot;,
+  &quot;gene&quot;: &quot;EYA2&quot;
+ },
+ &quot;O00255&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000133895&quot;,
+  &quot;gene&quot;: &quot;MEN1&quot;
+ },
+ &quot;O14757&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000149554&quot;,
+  &quot;gene&quot;: &quot;CHEK1&quot;
+ },
+ &quot;O15118&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000141458&quot;,
+  &quot;gene&quot;: &quot;NPC1&quot;
+ },
+ &quot;O15264&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000156711&quot;,
+  &quot;gene&quot;: &quot;MAPK13&quot;
+ },
+ &quot;O15296&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000179593&quot;,
+  &quot;gene&quot;: &quot;ALOX15B&quot;
+ },
+ &quot;O43451&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000257335&quot;,
+  &quot;gene&quot;: &quot;MGAM&quot;
+ },
+ &quot;O43524&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000118689&quot;,
+  &quot;gene&quot;: &quot;FOXO3&quot;
+ },
+ &quot;O43570&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000074410&quot;,
+  &quot;gene&quot;: &quot;CA12&quot;
+ },
+ &quot;O60341&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000004487&quot;,
+  &quot;gene&quot;: &quot;KDM1A&quot;
+ },
+ &quot;O75164&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000066135&quot;,
+  &quot;gene&quot;: &quot;KDM4A&quot;
+ },
+ &quot;O75496&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000112312&quot;,
+  &quot;gene&quot;: &quot;GMNN&quot;
+ },
+ &quot;O75582&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000100784&quot;,
+  &quot;gene&quot;: &quot;RPS6KA5&quot;
+ },
+ &quot;O75604&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000036672&quot;,
+  &quot;gene&quot;: &quot;USP2&quot;
+ },
+ &quot;O75762&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000104321&quot;,
+  &quot;gene&quot;: &quot;TRPA1&quot;
+ },
+ &quot;O75828&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000159231&quot;,
+  &quot;gene&quot;: &quot;CBR3&quot;
+ },
+ &quot;O75874&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000138413&quot;,
+  &quot;gene&quot;: &quot;IDH1&quot;
+ },
+ &quot;O75908&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000167780&quot;,
+  &quot;gene&quot;: &quot;SOAT2&quot;
+ },
+ &quot;O76074&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000138735&quot;,
+  &quot;gene&quot;: &quot;PDE5A&quot;
+ },
+ &quot;O94782&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000162607&quot;,
+  &quot;gene&quot;: &quot;USP1&quot;
+ },
+ &quot;O94925&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000115419&quot;,
+  &quot;gene&quot;: &quot;GLS&quot;
+ },
+ &quot;O94956&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000137491&quot;,
+  &quot;gene&quot;: &quot;SLCO2B1&quot;
+ },
+ &quot;O95342&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000073734&quot;,
+  &quot;gene&quot;: &quot;ABCB11&quot;
+ },
+ &quot;O95398&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000079337&quot;,
+  &quot;gene&quot;: &quot;RAPGEF3&quot;
+ },
+ &quot;P00352&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000165092&quot;,
+  &quot;gene&quot;: &quot;ALDH1A1&quot;
+ },
+ &quot;P00390&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000104687&quot;,
+  &quot;gene&quot;: &quot;GSR&quot;
+ },
+ &quot;P00519&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000097007&quot;,
+  &quot;gene&quot;: &quot;ABL1&quot;
+ },
+ &quot;P00533&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000146648&quot;,
+  &quot;gene&quot;: &quot;EGFR&quot;
+ },
+ &quot;P00734&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000180210&quot;,
+  &quot;gene&quot;: &quot;F2&quot;
+ },
+ &quot;P00742&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000126218&quot;,
+  &quot;gene&quot;: &quot;F10&quot;
+ },
+ &quot;P00915&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000133742&quot;,
+  &quot;gene&quot;: &quot;CA1&quot;
+ },
+ &quot;P00918&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000104267&quot;,
+  &quot;gene&quot;: &quot;CA2&quot;
+ },
+ &quot;P01106&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000136997&quot;,
+  &quot;gene&quot;: &quot;MYC&quot;
+ },
+ &quot;P02545&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000160789&quot;,
+  &quot;gene&quot;: &quot;LMNA&quot;
+ },
+ &quot;P02768&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000163631&quot;,
+  &quot;gene&quot;: &quot;ALB&quot;
+ },
+ &quot;P03372&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000091831&quot;,
+  &quot;gene&quot;: &quot;ESR1&quot;
+ },
+ &quot;P03956&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000196611&quot;,
+  &quot;gene&quot;: &quot;MMP1&quot;
+ },
+ &quot;P04035&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000113161&quot;,
+  &quot;gene&quot;: &quot;HMGCR&quot;
+ },
+ &quot;P04054&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000170890&quot;,
+  &quot;gene&quot;: &quot;PLA2G1B&quot;
+ },
+ &quot;P04062&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000177628&quot;,
+  &quot;gene&quot;: &quot;GBA1&quot;
+ },
+ &quot;P04150&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000113580&quot;,
+  &quot;gene&quot;: &quot;NR3C1&quot;
+ },
+ &quot;P04626&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000141736&quot;,
+  &quot;gene&quot;: &quot;ERBB2&quot;
+ },
+ &quot;P04637&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000141510&quot;,
+  &quot;gene&quot;: &quot;TP53&quot;
+ },
+ &quot;P04792&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000106211&quot;,
+  &quot;gene&quot;: &quot;HSPB1&quot;
+ },
+ &quot;P05067&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000142192&quot;,
+  &quot;gene&quot;: &quot;APP&quot;
+ },
+ &quot;P05412&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000177606&quot;,
+  &quot;gene&quot;: &quot;JUN&quot;
+ },
+ &quot;P06239&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000182866&quot;,
+  &quot;gene&quot;: &quot;LCK&quot;
+ },
+ &quot;P06241&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000010810&quot;,
+  &quot;gene&quot;: &quot;FYN&quot;
+ },
+ &quot;P06276&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000114200&quot;,
+  &quot;gene&quot;: &quot;BCHE&quot;
+ },
+ &quot;P06401&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000082175&quot;,
+  &quot;gene&quot;: &quot;PGR&quot;
+ },
+ &quot;P06493&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000170312&quot;,
+  &quot;gene&quot;: &quot;CDK1&quot;
+ },
+ &quot;P06746&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000070501&quot;,
+  &quot;gene&quot;: &quot;POLB&quot;
+ },
+ &quot;P07339&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000117984&quot;,
+  &quot;gene&quot;: &quot;CTSD&quot;
+ },
+ &quot;P07451&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000164879&quot;,
+  &quot;gene&quot;: &quot;CA3&quot;
+ },
+ &quot;P07550&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000169252&quot;,
+  &quot;gene&quot;: &quot;ADRB2&quot;
+ },
+ &quot;P07711&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000135047&quot;,
+  &quot;gene&quot;: &quot;CTSL&quot;
+ },
+ &quot;P07900&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000080824&quot;,
+  &quot;gene&quot;: &quot;HSP90AA1&quot;
+ },
+ &quot;P08047&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000185591&quot;,
+  &quot;gene&quot;: &quot;SP1&quot;
+ },
+ &quot;P08172&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000181072&quot;,
+  &quot;gene&quot;: &quot;CHRM2&quot;
+ },
+ &quot;P08173&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000180720&quot;,
+  &quot;gene&quot;: &quot;CHRM4&quot;
+ },
+ &quot;P08236&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000169919&quot;,
+  &quot;gene&quot;: &quot;GUSB&quot;
+ },
+ &quot;P08238&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000096384&quot;,
+  &quot;gene&quot;: &quot;HSP90AB1&quot;
+ },
+ &quot;P08246&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000197561&quot;,
+  &quot;gene&quot;: &quot;ELANE&quot;
+ },
+ &quot;P08311&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000100448&quot;,
+  &quot;gene&quot;: &quot;CTSG&quot;
+ },
+ &quot;P08575&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000081237&quot;,
+  &quot;gene&quot;: &quot;PTPRC&quot;
+ },
+ &quot;P08581&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000105976&quot;,
+  &quot;gene&quot;: &quot;MET&quot;
+ },
+ &quot;P08588&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000043591&quot;,
+  &quot;gene&quot;: &quot;ADRB1&quot;
+ },
+ &quot;P08908&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000178394&quot;,
+  &quot;gene&quot;: &quot;HTR1A&quot;
+ },
+ &quot;P08912&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000184984&quot;,
+  &quot;gene&quot;: &quot;CHRM5&quot;
+ },
+ &quot;P08913&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000150594&quot;,
+  &quot;gene&quot;: &quot;ADRA2A&quot;
+ },
+ &quot;P09917&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000012779&quot;,
+  &quot;gene&quot;: &quot;ALOX5&quot;
+ },
+ &quot;P09960&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000111144&quot;,
+  &quot;gene&quot;: &quot;LTA4H&quot;
+ },
+ &quot;P0DMS8&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000282608&quot;,
+  &quot;gene&quot;: &quot;ADORA3&quot;
+ },
+ &quot;P0DP23&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000143933&quot;,
+  &quot;gene&quot;: &quot;CALM1&quot;
+ },
+ &quot;P0DUB6&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000174876&quot;,
+  &quot;gene&quot;: &quot;AMY1A&quot;
+ },
+ &quot;P10145&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000169429&quot;,
+  &quot;gene&quot;: &quot;CXCL8&quot;
+ },
+ &quot;P10253&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000171298&quot;,
+  &quot;gene&quot;: &quot;GAA&quot;
+ },
+ &quot;P10275&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000169083&quot;,
+  &quot;gene&quot;: &quot;AR&quot;
+ },
+ &quot;P10636&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000186868&quot;,
+  &quot;gene&quot;: &quot;MAPT&quot;
+ },
+ &quot;P10696&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000163286&quot;,
+  &quot;gene&quot;: &quot;ALPG&quot;
+ },
+ &quot;P10828&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000151090&quot;,
+  &quot;gene&quot;: &quot;THRB&quot;
+ },
+ &quot;P11021&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000044574&quot;,
+  &quot;gene&quot;: &quot;HSPA5&quot;
+ },
+ &quot;P11169&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000059804&quot;,
+  &quot;gene&quot;: &quot;SLC2A3&quot;
+ },
+ &quot;P11229&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000168539&quot;,
+  &quot;gene&quot;: &quot;CHRM1&quot;
+ },
+ &quot;P11309&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000137193&quot;,
+  &quot;gene&quot;: &quot;PIM1&quot;
+ },
+ &quot;P11387&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000198900&quot;,
+  &quot;gene&quot;: &quot;TOP1&quot;
+ },
+ &quot;P11388&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000131747&quot;,
+  &quot;gene&quot;: &quot;TOP2A&quot;
+ },
+ &quot;P11413&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000160211&quot;,
+  &quot;gene&quot;: &quot;G6PD&quot;
+ },
+ &quot;P11473&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000111424&quot;,
+  &quot;gene&quot;: &quot;VDR&quot;
+ },
+ &quot;P11511&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000137869&quot;,
+  &quot;gene&quot;: &quot;CYP19A1&quot;
+ },
+ &quot;P11802&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000135446&quot;,
+  &quot;gene&quot;: &quot;CDK4&quot;
+ },
+ &quot;P11926&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000115758&quot;,
+  &quot;gene&quot;: &quot;ODC1&quot;
+ },
+ &quot;P12821&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000159640&quot;,
+  &quot;gene&quot;: &quot;ACE&quot;
+ },
+ &quot;P12931&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000197122&quot;,
+  &quot;gene&quot;: &quot;SRC&quot;
+ },
+ &quot;P13945&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000188778&quot;,
+  &quot;gene&quot;: &quot;ADRB3&quot;
+ },
+ &quot;P14061&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000108786&quot;,
+  &quot;gene&quot;: &quot;HSD17B1&quot;
+ },
+ &quot;P14151&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000188404&quot;,
+  &quot;gene&quot;: &quot;SELL&quot;
+ },
+ &quot;P14416&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000149295&quot;,
+  &quot;gene&quot;: &quot;DRD2&quot;
+ },
+ &quot;P14679&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000077498&quot;,
+  &quot;gene&quot;: &quot;TYR&quot;
+ },
+ &quot;P14780&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000100985&quot;,
+  &quot;gene&quot;: &quot;MMP9&quot;
+ },
+ &quot;P14867&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000022355&quot;,
+  &quot;gene&quot;: &quot;GABRA1&quot;
+ },
+ &quot;P15121&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000085662&quot;,
+  &quot;gene&quot;: &quot;AKR1B1&quot;
+ },
+ &quot;P15428&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000164120&quot;,
+  &quot;gene&quot;: &quot;HPGD&quot;
+ },
+ &quot;P16050&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000161905&quot;,
+  &quot;gene&quot;: &quot;ALOX15&quot;
+ },
+ &quot;P16083&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000124588&quot;,
+  &quot;gene&quot;: &quot;NQO2&quot;
+ },
+ &quot;P16109&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000174175&quot;,
+  &quot;gene&quot;: &quot;SELP&quot;
+ },
+ &quot;P16152&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000159228&quot;,
+  &quot;gene&quot;: &quot;CBR1&quot;
+ },
+ &quot;P16389&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000177301&quot;,
+  &quot;gene&quot;: &quot;KCNA2&quot;
+ },
+ &quot;P16473&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000165409&quot;,
+  &quot;gene&quot;: &quot;TSHR&quot;
+ },
+ &quot;P16581&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000007908&quot;,
+  &quot;gene&quot;: &quot;SELE&quot;
+ },
+ &quot;P17252&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000154229&quot;,
+  &quot;gene&quot;: &quot;PRKCA&quot;
+ },
+ &quot;P17538&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000168925&quot;,
+  &quot;gene&quot;: &quot;CTRB1&quot;
+ },
+ &quot;P17658&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000151079&quot;,
+  &quot;gene&quot;: &quot;KCNA6&quot;
+ },
+ &quot;P17948&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000102755&quot;,
+  &quot;gene&quot;: &quot;FLT1&quot;
+ },
+ &quot;P18031&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000196396&quot;,
+  &quot;gene&quot;: &quot;PTPN1&quot;
+ },
+ &quot;P18054&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000108839&quot;,
+  &quot;gene&quot;: &quot;ALOX12&quot;
+ },
+ &quot;P18089&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000274286&quot;,
+  &quot;gene&quot;: &quot;ADRA2B&quot;
+ },
+ &quot;P18825&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000184160&quot;,
+  &quot;gene&quot;: &quot;ADRA2C&quot;
+ },
+ &quot;P19838&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000109320&quot;,
+  &quot;gene&quot;: &quot;NFKB1&quot;
+ },
+ &quot;P20309&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000133019&quot;,
+  &quot;gene&quot;: &quot;CHRM3&quot;
+ },
+ &quot;P21397&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000189221&quot;,
+  &quot;gene&quot;: &quot;MAOA&quot;
+ },
+ &quot;P21452&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000075073&quot;,
+  &quot;gene&quot;: &quot;TACR2&quot;
+ },
+ &quot;P21554&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000118432&quot;,
+  &quot;gene&quot;: &quot;CNR1&quot;
+ },
+ &quot;P21728&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000184845&quot;,
+  &quot;gene&quot;: &quot;DRD1&quot;
+ },
+ &quot;P21731&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000006638&quot;,
+  &quot;gene&quot;: &quot;TBXA2R&quot;
+ },
+ &quot;P21917&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000069696&quot;,
+  &quot;gene&quot;: &quot;DRD4&quot;
+ },
+ &quot;P22001&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000177272&quot;,
+  &quot;gene&quot;: &quot;KCNA3&quot;
+ },
+ &quot;P22083&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000196371&quot;,
+  &quot;gene&quot;: &quot;FUT4&quot;
+ },
+ &quot;P22303&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000087085&quot;,
+  &quot;gene&quot;: &quot;ACHE&quot;
+ },
+ &quot;P22460&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000130037&quot;,
+  &quot;gene&quot;: &quot;KCNA5&quot;
+ },
+ &quot;P22748&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000167434&quot;,
+  &quot;gene&quot;: &quot;CA4&quot;
+ },
+ &quot;P23219&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000095303&quot;,
+  &quot;gene&quot;: &quot;PTGS1&quot;
+ },
+ &quot;P23280&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000131686&quot;,
+  &quot;gene&quot;: &quot;CA6&quot;
+ },
+ &quot;P23443&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000108443&quot;,
+  &quot;gene&quot;: &quot;RPS6KB1&quot;
+ },
+ &quot;P23975&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000103546&quot;,
+  &quot;gene&quot;: &quot;SLC6A2&quot;
+ },
+ &quot;P24557&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000059377&quot;,
+  &quot;gene&quot;: &quot;TBXAS1&quot;
+ },
+ &quot;P24941&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000123374&quot;,
+  &quot;gene&quot;: &quot;CDK2&quot;
+ },
+ &quot;P25021&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000113749&quot;,
+  &quot;gene&quot;: &quot;HRH2&quot;
+ },
+ &quot;P25024&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000163464&quot;,
+  &quot;gene&quot;: &quot;CXCR1&quot;
+ },
+ &quot;P25025&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000180871&quot;,
+  &quot;gene&quot;: &quot;CXCR2&quot;
+ },
+ &quot;P25100&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000171873&quot;,
+  &quot;gene&quot;: &quot;ADRA1D&quot;
+ },
+ &quot;P25101&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000151617&quot;,
+  &quot;gene&quot;: &quot;EDNRA&quot;
+ },
+ &quot;P25103&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000115353&quot;,
+  &quot;gene&quot;: &quot;TACR1&quot;
+ },
+ &quot;P25105&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000169403&quot;,
+  &quot;gene&quot;: &quot;PTAFR&quot;
+ },
+ &quot;P25929&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000164128&quot;,
+  &quot;gene&quot;: &quot;NPY1R&quot;
+ },
+ &quot;P27338&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000069535&quot;,
+  &quot;gene&quot;: &quot;MAOB&quot;
+ },
+ &quot;P27361&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000102882&quot;,
+  &quot;gene&quot;: &quot;MAPK3&quot;
+ },
+ &quot;P27487&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000197635&quot;,
+  &quot;gene&quot;: &quot;DPP4&quot;
+ },
+ &quot;P27695&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000100823&quot;,
+  &quot;gene&quot;: &quot;APEX1&quot;
+ },
+ &quot;P27815&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000065989&quot;,
+  &quot;gene&quot;: &quot;PDE4A&quot;
+ },
+ &quot;P27986&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000145675&quot;,
+  &quot;gene&quot;: &quot;PIK3R1&quot;
+ },
+ &quot;P28074&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000100804&quot;,
+  &quot;gene&quot;: &quot;PSMB5&quot;
+ },
+ &quot;P28223&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000102468&quot;,
+  &quot;gene&quot;: &quot;HTR2A&quot;
+ },
+ &quot;P28335&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000147246&quot;,
+  &quot;gene&quot;: &quot;HTR2C&quot;
+ },
+ &quot;P28482&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000100030&quot;,
+  &quot;gene&quot;: &quot;MAPK1&quot;
+ },
+ &quot;P28845&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000117594&quot;,
+  &quot;gene&quot;: &quot;HSD11B1&quot;
+ },
+ &quot;P28907&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000004468&quot;,
+  &quot;gene&quot;: &quot;CD38&quot;
+ },
+ &quot;P29274&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000128271&quot;,
+  &quot;gene&quot;: &quot;ADORA2A&quot;
+ },
+ &quot;P29466&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000137752&quot;,
+  &quot;gene&quot;: &quot;CASP1&quot;
+ },
+ &quot;P30411&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000168398&quot;,
+  &quot;gene&quot;: &quot;BDKRB2&quot;
+ },
+ &quot;P30542&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000163485&quot;,
+  &quot;gene&quot;: &quot;ADORA1&quot;
+ },
+ &quot;P30988&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000004948&quot;,
+  &quot;gene&quot;: &quot;CALCR&quot;
+ },
+ &quot;P31645&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000108576&quot;,
+  &quot;gene&quot;: &quot;SLC6A4&quot;
+ },
+ &quot;P31749&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000142208&quot;,
+  &quot;gene&quot;: &quot;AKT1&quot;
+ },
+ &quot;P32238&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000163394&quot;,
+  &quot;gene&quot;: &quot;CCKAR&quot;
+ },
+ &quot;P32241&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000114812&quot;,
+  &quot;gene&quot;: &quot;VIPR1&quot;
+ },
+ &quot;P32245&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000166603&quot;,
+  &quot;gene&quot;: &quot;MC4R&quot;
+ },
+ &quot;P33032&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000176136&quot;,
+  &quot;gene&quot;: &quot;MC5R&quot;
+ },
+ &quot;P33527&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000103222&quot;,
+  &quot;gene&quot;: &quot;ABCC1&quot;
+ },
+ &quot;P34969&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000148680&quot;,
+  &quot;gene&quot;: &quot;HTR7&quot;
+ },
+ &quot;P35218&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000174990&quot;,
+  &quot;gene&quot;: &quot;CA5A&quot;
+ },
+ &quot;P35236&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000143851&quot;,
+  &quot;gene&quot;: &quot;PTPN7&quot;
+ },
+ &quot;P35348&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000120907&quot;,
+  &quot;gene&quot;: &quot;ADRA1A&quot;
+ },
+ &quot;P35354&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000073756&quot;,
+  &quot;gene&quot;: &quot;PTGS2&quot;
+ },
+ &quot;P35367&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000196639&quot;,
+  &quot;gene&quot;: &quot;HRH1&quot;
+ },
+ &quot;P35372&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000112038&quot;,
+  &quot;gene&quot;: &quot;OPRM1&quot;
+ },
+ &quot;P35462&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000151577&quot;,
+  &quot;gene&quot;: &quot;DRD3&quot;
+ },
+ &quot;P35610&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000057252&quot;,
+  &quot;gene&quot;: &quot;SOAT1&quot;
+ },
+ &quot;P35869&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000106546&quot;,
+  &quot;gene&quot;: &quot;AHR&quot;
+ },
+ &quot;P35968&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000128052&quot;,
+  &quot;gene&quot;: &quot;KDR&quot;
+ },
+ &quot;P37059&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000086696&quot;,
+  &quot;gene&quot;: &quot;HSD17B2&quot;
+ },
+ &quot;P37231&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000132170&quot;,
+  &quot;gene&quot;: &quot;PPARG&quot;
+ },
+ &quot;P37288&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000166148&quot;,
+  &quot;gene&quot;: &quot;AVPR1A&quot;
+ },
+ &quot;P37840&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000145335&quot;,
+  &quot;gene&quot;: &quot;SNCA&quot;
+ },
+ &quot;P41143&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000116329&quot;,
+  &quot;gene&quot;: &quot;OPRD1&quot;
+ },
+ &quot;P41145&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000082556&quot;,
+  &quot;gene&quot;: &quot;OPRK1&quot;
+ },
+ &quot;P41595&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000135914&quot;,
+  &quot;gene&quot;: &quot;HTR2B&quot;
+ },
+ &quot;P41597&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000121807&quot;,
+  &quot;gene&quot;: &quot;CCR2&quot;
+ },
+ &quot;P41968&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000124089&quot;,
+  &quot;gene&quot;: &quot;MC3R&quot;
+ },
+ &quot;P42226&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000166888&quot;,
+  &quot;gene&quot;: &quot;STAT6&quot;
+ },
+ &quot;P42345&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000198793&quot;,
+  &quot;gene&quot;: &quot;MTOR&quot;
+ },
+ &quot;P42858&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000197386&quot;,
+  &quot;gene&quot;: &quot;HTT&quot;
+ },
+ &quot;P43166&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000168748&quot;,
+  &quot;gene&quot;: &quot;CA7&quot;
+ },
+ &quot;P43220&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000112164&quot;,
+  &quot;gene&quot;: &quot;GLP1R&quot;
+ },
+ &quot;P45983&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000107643&quot;,
+  &quot;gene&quot;: &quot;MAPK8&quot;
+ },
+ &quot;P46063&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000004700&quot;,
+  &quot;gene&quot;: &quot;RECQL&quot;
+ },
+ &quot;P47870&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000145864&quot;,
+  &quot;gene&quot;: &quot;GABRB2&quot;
+ },
+ &quot;P47989&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000158125&quot;,
+  &quot;gene&quot;: &quot;XDH&quot;
+ },
+ &quot;P48147&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000085377&quot;,
+  &quot;gene&quot;: &quot;PREP&quot;
+ },
+ &quot;P48547&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000129159&quot;,
+  &quot;gene&quot;: &quot;KCNC1&quot;
+ },
+ &quot;P49137&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000162889&quot;,
+  &quot;gene&quot;: &quot;MAPKAPK2&quot;
+ },
+ &quot;P49146&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000185149&quot;,
+  &quot;gene&quot;: &quot;NPY2R&quot;
+ },
+ &quot;P49798&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000117152&quot;,
+  &quot;gene&quot;: &quot;RGS4&quot;
+ },
+ &quot;P49840&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000105723&quot;,
+  &quot;gene&quot;: &quot;GSK3A&quot;
+ },
+ &quot;P49841&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000082701&quot;,
+  &quot;gene&quot;: &quot;GSK3B&quot;
+ },
+ &quot;P50052&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000180772&quot;,
+  &quot;gene&quot;: &quot;AGTR2&quot;
+ },
+ &quot;P50406&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000158748&quot;,
+  &quot;gene&quot;: &quot;HTR6&quot;
+ },
+ &quot;P51151&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000123595&quot;,
+  &quot;gene&quot;: &quot;RAB9A&quot;
+ },
+ &quot;P51449&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000143365&quot;,
+  &quot;gene&quot;: &quot;RORC&quot;
+ },
+ &quot;P51452&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000108861&quot;,
+  &quot;gene&quot;: &quot;DUSP3&quot;
+ },
+ &quot;P51570&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000108479&quot;,
+  &quot;gene&quot;: &quot;GALK1&quot;
+ },
+ &quot;P51679&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000183813&quot;,
+  &quot;gene&quot;: &quot;CCR4&quot;
+ },
+ &quot;P51681&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000160791&quot;,
+  &quot;gene&quot;: &quot;CCR5&quot;
+ },
+ &quot;P53350&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000166851&quot;,
+  &quot;gene&quot;: &quot;PLK1&quot;
+ },
+ &quot;P53778&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000188130&quot;,
+  &quot;gene&quot;: &quot;MAPK12&quot;
+ },
+ &quot;P54132&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000197299&quot;,
+  &quot;gene&quot;: &quot;BLM&quot;
+ },
+ &quot;P55789&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000127554&quot;,
+  &quot;gene&quot;: &quot;GFER&quot;
+ },
+ &quot;P56817&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000186318&quot;,
+  &quot;gene&quot;: &quot;BACE1&quot;
+ },
+ &quot;P58335&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000163297&quot;,
+  &quot;gene&quot;: &quot;ANTXR2&quot;
+ },
+ &quot;P59534&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000236398&quot;,
+  &quot;gene&quot;: &quot;TAS2R39&quot;
+ },
+ &quot;P63092&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000087460&quot;,
+  &quot;gene&quot;: &quot;GNAS&quot;
+ },
+ &quot;P68400&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000101266&quot;,
+  &quot;gene&quot;: &quot;CSNK2A1&quot;
+ },
+ &quot;P69905&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000188536&quot;,
+  &quot;gene&quot;: &quot;HBA1&quot;
+ },
+ &quot;P78536&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000151694&quot;,
+  &quot;gene&quot;: &quot;ADAM17&quot;
+ },
+ &quot;P80365&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000176387&quot;,
+  &quot;gene&quot;: &quot;HSD11B2&quot;
+ },
+ &quot;P83916&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000108468&quot;,
+  &quot;gene&quot;: &quot;CBX1&quot;
+ },
+ &quot;P84022&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000166949&quot;,
+  &quot;gene&quot;: &quot;SMAD3&quot;
+ },
+ &quot;Q00534&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000105810&quot;,
+  &quot;gene&quot;: &quot;CDK6&quot;
+ },
+ &quot;Q00535&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000164885&quot;,
+  &quot;gene&quot;: &quot;CDK5&quot;
+ },
+ &quot;Q00613&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000185122&quot;,
+  &quot;gene&quot;: &quot;HSF1&quot;
+ },
+ &quot;Q00796&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000140263&quot;,
+  &quot;gene&quot;: &quot;SORD&quot;
+ },
+ &quot;Q01196&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000159216&quot;,
+  &quot;gene&quot;: &quot;RUNX1&quot;
+ },
+ &quot;Q01453&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000109099&quot;,
+  &quot;gene&quot;: &quot;PMP22&quot;
+ },
+ &quot;Q01959&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000142319&quot;,
+  &quot;gene&quot;: &quot;SLC6A3&quot;
+ },
+ &quot;Q02880&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000077097&quot;,
+  &quot;gene&quot;: &quot;TOP2B&quot;
+ },
+ &quot;Q03164&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000118058&quot;,
+  &quot;gene&quot;: &quot;KMT2A&quot;
+ },
+ &quot;Q03181&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000112033&quot;,
+  &quot;gene&quot;: &quot;PPARD&quot;
+ },
+ &quot;Q03405&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000011422&quot;,
+  &quot;gene&quot;: &quot;PLAUR&quot;
+ },
+ &quot;Q03431&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000160801&quot;,
+  &quot;gene&quot;: &quot;PTH1R&quot;
+ },
+ &quot;Q04760&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000124767&quot;,
+  &quot;gene&quot;: &quot;GLO1&quot;
+ },
+ &quot;Q07817&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000171552&quot;,
+  &quot;gene&quot;: &quot;BCL2L1&quot;
+ },
+ &quot;Q07869&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000186951&quot;,
+  &quot;gene&quot;: &quot;PPARA&quot;
+ },
+ &quot;Q08209&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000138814&quot;,
+  &quot;gene&quot;: &quot;PPP3CA&quot;
+ },
+ &quot;Q09470&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000111262&quot;,
+  &quot;gene&quot;: &quot;KCNA1&quot;
+ },
+ &quot;Q10471&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000143641&quot;,
+  &quot;gene&quot;: &quot;GALNT2&quot;
+ },
+ &quot;Q11130&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000180549&quot;,
+  &quot;gene&quot;: &quot;FUT7&quot;
+ },
+ &quot;Q12809&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000055118&quot;,
+  &quot;gene&quot;: &quot;KCNH2&quot;
+ },
+ &quot;Q13093&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000146070&quot;,
+  &quot;gene&quot;: &quot;PLA2G7&quot;
+ },
+ &quot;Q13148&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000120948&quot;,
+  &quot;gene&quot;: &quot;TARDBP&quot;
+ },
+ &quot;Q13526&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000127445&quot;,
+  &quot;gene&quot;: &quot;PIN1&quot;
+ },
+ &quot;Q14432&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000172572&quot;,
+  &quot;gene&quot;: &quot;PDE3A&quot;
+ },
+ &quot;Q14974&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000108424&quot;,
+  &quot;gene&quot;: &quot;KPNB1&quot;
+ },
+ &quot;Q15118&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000152256&quot;,
+  &quot;gene&quot;: &quot;PDK1&quot;
+ },
+ &quot;Q15759&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000185386&quot;,
+  &quot;gene&quot;: &quot;MAPK11&quot;
+ },
+ &quot;Q16236&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000116044&quot;,
+  &quot;gene&quot;: &quot;NFE2L2&quot;
+ },
+ &quot;Q16539&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000112062&quot;,
+  &quot;gene&quot;: &quot;MAPK14&quot;
+ },
+ &quot;Q16637&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000172062&quot;,
+  &quot;gene&quot;: &quot;SMN1&quot;
+ },
+ &quot;Q16665&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000100644&quot;,
+  &quot;gene&quot;: &quot;HIF1A&quot;
+ },
+ &quot;Q16790&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000107159&quot;,
+  &quot;gene&quot;: &quot;CA9&quot;
+ },
+ &quot;Q6W5P4&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000187258&quot;,
+  &quot;gene&quot;: &quot;NPSR1&quot;
+ },
+ &quot;Q86VL8&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000180638&quot;,
+  &quot;gene&quot;: &quot;SLC47A2&quot;
+ },
+ &quot;Q8IUX4&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000128394&quot;,
+  &quot;gene&quot;: &quot;APOBEC3F&quot;
+ },
+ &quot;Q8IW41&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000089022&quot;,
+  &quot;gene&quot;: &quot;MAPKAPK5&quot;
+ },
+ &quot;Q8IXJ6&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000068903&quot;,
+  &quot;gene&quot;: &quot;SIRT2&quot;
+ },
+ &quot;Q8N1Q1&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000185015&quot;,
+  &quot;gene&quot;: &quot;CA13&quot;
+ },
+ &quot;Q92731&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000140009&quot;,
+  &quot;gene&quot;: &quot;ESR2&quot;
+ },
+ &quot;Q92830&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000108773&quot;,
+  &quot;gene&quot;: &quot;KAT2A&quot;
+ },
+ &quot;Q92887&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000023839&quot;,
+  &quot;gene&quot;: &quot;ABCC2&quot;
+ },
+ &quot;Q96EB6&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000096717&quot;,
+  &quot;gene&quot;: &quot;SIRT1&quot;
+ },
+ &quot;Q96FL8&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000142494&quot;,
+  &quot;gene&quot;: &quot;SLC47A1&quot;
+ },
+ &quot;Q96KQ7&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000204371&quot;,
+  &quot;gene&quot;: &quot;EHMT2&quot;
+ },
+ &quot;Q96QE3&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000176208&quot;,
+  &quot;gene&quot;: &quot;ATAD5&quot;
+ },
+ &quot;Q96RI1&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000012504&quot;,
+  &quot;gene&quot;: &quot;NR1H4&quot;
+ },
+ &quot;Q99549&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000196199&quot;,
+  &quot;gene&quot;: &quot;MPHOSPH8&quot;
+ },
+ &quot;Q99700&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000204842&quot;,
+  &quot;gene&quot;: &quot;ATXN2&quot;
+ },
+ &quot;Q99714&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000072506&quot;,
+  &quot;gene&quot;: &quot;HSD17B10&quot;
+ },
+ &quot;Q99720&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000147955&quot;,
+  &quot;gene&quot;: &quot;SIGMAR1&quot;
+ },
+ &quot;Q99895&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000162438&quot;,
+  &quot;gene&quot;: &quot;CTRC&quot;
+ },
+ &quot;Q9NPD5&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000111700&quot;,
+  &quot;gene&quot;: &quot;SLCO1B3&quot;
+ },
+ &quot;Q9NPH5&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000086991&quot;,
+  &quot;gene&quot;: &quot;NOX4&quot;
+ },
+ &quot;Q9NR56&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000152601&quot;,
+  &quot;gene&quot;: &quot;MBNL1&quot;
+ },
+ &quot;Q9NTG7&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000142082&quot;,
+  &quot;gene&quot;: &quot;SIRT3&quot;
+ },
+ &quot;Q9NUW8&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000042088&quot;,
+  &quot;gene&quot;: &quot;TDP1&quot;
+ },
+ &quot;Q9NWT6&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000166135&quot;,
+  &quot;gene&quot;: &quot;HIF1AN&quot;
+ },
+ &quot;Q9NZ45&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000122873&quot;,
+  &quot;gene&quot;: &quot;CISD1&quot;
+ },
+ &quot;Q9UBN7&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000094631&quot;,
+  &quot;gene&quot;: &quot;HDAC6&quot;
+ },
+ &quot;Q9UBT6&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000122008&quot;,
+  &quot;gene&quot;: &quot;POLK&quot;
+ },
+ &quot;Q9UIF8&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000123636&quot;,
+  &quot;gene&quot;: &quot;BAZ2B&quot;
+ },
+ &quot;Q9ULX7&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000118298&quot;,
+  &quot;gene&quot;: &quot;CA14&quot;
+ },
+ &quot;Q9UNA4&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000101751&quot;,
+  &quot;gene&quot;: &quot;POLI&quot;
+ },
+ &quot;Q9Y253&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000170734&quot;,
+  &quot;gene&quot;: &quot;POLH&quot;
+ },
+ &quot;Q9Y271&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000173198&quot;,
+  &quot;gene&quot;: &quot;CYSLTR1&quot;
+ },
+ &quot;Q9Y2D0&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000169239&quot;,
+  &quot;gene&quot;: &quot;CA5B&quot;
+ },
+ &quot;Q9Y3R4&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000115488&quot;,
+  &quot;gene&quot;: &quot;NEU2&quot;
+ },
+ &quot;Q9Y3Z3&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000101347&quot;,
+  &quot;gene&quot;: &quot;SAMHD1&quot;
+ },
+ &quot;Q9Y5N1&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000101180&quot;,
+  &quot;gene&quot;: &quot;HRH3&quot;
+ },
+ &quot;Q9Y6L6&quot;: {
+  &quot;ensembl&quot;: &quot;ENSG00000134538&quot;,
+  &quot;gene&quot;: &quot;SLCO1B1&quot;
+ }
+}</pre></main>
+
+</body>
+</html>

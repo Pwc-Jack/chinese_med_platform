@@ -1,0 +1,1978 @@
+{
+  "batch": 4,
+  "run": "A",
+  "session_id": "20260714_ad-pathogenesis-batch",
+  "date": "2026-07-14",
+  "sources": {
+    "chembl": {
+      "status": "success",
+      "api": "ebi.ac.uk/chembl/api/data",
+      "ad_indication_drug_count": 199
+    },
+    "patents_lens": {
+      "status": "unavailable",
+      "reason": "The Lens API requires a token not present in this environment — same limitation as prior AD (20260630) and acne (20260708) sessions."
+    },
+    "patents_proxy": {
+      "status": "fallback_applied",
+      "method": "ChEMBL max_phase used as competitive-crowding proxy (established fallback strategy from prior sessions): higher max_phase = more mature competitive activity = proxy for patent crowding on D6"
+    }
+  },
+  "competitive": {
+    "FLG": {
+      "chembl_id": "CHEMBL5724685",
+      "max_phase": 0,
+      "max_phase_ad": 0,
+      "n_drugs": 0,
+      "n_ad_drugs": 0
+    },
+    "IL13": {
+      "chembl_id": "CHEMBL3580486",
+      "max_phase": 4,
+      "max_phase_ad": 4,
+      "n_drugs": 7,
+      "n_ad_drugs": 2
+    },
+    "NR3C1": {
+      "chembl_id": "CHEMBL2034",
+      "max_phase": 4,
+      "max_phase_ad": 4,
+      "n_drugs": 75,
+      "n_ad_drugs": 26
+    },
+    "IL4R": {
+      "chembl_id": "CHEMBL3580490",
+      "max_phase": 4,
+      "max_phase_ad": 4,
+      "n_drugs": 1,
+      "n_ad_drugs": 1
+    },
+    "FKBP1A": {
+      "chembl_id": "CHEMBL1902",
+      "max_phase": 4,
+      "max_phase_ad": 4,
+      "n_drugs": 7,
+      "n_ad_drugs": 2
+    },
+    "PDE4D": {
+      "chembl_id": "CHEMBL288",
+      "max_phase": 3,
+      "max_phase_ad": 0,
+      "n_drugs": 1,
+      "n_ad_drugs": 0
+    },
+    "PDE4A": {
+      "chembl_id": "CHEMBL254",
+      "max_phase": 0,
+      "max_phase_ad": 0,
+      "n_drugs": 0,
+      "n_ad_drugs": 0
+    },
+    "JAK1": {
+      "chembl_id": "CHEMBL2835",
+      "max_phase": 4,
+      "max_phase_ad": 4,
+      "n_drugs": 17,
+      "n_ad_drugs": 4
+    },
+    "PDE4B": {
+      "chembl_id": "CHEMBL275",
+      "max_phase": 0,
+      "max_phase_ad": 0,
+      "n_drugs": 0,
+      "n_ad_drugs": 0
+    },
+    "PDE4C": {
+      "chembl_id": "CHEMBL291",
+      "max_phase": 0,
+      "max_phase_ad": 0,
+      "n_drugs": 0,
+      "n_ad_drugs": 0
+    },
+    "HRH1": {
+      "chembl_id": "CHEMBL231",
+      "max_phase": 4,
+      "max_phase_ad": 4,
+      "n_drugs": 72,
+      "n_ad_drugs": 4
+    },
+    "JAK2": {
+      "chembl_id": "CHEMBL2971",
+      "max_phase": 4,
+      "max_phase_ad": 4,
+      "n_drugs": 23,
+      "n_ad_drugs": 2
+    },
+    "TYK2": {
+      "chembl_id": "CHEMBL3553",
+      "max_phase": 4,
+      "max_phase_ad": 3,
+      "n_drugs": 8,
+      "n_ad_drugs": 1
+    },
+    "JAK3": {
+      "chembl_id": "CHEMBL2148",
+      "max_phase": 4,
+      "max_phase_ad": 0,
+      "n_drugs": 13,
+      "n_ad_drugs": 0
+    },
+    "IL6R": {
+      "chembl_id": "CHEMBL2364155",
+      "max_phase": 4,
+      "max_phase_ad": 0,
+      "n_drugs": 4,
+      "n_ad_drugs": 0
+    },
+    "IL7R": {
+      "chembl_id": null,
+      "max_phase": 0,
+      "max_phase_ad": 0,
+      "n_drugs": 0,
+      "n_ad_drugs": 0
+    },
+    "IL31RA": {
+      "chembl_id": "CHEMBL4630894",
+      "max_phase": 4,
+      "max_phase_ad": 4,
+      "n_drugs": 1,
+      "n_ad_drugs": 1
+    },
+    "IL22": {
+      "chembl_id": "CHEMBL3712915",
+      "max_phase": 2,
+      "max_phase_ad": 2,
+      "n_drugs": 1,
+      "n_ad_drugs": 1
+    },
+    "CYP24A1": {
+      "chembl_id": "CHEMBL4521",
+      "max_phase": 0,
+      "max_phase_ad": 0,
+      "n_drugs": 0,
+      "n_ad_drugs": 0
+    },
+    "TNFSF4": {
+      "chembl_id": "CHEMBL3712900",
+      "max_phase": 3,
+      "max_phase_ad": 3,
+      "n_drugs": 2,
+      "n_ad_drugs": 1
+    },
+    "AHR": {
+      "chembl_id": "CHEMBL3201",
+      "max_phase": 4,
+      "max_phase_ad": 4,
+      "n_drugs": 1,
+      "n_ad_drugs": 1
+    },
+    "TESPA1": {
+      "chembl_id": null,
+      "max_phase": 0,
+      "max_phase_ad": 0,
+      "n_drugs": 0,
+      "n_ad_drugs": 0
+    },
+    "DOK2": {
+      "chembl_id": null,
+      "max_phase": 0,
+      "max_phase_ad": 0,
+      "n_drugs": 0,
+      "n_ad_drugs": 0
+    },
+    "NLRP10": {
+      "chembl_id": null,
+      "max_phase": 0,
+      "max_phase_ad": 0,
+      "n_drugs": 0,
+      "n_ad_drugs": 0
+    },
+    "PRKCQ": {
+      "chembl_id": "CHEMBL3920",
+      "max_phase": 0,
+      "max_phase_ad": 0,
+      "n_drugs": 0,
+      "n_ad_drugs": 0
+    },
+    "SERPINB7": {
+      "chembl_id": null,
+      "max_phase": 0,
+      "max_phase_ad": 0,
+      "n_drugs": 0,
+      "n_ad_drugs": 0
+    },
+    "SATB1": {
+      "chembl_id": null,
+      "max_phase": 0,
+      "max_phase_ad": 0,
+      "n_drugs": 0,
+      "n_ad_drugs": 0
+    },
+    "BACH2": {
+      "chembl_id": "CHEMBL5069364",
+      "max_phase": 0,
+      "max_phase_ad": 0,
+      "n_drugs": 0,
+      "n_ad_drugs": 0
+    },
+    "SLC6A2": {
+      "chembl_id": "CHEMBL222",
+      "max_phase": 4,
+      "max_phase_ad": 4,
+      "n_drugs": 65,
+      "n_ad_drugs": 2
+    },
+    "CREB5": {
+      "chembl_id": null,
+      "max_phase": 0,
+      "max_phase_ad": 0,
+      "n_drugs": 0,
+      "n_ad_drugs": 0
+    },
+    "TAGAP": {
+      "chembl_id": null,
+      "max_phase": 0,
+      "max_phase_ad": 0,
+      "n_drugs": 0,
+      "n_ad_drugs": 0
+    },
+    "MMP12": {
+      "chembl_id": "CHEMBL4393",
+      "max_phase": 3,
+      "max_phase_ad": 0,
+      "n_drugs": 3,
+      "n_ad_drugs": 0
+    },
+    "FOXP1": {
+      "chembl_id": null,
+      "max_phase": 0,
+      "max_phase_ad": 0,
+      "n_drugs": 0,
+      "n_ad_drugs": 0
+    },
+    "PRR5L": {
+      "chembl_id": null,
+      "max_phase": 0,
+      "max_phase_ad": 0,
+      "n_drugs": 0,
+      "n_ad_drugs": 0
+    },
+    "ZNF652": {
+      "chembl_id": null,
+      "max_phase": 0,
+      "max_phase_ad": 0,
+      "n_drugs": 0,
+      "n_ad_drugs": 0
+    },
+    "TRAF3": {
+      "chembl_id": "CHEMBL4523586",
+      "max_phase": 3,
+      "max_phase_ad": 0,
+      "n_drugs": 1,
+      "n_ad_drugs": 0
+    },
+    "ZNF217": {
+      "chembl_id": null,
+      "max_phase": 0,
+      "max_phase_ad": 0,
+      "n_drugs": 0,
+      "n_ad_drugs": 0
+    },
+    "IL18RAP": {
+      "chembl_id": "CHEMBL4804253",
+      "max_phase": 2,
+      "max_phase_ad": 0,
+      "n_drugs": 1,
+      "n_ad_drugs": 0
+    },
+    "BLTP1": {
+      "chembl_id": null,
+      "max_phase": 0,
+      "max_phase_ad": 0,
+      "n_drugs": 0,
+      "n_ad_drugs": 0
+    },
+    "CCDC80": {
+      "chembl_id": null,
+      "max_phase": 0,
+      "max_phase_ad": 0,
+      "n_drugs": 0,
+      "n_ad_drugs": 0
+    },
+    "D2HGDH": {
+      "chembl_id": null,
+      "max_phase": 0,
+      "max_phase_ad": 0,
+      "n_drugs": 0,
+      "n_ad_drugs": 0
+    },
+    "ADO": {
+      "chembl_id": null,
+      "max_phase": 0,
+      "max_phase_ad": 0,
+      "n_drugs": 0,
+      "n_ad_drugs": 0
+    },
+    "ETS1": {
+      "chembl_id": "CHEMBL2169736",
+      "max_phase": 0,
+      "max_phase_ad": 0,
+      "n_drugs": 0,
+      "n_ad_drugs": 0
+    },
+    "IL1RL1": {
+      "chembl_id": "CHEMBL4804256",
+      "max_phase": 3,
+      "max_phase_ad": 3,
+      "n_drugs": 1,
+      "n_ad_drugs": 1
+    },
+    "ACOXL": {
+      "chembl_id": null,
+      "max_phase": 0,
+      "max_phase_ad": 0,
+      "n_drugs": 0,
+      "n_ad_drugs": 0
+    },
+    "IL18R1": {
+      "chembl_id": "CHEMBL4804253",
+      "max_phase": 2,
+      "max_phase_ad": 0,
+      "n_drugs": 1,
+      "n_ad_drugs": 0
+    },
+    "INPP5D": {
+      "chembl_id": "CHEMBL1781870",
+      "max_phase": 3,
+      "max_phase_ad": 3,
+      "n_drugs": 1,
+      "n_ad_drugs": 1
+    },
+    "BHLHE40": {
+      "chembl_id": null,
+      "max_phase": 0,
+      "max_phase_ad": 0,
+      "n_drugs": 0,
+      "n_ad_drugs": 0
+    },
+    "NFILZ": {
+      "chembl_id": null,
+      "max_phase": 0,
+      "max_phase_ad": 0,
+      "n_drugs": 0,
+      "n_ad_drugs": 0
+    },
+    "AGO2": {
+      "chembl_id": "CHEMBL4680043",
+      "max_phase": 0,
+      "max_phase_ad": 0,
+      "n_drugs": 0,
+      "n_ad_drugs": 0
+    },
+    "IL2RA": {
+      "chembl_id": "CHEMBL1778",
+      "max_phase": 3,
+      "max_phase_ad": 0,
+      "n_drugs": 4,
+      "n_ad_drugs": 0
+    },
+    "CSF2RB": {
+      "chembl_id": "CHEMBL4804252",
+      "max_phase": 2,
+      "max_phase_ad": 0,
+      "n_drugs": 1,
+      "n_ad_drugs": 0
+    },
+    "GLB1": {
+      "chembl_id": "CHEMBL2522",
+      "max_phase": 0,
+      "max_phase_ad": 0,
+      "n_drugs": 0,
+      "n_ad_drugs": 0
+    },
+    "TNFRSF4": {
+      "chembl_id": "CHEMBL3989383",
+      "max_phase": 3,
+      "max_phase_ad": 3,
+      "n_drugs": 5,
+      "n_ad_drugs": 2
+    },
+    "TNFSF18": {
+      "chembl_id": null,
+      "max_phase": 0,
+      "max_phase_ad": 0,
+      "n_drugs": 0,
+      "n_ad_drugs": 0
+    },
+    "CD200R1": {
+      "chembl_id": null,
+      "max_phase": 0,
+      "max_phase_ad": 0,
+      "n_drugs": 0,
+      "n_ad_drugs": 0
+    },
+    "FOSL2": {
+      "chembl_id": null,
+      "max_phase": 0,
+      "max_phase_ad": 0,
+      "n_drugs": 0,
+      "n_ad_drugs": 0
+    },
+    "ARRDC1": {
+      "chembl_id": null,
+      "max_phase": 0,
+      "max_phase_ad": 0,
+      "n_drugs": 0,
+      "n_ad_drugs": 0
+    },
+    "PLXNC1": {
+      "chembl_id": null,
+      "max_phase": 0,
+      "max_phase_ad": 0,
+      "n_drugs": 0,
+      "n_ad_drugs": 0
+    },
+    "KDELR2": {
+      "chembl_id": "CHEMBL6066915",
+      "max_phase": 0,
+      "max_phase_ad": 0,
+      "n_drugs": 0,
+      "n_ad_drugs": 0
+    },
+    "TNFRSF6B": {
+      "chembl_id": null,
+      "max_phase": 0,
+      "max_phase_ad": 0,
+      "n_drugs": 0,
+      "n_ad_drugs": 0
+    },
+    "SLC7A10": {
+      "chembl_id": null,
+      "max_phase": 0,
+      "max_phase_ad": 0,
+      "n_drugs": 0,
+      "n_ad_drugs": 0
+    },
+    "RXRA": {
+      "chembl_id": "CHEMBL2061",
+      "max_phase": 4,
+      "max_phase_ad": 0,
+      "n_drugs": 2,
+      "n_ad_drugs": 0
+    },
+    "RUNX3": {
+      "chembl_id": null,
+      "max_phase": 0,
+      "max_phase_ad": 0,
+      "n_drugs": 0,
+      "n_ad_drugs": 0
+    },
+    "AFF1": {
+      "chembl_id": "CHEMBL5724736",
+      "max_phase": 0,
+      "max_phase_ad": 0,
+      "n_drugs": 0,
+      "n_ad_drugs": 0
+    },
+    "RXRB": {
+      "chembl_id": "CHEMBL1870",
+      "max_phase": 0,
+      "max_phase_ad": 0,
+      "n_drugs": 0,
+      "n_ad_drugs": 0
+    },
+    "RARA": {
+      "chembl_id": "CHEMBL2055",
+      "max_phase": 4,
+      "max_phase_ad": 0,
+      "n_drugs": 2,
+      "n_ad_drugs": 0
+    },
+    "RARG": {
+      "chembl_id": "CHEMBL2003",
+      "max_phase": 4,
+      "max_phase_ad": 0,
+      "n_drugs": 2,
+      "n_ad_drugs": 0
+    },
+    "RXRG": {
+      "chembl_id": "CHEMBL2004",
+      "max_phase": 0,
+      "max_phase_ad": 0,
+      "n_drugs": 0,
+      "n_ad_drugs": 0
+    },
+    "RARB": {
+      "chembl_id": "CHEMBL2008",
+      "max_phase": 4,
+      "max_phase_ad": 0,
+      "n_drugs": 1,
+      "n_ad_drugs": 0
+    },
+    "ACTL9": {
+      "chembl_id": null,
+      "max_phase": 0,
+      "max_phase_ad": 0,
+      "n_drugs": 0,
+      "n_ad_drugs": 0
+    },
+    "HRNR": {
+      "chembl_id": "CHEMBL5724652",
+      "max_phase": 0,
+      "max_phase_ad": 0,
+      "n_drugs": 0,
+      "n_ad_drugs": 0
+    },
+    "CHRM3": {
+      "chembl_id": "CHEMBL245",
+      "max_phase": 4,
+      "max_phase_ad": 4,
+      "n_drugs": 45,
+      "n_ad_drugs": 1
+    },
+    "DSC1": {
+      "chembl_id": "CHEMBL5724910",
+      "max_phase": 0,
+      "max_phase_ad": 0,
+      "n_drugs": 0,
+      "n_ad_drugs": 0
+    },
+    "TNFRSF11A": {
+      "chembl_id": null,
+      "max_phase": 0,
+      "max_phase_ad": 0,
+      "n_drugs": 0,
+      "n_ad_drugs": 0
+    },
+    "PPIA": {
+      "chembl_id": "CHEMBL1949",
+      "max_phase": 4,
+      "max_phase_ad": 4,
+      "n_drugs": 3,
+      "n_ad_drugs": 1
+    },
+    "PDCD1": {
+      "chembl_id": "CHEMBL3307223",
+      "max_phase": 4,
+      "max_phase_ad": 0,
+      "n_drugs": 26,
+      "n_ad_drugs": 0
+    },
+    "CARD11": {
+      "chembl_id": null,
+      "max_phase": 0,
+      "max_phase_ad": 0,
+      "n_drugs": 0,
+      "n_ad_drugs": 0
+    },
+    "TACR1": {
+      "chembl_id": "CHEMBL249",
+      "max_phase": 4,
+      "max_phase_ad": 3,
+      "n_drugs": 16,
+      "n_ad_drugs": 2
+    },
+    "AHI1": {
+      "chembl_id": null,
+      "max_phase": 0,
+      "max_phase_ad": 0,
+      "n_drugs": 0,
+      "n_ad_drugs": 0
+    }
+  },
+  "safety_tractability": {
+    "FLG": {
+      "n_safety": 0,
+      "sm_tractable": false,
+      "ab_tractable": true
+    },
+    "IL13": {
+      "n_safety": 1,
+      "sm_tractable": true,
+      "ab_tractable": true
+    },
+    "NR3C1": {
+      "n_safety": 42,
+      "sm_tractable": true,
+      "ab_tractable": false
+    },
+    "IL4R": {
+      "n_safety": 0,
+      "sm_tractable": false,
+      "ab_tractable": true
+    },
+    "FKBP1A": {
+      "n_safety": 0,
+      "sm_tractable": true,
+      "ab_tractable": true
+    },
+    "PDE4D": {
+      "n_safety": 6,
+      "sm_tractable": true,
+      "ab_tractable": true
+    },
+    "PDE4A": {
+      "n_safety": 1,
+      "sm_tractable": true,
+      "ab_tractable": true
+    },
+    "JAK1": {
+      "n_safety": 0,
+      "sm_tractable": true,
+      "ab_tractable": true
+    },
+    "PDE4B": {
+      "n_safety": 1,
+      "sm_tractable": true,
+      "ab_tractable": true
+    },
+    "PDE4C": {
+      "n_safety": 0,
+      "sm_tractable": true,
+      "ab_tractable": false
+    },
+    "HRH1": {
+      "n_safety": 34,
+      "sm_tractable": true,
+      "ab_tractable": true
+    },
+    "JAK2": {
+      "n_safety": 2,
+      "sm_tractable": true,
+      "ab_tractable": true
+    },
+    "TYK2": {
+      "n_safety": 0,
+      "sm_tractable": true,
+      "ab_tractable": true
+    },
+    "JAK3": {
+      "n_safety": 0,
+      "sm_tractable": true,
+      "ab_tractable": true
+    },
+    "IL6R": {
+      "n_safety": 1,
+      "sm_tractable": true,
+      "ab_tractable": true
+    },
+    "IL7R": {
+      "n_safety": 0,
+      "sm_tractable": false,
+      "ab_tractable": true
+    },
+    "IL31RA": {
+      "n_safety": 0,
+      "sm_tractable": false,
+      "ab_tractable": true
+    },
+    "IL22": {
+      "n_safety": 0,
+      "sm_tractable": true,
+      "ab_tractable": true
+    },
+    "CYP24A1": {
+      "n_safety": 2,
+      "sm_tractable": true,
+      "ab_tractable": false
+    },
+    "TNFSF4": {
+      "n_safety": 0,
+      "sm_tractable": false,
+      "ab_tractable": true
+    },
+    "AHR": {
+      "n_safety": 6,
+      "sm_tractable": true,
+      "ab_tractable": false
+    },
+    "TESPA1": {
+      "n_safety": 0,
+      "sm_tractable": false,
+      "ab_tractable": false
+    },
+    "DOK2": {
+      "n_safety": 0,
+      "sm_tractable": true,
+      "ab_tractable": true
+    },
+    "NLRP10": {
+      "n_safety": 0,
+      "sm_tractable": false,
+      "ab_tractable": true
+    },
+    "PRKCQ": {
+      "n_safety": 1,
+      "sm_tractable": true,
+      "ab_tractable": true
+    },
+    "SERPINB7": {
+      "n_safety": 0,
+      "sm_tractable": false,
+      "ab_tractable": false
+    },
+    "SATB1": {
+      "n_safety": 0,
+      "sm_tractable": false,
+      "ab_tractable": false
+    },
+    "BACH2": {
+      "n_safety": 0,
+      "sm_tractable": true,
+      "ab_tractable": false
+    },
+    "SLC6A2": {
+      "n_safety": 26,
+      "sm_tractable": true,
+      "ab_tractable": true
+    },
+    "CREB5": {
+      "n_safety": 0,
+      "sm_tractable": false,
+      "ab_tractable": true
+    },
+    "TAGAP": {
+      "n_safety": 0,
+      "sm_tractable": false,
+      "ab_tractable": false
+    },
+    "MMP12": {
+      "n_safety": 0,
+      "sm_tractable": true,
+      "ab_tractable": true
+    },
+    "FOXP1": {
+      "n_safety": 0,
+      "sm_tractable": true,
+      "ab_tractable": false
+    },
+    "PRR5L": {
+      "n_safety": 0,
+      "sm_tractable": false,
+      "ab_tractable": false
+    },
+    "ZNF652": {
+      "n_safety": 0,
+      "sm_tractable": false,
+      "ab_tractable": false
+    },
+    "TRAF3": {
+      "n_safety": 0,
+      "sm_tractable": false,
+      "ab_tractable": false
+    },
+    "ZNF217": {
+      "n_safety": 0,
+      "sm_tractable": true,
+      "ab_tractable": false
+    },
+    "IL18RAP": {
+      "n_safety": 0,
+      "sm_tractable": false,
+      "ab_tractable": true
+    },
+    "BLTP1": {
+      "n_safety": 0,
+      "sm_tractable": false,
+      "ab_tractable": true
+    },
+    "CCDC80": {
+      "n_safety": 0,
+      "sm_tractable": false,
+      "ab_tractable": true
+    },
+    "D2HGDH": {
+      "n_safety": 0,
+      "sm_tractable": true,
+      "ab_tractable": false
+    },
+    "ADO": {
+      "n_safety": 0,
+      "sm_tractable": false,
+      "ab_tractable": false
+    },
+    "ETS1": {
+      "n_safety": 1,
+      "sm_tractable": true,
+      "ab_tractable": false
+    },
+    "IL1RL1": {
+      "n_safety": 0,
+      "sm_tractable": false,
+      "ab_tractable": true
+    },
+    "ACOXL": {
+      "n_safety": 0,
+      "sm_tractable": false,
+      "ab_tractable": false
+    },
+    "IL18R1": {
+      "n_safety": 0,
+      "sm_tractable": false,
+      "ab_tractable": true
+    },
+    "INPP5D": {
+      "n_safety": 0,
+      "sm_tractable": true,
+      "ab_tractable": true
+    },
+    "BHLHE40": {
+      "n_safety": 0,
+      "sm_tractable": false,
+      "ab_tractable": false
+    },
+    "NFILZ": {
+      "n_safety": 0,
+      "sm_tractable": false,
+      "ab_tractable": false
+    },
+    "AGO2": {
+      "n_safety": 0,
+      "sm_tractable": true,
+      "ab_tractable": false
+    },
+    "IL2RA": {
+      "n_safety": 0,
+      "sm_tractable": false,
+      "ab_tractable": true
+    },
+    "CSF2RB": {
+      "n_safety": 0,
+      "sm_tractable": true,
+      "ab_tractable": true
+    },
+    "GLB1": {
+      "n_safety": 0,
+      "sm_tractable": true,
+      "ab_tractable": true
+    },
+    "TNFRSF4": {
+      "n_safety": 0,
+      "sm_tractable": false,
+      "ab_tractable": true
+    },
+    "TNFSF18": {
+      "n_safety": 0,
+      "sm_tractable": true,
+      "ab_tractable": true
+    },
+    "CD200R1": {
+      "n_safety": 0,
+      "sm_tractable": false,
+      "ab_tractable": true
+    },
+    "FOSL2": {
+      "n_safety": 0,
+      "sm_tractable": false,
+      "ab_tractable": false
+    },
+    "ARRDC1": {
+      "n_safety": 0,
+      "sm_tractable": false,
+      "ab_tractable": true
+    },
+    "PLXNC1": {
+      "n_safety": 0,
+      "sm_tractable": true,
+      "ab_tractable": true
+    },
+    "KDELR2": {
+      "n_safety": 0,
+      "sm_tractable": false,
+      "ab_tractable": true
+    },
+    "TNFRSF6B": {
+      "n_safety": 0,
+      "sm_tractable": false,
+      "ab_tractable": true
+    },
+    "SLC7A10": {
+      "n_safety": 0,
+      "sm_tractable": true,
+      "ab_tractable": true
+    },
+    "RXRA": {
+      "n_safety": 4,
+      "sm_tractable": true,
+      "ab_tractable": false
+    },
+    "RUNX3": {
+      "n_safety": 0,
+      "sm_tractable": false,
+      "ab_tractable": false
+    },
+    "AFF1": {
+      "n_safety": 0,
+      "sm_tractable": false,
+      "ab_tractable": false
+    },
+    "RXRB": {
+      "n_safety": 1,
+      "sm_tractable": true,
+      "ab_tractable": false
+    },
+    "RARA": {
+      "n_safety": 3,
+      "sm_tractable": true,
+      "ab_tractable": true
+    },
+    "RARG": {
+      "n_safety": 2,
+      "sm_tractable": true,
+      "ab_tractable": false
+    },
+    "RXRG": {
+      "n_safety": 0,
+      "sm_tractable": true,
+      "ab_tractable": false
+    },
+    "RARB": {
+      "n_safety": 1,
+      "sm_tractable": true,
+      "ab_tractable": false
+    },
+    "ACTL9": {
+      "n_safety": 0,
+      "sm_tractable": false,
+      "ab_tractable": false
+    },
+    "HRNR": {
+      "n_safety": 0,
+      "sm_tractable": false,
+      "ab_tractable": true
+    },
+    "CHRM3": {
+      "n_safety": 40,
+      "sm_tractable": true,
+      "ab_tractable": true
+    },
+    "DSC1": {
+      "n_safety": 0,
+      "sm_tractable": false,
+      "ab_tractable": true
+    },
+    "TNFRSF11A": {
+      "n_safety": 1,
+      "sm_tractable": false,
+      "ab_tractable": true
+    },
+    "PPIA": {
+      "n_safety": 0,
+      "sm_tractable": true,
+      "ab_tractable": true
+    },
+    "PDCD1": {
+      "n_safety": 0,
+      "sm_tractable": true,
+      "ab_tractable": true
+    },
+    "CARD11": {
+      "n_safety": 0,
+      "sm_tractable": false,
+      "ab_tractable": true
+    },
+    "TACR1": {
+      "n_safety": 15,
+      "sm_tractable": true,
+      "ab_tractable": true
+    },
+    "AHI1": {
+      "n_safety": 0,
+      "sm_tractable": false,
+      "ab_tractable": false
+    },
+    "BATF3": {
+      "n_safety": 0,
+      "sm_tractable": false,
+      "ab_tractable": false
+    },
+    "SUOX": {
+      "n_safety": 0,
+      "sm_tractable": true,
+      "ab_tractable": false
+    },
+    "PRORP": {
+      "n_safety": 0,
+      "sm_tractable": true,
+      "ab_tractable": false
+    },
+    "SLC9A4": {
+      "n_safety": 0,
+      "sm_tractable": false,
+      "ab_tractable": true
+    },
+    "RGS14": {
+      "n_safety": 0,
+      "sm_tractable": true,
+      "ab_tractable": true
+    },
+    "IL2": {
+      "n_safety": 0,
+      "sm_tractable": true,
+      "ab_tractable": true
+    },
+    "RPRD2": {
+      "n_safety": 0,
+      "sm_tractable": false,
+      "ab_tractable": false
+    },
+    "TRIB1": {
+      "n_safety": 0,
+      "sm_tractable": false,
+      "ab_tractable": true
+    },
+    "IRF4": {
+      "n_safety": 0,
+      "sm_tractable": false,
+      "ab_tractable": false
+    },
+    "EHMT1": {
+      "n_safety": 0,
+      "sm_tractable": true,
+      "ab_tractable": false
+    },
+    "IL22RA2": {
+      "n_safety": 0,
+      "sm_tractable": false,
+      "ab_tractable": true
+    },
+    "FGF2": {
+      "n_safety": 0,
+      "sm_tractable": true,
+      "ab_tractable": true
+    },
+    "CD207": {
+      "n_safety": 0,
+      "sm_tractable": true,
+      "ab_tractable": true
+    },
+    "GATA3": {
+      "n_safety": 1,
+      "sm_tractable": false,
+      "ab_tractable": false
+    },
+    "CIART": {
+      "n_safety": 0,
+      "sm_tractable": false,
+      "ab_tractable": false
+    },
+    "ANKRD55": {
+      "n_safety": 0,
+      "sm_tractable": false,
+      "ab_tractable": false
+    },
+    "IL3": {
+      "n_safety": 0,
+      "sm_tractable": true,
+      "ab_tractable": true
+    },
+    "PON1": {
+      "n_safety": 4,
+      "sm_tractable": true,
+      "ab_tractable": true
+    },
+    "ZBTB10": {
+      "n_safety": 0,
+      "sm_tractable": false,
+      "ab_tractable": false
+    },
+    "HMSD": {
+      "n_safety": 0,
+      "sm_tractable": false,
+      "ab_tractable": true
+    },
+    "VDR": {
+      "n_safety": 2,
+      "sm_tractable": true,
+      "ab_tractable": false
+    },
+    "OTULINL": {
+      "n_safety": 0,
+      "sm_tractable": false,
+      "ab_tractable": true
+    },
+    "RORC": {
+      "n_safety": 1,
+      "sm_tractable": true,
+      "ab_tractable": false
+    },
+    "IL1RL2": {
+      "n_safety": 0,
+      "sm_tractable": true,
+      "ab_tractable": true
+    },
+    "REL": {
+      "n_safety": 0,
+      "sm_tractable": false,
+      "ab_tractable": false
+    },
+    "DHFR": {
+      "n_safety": 3,
+      "sm_tractable": true,
+      "ab_tractable": false
+    },
+    "TLR1": {
+      "n_safety": 0,
+      "sm_tractable": true,
+      "ab_tractable": true
+    },
+    "PHF19": {
+      "n_safety": 0,
+      "sm_tractable": false,
+      "ab_tractable": false
+    },
+    "GCNT3": {
+      "n_safety": 0,
+      "sm_tractable": false,
+      "ab_tractable": true
+    },
+    "CLEC16A": {
+      "n_safety": 0,
+      "sm_tractable": false,
+      "ab_tractable": true
+    },
+    "MFN2": {
+      "n_safety": 0,
+      "sm_tractable": true,
+      "ab_tractable": true
+    },
+    "ZBTB38": {
+      "n_safety": 0,
+      "sm_tractable": false,
+      "ab_tractable": false
+    },
+    "P4HA2": {
+      "n_safety": 0,
+      "sm_tractable": true,
+      "ab_tractable": true
+    },
+    "IL17A": {
+      "n_safety": 0,
+      "sm_tractable": true,
+      "ab_tractable": true
+    },
+    "PRKRA": {
+      "n_safety": 0,
+      "sm_tractable": false,
+      "ab_tractable": false
+    },
+    "TRPV1": {
+      "n_safety": 1,
+      "sm_tractable": true,
+      "ab_tractable": true
+    },
+    "ID2": {
+      "n_safety": 0,
+      "sm_tractable": false,
+      "ab_tractable": false
+    },
+    "SEPTIN8": {
+      "n_safety": 0,
+      "sm_tractable": true,
+      "ab_tractable": false
+    },
+    "PPP2R3C": {
+      "n_safety": 0,
+      "sm_tractable": false,
+      "ab_tractable": false
+    },
+    "CNR1": {
+      "n_safety": 29,
+      "sm_tractable": true,
+      "ab_tractable": true
+    },
+    "FLG2": {
+      "n_safety": 0,
+      "sm_tractable": false,
+      "ab_tractable": true
+    },
+    "NCF4": {
+      "n_safety": 1,
+      "sm_tractable": true,
+      "ab_tractable": true
+    },
+    "FASLG": {
+      "n_safety": 0,
+      "sm_tractable": false,
+      "ab_tractable": true
+    },
+    "ARFRP1": {
+      "n_safety": 0,
+      "sm_tractable": false,
+      "ab_tractable": false
+    },
+    "RERE": {
+      "n_safety": 0,
+      "sm_tractable": false,
+      "ab_tractable": false
+    },
+    "KIF3A": {
+      "n_safety": 0,
+      "sm_tractable": false,
+      "ab_tractable": false
+    },
+    "C1orf54": {
+      "n_safety": 0,
+      "sm_tractable": false,
+      "ab_tractable": true
+    },
+    "SAMSN1": {
+      "n_safety": 0,
+      "sm_tractable": false,
+      "ab_tractable": true
+    },
+    "HIP1R": {
+      "n_safety": 0,
+      "sm_tractable": false,
+      "ab_tractable": true
+    },
+    "GYG1": {
+      "n_safety": 0,
+      "sm_tractable": true,
+      "ab_tractable": true
+    },
+    "BATF": {
+      "n_safety": 0,
+      "sm_tractable": false,
+      "ab_tractable": false
+    },
+    "CDC42SE2": {
+      "n_safety": 0,
+      "sm_tractable": false,
+      "ab_tractable": true
+    },
+    "NSMCE1": {
+      "n_safety": 0,
+      "sm_tractable": false,
+      "ab_tractable": false
+    },
+    "LRRC43": {
+      "n_safety": 0,
+      "sm_tractable": false,
+      "ab_tractable": false
+    },
+    "ALPK2": {
+      "n_safety": 0,
+      "sm_tractable": false,
+      "ab_tractable": true
+    },
+    "NAA35": {
+      "n_safety": 0,
+      "sm_tractable": true,
+      "ab_tractable": true
+    },
+    "CD247": {
+      "n_safety": 0,
+      "sm_tractable": true,
+      "ab_tractable": true
+    },
+    "TBX21": {
+      "n_safety": 0,
+      "sm_tractable": false,
+      "ab_tractable": false
+    },
+    "GPR132": {
+      "n_safety": 0,
+      "sm_tractable": true,
+      "ab_tractable": true
+    },
+    "LRP1": {
+      "n_safety": 0,
+      "sm_tractable": false,
+      "ab_tractable": true
+    },
+    "CNTNAP5": {
+      "n_safety": 0,
+      "sm_tractable": false,
+      "ab_tractable": true
+    },
+    "ARID3A": {
+      "n_safety": 0,
+      "sm_tractable": false,
+      "ab_tractable": false
+    },
+    "IL1R1": {
+      "n_safety": 0,
+      "sm_tractable": true,
+      "ab_tractable": true
+    },
+    "EPS8L3": {
+      "n_safety": 0,
+      "sm_tractable": false,
+      "ab_tractable": true
+    },
+    "SMAD3": {
+      "n_safety": 0,
+      "sm_tractable": true,
+      "ab_tractable": true
+    },
+    "MRPS21": {
+      "n_safety": 0,
+      "sm_tractable": true,
+      "ab_tractable": false
+    },
+    "SLAMF1": {
+      "n_safety": 0,
+      "sm_tractable": false,
+      "ab_tractable": true
+    },
+    "RYBP": {
+      "n_safety": 0,
+      "sm_tractable": false,
+      "ab_tractable": false
+    },
+    "PUS10": {
+      "n_safety": 0,
+      "sm_tractable": true,
+      "ab_tractable": false
+    },
+    "IL4": {
+      "n_safety": 1,
+      "sm_tractable": false,
+      "ab_tractable": true
+    }
+  },
+  "moa_direction": {
+    "FLG": {
+      "symbol": "FLG",
+      "name": "filaggrin",
+      "direction": "unknown",
+      "source": "no drug — 待實驗/MR",
+      "biology_hint": "屏障結構蛋白:方向是『恢復/補充』非抑制,非傳統 agonist/antagonist"
+    },
+    "IL13": {
+      "symbol": "IL13",
+      "name": "interleukin 13",
+      "direction": "inhibit",
+      "source": "ChEMBL action_type",
+      "action_types": {
+        "INHIBITOR": 8
+      }
+    },
+    "NR3C1": {
+      "symbol": "NR3C1",
+      "name": "nuclear receptor subfamily 3 group C member 1",
+      "direction": "mixed",
+      "source": "ChEMBL action_type",
+      "action_types": {
+        "AGONIST": 65,
+        "ANTAGONIST": 5,
+        "MODULATOR": 5
+      }
+    },
+    "IL4R": {
+      "symbol": "IL4R",
+      "name": "interleukin 4 receptor",
+      "direction": "inhibit",
+      "source": "ChEMBL action_type",
+      "action_types": {
+        "ANTAGONIST": 1
+      }
+    },
+    "FKBP1A": {
+      "symbol": "FKBP1A",
+      "name": "FKBP prolyl isomerase 1A",
+      "direction": "inhibit",
+      "source": "ChEMBL action_type",
+      "action_types": {
+        "INHIBITOR": 7
+      }
+    },
+    "PDE4D": {
+      "symbol": "PDE4D",
+      "name": "phosphodiesterase 4D",
+      "direction": "inhibit",
+      "source": "ChEMBL action_type",
+      "action_types": {
+        "INHIBITOR": 1
+      }
+    },
+    "PDE4A": {
+      "symbol": "PDE4A",
+      "name": "phosphodiesterase 4A",
+      "direction": "unknown",
+      "source": "no drug — 待實驗/MR",
+      "biology_hint": "無藥可參照 → 方向待實驗/孟德爾隨機化確認"
+    },
+    "JAK1": {
+      "symbol": "JAK1",
+      "name": "Janus kinase 1",
+      "direction": "inhibit",
+      "source": "ChEMBL action_type",
+      "action_types": {
+        "INHIBITOR": 17
+      }
+    },
+    "PDE4B": {
+      "symbol": "PDE4B",
+      "name": "phosphodiesterase 4B",
+      "direction": "unknown",
+      "source": "no drug — 待實驗/MR",
+      "biology_hint": "無藥可參照 → 方向待實驗/孟德爾隨機化確認"
+    },
+    "PDE4C": {
+      "symbol": "PDE4C",
+      "name": "phosphodiesterase 4C",
+      "direction": "unknown",
+      "source": "no drug — 待實驗/MR",
+      "biology_hint": "無藥可參照 → 方向待實驗/孟德爾隨機化確認"
+    },
+    "HRH1": {
+      "symbol": "HRH1",
+      "name": "histamine receptor H1",
+      "direction": "mixed",
+      "source": "ChEMBL action_type",
+      "action_types": {
+        "ANTAGONIST": 67,
+        "AGONIST": 3,
+        "INVERSE AGONIST": 2
+      }
+    },
+    "JAK2": {
+      "symbol": "JAK2",
+      "name": "Janus kinase 2",
+      "direction": "inhibit",
+      "source": "ChEMBL action_type",
+      "action_types": {
+        "INHIBITOR": 25
+      }
+    },
+    "TYK2": {
+      "symbol": "TYK2",
+      "name": "tyrosine kinase 2",
+      "direction": "inhibit",
+      "source": "ChEMBL action_type",
+      "action_types": {
+        "INHIBITOR": 7,
+        "NEGATIVE ALLOSTERIC MODULATOR": 1
+      }
+    },
+    "JAK3": {
+      "symbol": "JAK3",
+      "name": "Janus kinase 3",
+      "direction": "inhibit",
+      "source": "ChEMBL action_type",
+      "action_types": {
+        "INHIBITOR": 13
+      }
+    },
+    "IL6R": {
+      "symbol": "IL6R",
+      "name": "interleukin 6 receptor",
+      "direction": "inhibit",
+      "source": "ChEMBL action_type",
+      "action_types": {
+        "INHIBITOR": 3,
+        "ANTAGONIST": 1
+      }
+    },
+    "IL7R": {
+      "symbol": "IL7R",
+      "name": "interleukin 7 receptor",
+      "direction": "unknown",
+      "source": "no drug — 待實驗/MR",
+      "biology_hint": "受體:AD 多為過度發炎 → 通常需 antagonize/block(待確認)"
+    },
+    "IL31RA": {
+      "symbol": "IL31RA",
+      "name": "interleukin 31 receptor A",
+      "direction": "inhibit",
+      "source": "ChEMBL action_type",
+      "action_types": {
+        "INHIBITOR": 1
+      }
+    },
+    "IL22": {
+      "symbol": "IL22",
+      "name": "interleukin 22",
+      "direction": "inhibit",
+      "source": "ChEMBL action_type",
+      "action_types": {
+        "INHIBITOR": 1
+      }
+    },
+    "CYP24A1": {
+      "symbol": "CYP24A1",
+      "name": "cytochrome P450 family 24 subfamily A member 1",
+      "direction": "unknown",
+      "source": "no drug — 待實驗/MR",
+      "biology_hint": "無藥可參照 → 方向待實驗/孟德爾隨機化確認"
+    },
+    "TNFSF4": {
+      "symbol": "TNFSF4",
+      "name": "TNF superfamily member 4",
+      "direction": "inhibit",
+      "source": "ChEMBL action_type",
+      "action_types": {
+        "INHIBITOR": 2
+      }
+    },
+    "AHR": {
+      "symbol": "AHR",
+      "name": "aryl hydrocarbon receptor",
+      "direction": "activate",
+      "source": "ChEMBL action_type",
+      "action_types": {
+        "AGONIST": 1
+      }
+    },
+    "TESPA1": {
+      "symbol": "TESPA1",
+      "name": "thymocyte expressed, positive selection associated 1",
+      "direction": "unknown",
+      "source": "no drug — 待實驗/MR",
+      "biology_hint": "無藥可參照 → 方向待實驗/孟德爾隨機化確認"
+    },
+    "DOK2": {
+      "symbol": "DOK2",
+      "name": "docking protein 2",
+      "direction": "unknown",
+      "source": "no drug — 待實驗/MR",
+      "biology_hint": "無藥可參照 → 方向待實驗/孟德爾隨機化確認"
+    },
+    "NLRP10": {
+      "symbol": "NLRP10",
+      "name": "NLR family pyrin domain containing 10",
+      "direction": "unknown",
+      "source": "no drug — 待實驗/MR",
+      "biology_hint": "無藥可參照 → 方向待實驗/孟德爾隨機化確認"
+    },
+    "PRKCQ": {
+      "symbol": "PRKCQ",
+      "name": "protein kinase C theta",
+      "direction": "unknown",
+      "source": "no drug — 待實驗/MR",
+      "biology_hint": "激酶:通常 inhibit(待確認)"
+    },
+    "SERPINB7": {
+      "symbol": "SERPINB7",
+      "name": "serpin family B member 7",
+      "direction": "unknown",
+      "source": "no drug — 待實驗/MR",
+      "biology_hint": "無藥可參照 → 方向待實驗/孟德爾隨機化確認"
+    },
+    "SATB1": {
+      "symbol": "SATB1",
+      "name": "SATB homeobox 1",
+      "direction": "unknown",
+      "source": "no drug — 待實驗/MR",
+      "biology_hint": "無藥可參照 → 方向待實驗/孟德爾隨機化確認"
+    },
+    "BACH2": {
+      "symbol": "BACH2",
+      "name": "BACH transcriptional regulator 2",
+      "direction": "unknown",
+      "source": "no drug — 待實驗/MR",
+      "biology_hint": "無藥可參照 → 方向待實驗/孟德爾隨機化確認"
+    },
+    "SLC6A2": {
+      "symbol": "SLC6A2",
+      "name": "solute carrier family 6 member 2",
+      "direction": "inhibit",
+      "source": "ChEMBL action_type",
+      "action_types": {
+        "RELEASING AGENT": 18,
+        "SUBSTRATE": 5,
+        "INHIBITOR": 42
+      }
+    },
+    "CREB5": {
+      "symbol": "CREB5",
+      "name": "cAMP responsive element binding protein 5",
+      "direction": "unknown",
+      "source": "no drug — 待實驗/MR",
+      "biology_hint": "無藥可參照 → 方向待實驗/孟德爾隨機化確認"
+    },
+    "TAGAP": {
+      "symbol": "TAGAP",
+      "name": "T cell activation RhoGTPase activating protein",
+      "direction": "unknown",
+      "source": "no drug — 待實驗/MR",
+      "biology_hint": "無藥可參照 → 方向待實驗/孟德爾隨機化確認"
+    },
+    "MMP12": {
+      "symbol": "MMP12",
+      "name": "matrix metallopeptidase 12",
+      "direction": "inhibit",
+      "source": "ChEMBL action_type",
+      "action_types": {
+        "INHIBITOR": 3
+      }
+    },
+    "FOXP1": {
+      "symbol": "FOXP1",
+      "name": "forkhead box P1",
+      "direction": "unknown",
+      "source": "no drug — 待實驗/MR",
+      "biology_hint": "無藥可參照 → 方向待實驗/孟德爾隨機化確認"
+    },
+    "PRR5L": {
+      "symbol": "PRR5L",
+      "name": "proline rich 5 like",
+      "direction": "unknown",
+      "source": "no drug — 待實驗/MR",
+      "biology_hint": "無藥可參照 → 方向待實驗/孟德爾隨機化確認"
+    },
+    "ZNF652": {
+      "symbol": "ZNF652",
+      "name": "zinc finger protein 652",
+      "direction": "unknown",
+      "source": "no drug — 待實驗/MR",
+      "biology_hint": "無藥可參照 → 方向待實驗/孟德爾隨機化確認"
+    },
+    "TRAF3": {
+      "symbol": "TRAF3",
+      "name": "TNF receptor associated factor 3",
+      "direction": "inhibit",
+      "source": "ChEMBL action_type",
+      "action_types": {
+        "INHIBITOR": 1
+      }
+    },
+    "ZNF217": {
+      "symbol": "ZNF217",
+      "name": "zinc finger protein 217",
+      "direction": "unknown",
+      "source": "no drug — 待實驗/MR",
+      "biology_hint": "無藥可參照 → 方向待實驗/孟德爾隨機化確認"
+    },
+    "IL18RAP": {
+      "symbol": "IL18RAP",
+      "name": "interleukin 18 receptor accessory protein",
+      "direction": "activate",
+      "source": "ChEMBL action_type",
+      "action_types": {
+        "AGONIST": 1
+      }
+    },
+    "BLTP1": {
+      "symbol": "BLTP1",
+      "name": "bridge-like lipid transfer protein family member 1",
+      "direction": "unknown",
+      "source": "no drug — 待實驗/MR",
+      "biology_hint": "無藥可參照 → 方向待實驗/孟德爾隨機化確認"
+    },
+    "CCDC80": {
+      "symbol": "CCDC80",
+      "name": "coiled-coil domain containing 80",
+      "direction": "unknown",
+      "source": "no drug — 待實驗/MR",
+      "biology_hint": "無藥可參照 → 方向待實驗/孟德爾隨機化確認"
+    },
+    "D2HGDH": {
+      "symbol": "D2HGDH",
+      "name": "D-2-hydroxyglutarate dehydrogenase",
+      "direction": "unknown",
+      "source": "no drug — 待實驗/MR",
+      "biology_hint": "無藥可參照 → 方向待實驗/孟德爾隨機化確認"
+    },
+    "ADO": {
+      "symbol": "ADO",
+      "name": "2-aminoethanethiol dioxygenase",
+      "direction": "unknown",
+      "source": "no drug — 待實驗/MR",
+      "biology_hint": "無藥可參照 → 方向待實驗/孟德爾隨機化確認"
+    },
+    "ETS1": {
+      "symbol": "ETS1",
+      "name": "ETS proto-oncogene 1, transcription factor",
+      "direction": "unknown",
+      "source": "no drug — 待實驗/MR",
+      "biology_hint": "無藥可參照 → 方向待實驗/孟德爾隨機化確認"
+    },
+    "IL1RL1": {
+      "symbol": "IL1RL1",
+      "name": "interleukin 1 receptor like 1",
+      "direction": "inhibit",
+      "source": "ChEMBL action_type",
+      "action_types": {
+        "INHIBITOR": 1
+      }
+    },
+    "ACOXL": {
+      "symbol": "ACOXL",
+      "name": "acyl-CoA oxidase like",
+      "direction": "unknown",
+      "source": "no drug — 待實驗/MR",
+      "biology_hint": "無藥可參照 → 方向待實驗/孟德爾隨機化確認"
+    },
+    "IL18R1": {
+      "symbol": "IL18R1",
+      "name": "interleukin 18 receptor 1",
+      "direction": "activate",
+      "source": "ChEMBL action_type",
+      "action_types": {
+        "AGONIST": 1
+      }
+    },
+    "INPP5D": {
+      "symbol": "INPP5D",
+      "name": "inositol polyphosphate-5-phosphatase D",
+      "direction": "activate",
+      "source": "ChEMBL action_type",
+      "action_types": {
+        "ACTIVATOR": 1
+      }
+    },
+    "BHLHE40": {
+      "symbol": "BHLHE40",
+      "name": "basic helix-loop-helix family member e40",
+      "direction": "unknown",
+      "source": "no drug — 待實驗/MR",
+      "biology_hint": "無藥可參照 → 方向待實驗/孟德爾隨機化確認"
+    },
+    "NFILZ": {
+      "symbol": "NFILZ",
+      "name": "NFIL3 like basic leucine zipper",
+      "direction": "unknown",
+      "source": "no drug — 待實驗/MR",
+      "biology_hint": "無藥可參照 → 方向待實驗/孟德爾隨機化確認"
+    },
+    "AGO2": {
+      "symbol": "AGO2",
+      "name": "argonaute RISC catalytic component 2",
+      "direction": "unknown",
+      "source": "no drug — 待實驗/MR",
+      "biology_hint": "無藥可參照 → 方向待實驗/孟德爾隨機化確認"
+    },
+    "IL2RA": {
+      "symbol": "IL2RA",
+      "name": "interleukin 2 receptor subunit alpha",
+      "direction": "inhibit",
+      "source": "ChEMBL action_type",
+      "action_types": {
+        "ANTAGONIST": 1,
+        "BINDING AGENT": 3
+      }
+    },
+    "CSF2RB": {
+      "symbol": "CSF2RB",
+      "name": "colony stimulating factor 2 receptor subunit beta",
+      "direction": "activate",
+      "source": "ChEMBL action_type",
+      "action_types": {
+        "AGONIST": 1
+      }
+    },
+    "GLB1": {
+      "symbol": "GLB1",
+      "name": "galactosidase beta 1",
+      "direction": "unknown",
+      "source": "no drug — 待實驗/MR",
+      "biology_hint": "無藥可參照 → 方向待實驗/孟德爾隨機化確認"
+    },
+    "TNFRSF4": {
+      "symbol": "TNFRSF4",
+      "name": "TNF receptor superfamily member 4",
+      "direction": "mixed",
+      "source": "ChEMBL action_type",
+      "action_types": {
+        "AGONIST": 3,
+        "ANTAGONIST": 2
+      }
+    },
+    "TNFSF18": {
+      "symbol": "TNFSF18",
+      "name": "TNF superfamily member 18",
+      "direction": "unknown",
+      "source": "no drug — 待實驗/MR",
+      "biology_hint": "無藥可參照 → 方向待實驗/孟德爾隨機化確認"
+    },
+    "CD200R1": {
+      "symbol": "CD200R1",
+      "name": "CD200 receptor 1",
+      "direction": "unknown",
+      "source": "no drug — 待實驗/MR",
+      "biology_hint": "受體:AD 多為過度發炎 → 通常需 antagonize/block(待確認)"
+    },
+    "FOSL2": {
+      "symbol": "FOSL2",
+      "name": "FOS like 2, AP-1 transcription factor subunit",
+      "direction": "unknown",
+      "source": "no drug — 待實驗/MR",
+      "biology_hint": "無藥可參照 → 方向待實驗/孟德爾隨機化確認"
+    },
+    "ARRDC1": {
+      "symbol": "ARRDC1",
+      "name": "arrestin domain containing 1",
+      "direction": "unknown",
+      "source": "no drug — 待實驗/MR",
+      "biology_hint": "無藥可參照 → 方向待實驗/孟德爾隨機化確認"
+    },
+    "PLXNC1": {
+      "symbol": "PLXNC1",
+      "name": "plexin C1",
+      "direction": "unknown",
+      "source": "no drug — 待實驗/MR",
+      "biology_hint": "無藥可參照 → 方向待實驗/孟德爾隨機化確認"
+    },
+    "KDELR2": {
+      "symbol": "KDELR2",
+      "name": "KDEL endoplasmic reticulum protein retention receptor 2",
+      "direction": "unknown",
+      "source": "no drug — 待實驗/MR",
+      "biology_hint": "受體:AD 多為過度發炎 → 通常需 antagonize/block(待確認)"
+    },
+    "TNFRSF6B": {
+      "symbol": "TNFRSF6B",
+      "name": "TNF receptor superfamily member 6b",
+      "direction": "unknown",
+      "source": "no drug — 待實驗/MR",
+      "biology_hint": "受體:AD 多為過度發炎 → 通常需 antagonize/block(待確認)"
+    },
+    "SLC7A10": {
+      "symbol": "SLC7A10",
+      "name": "solute carrier family 7 member 10",
+      "direction": "unknown",
+      "source": "no drug — 待實驗/MR",
+      "biology_hint": "無藥可參照 → 方向待實驗/孟德爾隨機化確認"
+    },
+    "RXRA": {
+      "symbol": "RXRA",
+      "name": "retinoid X receptor alpha",
+      "direction": "inhibit",
+      "source": "ChEMBL action_type",
+      "action_types": {
+        "MODULATOR": 1,
+        "ANTAGONIST": 1
+      }
+    },
+    "RUNX3": {
+      "symbol": "RUNX3",
+      "name": "RUNX family transcription factor 3",
+      "direction": "unknown",
+      "source": "no drug — 待實驗/MR",
+      "biology_hint": "無藥可參照 → 方向待實驗/孟德爾隨機化確認"
+    },
+    "AFF1": {
+      "symbol": "AFF1",
+      "name": "ALF transcription elongation factor 1",
+      "direction": "unknown",
+      "source": "no drug — 待實驗/MR",
+      "biology_hint": "無藥可參照 → 方向待實驗/孟德爾隨機化確認"
+    },
+    "RXRB": {
+      "symbol": "RXRB",
+      "name": "retinoid X receptor beta",
+      "direction": "unknown",
+      "source": "no drug — 待實驗/MR",
+      "biology_hint": "受體:AD 多為過度發炎 → 通常需 antagonize/block(待確認)"
+    },
+    "RARA": {
+      "symbol": "RARA",
+      "name": "retinoic acid receptor alpha",
+      "direction": "activate",
+      "source": "ChEMBL action_type",
+      "action_types": {
+        "AGONIST": 2
+      }
+    },
+    "RARG": {
+      "symbol": "RARG",
+      "name": "retinoic acid receptor gamma",
+      "direction": "activate",
+      "source": "ChEMBL action_type",
+      "action_types": {
+        "AGONIST": 2
+      }
+    },
+    "RXRG": {
+      "symbol": "RXRG",
+      "name": "retinoid X receptor gamma",
+      "direction": "unknown",
+      "source": "no drug — 待實驗/MR",
+      "biology_hint": "受體:AD 多為過度發炎 → 通常需 antagonize/block(待確認)"
+    },
+    "RARB": {
+      "symbol": "RARB",
+      "name": "retinoic acid receptor beta",
+      "direction": "activate",
+      "source": "ChEMBL action_type",
+      "action_types": {
+        "AGONIST": 1
+      }
+    },
+    "ACTL9": {
+      "symbol": "ACTL9",
+      "name": "actin like 9",
+      "direction": "unknown",
+      "source": "no drug — 待實驗/MR",
+      "biology_hint": "無藥可參照 → 方向待實驗/孟德爾隨機化確認"
+    },
+    "HRNR": {
+      "symbol": "HRNR",
+      "name": "hornerin",
+      "direction": "unknown",
+      "source": "no drug — 待實驗/MR",
+      "biology_hint": "無藥可參照 → 方向待實驗/孟德爾隨機化確認"
+    },
+    "CHRM3": {
+      "symbol": "CHRM3",
+      "name": "cholinergic receptor muscarinic 3",
+      "direction": "mixed",
+      "source": "ChEMBL action_type",
+      "action_types": {
+        "ANTAGONIST": 37,
+        "AGONIST": 7,
+        "PARTIAL AGONIST": 1
+      }
+    },
+    "DSC1": {
+      "symbol": "DSC1",
+      "name": "desmocollin 1",
+      "direction": "unknown",
+      "source": "no drug — 待實驗/MR",
+      "biology_hint": "無藥可參照 → 方向待實驗/孟德爾隨機化確認"
+    },
+    "TNFRSF11A": {
+      "symbol": "TNFRSF11A",
+      "name": "TNF receptor superfamily member 11a",
+      "direction": "unknown",
+      "source": "no drug — 待實驗/MR",
+      "biology_hint": "受體:AD 多為過度發炎 → 通常需 antagonize/block(待確認)"
+    },
+    "PPIA": {
+      "symbol": "PPIA",
+      "name": "peptidylprolyl isomerase A",
+      "direction": "inhibit",
+      "source": "ChEMBL action_type",
+      "action_types": {
+        "MODULATOR": 1,
+        "INHIBITOR": 2
+      }
+    },
+    "PDCD1": {
+      "symbol": "PDCD1",
+      "name": "programmed cell death 1",
+      "direction": "inhibit",
+      "source": "ChEMBL action_type",
+      "action_types": {
+        "INHIBITOR": 17,
+        "ANTAGONIST": 9
+      }
+    },
+    "CARD11": {
+      "symbol": "CARD11",
+      "name": "caspase recruitment domain family member 11",
+      "direction": "unknown",
+      "source": "no drug — 待實驗/MR",
+      "biology_hint": "無藥可參照 → 方向待實驗/孟德爾隨機化確認"
+    },
+    "TACR1": {
+      "symbol": "TACR1",
+      "name": "tachykinin receptor 1",
+      "direction": "inhibit",
+      "source": "ChEMBL action_type",
+      "action_types": {
+        "ANTAGONIST": 16
+      }
+    },
+    "AHI1": {
+      "symbol": "AHI1",
+      "name": "Abelson helper integration site 1",
+      "direction": "unknown",
+      "source": "no drug — 待實驗/MR",
+      "biology_hint": "無藥可參照 → 方向待實驗/孟德爾隨機化確認"
+    }
+  }
+}

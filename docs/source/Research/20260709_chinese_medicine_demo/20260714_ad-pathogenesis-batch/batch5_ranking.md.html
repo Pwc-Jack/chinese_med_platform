@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>batch5_ranking.md</title>
+<style>:root{--brand:#d04a02;--bg:#f5f4f2;--surface:#fff;--surface-2:#faf9f8;--border:#e8e6e3;
+  --border-strong:#d1cecb;--neutral-bg:#f0efed;--text:#2d2d2d;--text-2:#545454;--text-3:#8c8c8c;
+  --mono:"SF Mono","JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);line-height:1.6;
+  font-family:"Inter","PingFang TC","Microsoft JhengHei","Noto Sans TC",system-ui,sans-serif}
+header{background:var(--surface);border-bottom:1px solid var(--border);padding:14px 24px;
+  display:flex;align-items:center;gap:16px;flex-wrap:wrap;position:sticky;top:0;z-index:5}
+.tag{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--text-3)}
+h1.fname{margin:2px 0 0;font-size:17px;font-weight:650;word-break:break-all}
+.path{font-size:12px;color:var(--text-3);word-break:break-all;margin-top:3px}
+.spacer{margin-left:auto}
+a.btn,button.btn{display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:7px;
+  background:var(--brand);color:#fff;text-decoration:none;font-size:13px;font-weight:550;
+  white-space:nowrap;border:none;cursor:pointer;font-family:inherit}
+.seg{display:flex;border:1px solid var(--border-strong);border-radius:7px;overflow:hidden}
+.seg button{background:var(--surface);color:var(--text-2);border:none;padding:7px 14px;
+  font-size:13px;font-family:inherit;cursor:pointer}
+.seg button+button{border-left:1px solid var(--border)}
+.seg button.on{background:var(--brand);color:#fff}
+main{padding:28px 24px 64px;max-width:960px;margin:0 auto}
+.note{background:#fdf2e0;border:1px solid #f3d9a8;color:#8a5a00;border-radius:8px;
+  padding:11px 15px;font-size:13px;margin-bottom:18px}
+
+/* 原始碼檢視 */
+pre.raw{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:20px;
+  overflow-x:auto;font-size:12.5px;line-height:1.65;white-space:pre-wrap;word-break:break-word;
+  font-family:var(--mono)}
+
+/* 閱讀檢視（比照 app 的 .md-body） */
+.md-body{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:32px 36px}
+.md-body>:first-child{margin-top:0}
+.md-body h1{font-size:23px;margin:22px 0 10px}
+.md-body h2{font-size:18px;margin:22px 0 8px;padding-bottom:6px;border-bottom:1px solid var(--border)}
+.md-body h3{font-size:15.5px;margin:18px 0 6px}
+.md-body h4,.md-body h5,.md-body h6{font-size:14px;margin:14px 0 4px}
+.md-body p{margin:0 0 11px;color:var(--text-2)}
+.md-body ul,.md-body ol{margin:8px 0 12px;padding-left:24px;color:var(--text-2)}
+.md-body li{margin:4px 0}
+.md-body blockquote{border-left:3px solid var(--border-strong);margin:12px 0;padding:8px 16px;
+  color:var(--text-3);background:var(--surface-2);border-radius:0 8px 8px 0}
+.md-body hr{border:none;border-top:1px solid var(--border);margin:22px 0}
+.md-body a{color:var(--brand);text-decoration:underline}
+.md-body code{font-family:var(--mono);font-size:.88em;background:var(--neutral-bg);
+  padding:1px 5px;border-radius:4px}
+.md-body pre.code-block{background:#0f1729;color:#e6edf7;padding:14px 16px;border-radius:8px;
+  overflow:auto;font-family:var(--mono);font-size:12px;margin:12px 0;line-height:1.6}
+.md-body pre.code-block code{background:none;padding:0;color:inherit}
+.md-body .table-wrap{overflow-x:auto;margin:12px 0}
+.md-body table.tbl{width:100%;border-collapse:collapse;font-size:13px}
+.md-body table.tbl th,.md-body table.tbl td{border:1px solid var(--border);padding:7px 11px;
+  text-align:left;vertical-align:top}
+.md-body table.tbl th{background:var(--surface-2);font-weight:600;white-space:nowrap}
+.md-body table.tbl tr:nth-child(even) td{background:#fcfcfb}
+
+/* 兩種檢視切換 */
+body:not(.raw-mode) #raw{display:none}
+body.raw-mode #read{display:none}
+
+ul.files{list-style:none;padding:0;margin:0;background:var(--surface);
+  border:1px solid var(--border);border-radius:10px;overflow:hidden}
+ul.files li{border-bottom:1px solid var(--border)}
+ul.files li:last-child{border-bottom:none}
+ul.files a{display:flex;gap:12px;padding:11px 18px;text-decoration:none;color:var(--text);font-size:13.5px}
+ul.files a:hover{background:var(--bg)}
+ul.files .sz{margin-left:auto;color:var(--text-3);font-size:12px}</style>
+</head>
+<body>
+<header><div>
+      <div class="tag">來源檔案 · 7.2 KB</div>
+      <h1 class="fname">batch5_ranking.md</h1>
+      <div class="path">Research/20260709_chinese_medicine_demo/20260714_ad-pathogenesis-batch</div>
+    </div><div class="spacer"></div><div class="seg">
+      <button id="t-read" class="on" type="button">閱讀</button>
+      <button id="t-raw" type="button">原始碼</button>
+    </div><a class="btn" href="batch5_ranking.md" download>下載原始檔</a></header>
+<main>
+<div id="read" class="md-body"><hr><p>session_id: "20260714_ad-pathogenesis-batch"<br>run: "A"<br>batch: 5<br>date: "2026-07-14"<br>status: "complete"</p><hr><h1>Batch 5 — 6 維 Ranking + 知識圖譜(L5)</h1><blockquote>Run: <strong>A — 致病機轉 Pathogenesis</strong><br>前一步:<a href="batch4_competitive.md.html" target="_blank" rel="noreferrer">Batch 4 — 競品層</a><br>下一步:Batch 6 — Research Agent(文獻機轉深挖)</blockquote><h2>這個 Batch 做了什麼</h2><p>整合 Batch 1–4 的全部真實資料,對 Open Targets top 150 靶點計算 6 維分數(D1 因果關聯、D2 人類證據、D3 可成藥性、D4 中心性、D5 安全反向、D6 競品差異化反向),加權(D1 0.30 / D2 0.15 / D3 0.20 / D4 0.10 / D5 0.10 / D6 0.15)產出綜合分,並用 STRING+KEGG+Reactome 的完整拓撲圖算網路中心性(betweenness),找出跨通路橋接靶點。</p><h2>榜 A — 綜合分 Top 15</h2>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>靶點</th><th>綜合分</th><th>D1</th><th>D2</th><th>D3</th><th>D4</th><th>D5</th><th>D6</th><th>AD 階段</th></tr></thead><tbody><tr><td>IL6R</td><td>0.709</td><td>0.665</td><td>0.06</td><td>1.0</td><td>0.526</td><td>0.976</td><td>1.0</td><td>ph0</td></tr><tr><td>IL2</td><td>0.709</td><td>0.44</td><td>0.181</td><td>1.0</td><td>1.0</td><td>1.0</td><td>1.0</td><td>ph0</td></tr><tr><td>FLG</td><td>0.684</td><td>0.741</td><td>0.576</td><td>0.6</td><td>0.053</td><td>1.0</td><td>1.0</td><td>ph0</td></tr><tr><td>IL13</td><td>0.673</td><td>0.753</td><td>0.285</td><td>1.0</td><td>0.842</td><td>0.976</td><td>0.15</td><td>ph4</td></tr><tr><td>IL7R</td><td>0.673</td><td>0.71</td><td>0.076</td><td>0.6</td><td>0.789</td><td>1.0</td><td>1.0</td><td>ph0</td></tr><tr><td>IL2RA</td><td>0.652</td><td>0.646</td><td>0.061</td><td>0.6</td><td>0.789</td><td>1.0</td><td>1.0</td><td>ph0</td></tr><tr><td>IL22</td><td>0.647</td><td>0.567</td><td>0.158</td><td>1.0</td><td>0.632</td><td>1.0</td><td>0.6</td><td>ph2</td></tr><tr><td>CSF2RB</td><td>0.644</td><td>0.508</td><td>0.0</td><td>1.0</td><td>0.421</td><td>1.0</td><td>1.0</td><td>ph0</td></tr><tr><td>GLB1</td><td>0.633</td><td>0.589</td><td>0.042</td><td>1.0</td><td>0.0</td><td>1.0</td><td>1.0</td><td>ph0</td></tr><tr><td>IL3</td><td>0.62</td><td>0.329</td><td>0.092</td><td>1.0</td><td>0.579</td><td>1.0</td><td>1.0</td><td>ph0</td></tr><tr><td>DOK2</td><td>0.617</td><td>0.522</td><td>0.0</td><td>1.0</td><td>0.105</td><td>1.0</td><td>1.0</td><td>ph0</td></tr><tr><td>PRKCQ</td><td>0.607</td><td>0.501</td><td>0.025</td><td>1.0</td><td>0.053</td><td>0.976</td><td>1.0</td><td>ph0</td></tr><tr><td>MMP12</td><td>0.604</td><td>0.469</td><td>0.087</td><td>1.0</td><td>0.0</td><td>1.0</td><td>1.0</td><td>ph0</td></tr><tr><td>TNFSF18</td><td>0.598</td><td>0.397</td><td>0.122</td><td>1.0</td><td>0.105</td><td>1.0</td><td>1.0</td><td>ph0</td></tr><tr><td>PDCD1</td><td>0.593</td><td>0.377</td><td>0.06</td><td>1.0</td><td>0.211</td><td>1.0</td><td>1.0</td><td>ph0</td></tr></tbody></table></div>
+<p><strong>讀法</strong>:「綜合分」是機會分數,不是致病重要性分數。red_sea 標的(IL13/IL4R/JAK1 等)因 D6(已有藥,反向計分)被扣分,所以排名不在頂端——這是設計預期行為,不代表它們不重要(它們的 D1 因果關聯分數依然很高,IL13 是 0.753,全表數一數二)。</p><h2>榜 B — 驗證度榜 Top 15(fast-follow,證據最硬不管競爭)</h2>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>靶點</th><th>驗證分</th><th>名稱</th><th>AD 階段</th><th>AD 藥數</th></tr></thead><tbody><tr><td>IL13</td><td>0.72</td><td>interleukin 13</td><td>ph4</td><td>2</td></tr><tr><td>IL2</td><td>0.655</td><td>interleukin 2</td><td>ph0</td><td>0</td></tr><tr><td>IL22</td><td>0.589</td><td>interleukin 22</td><td>ph2</td><td>1</td></tr><tr><td>IL6R</td><td>0.563</td><td>interleukin 6 receptor</td><td>ph0</td><td>0</td></tr><tr><td>IL7R</td><td>0.544</td><td>interleukin 7 receptor</td><td>ph0</td><td>0</td></tr><tr><td>IL2RA</td><td>0.524</td><td>interleukin 2 receptor subunit a</td><td>ph0</td><td>0</td></tr><tr><td>IL3</td><td>0.5</td><td>interleukin 3</td><td>ph0</td><td>0</td></tr><tr><td>FLG</td><td>0.492</td><td>filaggrin</td><td>ph0</td><td>0</td></tr><tr><td>CSF2RB</td><td>0.482</td><td>colony stimulating factor 2 receptor b</td><td>ph0</td><td>0</td></tr><tr><td>JAK1</td><td>0.476</td><td>Janus kinase 1</td><td>ph4</td><td>4</td></tr><tr><td>IL17A</td><td>0.452</td><td>interleukin 17A</td><td>ph0</td><td>0</td></tr><tr><td>TYK2</td><td>0.447</td><td>tyrosine kinase 2</td><td>ph3</td><td>1</td></tr><tr><td>JAK2</td><td>0.432</td><td>Janus kinase 2</td><td>ph4</td><td>2</td></tr><tr><td>PDCD1</td><td>0.412</td><td>programmed cell death 1</td><td>ph0</td><td>0</td></tr><tr><td>GLB1</td><td>0.408</td><td>galactosidase beta 1</td><td>ph0</td><td>0</td></tr></tbody></table></div>
+<h2>榜 C — 白地榜(first-mover:有證據但零 AD 藥,依白地分排序)</h2>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>靶點</th><th>白地分</th><th>D1 因果</th><th>D4 中心性</th><th>AD 階段</th></tr></thead><tbody><tr><td>FLG</td><td>0.554</td><td>0.741</td><td>0.053</td><td>ph0</td></tr><tr><td>IL7R</td><td>0.536</td><td>0.71</td><td>0.789</td><td>ph0</td></tr><tr><td>IL2RA</td><td>—</td><td>0.646</td><td>0.789</td><td>ph0</td></tr><tr><td>IL6R</td><td>0.456</td><td>0.665</td><td>0.526</td><td>ph0</td></tr><tr><td>IL18R1</td><td>0.379</td><td>0.659</td><td>0.158</td><td>ph0</td></tr><tr><td>CYP24A1</td><td>0.341</td><td>0.6</td><td>0.053</td><td>ph0</td></tr></tbody></table></div>
+<h2>四象限標的重新驗算(這次即時拉取資料的結果)</h2>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>象限</th><th>標的</th><th>綜合分</th><th>全表排名</th><th>驗證分</th><th>白地分</th><th>AD 階段</th></tr></thead><tbody><tr><td>red_sea</td><td>IL13</td><td>0.673</td><td>4/150</td><td>0.72</td><td>—</td><td>ph4</td></tr><tr><td>red_sea</td><td>JAK1</td><td>0.422</td><td>99/150</td><td>0.476</td><td>—</td><td>ph4</td></tr><tr><td>red_sea</td><td>TYK2</td><td>0.442</td><td>92/150</td><td>0.447</td><td>—</td><td>ph3</td></tr><tr><td>red_sea</td><td>JAK2</td><td>0.399</td><td>112/150</td><td>0.432</td><td>—</td><td>ph4</td></tr><tr><td>red_sea</td><td>IL4R</td><td>0.359</td><td>138/150</td><td>0.382</td><td>—</td><td>ph4</td></tr><tr><td>red_sea</td><td>IL31RA</td><td>0.258</td><td>148/150</td><td>0.18</td><td>—</td><td>ph4</td></tr><tr><td>emerging</td><td>IL22</td><td>0.647</td><td>7/150</td><td>0.589</td><td>—</td><td>ph2</td></tr><tr><td>emerging</td><td>INPP5D</td><td>0.496</td><td>60/150</td><td>0.378</td><td>—</td><td>ph3</td></tr><tr><td>emerging</td><td>IL1RL1</td><td>0.475</td><td>71/150</td><td>0.344</td><td>—</td><td>ph3</td></tr><tr><td>emerging</td><td>TNFSF4</td><td>0.472</td><td>73/150</td><td>0.351</td><td>—</td><td>ph3</td></tr><tr><td>whitespace</td><td>IL6R</td><td>0.709</td><td>1/150</td><td>0.563</td><td>0.456</td><td>ph0</td></tr><tr><td>whitespace</td><td>IL7R</td><td>0.673</td><td>5/150</td><td>0.544</td><td>0.536</td><td>ph0</td></tr><tr><td>whitespace</td><td>CYP24A1</td><td>0.566</td><td>24/150</td><td>0.339</td><td>0.341</td><td>ph0</td></tr><tr><td>whitespace</td><td>IL18R1</td><td>0.592</td><td>16/150</td><td>0.369</td><td>0.379</td><td>ph0</td></tr><tr><td>barrier</td><td>FLG</td><td>0.684</td><td>3/150</td><td>0.492</td><td>0.554</td><td>ph0</td></tr><tr><td>barrier</td><td>OVOL1</td><td>—</td><td>不在 top150</td><td>—</td><td>—</td><td>—</td></tr></tbody></table></div>
+<p><strong>⚠️ 已知缺口(誠實揭露)</strong>:OVOL1(Open Targets 全表排名第 174,見 Batch 1)落在本 Batch 6 維評分使用的 top-150 窗口之外,本輪未計算其 D1–D6 composite。這與 <code>20260713_ad-immunopathology</code> session 記錄的同一個缺口一致——OVOL1 的遺傳證據(GWAS 命中數全表第 2,見 Batch 3)強,但因整體 Open Targets 分數較低而落在評分窗口外,是方法論的已知邊界,不是資料遺漏。</p><p><strong>四象限結論</strong>:這次即時重算的結果與研究範疇起點(Batch 0 §2)方向一致——red_sea 標的的 D1(因果關聯)分數仍然很高(IL13 0.753 全表數一數二),只是綜合分因 D6 競品扣分而不在榜首,這是評分設計的預期行為,不代表象限劃分需要調整。</p><h2>網路中心性(跨通路橋接靶點,證據過濾後)</h2>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>靶點</th><th>軸</th><th>Betweenness</th><th>跨通路數</th><th>跨軸橋接</th></tr></thead><tbody><tr><td>IL6</td><td>免疫/發炎軸</td><td>0.0532</td><td>8</td><td>★</td></tr><tr><td>IL1R1</td><td>免疫/發炎軸</td><td>0.0496</td><td>4</td><td>★</td></tr><tr><td>IL4</td><td>免疫/發炎軸</td><td>0.0452</td><td>8</td><td>★</td></tr><tr><td>IL1RAP</td><td>免疫/發炎軸</td><td>0.0384</td><td>3</td><td>★</td></tr><tr><td>RARA</td><td>免疫/發炎軸</td><td>0.0358</td><td>2</td><td>★</td></tr><tr><td>RXRA</td><td>訊號樞紐</td><td>0.0337</td><td>3</td><td>★</td></tr><tr><td>SYK</td><td>訊號樞紐</td><td>0.0332</td><td>3</td><td>★</td></tr><tr><td>PRKCQ</td><td>免疫/發炎軸</td><td>0.0276</td><td>3</td><td>★</td></tr><tr><td>JAK1</td><td>免疫/發炎軸</td><td>0.0272</td><td>6</td><td>★</td></tr><tr><td>NFKBIA</td><td>免疫/發炎軸</td><td>0.0249</td><td>6</td><td>★</td></tr><tr><td>CREB5</td><td>訊號樞紐</td><td>0.0244</td><td>2</td><td>★</td></tr><tr><td>IL4R</td><td>免疫/發炎軸</td><td>0.0194</td><td>6</td><td>★</td></tr></tbody></table></div>
+<p><strong>樞紐 pathway</strong>:Th17 分化(betweenness 0.2727)、Cytokine-receptor interaction(0.2564)、JAK-STAT(0.1505)是連結最多其他通路的樞紐,證實 Th2/JAK-STAT 軸在整個 AD 致病網路中的結構核心地位。</p><h2>與上一輪(2026-06-30)比對</h2><p>Total associated targets、GWAS associations 筆數、STRING top hub 皆與上一輪一致(見 Batch 1/3),本輪 6 維綜合分的計算方法與權重也完全沿用。榜單排序（IL6R/IL2/FLG/IL13/IL7R 居前）與上一輪方向一致——這次是用全新即時拉取的真實資料重新算出同樣的結論,而非複製舊分數。</p><h2>產出</h2><ul><li><code>batch5_ranking.json</code> — 結構化排名資料(前端消費用)</li><li><code>batch5_ranking.md</code> — 本檔</li><li><code>batch5_knowledge_graph.canvas</code> — Obsidian Canvas 知識圖譜(四大軸分組,33 節點/9 邊)</li><li><code>data/ranking_scored.json</code> — 全部 150 個靶點的完整 6 維分數</li><li><code>data/pathway_network_cytoscape.json</code>, <code>data/pathway_network_viz.json</code> — 完整拓撲圖(64 節點/169 邊)</li></ul><h2>下一步</h2><p>Batch 6 — Research Agent:對 347 篇論文池重新篩選 → 匯出引用 → 抓全文 → SOTA 綜整 → 產出 PMID 可追溯的細胞×誘導者×細胞激素機轉表。</p><hr><p>Files / 檔案: <code>batch5_ranking.md</code>, <code>batch5_ranking.json</code>, <code>batch5_knowledge_graph.canvas</code><br>Next / 下一步: Batch 6 — Research Agent</p></div>
+<pre id="raw" class="raw">---
+session_id: &quot;20260714_ad-pathogenesis-batch&quot;
+run: &quot;A&quot;
+batch: 5
+date: &quot;2026-07-14&quot;
+status: &quot;complete&quot;
+---
+
+# Batch 5 — 6 維 Ranking + 知識圖譜(L5)
+
+&gt; Run: **A — 致病機轉 Pathogenesis**
+&gt; 前一步:[Batch 4 — 競品層](./batch4_competitive.md)
+&gt; 下一步:Batch 6 — Research Agent(文獻機轉深挖)
+
+## 這個 Batch 做了什麼
+
+整合 Batch 1–4 的全部真實資料,對 Open Targets top 150 靶點計算 6 維分數(D1 因果關聯、D2 人類證據、D3 可成藥性、D4 中心性、D5 安全反向、D6 競品差異化反向),加權(D1 0.30 / D2 0.15 / D3 0.20 / D4 0.10 / D5 0.10 / D6 0.15)產出綜合分,並用 STRING+KEGG+Reactome 的完整拓撲圖算網路中心性(betweenness),找出跨通路橋接靶點。
+
+## 榜 A — 綜合分 Top 15
+
+| 靶點 | 綜合分 | D1 | D2 | D3 | D4 | D5 | D6 | AD 階段 |
+|---|---|---|---|---|---|---|---|---|
+| IL6R | 0.709 | 0.665 | 0.06 | 1.0 | 0.526 | 0.976 | 1.0 | ph0 |
+| IL2 | 0.709 | 0.44 | 0.181 | 1.0 | 1.0 | 1.0 | 1.0 | ph0 |
+| FLG | 0.684 | 0.741 | 0.576 | 0.6 | 0.053 | 1.0 | 1.0 | ph0 |
+| IL13 | 0.673 | 0.753 | 0.285 | 1.0 | 0.842 | 0.976 | 0.15 | ph4 |
+| IL7R | 0.673 | 0.71 | 0.076 | 0.6 | 0.789 | 1.0 | 1.0 | ph0 |
+| IL2RA | 0.652 | 0.646 | 0.061 | 0.6 | 0.789 | 1.0 | 1.0 | ph0 |
+| IL22 | 0.647 | 0.567 | 0.158 | 1.0 | 0.632 | 1.0 | 0.6 | ph2 |
+| CSF2RB | 0.644 | 0.508 | 0.0 | 1.0 | 0.421 | 1.0 | 1.0 | ph0 |
+| GLB1 | 0.633 | 0.589 | 0.042 | 1.0 | 0.0 | 1.0 | 1.0 | ph0 |
+| IL3 | 0.62 | 0.329 | 0.092 | 1.0 | 0.579 | 1.0 | 1.0 | ph0 |
+| DOK2 | 0.617 | 0.522 | 0.0 | 1.0 | 0.105 | 1.0 | 1.0 | ph0 |
+| PRKCQ | 0.607 | 0.501 | 0.025 | 1.0 | 0.053 | 0.976 | 1.0 | ph0 |
+| MMP12 | 0.604 | 0.469 | 0.087 | 1.0 | 0.0 | 1.0 | 1.0 | ph0 |
+| TNFSF18 | 0.598 | 0.397 | 0.122 | 1.0 | 0.105 | 1.0 | 1.0 | ph0 |
+| PDCD1 | 0.593 | 0.377 | 0.06 | 1.0 | 0.211 | 1.0 | 1.0 | ph0 |
+
+**讀法**:「綜合分」是機會分數,不是致病重要性分數。red_sea 標的(IL13/IL4R/JAK1 等)因 D6(已有藥,反向計分)被扣分,所以排名不在頂端——這是設計預期行為,不代表它們不重要(它們的 D1 因果關聯分數依然很高,IL13 是 0.753,全表數一數二)。
+
+## 榜 B — 驗證度榜 Top 15(fast-follow,證據最硬不管競爭)
+
+| 靶點 | 驗證分 | 名稱 | AD 階段 | AD 藥數 |
+|---|---|---|---|---|
+| IL13 | 0.72 | interleukin 13 | ph4 | 2 |
+| IL2 | 0.655 | interleukin 2 | ph0 | 0 |
+| IL22 | 0.589 | interleukin 22 | ph2 | 1 |
+| IL6R | 0.563 | interleukin 6 receptor | ph0 | 0 |
+| IL7R | 0.544 | interleukin 7 receptor | ph0 | 0 |
+| IL2RA | 0.524 | interleukin 2 receptor subunit a | ph0 | 0 |
+| IL3 | 0.5 | interleukin 3 | ph0 | 0 |
+| FLG | 0.492 | filaggrin | ph0 | 0 |
+| CSF2RB | 0.482 | colony stimulating factor 2 receptor b | ph0 | 0 |
+| JAK1 | 0.476 | Janus kinase 1 | ph4 | 4 |
+| IL17A | 0.452 | interleukin 17A | ph0 | 0 |
+| TYK2 | 0.447 | tyrosine kinase 2 | ph3 | 1 |
+| JAK2 | 0.432 | Janus kinase 2 | ph4 | 2 |
+| PDCD1 | 0.412 | programmed cell death 1 | ph0 | 0 |
+| GLB1 | 0.408 | galactosidase beta 1 | ph0 | 0 |
+
+## 榜 C — 白地榜(first-mover:有證據但零 AD 藥,依白地分排序)
+
+| 靶點 | 白地分 | D1 因果 | D4 中心性 | AD 階段 |
+|---|---|---|---|---|
+| FLG | 0.554 | 0.741 | 0.053 | ph0 |
+| IL7R | 0.536 | 0.71 | 0.789 | ph0 |
+| IL2RA | — | 0.646 | 0.789 | ph0 |
+| IL6R | 0.456 | 0.665 | 0.526 | ph0 |
+| IL18R1 | 0.379 | 0.659 | 0.158 | ph0 |
+| CYP24A1 | 0.341 | 0.6 | 0.053 | ph0 |
+
+## 四象限標的重新驗算(這次即時拉取資料的結果)
+
+| 象限 | 標的 | 綜合分 | 全表排名 | 驗證分 | 白地分 | AD 階段 |
+|---|---|---|---|---|---|---|
+| red_sea | IL13 | 0.673 | 4/150 | 0.72 | — | ph4 |
+| red_sea | JAK1 | 0.422 | 99/150 | 0.476 | — | ph4 |
+| red_sea | TYK2 | 0.442 | 92/150 | 0.447 | — | ph3 |
+| red_sea | JAK2 | 0.399 | 112/150 | 0.432 | — | ph4 |
+| red_sea | IL4R | 0.359 | 138/150 | 0.382 | — | ph4 |
+| red_sea | IL31RA | 0.258 | 148/150 | 0.18 | — | ph4 |
+| emerging | IL22 | 0.647 | 7/150 | 0.589 | — | ph2 |
+| emerging | INPP5D | 0.496 | 60/150 | 0.378 | — | ph3 |
+| emerging | IL1RL1 | 0.475 | 71/150 | 0.344 | — | ph3 |
+| emerging | TNFSF4 | 0.472 | 73/150 | 0.351 | — | ph3 |
+| whitespace | IL6R | 0.709 | 1/150 | 0.563 | 0.456 | ph0 |
+| whitespace | IL7R | 0.673 | 5/150 | 0.544 | 0.536 | ph0 |
+| whitespace | CYP24A1 | 0.566 | 24/150 | 0.339 | 0.341 | ph0 |
+| whitespace | IL18R1 | 0.592 | 16/150 | 0.369 | 0.379 | ph0 |
+| barrier | FLG | 0.684 | 3/150 | 0.492 | 0.554 | ph0 |
+| barrier | OVOL1 | — | 不在 top150 | — | — | — |
+
+**⚠️ 已知缺口(誠實揭露)**:OVOL1(Open Targets 全表排名第 174,見 Batch 1)落在本 Batch 6 維評分使用的 top-150 窗口之外,本輪未計算其 D1–D6 composite。這與 `20260713_ad-immunopathology` session 記錄的同一個缺口一致——OVOL1 的遺傳證據(GWAS 命中數全表第 2,見 Batch 3)強,但因整體 Open Targets 分數較低而落在評分窗口外,是方法論的已知邊界,不是資料遺漏。
+
+**四象限結論**:這次即時重算的結果與研究範疇起點(Batch 0 §2)方向一致——red_sea 標的的 D1(因果關聯)分數仍然很高(IL13 0.753 全表數一數二),只是綜合分因 D6 競品扣分而不在榜首,這是評分設計的預期行為,不代表象限劃分需要調整。
+
+## 網路中心性(跨通路橋接靶點,證據過濾後)
+
+| 靶點 | 軸 | Betweenness | 跨通路數 | 跨軸橋接 |
+|---|---|---|---|---|
+| IL6 | 免疫/發炎軸 | 0.0532 | 8 | ★ |
+| IL1R1 | 免疫/發炎軸 | 0.0496 | 4 | ★ |
+| IL4 | 免疫/發炎軸 | 0.0452 | 8 | ★ |
+| IL1RAP | 免疫/發炎軸 | 0.0384 | 3 | ★ |
+| RARA | 免疫/發炎軸 | 0.0358 | 2 | ★ |
+| RXRA | 訊號樞紐 | 0.0337 | 3 | ★ |
+| SYK | 訊號樞紐 | 0.0332 | 3 | ★ |
+| PRKCQ | 免疫/發炎軸 | 0.0276 | 3 | ★ |
+| JAK1 | 免疫/發炎軸 | 0.0272 | 6 | ★ |
+| NFKBIA | 免疫/發炎軸 | 0.0249 | 6 | ★ |
+| CREB5 | 訊號樞紐 | 0.0244 | 2 | ★ |
+| IL4R | 免疫/發炎軸 | 0.0194 | 6 | ★ |
+
+**樞紐 pathway**:Th17 分化(betweenness 0.2727)、Cytokine-receptor interaction(0.2564)、JAK-STAT(0.1505)是連結最多其他通路的樞紐,證實 Th2/JAK-STAT 軸在整個 AD 致病網路中的結構核心地位。
+
+## 與上一輪(2026-06-30)比對
+
+Total associated targets、GWAS associations 筆數、STRING top hub 皆與上一輪一致(見 Batch 1/3),本輪 6 維綜合分的計算方法與權重也完全沿用。榜單排序（IL6R/IL2/FLG/IL13/IL7R 居前）與上一輪方向一致——這次是用全新即時拉取的真實資料重新算出同樣的結論,而非複製舊分數。
+
+## 產出
+
+- `batch5_ranking.json` — 結構化排名資料(前端消費用)
+- `batch5_ranking.md` — 本檔
+- `batch5_knowledge_graph.canvas` — Obsidian Canvas 知識圖譜(四大軸分組,33 節點/9 邊)
+- `data/ranking_scored.json` — 全部 150 個靶點的完整 6 維分數
+- `data/pathway_network_cytoscape.json`, `data/pathway_network_viz.json` — 完整拓撲圖(64 節點/169 邊)
+
+## 下一步
+
+Batch 6 — Research Agent:對 347 篇論文池重新篩選 → 匯出引用 → 抓全文 → SOTA 綜整 → 產出 PMID 可追溯的細胞×誘導者×細胞激素機轉表。
+
+---
+
+Files / 檔案: `batch5_ranking.md`, `batch5_ranking.json`, `batch5_knowledge_graph.canvas`
+Next / 下一步: Batch 6 — Research Agent
+</pre></main>
+<script>(function(){
+  var b=document.body, r=document.getElementById('t-raw'), d=document.getElementById('t-read');
+  if(!r||!d) return;
+  function set(raw){ b.classList.toggle('raw-mode',raw); r.classList.toggle('on',raw); d.classList.toggle('on',!raw); }
+  r.onclick=function(){set(true)}; d.onclick=function(){set(false)};
+})();</script>
+</body>
+</html>

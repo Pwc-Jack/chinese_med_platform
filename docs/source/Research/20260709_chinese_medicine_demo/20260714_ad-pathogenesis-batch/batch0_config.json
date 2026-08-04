@@ -1,0 +1,55 @@
+{
+  "session_id": "20260714_ad-pathogenesis-batch",
+  "run": "A",
+  "run_label": "Pathogenesis / 致病機轉",
+  "topic": "Atopic dermatitis pathogenesis pathway landscape: full pipeline rerun from scratch (Open Targets skeleton -> 3 pathway DBs -> evidence augmentation -> ChEMBL+patents -> 6-dim ranking -> research agent literature mechanism mapping), Batch 0-6 convention",
+  "topic_original": "Justin 會議決議:AD 致病機轉版本,從 Batch 0 完整重跑一遍(不沿用 20260713 session 的既有產出),前端定版為 Batch 0-6 共 7 個檢查點,每個 Batch 都是研究人員的確認點",
+  "date": "2026-07-14",
+  "status": "in_progress",
+  "current_batch": 0,
+  "methodology_reference": "Research/20260709_chinese_medicine_demo/20260708_acne-immunopathology/PLAN.md (方法論基準), Research/20260709_chinese_medicine_demo/20260713_ad-immunopathology/PLAN.md (前一版 AD 產出,本次不沿用其資料,僅供方法論比對)",
+  "rerun_policy": {
+    "decision": "full_rerun_from_scratch",
+    "decided_by": "user, 2026-07-13/14 meeting follow-up",
+    "meaning": "Batch 1-5 的所有 API 拉取 (Open Targets / KEGG / Reactome / WikiPathways / STRING / GWAS Catalog / ChEMBL / 專利) 皆重新呼叫真實來源,不複製 20260630 或 20260713 session 已算好的分數。Batch 6 的文獻篩選/全文/機轉表同樣重新執行,不搬用 20260713 session 的 step3_r~step6_r 產出。",
+    "not_meaning": "不代表 PICO 或 target_zones 定義要重新發明——沿用已驗證過的 disease anchors 與四象限定義(見下),因為這些是研究範疇的定義,不是可重跑的資料"
+  },
+  "disease_anchors": {
+    "opentargets_disease_id": "MONDO_0004980",
+    "opentargets_disease_id_legacy": "EFO_0000274 (obsolete, superseded by MONDO_0004980)",
+    "mondo": "MONDO:0004980",
+    "mesh": "D003876",
+    "kegg_disease_id": "H01358"
+  },
+  "pico": {
+    "population": "Lesional AD skin cells: keratinocytes, sebocyte-adjacent barrier cells, ILC2, Th2/Th22 cells, dendritic cells, mast cells",
+    "intervention": "Cytokine/alarmin-driven inflammatory signaling axes anchored to the target landscape's four zones",
+    "comparison": "Non-lesional / normal skin; other inflammatory skin diseases",
+    "outcome": "PMID-traceable cell x inducer x cytokine x disease mechanism table, plus a re-derived 6-dimension target ranking with full provenance",
+    "setting": "Human AD lesional skin; in-vitro keratinocyte/ILC2/Th2 co-culture studies",
+    "timeframe": "2015-2026"
+  },
+  "target_zones": {
+    "red_sea": ["IL13", "IL4R", "IL31RA", "JAK1", "JAK2", "TYK2"],
+    "emerging": ["TNFSF4", "IL1RL1", "INPP5D", "IL22"],
+    "whitespace": ["IL7R", "IL6R", "IL18R1", "CYP24A1"],
+    "barrier": ["FLG", "OVOL1"],
+    "note": "四象限標的清單本身是上一輪 Batch 5 ranking 的結果,這次會用全新拉取的資料重新算 ranking——若新分數把某個標的移出/移入某象限,以這次(2026-07-14)重算的結果為準,本表僅作為研究範疇的起點參照"
+  },
+  "batch_naming_convention": {
+    "batch0": "Config / PICO — batch0_config.json, batch0_config.md",
+    "batch1": "Open Targets skeleton (L0) — batch1_opentargets.json, batch1_opentargets.md",
+    "batch2": "Pathway DBs: KEGG+Reactome+WikiPathways (L1) — batch2_pathways.json, batch2_pathways.md",
+    "batch3": "Evidence augmentation: STRING+GWAS+literature (L3) — batch3_evidence.json, batch3_evidence.md",
+    "batch4": "Competitive layer: ChEMBL+patents+MoA direction (L4) — batch4_competitive.json, batch4_competitive.md",
+    "batch5": "6-dim ranking + knowledge graph (L5) — batch5_ranking.json, batch5_ranking.md, batch5_knowledge_graph.canvas",
+    "batch6": "Research agent: search->screen->export->fulltext->sota->mechanism map — batch6_search_queries.md, batch6_raw_papers.json, batch6_screening_results.md, batch6_shortlist.json, batch6_references_apa.md, batch6_citation_keys.md, batch6_references.bib, batch6_full_text/, batch6_sota_review.md, batch6_mechanism_map.json, batch6_mechanism_map.md, batch6_knowledge_graph.canvas",
+    "final": "knowledge_system/body/B_draft_AD_pathogenesis_pathway_v2.md (fuses Batch 5 + Batch 6), batch_manifest.json (top-level status index for frontend)",
+    "consistency_note": "此命名規則同時套用在 Run B (MoA, 20260714_ad-moa-batch/),讓前端可以用同一組 batchN_* pattern 讀兩個 run"
+  },
+  "checkpoint_model": {
+    "audience": "researcher (使用者本人), not external client",
+    "interaction": "每個 Batch 0-6 完成後,前端呈現該 Batch 的輸出,使用者確認無誤後按下 confirm 才進入下一個 Batch",
+    "supersedes": "先前為外部客戶設計的 4 個選擇性 Decision Point (DP1-DP4) 模型,現在每個 Batch 都是檢查點"
+  }
+}

@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>step2_target_space.md</title>
+<style>:root{--brand:#d04a02;--bg:#f5f4f2;--surface:#fff;--surface-2:#faf9f8;--border:#e8e6e3;
+  --border-strong:#d1cecb;--neutral-bg:#f0efed;--text:#2d2d2d;--text-2:#545454;--text-3:#8c8c8c;
+  --mono:"SF Mono","JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);line-height:1.6;
+  font-family:"Inter","PingFang TC","Microsoft JhengHei","Noto Sans TC",system-ui,sans-serif}
+header{background:var(--surface);border-bottom:1px solid var(--border);padding:14px 24px;
+  display:flex;align-items:center;gap:16px;flex-wrap:wrap;position:sticky;top:0;z-index:5}
+.tag{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--text-3)}
+h1.fname{margin:2px 0 0;font-size:17px;font-weight:650;word-break:break-all}
+.path{font-size:12px;color:var(--text-3);word-break:break-all;margin-top:3px}
+.spacer{margin-left:auto}
+a.btn,button.btn{display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:7px;
+  background:var(--brand);color:#fff;text-decoration:none;font-size:13px;font-weight:550;
+  white-space:nowrap;border:none;cursor:pointer;font-family:inherit}
+.seg{display:flex;border:1px solid var(--border-strong);border-radius:7px;overflow:hidden}
+.seg button{background:var(--surface);color:var(--text-2);border:none;padding:7px 14px;
+  font-size:13px;font-family:inherit;cursor:pointer}
+.seg button+button{border-left:1px solid var(--border)}
+.seg button.on{background:var(--brand);color:#fff}
+main{padding:28px 24px 64px;max-width:960px;margin:0 auto}
+.note{background:#fdf2e0;border:1px solid #f3d9a8;color:#8a5a00;border-radius:8px;
+  padding:11px 15px;font-size:13px;margin-bottom:18px}
+
+/* 原始碼檢視 */
+pre.raw{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:20px;
+  overflow-x:auto;font-size:12.5px;line-height:1.65;white-space:pre-wrap;word-break:break-word;
+  font-family:var(--mono)}
+
+/* 閱讀檢視（比照 app 的 .md-body） */
+.md-body{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:32px 36px}
+.md-body>:first-child{margin-top:0}
+.md-body h1{font-size:23px;margin:22px 0 10px}
+.md-body h2{font-size:18px;margin:22px 0 8px;padding-bottom:6px;border-bottom:1px solid var(--border)}
+.md-body h3{font-size:15.5px;margin:18px 0 6px}
+.md-body h4,.md-body h5,.md-body h6{font-size:14px;margin:14px 0 4px}
+.md-body p{margin:0 0 11px;color:var(--text-2)}
+.md-body ul,.md-body ol{margin:8px 0 12px;padding-left:24px;color:var(--text-2)}
+.md-body li{margin:4px 0}
+.md-body blockquote{border-left:3px solid var(--border-strong);margin:12px 0;padding:8px 16px;
+  color:var(--text-3);background:var(--surface-2);border-radius:0 8px 8px 0}
+.md-body hr{border:none;border-top:1px solid var(--border);margin:22px 0}
+.md-body a{color:var(--brand);text-decoration:underline}
+.md-body code{font-family:var(--mono);font-size:.88em;background:var(--neutral-bg);
+  padding:1px 5px;border-radius:4px}
+.md-body pre.code-block{background:#0f1729;color:#e6edf7;padding:14px 16px;border-radius:8px;
+  overflow:auto;font-family:var(--mono);font-size:12px;margin:12px 0;line-height:1.6}
+.md-body pre.code-block code{background:none;padding:0;color:inherit}
+.md-body .table-wrap{overflow-x:auto;margin:12px 0}
+.md-body table.tbl{width:100%;border-collapse:collapse;font-size:13px}
+.md-body table.tbl th,.md-body table.tbl td{border:1px solid var(--border);padding:7px 11px;
+  text-align:left;vertical-align:top}
+.md-body table.tbl th{background:var(--surface-2);font-weight:600;white-space:nowrap}
+.md-body table.tbl tr:nth-child(even) td{background:#fcfcfb}
+
+/* 兩種檢視切換 */
+body:not(.raw-mode) #raw{display:none}
+body.raw-mode #read{display:none}
+
+ul.files{list-style:none;padding:0;margin:0;background:var(--surface);
+  border:1px solid var(--border);border-radius:10px;overflow:hidden}
+ul.files li{border-bottom:1px solid var(--border)}
+ul.files li:last-child{border-bottom:none}
+ul.files a{display:flex;gap:12px;padding:11px 18px;text-decoration:none;color:var(--text);font-size:13.5px}
+ul.files a:hover{background:var(--bg)}
+ul.files .sz{margin-left:auto;color:var(--text-3);font-size:12px}</style>
+</head>
+<body>
+<header><div>
+      <div class="tag">來源檔案 · 11.8 KB</div>
+      <h1 class="fname">step2_target_space.md</h1>
+      <div class="path">Research/20260709_chinese_medicine_demo/20260729_qibaisan-indication-expansion</div>
+    </div><div class="spacer"></div><div class="seg">
+      <button id="t-read" class="on" type="button">閱讀</button>
+      <button id="t-raw" type="button">原始碼</button>
+    </div><a class="btn" href="step2_target_space.md" download>下載原始檔</a></header>
+<main>
+<div id="read" class="md-body"><hr><p>session_id: "20260729"<br>step: "2 — 靶點譜(執行完成)"<br>date: "2026-07-29"<br>status: "完成"<br>counts: {T1_human: 679, T1_unique_targets: 306, T2_cellline: 909, T3_admet: 66, T4_invalid: 97, T5_nonhuman: 212}</p><hr><h1>Step 2 — 七白散靶點譜</h1><blockquote><strong>執行依據</strong>: <a href="step2_plan.md.html" target="_blank" rel="noreferrer">step2_plan.md</a> · 判準凍結於 <a href="step0_session_config.json.html" target="_blank" rel="noreferrer">step0_session_config.json</a><br><strong>輸入</strong>: <a href="step1_compound_pool.md.html" target="_blank" rel="noreferrer">step1_compound_pool.md</a> 的 35 個化合物(33 個有 ChEMBL ID)<br><strong>方法</strong>: ChEMBL <code>/activity</code>(limit 1000)→ 抽 807 個不重複靶點 → 逐一查 <code>/target/{id}</code> 取<strong>權威 <code>target_type</code></strong> → T1–T5 分類 → pchembl 分 E1–E4<br><strong>腳本</strong>: <a href="scripts/fetch_targets.py.html" target="_blank" rel="noreferrer">scripts/fetch_targets.py</a> · <strong>產物</strong>: <a href="data/targets.json.html" target="_blank" rel="noreferrer">data/targets.json</a></blockquote><hr><h2>一、總覽 —— 分類擋掉了什麼</h2>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>類別</th><th>化合物-靶點對</th><th>送 Step 3?</th><th>說明</th></tr></thead><tbody><tr><td><strong>T1 治療性靶點(人類)</strong></td><td><strong>679</strong>(306 個不重複靶點)</td><td>✅ <strong>是</strong></td><td>唯一輸入</td></tr><tr><td><strong>T2 細胞株/表現型</strong></td><td><strong>909</strong></td><td>❌ 否</td><td>細胞毒性篩選,<strong>非靶點</strong></td></tr><tr><td><strong>T5 非人類物種</strong></td><td><strong>212</strong></td><td>❌ 否</td><td>大鼠/小鼠/細菌/寄生蟲,無法映射人類疾病</td></tr><tr><td><strong>T4 非蛋白/未確認</strong></td><td>97</td><td>❌ 否</td><td>NON-PROTEIN TARGET / Unchecked</td></tr><tr><td><strong>T3 ADMET/代謝</strong></td><td>66</td><td>❌ 否</td><td>CYP450/ABCB1,是交互作用非適應症</td></tr></tbody></table></div>
+<blockquote>🔴 <strong>關鍵數字:1,284 / 1,963 = 65% 的「活性紀錄」被擋在 Step 3 之外。</strong><br>若照 PLAN.md 原訂「逐化合物查 ChEMBL 實測活性」直接送 Step 3,<strong>三分之二是雜訊</strong>,且雜訊會在 Step 3 一對多展開成假適應症。</blockquote><h3>T1 證據等級分布</h3>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>等級</th><th>條件</th><th>數量</th><th>佔比</th></tr></thead><tbody><tr><td>E1 強</td><td>pchembl ≥ 6(IC50 ≤ 1μM)</td><td>32</td><td>5%</td></tr><tr><td>E2 中</td><td>5 ≤ pchembl &lt; 6</td><td>75</td><td>11%</td></tr><tr><td>E3 弱</td><td>pchembl &lt; 5</td><td>87</td><td>13%</td></tr><tr><td><strong>E4 無效價</strong></td><td>無 pchembl</td><td><strong>485</strong></td><td><strong>71%</strong></td></tr></tbody></table></div>
+<blockquote><strong>71% 的 T1 靶點只知「有測過」不知「多強」。</strong> 這是天然物研究的常態,誠實標記(config <code>evidence_separation</code> 精神)。<strong>E4 不等於無效,但也絕不能當強證據</strong> —— Step 4 的 S1 判定須依此降權。</blockquote><hr><h2>二、🚨 T2 攔截 —— 本 Step 最重要的產出</h2><p><code>target_type == CELL-LINE / ORGANISM / TISSUE</code>,共 <strong>909 對</strong>。前 15 名:</p>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>次數</th><th>「靶點」</th><th>真實身分</th><th>若誤讀會產生的假適應症</th></tr></thead><tbody><tr><td>17</td><td>HepG2</td><td>肝癌細胞株</td><td><strong>肝癌</strong></td></tr><tr><td>13</td><td>A549</td><td>肺癌細胞株</td><td><strong>肺癌</strong></td></tr><tr><td>13</td><td>Mus musculus</td><td>整隻小鼠</td><td>(無意義)</td></tr><tr><td>12</td><td>Staphylococcus aureus</td><td>金黃色葡萄球菌</td><td>感染症(方向不同)</td></tr><tr><td>11</td><td>MCF7</td><td>乳癌細胞株</td><td><strong>乳癌</strong></td></tr><tr><td>11</td><td>MDA-MB-231</td><td>三陰性乳癌細胞株</td><td><strong>三陰性乳癌</strong></td></tr><tr><td>11</td><td>HL-60</td><td>白血病細胞株</td><td><strong>白血病</strong></td></tr><tr><td>10</td><td>RAW264.7</td><td>小鼠巨噬細胞株</td><td>(發炎,但非人類靶點)</td></tr><tr><td>9</td><td>K562 / CCRF-CEM</td><td>白血病細胞株</td><td><strong>白血病</strong></td></tr><tr><td>8</td><td>NCI-H460</td><td>肺癌細胞株</td><td><strong>肺癌</strong></td></tr></tbody></table></div>
+<blockquote><strong>若不擋,Step 3 的頭號輸出會是「七白散可治肝癌、肺癌、乳癌、白血病」</strong> —— 一個<strong>極具賣點但完全錯誤</strong>的結論。<br>這些數據的真實含義是「該化合物在高濃度下對培養細胞有毒性」,<strong>與「治療該癌症」在藥理學上毫無關係</strong>。<br><br>這與 <a href="step1_compound_pool.md.html" target="_blank" rel="noreferrer">Step 1 §五</a> 擋下的「石菖蒲 → 阿茲海默」是<strong>同一類錯誤的規模化重演</strong>:資料本身正確,錯在<strong>語義誤讀</strong>。Step 1 擋了 2 筆,Step 2 擋了 909 筆。</blockquote><p><strong>T2 不是垃圾</strong>:它證明化合物有生物活性,只是<strong>不能回答「治什麼病」</strong>。保留於 <a href="data/targets.json.html" target="_blank" rel="noreferrer">data/targets.json</a> 標記 <code>tier=T2</code>,不靜默丟棄。</p><hr><h2>三、T5 攔截 —— 非人類物種(規劃時未預見)</h2><p>執行中發現的<strong>新問題,step2_plan.md 未涵蓋</strong>:891 個「T1 蛋白靶點」中,<strong>212 個不是人類蛋白</strong>。</p>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>物種</th><th>數量</th></tr></thead><tbody><tr><td>Rattus norvegicus(大鼠)</td><td>49</td></tr><tr><td>Mus musculus(小鼠)</td><td>30</td></tr><tr><td>Bos taurus(牛)</td><td>11</td></tr><tr><td>Oryctolagus cuniculus(兔)</td><td>8</td></tr><tr><td><em>Agaricus bisporus</em>(蘑菇酪胺酸酶)</td><td>7</td></tr><tr><td><em>Trypanosoma brucei</em>(錐蟲)</td><td>6</td></tr><tr><td><em>E. coli</em> / 流感病毒</td><td>12</td></tr></tbody></table></div>
+<blockquote><strong>為何必須擋</strong>:Open Targets 反查的鍵是<strong>人類基因</strong>。餵入大鼠或蘑菇的 UniProt,要嘛查無、要嘛<strong>錯誤映射到同源人類基因</strong>,製造假關聯。<br><strong>一個具體例子</strong>:蘑菇酪胺酸酶(<em>Agaricus bisporus</em>)是美白研究的標準體外試驗酵素 —— <a href="step1_compound_pool.md.html" target="_blank" rel="noreferrer">Step 1</a> 檢索到白蘞大量美白文獻正是用它測的。但它<strong>不是人類 TYR</strong>,不能直接當「白蘞打人類酪胺酸酶」的證據。<br><strong>處置</strong>:新增 <code>tier=T5</code>,不進 Step 3。<strong>這是收緊,依 R6 明文記錄(修訂 M9)。</strong></blockquote><hr><h2>四、T3 ADMET —— 不是適應症,但是真實臨床警訊</h2><p>66 對,全為藥物代謝相關:</p>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>靶點</th><th>對數</th></tr></thead><tbody><tr><td>CYP3A4</td><td>10</td></tr><tr><td>CYP1A1 / CYP2D6</td><td>7 / 7</td></tr><tr><td>CYP1A2 / CYP2C19 / CYP2C9</td><td>6 / 6 / 6</td></tr><tr><td>ABCB1(P-gp)</td><td>5</td></tr><tr><td>CYP1B1 / CYP2A6 / CYP2E1</td><td>5 / 4 / 3</td></tr><tr><td>ABCG2 / CYP2B6</td><td>2 / 2</td></tr></tbody></table></div>
+<blockquote><strong>這不是適應症,但值得單獨報告</strong>:七白散(尤其白芷的呋喃香豆素類)<strong>廣泛抑制 CYP450</strong> —— 這是<strong>真實的中西藥交互作用風險</strong>(與葡萄柚汁抑制 CYP3A4 同機制)。<br><strong>CYP3A4 代謝約 50% 的臨床用藥。</strong> 若此配方口服併用西藥,是實務上必須知道的資訊。<br><strong>歸類為 ADMET 而非適應症</strong>,但建議在 Step 6 以獨立安全性條目呈現(與細辛毒性節並列)。</blockquote><hr><h2>五、T1 人類靶點 —— 送進 Step 3 的資料</h2><h3>每味藥的人類 T1 靶點數(不重複)</h3>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>藥材</th><th>不重複人類靶點</th><th>主要貢獻化合物</th></tr></thead><tbody><tr><td>白蘞</td><td><strong>216</strong></td><td>Quercetin, Resveratrol, Gallic acid</td></tr><tr><td>白芷</td><td><strong>145</strong></td><td>Xanthotoxin, Bergapten, Imperatorin</td></tr><tr><td>細辛</td><td><strong>112</strong></td><td>Safrole, Methyleugenol, AA-I</td></tr><tr><td>白附子</td><td>15</td><td>beta-Sitosterol</td></tr><tr><td>白朮</td><td>7</td><td>Atractylenolide I/II/III</td></tr><tr><td>白芨</td><td>4</td><td>Batatasin III</td></tr><tr><td>白茯苓</td><td><strong>1</strong></td><td>Ergosterol peroxide</td></tr></tbody></table></div>
+<blockquote>🔴 <strong>這個分布極度不均,且必須誠實解讀</strong>:<br>白蘞的 216 個靶點<strong>不代表它藥效最強</strong>,而是因為 Quercetin / Resveratrol 是<strong>被研究最多的天然物之一</strong>(各約 2,900 筆活性)。這是<strong>研究強度偏差(research bias),不是藥理重要性</strong>。<br>反之白茯苓只有 1 個靶點,<strong>不代表它無效</strong> —— 是它的三萜類乏人研究。<br><br>⚠️ <strong>Step 3–4 必須內建此偏差校正</strong>:若照靶點數排序,結論會退化成「被研究最多的化合物 = 最有潛能」,那是同義反覆,不是發現。</blockquote><h3>零人類 T1 靶點的化合物(10 個,誠實申報)</h3><p><code>Atractylodin</code>、<code>Cerebroside B</code>、<code>Coelonin</code>、<code>Dactylorhin A</code>、<code>Dehydropachymic acid</code>、<code>Dehydrotumulosic acid</code>、<code>Gymnoside</code>、<code>Militarine</code>、<code>Pachymic acid</code>、<code>Poricoic acid A</code></p><blockquote>⚠️ <strong>含母 session 的三個核心化合物:Coelonin(白芨)、Militarine(白芨)、Pachymic acid(白茯苓)。</strong><br>母 session 有<strong>文獻證據</strong>(coelonin 抑 IL-1β/IL-6/TNF-α, PMID 31500401),但 <strong>ChEMBL 沒有對應的人類蛋白靶點紀錄</strong> —— 因為那些是<strong>細胞層級的 cytokine 讀出(表現型 MoA),不是分子靶點結合實驗</strong>。<br><strong>這正是 <a href="../PLAN_taskAB_execution.md.html" target="_blank" rel="noreferrer">PLAN_taskAB_execution.md</a> 說的「表現型 MoA vs 機制型 MoA」的差別</strong>,在資料層具體浮現。<br><strong>處置</strong>:這些化合物在 Step 3 的靶點路徑上是空的,但<strong>Step 5 的文獻背書仍可救回</strong>。<strong>不得因此判定它們無潛能。</strong></blockquote><h3>E1 強證據靶點樣本(pchembl ≥ 6)</h3>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>pchembl</th><th>藥材</th><th>化合物</th><th>靶點</th><th>UniProt</th></tr></thead><tbody><tr><td>8.30</td><td>白蘞</td><td>Resveratrol</td><td>Prelamin-A/C</td><td>P02545</td></tr><tr><td>8.00</td><td>白蘞</td><td>Quercetin</td><td>Amine oxidase A (MAO-A)</td><td>P21398</td></tr><tr><td>7.92</td><td>白蘞</td><td>Quercetin</td><td><strong>Aromatase (CYP19A1)</strong></td><td>P11511</td></tr><tr><td>7.83</td><td>白蘞</td><td>Quercetin</td><td>Aldo-keto reductase 1B1</td><td>P15121</td></tr><tr><td>7.60</td><td>白蘞</td><td>Quercetin</td><td><strong>PIM1 kinase</strong></td><td>P11309</td></tr><tr><td>7.34</td><td>白蘞</td><td>Quercetin</td><td>5'-nucleotidase</td><td>P21588</td></tr><tr><td>7.30</td><td>白蘞</td><td>Gallic acid</td><td>3-hydroxyacyl-CoA dehydrogenase 2</td><td>Q99714</td></tr><tr><td>7.15</td><td>細辛</td><td>Safrole</td><td><strong>Tau (MAPT)</strong></td><td>P10636</td></tr><tr><td>6.70</td><td>白蘞</td><td>Quercetin</td><td><strong>5-lipoxygenase (ALOX5)</strong></td><td>P12527</td></tr><tr><td>6.57</td><td><strong>白附子</strong></td><td>beta-Sitosterol</td><td><strong>Prothrombin (F2)</strong></td><td>P00734</td></tr><tr><td>6.42</td><td>白蘞</td><td>Resveratrol</td><td><strong>COX-1 (PTGS1)</strong></td><td>P05979</td></tr><tr><td>6.37/6.36</td><td>白蘞</td><td>Quercetin</td><td>ALOX12 / ALOX15</td><td>P12530 / P18054</td></tr></tbody></table></div>
+<blockquote>🎯 <strong>值得注意的線索</strong>(Step 3 會驗證):<br>- <strong>ALOX5 / ALOX12 / ALOX15 + COX-1</strong> —— 白蘞打<strong>類花生酸(eicosanoid)全軸</strong>。這與母 session 白茯苓 Pachymic acid 抑 <strong>LTB4</strong> 是<strong>同一條脂質介質軸</strong>(LTB4 正是 ALOX5 產物)。<strong>兩味藥收斂到同一軸,符合 config 的 S3 跨藥材判準。</strong><br>- <strong>Aromatase (CYP19A1)</strong> —— 雌激素合成關鍵酵素,指向內分泌適應症(呼應 <a href="step1_compound_pool.md.html" target="_blank" rel="noreferrer">Step 1</a> 檢索到的白蘞 PCOS 文獻 PMID 38159378)。<br>- <strong>Safrole → Tau</strong> —— ⚠️ 但 Safrole 是<strong>致癌物</strong>,此關聯屬毒理,<strong>不可解讀為阿茲海默適應症</strong>(R8/M4 的具體實例)。</blockquote><hr><h2>六、方向性(action_type)—— 誠實的空白</h2><p><code>action_type</code> 在 679 個 T1 對中<strong>幾乎全為 null</strong>。</p><p><strong>原因</strong>(規劃時實測預見):母 session 的 <a href="../20260630_atopic-dermatitis-pathway-landscape/scripts/fetch_moa_direction.py.html" target="_blank" rel="noreferrer">fetch_moa_direction.py</a> 讀 ChEMBL <code>/mechanism</code> 端點 —— <strong>那是給「已上市藥物」建的</strong>。中藥天然物沒有 mechanism 紀錄。</p><blockquote><strong>依母 session 的誠實原則(該腳本註解原文:「不偽造確定性」)標記為 unknown。</strong><br><strong>例外</strong>:Xanthotoxin(methoxsalen)是已上市藥,可能有 mechanism 紀錄,Step 5 單獨處理。<br><strong>後果</strong>:Step 3–4 只能判定「化合物碰這個靶點」,<strong>不能判定「抑制還是活化」</strong>。這對適應症推論是實質限制 —— 抑制與活化可能對應<strong>相反</strong>的疾病。<strong>Step 6 必須明載此限制。</strong></blockquote><hr><h2>七、對 config 的修訂(依 R6 明文記錄)</h2>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>#</th><th>修訂</th><th>依據</th><th>性質</th></tr></thead><tbody><tr><td>M5</td><td>靶點分類 T1–T4</td><td>規劃時實測(細胞株/CYP 污染)</td><td>新增更嚴限制</td></tr><tr><td>M6</td><td>證據等級 E1–E4</td><td>天然物弱活性普遍</td><td>新增更嚴限制</td></tr><tr><td>M7</td><td>SwissTargetPrediction 降級選配</td><td>無公開 API,改用 ChEMBL 實測</td><td>收緊</td></tr><tr><td>M8</td><td>R9「細胞毒性誤讀為抗癌適應症」</td><td>實測 909 筆 T2</td><td>新增風險</td></tr><tr><td><strong>M9</strong></td><td><strong>新增 T5 非人類物種</strong></td><td><strong>執行中發現 212 筆非人類 T1</strong></td><td><strong>新增更嚴限制</strong></td></tr><tr><td><strong>M10</strong></td><td><strong>新增 R10「研究強度偏差」</strong></td><td>白蘞 216 vs 白茯苓 1,反映研究熱度非藥效</td><td><strong>新增風險</strong></td></tr></tbody></table></div>
+<blockquote>六條全部收緊或增加誠實度,<strong>無一放寬過濾標準</strong>。符合 R6 護欄。</blockquote><hr><h2>八、驗收</h2>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>標準(<a href="step2_plan.md.html" target="_blank" rel="noreferrer">step2_plan.md §七</a>)</th><th>結果</th></tr></thead><tbody><tr><td>35 化合物全有查詢紀錄(含零靶點)</td><td>✅ 33 查詢 + 2 無 ChEMBL ID;10 個零 T1 已列名</td></tr><tr><td>靶點用權威 <code>target_type</code> 不靠字串猜</td><td>✅ 807 個逐一查 <code>/target/{id}</code></td></tr><tr><td>T2/T3 明文分節,不靜默丟棄</td><td>✅ §二 / §四,全數保留於 targets.json</td></tr><tr><td>T1 有 UniProt</td><td>✅ <strong>679/679 = 100%</strong></td></tr><tr><td>證據等級 E1–E4 完整</td><td>✅</td></tr><tr><td>方向性缺失標 unknown 不偽造</td><td>✅ §六</td></tr></tbody></table></div>
+<hr><h2>九、Step 3 交接:四個必須帶走的警訊</h2><ol><li><strong>T2 攔截是本 Step 的核心價值</strong> —— 909 筆細胞毒性數據已擋下,Step 3 若發現「癌症」類適應症大量湧現,<strong>代表攔截漏了,須回頭查</strong>。</li><li><strong>R10 研究強度偏差</strong> —— 白蘞 216 靶點 vs 白茯苓 1 靶點。<strong>排序絕不可只看靶點數</strong>,否則結論退化成「Quercetin 被研究最多」的同義反覆。</li><li><strong>10 個化合物零 T1 靶點</strong>,含母 session 三個核心(Coelonin/Militarine/Pachymic acid)。它們有<strong>表現型文獻證據</strong>但無分子靶點紀錄 —— <strong>Step 5 必須用文獻救回,不可判定無潛能</strong>。</li><li><strong>方向性全空</strong> —— 只知「碰到」不知「抑制或活化」。Step 4/6 的結論強度必須據此收斂。</li></ol><p><strong>已知線索(Step 3 驗證)</strong>:白蘞 ALOX5/12/15 + COX-1 與白茯苓 LTB4 收斂到<strong>類花生酸軸</strong>;Quercetin → Aromatase 指向內分泌軸。</p></div>
+<pre id="raw" class="raw">---
+session_id: &quot;20260729&quot;
+step: &quot;2 — 靶點譜(執行完成)&quot;
+date: &quot;2026-07-29&quot;
+status: &quot;完成&quot;
+counts: {T1_human: 679, T1_unique_targets: 306, T2_cellline: 909, T3_admet: 66, T4_invalid: 97, T5_nonhuman: 212}
+---
+
+# Step 2 — 七白散靶點譜
+
+&gt; **執行依據**: [step2_plan.md](step2_plan.md) · 判準凍結於 [step0_session_config.json](step0_session_config.json)
+&gt; **輸入**: [step1_compound_pool.md](step1_compound_pool.md) 的 35 個化合物(33 個有 ChEMBL ID)
+&gt; **方法**: ChEMBL `/activity`(limit 1000)→ 抽 807 個不重複靶點 → 逐一查 `/target/{id}` 取**權威 `target_type`** → T1–T5 分類 → pchembl 分 E1–E4
+&gt; **腳本**: [scripts/fetch_targets.py](scripts/fetch_targets.py) · **產物**: [data/targets.json](data/targets.json)
+
+---
+
+## 一、總覽 —— 分類擋掉了什麼
+
+| 類別 | 化合物-靶點對 | 送 Step 3? | 說明 |
+|---|---|---|---|
+| **T1 治療性靶點(人類)** | **679**(306 個不重複靶點) | ✅ **是** | 唯一輸入 |
+| **T2 細胞株/表現型** | **909** | ❌ 否 | 細胞毒性篩選,**非靶點** |
+| **T5 非人類物種** | **212** | ❌ 否 | 大鼠/小鼠/細菌/寄生蟲,無法映射人類疾病 |
+| **T4 非蛋白/未確認** | 97 | ❌ 否 | NON-PROTEIN TARGET / Unchecked |
+| **T3 ADMET/代謝** | 66 | ❌ 否 | CYP450/ABCB1,是交互作用非適應症 |
+
+&gt; 🔴 **關鍵數字:1,284 / 1,963 = 65% 的「活性紀錄」被擋在 Step 3 之外。**
+&gt; 若照 PLAN.md 原訂「逐化合物查 ChEMBL 實測活性」直接送 Step 3,**三分之二是雜訊**,且雜訊會在 Step 3 一對多展開成假適應症。
+
+### T1 證據等級分布
+
+| 等級 | 條件 | 數量 | 佔比 |
+|---|---|---|---|
+| E1 強 | pchembl ≥ 6(IC50 ≤ 1μM) | 32 | 5% |
+| E2 中 | 5 ≤ pchembl &lt; 6 | 75 | 11% |
+| E3 弱 | pchembl &lt; 5 | 87 | 13% |
+| **E4 無效價** | 無 pchembl | **485** | **71%** |
+
+&gt; **71% 的 T1 靶點只知「有測過」不知「多強」。** 這是天然物研究的常態,誠實標記(config `evidence_separation` 精神)。**E4 不等於無效,但也絕不能當強證據** —— Step 4 的 S1 判定須依此降權。
+
+---
+
+## 二、🚨 T2 攔截 —— 本 Step 最重要的產出
+
+`target_type == CELL-LINE / ORGANISM / TISSUE`,共 **909 對**。前 15 名:
+
+| 次數 | 「靶點」 | 真實身分 | 若誤讀會產生的假適應症 |
+|---|---|---|---|
+| 17 | HepG2 | 肝癌細胞株 | **肝癌** |
+| 13 | A549 | 肺癌細胞株 | **肺癌** |
+| 13 | Mus musculus | 整隻小鼠 | (無意義) |
+| 12 | Staphylococcus aureus | 金黃色葡萄球菌 | 感染症(方向不同) |
+| 11 | MCF7 | 乳癌細胞株 | **乳癌** |
+| 11 | MDA-MB-231 | 三陰性乳癌細胞株 | **三陰性乳癌** |
+| 11 | HL-60 | 白血病細胞株 | **白血病** |
+| 10 | RAW264.7 | 小鼠巨噬細胞株 | (發炎,但非人類靶點) |
+| 9 | K562 / CCRF-CEM | 白血病細胞株 | **白血病** |
+| 8 | NCI-H460 | 肺癌細胞株 | **肺癌** |
+
+&gt; **若不擋,Step 3 的頭號輸出會是「七白散可治肝癌、肺癌、乳癌、白血病」** —— 一個**極具賣點但完全錯誤**的結論。
+&gt; 這些數據的真實含義是「該化合物在高濃度下對培養細胞有毒性」,**與「治療該癌症」在藥理學上毫無關係**。
+&gt;
+&gt; 這與 [Step 1 §五](step1_compound_pool.md) 擋下的「石菖蒲 → 阿茲海默」是**同一類錯誤的規模化重演**:資料本身正確,錯在**語義誤讀**。Step 1 擋了 2 筆,Step 2 擋了 909 筆。
+
+**T2 不是垃圾**:它證明化合物有生物活性,只是**不能回答「治什麼病」**。保留於 [data/targets.json](data/targets.json) 標記 `tier=T2`,不靜默丟棄。
+
+---
+
+## 三、T5 攔截 —— 非人類物種(規劃時未預見)
+
+執行中發現的**新問題,step2_plan.md 未涵蓋**:891 個「T1 蛋白靶點」中,**212 個不是人類蛋白**。
+
+| 物種 | 數量 |
+|---|---|
+| Rattus norvegicus(大鼠) | 49 |
+| Mus musculus(小鼠) | 30 |
+| Bos taurus(牛) | 11 |
+| Oryctolagus cuniculus(兔) | 8 |
+| *Agaricus bisporus*(蘑菇酪胺酸酶) | 7 |
+| *Trypanosoma brucei*(錐蟲) | 6 |
+| *E. coli* / 流感病毒 | 12 |
+
+&gt; **為何必須擋**:Open Targets 反查的鍵是**人類基因**。餵入大鼠或蘑菇的 UniProt,要嘛查無、要嘛**錯誤映射到同源人類基因**,製造假關聯。
+&gt; **一個具體例子**:蘑菇酪胺酸酶(*Agaricus bisporus*)是美白研究的標準體外試驗酵素 —— [Step 1](step1_compound_pool.md) 檢索到白蘞大量美白文獻正是用它測的。但它**不是人類 TYR**,不能直接當「白蘞打人類酪胺酸酶」的證據。
+&gt; **處置**:新增 `tier=T5`,不進 Step 3。**這是收緊,依 R6 明文記錄(修訂 M9)。**
+
+---
+
+## 四、T3 ADMET —— 不是適應症,但是真實臨床警訊
+
+66 對,全為藥物代謝相關:
+
+| 靶點 | 對數 |
+|---|---|
+| CYP3A4 | 10 |
+| CYP1A1 / CYP2D6 | 7 / 7 |
+| CYP1A2 / CYP2C19 / CYP2C9 | 6 / 6 / 6 |
+| ABCB1(P-gp) | 5 |
+| CYP1B1 / CYP2A6 / CYP2E1 | 5 / 4 / 3 |
+| ABCG2 / CYP2B6 | 2 / 2 |
+
+&gt; **這不是適應症,但值得單獨報告**:七白散(尤其白芷的呋喃香豆素類)**廣泛抑制 CYP450** —— 這是**真實的中西藥交互作用風險**(與葡萄柚汁抑制 CYP3A4 同機制)。
+&gt; **CYP3A4 代謝約 50% 的臨床用藥。** 若此配方口服併用西藥,是實務上必須知道的資訊。
+&gt; **歸類為 ADMET 而非適應症**,但建議在 Step 6 以獨立安全性條目呈現(與細辛毒性節並列)。
+
+---
+
+## 五、T1 人類靶點 —— 送進 Step 3 的資料
+
+### 每味藥的人類 T1 靶點數(不重複)
+
+| 藥材 | 不重複人類靶點 | 主要貢獻化合物 |
+|---|---|---|
+| 白蘞 | **216** | Quercetin, Resveratrol, Gallic acid |
+| 白芷 | **145** | Xanthotoxin, Bergapten, Imperatorin |
+| 細辛 | **112** | Safrole, Methyleugenol, AA-I |
+| 白附子 | 15 | beta-Sitosterol |
+| 白朮 | 7 | Atractylenolide I/II/III |
+| 白芨 | 4 | Batatasin III |
+| 白茯苓 | **1** | Ergosterol peroxide |
+
+&gt; 🔴 **這個分布極度不均,且必須誠實解讀**:
+&gt; 白蘞的 216 個靶點**不代表它藥效最強**,而是因為 Quercetin / Resveratrol 是**被研究最多的天然物之一**(各約 2,900 筆活性)。這是**研究強度偏差(research bias),不是藥理重要性**。
+&gt; 反之白茯苓只有 1 個靶點,**不代表它無效** —— 是它的三萜類乏人研究。
+&gt;
+&gt; ⚠️ **Step 3–4 必須內建此偏差校正**:若照靶點數排序,結論會退化成「被研究最多的化合物 = 最有潛能」,那是同義反覆,不是發現。
+
+### 零人類 T1 靶點的化合物(10 個,誠實申報)
+
+`Atractylodin`、`Cerebroside B`、`Coelonin`、`Dactylorhin A`、`Dehydropachymic acid`、`Dehydrotumulosic acid`、`Gymnoside`、`Militarine`、`Pachymic acid`、`Poricoic acid A`
+
+&gt; ⚠️ **含母 session 的三個核心化合物:Coelonin(白芨)、Militarine(白芨)、Pachymic acid(白茯苓)。**
+&gt; 母 session 有**文獻證據**(coelonin 抑 IL-1β/IL-6/TNF-α, PMID 31500401),但 **ChEMBL 沒有對應的人類蛋白靶點紀錄** —— 因為那些是**細胞層級的 cytokine 讀出(表現型 MoA),不是分子靶點結合實驗**。
+&gt; **這正是 [PLAN_taskAB_execution.md](../PLAN_taskAB_execution.md) 說的「表現型 MoA vs 機制型 MoA」的差別**,在資料層具體浮現。
+&gt; **處置**:這些化合物在 Step 3 的靶點路徑上是空的,但**Step 5 的文獻背書仍可救回**。**不得因此判定它們無潛能。**
+
+### E1 強證據靶點樣本(pchembl ≥ 6)
+
+| pchembl | 藥材 | 化合物 | 靶點 | UniProt |
+|---|---|---|---|---|
+| 8.30 | 白蘞 | Resveratrol | Prelamin-A/C | P02545 |
+| 8.00 | 白蘞 | Quercetin | Amine oxidase A (MAO-A) | P21398 |
+| 7.92 | 白蘞 | Quercetin | **Aromatase (CYP19A1)** | P11511 |
+| 7.83 | 白蘞 | Quercetin | Aldo-keto reductase 1B1 | P15121 |
+| 7.60 | 白蘞 | Quercetin | **PIM1 kinase** | P11309 |
+| 7.34 | 白蘞 | Quercetin | 5'-nucleotidase | P21588 |
+| 7.30 | 白蘞 | Gallic acid | 3-hydroxyacyl-CoA dehydrogenase 2 | Q99714 |
+| 7.15 | 細辛 | Safrole | **Tau (MAPT)** | P10636 |
+| 6.70 | 白蘞 | Quercetin | **5-lipoxygenase (ALOX5)** | P12527 |
+| 6.57 | **白附子** | beta-Sitosterol | **Prothrombin (F2)** | P00734 |
+| 6.42 | 白蘞 | Resveratrol | **COX-1 (PTGS1)** | P05979 |
+| 6.37/6.36 | 白蘞 | Quercetin | ALOX12 / ALOX15 | P12530 / P18054 |
+
+&gt; 🎯 **值得注意的線索**(Step 3 會驗證):
+&gt; - **ALOX5 / ALOX12 / ALOX15 + COX-1** —— 白蘞打**類花生酸(eicosanoid)全軸**。這與母 session 白茯苓 Pachymic acid 抑 **LTB4** 是**同一條脂質介質軸**(LTB4 正是 ALOX5 產物)。**兩味藥收斂到同一軸,符合 config 的 S3 跨藥材判準。**
+&gt; - **Aromatase (CYP19A1)** —— 雌激素合成關鍵酵素,指向內分泌適應症(呼應 [Step 1](step1_compound_pool.md) 檢索到的白蘞 PCOS 文獻 PMID 38159378)。
+&gt; - **Safrole → Tau** —— ⚠️ 但 Safrole 是**致癌物**,此關聯屬毒理,**不可解讀為阿茲海默適應症**(R8/M4 的具體實例)。
+
+---
+
+## 六、方向性(action_type)—— 誠實的空白
+
+`action_type` 在 679 個 T1 對中**幾乎全為 null**。
+
+**原因**(規劃時實測預見):母 session 的 [fetch_moa_direction.py](../20260630_atopic-dermatitis-pathway-landscape/scripts/fetch_moa_direction.py) 讀 ChEMBL `/mechanism` 端點 —— **那是給「已上市藥物」建的**。中藥天然物沒有 mechanism 紀錄。
+
+&gt; **依母 session 的誠實原則(該腳本註解原文:「不偽造確定性」)標記為 unknown。**
+&gt; **例外**:Xanthotoxin(methoxsalen)是已上市藥,可能有 mechanism 紀錄,Step 5 單獨處理。
+&gt; **後果**:Step 3–4 只能判定「化合物碰這個靶點」,**不能判定「抑制還是活化」**。這對適應症推論是實質限制 —— 抑制與活化可能對應**相反**的疾病。**Step 6 必須明載此限制。**
+
+---
+
+## 七、對 config 的修訂(依 R6 明文記錄)
+
+| # | 修訂 | 依據 | 性質 |
+|---|---|---|---|
+| M5 | 靶點分類 T1–T4 | 規劃時實測(細胞株/CYP 污染) | 新增更嚴限制 |
+| M6 | 證據等級 E1–E4 | 天然物弱活性普遍 | 新增更嚴限制 |
+| M7 | SwissTargetPrediction 降級選配 | 無公開 API,改用 ChEMBL 實測 | 收緊 |
+| M8 | R9「細胞毒性誤讀為抗癌適應症」 | 實測 909 筆 T2 | 新增風險 |
+| **M9** | **新增 T5 非人類物種** | **執行中發現 212 筆非人類 T1** | **新增更嚴限制** |
+| **M10** | **新增 R10「研究強度偏差」** | 白蘞 216 vs 白茯苓 1,反映研究熱度非藥效 | **新增風險** |
+
+&gt; 六條全部收緊或增加誠實度,**無一放寬過濾標準**。符合 R6 護欄。
+
+---
+
+## 八、驗收
+
+| 標準([step2_plan.md §七](step2_plan.md)) | 結果 |
+|---|---|
+| 35 化合物全有查詢紀錄(含零靶點) | ✅ 33 查詢 + 2 無 ChEMBL ID;10 個零 T1 已列名 |
+| 靶點用權威 `target_type` 不靠字串猜 | ✅ 807 個逐一查 `/target/{id}` |
+| T2/T3 明文分節,不靜默丟棄 | ✅ §二 / §四,全數保留於 targets.json |
+| T1 有 UniProt | ✅ **679/679 = 100%** |
+| 證據等級 E1–E4 完整 | ✅ |
+| 方向性缺失標 unknown 不偽造 | ✅ §六 |
+
+---
+
+## 九、Step 3 交接:四個必須帶走的警訊
+
+1. **T2 攔截是本 Step 的核心價值** —— 909 筆細胞毒性數據已擋下,Step 3 若發現「癌症」類適應症大量湧現,**代表攔截漏了,須回頭查**。
+2. **R10 研究強度偏差** —— 白蘞 216 靶點 vs 白茯苓 1 靶點。**排序絕不可只看靶點數**,否則結論退化成「Quercetin 被研究最多」的同義反覆。
+3. **10 個化合物零 T1 靶點**,含母 session 三個核心(Coelonin/Militarine/Pachymic acid)。它們有**表現型文獻證據**但無分子靶點紀錄 —— **Step 5 必須用文獻救回,不可判定無潛能**。
+4. **方向性全空** —— 只知「碰到」不知「抑制或活化」。Step 4/6 的結論強度必須據此收斂。
+
+**已知線索(Step 3 驗證)**:白蘞 ALOX5/12/15 + COX-1 與白茯苓 LTB4 收斂到**類花生酸軸**;Quercetin → Aromatase 指向內分泌軸。
+</pre></main>
+<script>(function(){
+  var b=document.body, r=document.getElementById('t-raw'), d=document.getElementById('t-read');
+  if(!r||!d) return;
+  function set(raw){ b.classList.toggle('raw-mode',raw); r.classList.toggle('on',raw); d.classList.toggle('on',!raw); }
+  r.onclick=function(){set(true)}; d.onclick=function(){set(false)};
+})();</script>
+</body>
+</html>

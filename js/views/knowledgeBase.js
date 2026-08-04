@@ -4,14 +4,14 @@
 // ============================================================
 import { register, icon, esc, rerender, fmtDate } from '../dom.js';
 import {
-  CARDS, CARD, TREE, HEALTH, DIMS, DIM_BY_TYPE, DIM_ORDER,
+  CARDS, CARD, TREE, HEALTH, DIMS, DIM_BY_TYPE, DIM_ORDER, shortLabel,
   RELATION_TYPE_LABEL, CLAIM_TYPE_LABEL,
   emptyQuery, search, matchIds, facetCounts, isFiltered,
   SAVED_QUERIES, applySavedKey, savedHref,
 } from '../lib/kbQuery.js';
 import { renderCardMd, cardHref } from '../lib/kbLinks.js';
 import { renderGraphHost } from '../kb/kbGraphView.js';
-import { setMatch, shortLabel } from '../kb/kbGraph.js';
+import { setMatch } from '../kb/kbGraph.js';
 import { renderKbCard } from '../components/kbCard.js';
 
 // 篩選狀態沿用 js/views/pipelines.js 的 module-level 慣例（跨重繪存活）
@@ -211,17 +211,21 @@ export function renderIndex() {
 // ---------- 全螢幕圖譜 ----------
 export function renderGraphPage() {
   setMatch('global', isFiltered(Q) ? matchIds(Q) : null);
+  // 滿版頁：標題、搜尋、回上頁擠成一條工具列，其餘高度全部給圖。
+  // full:true 讓 shell 把 .content 的 max-width 與 padding 拿掉（見 styles/main.css）。
   const body = `
-    <div class="page-head">
-      <div><h1>知識圖譜</h1>
-        <div class="sub">拖曳節點會拉扯鄰居；點一下看內容，點兩下開啟完整卡片</div></div>
-      <div class="page-head__actions">
+    <div class="kb-full">
+      <div class="kb-full__bar">
+        <div class="kb-full__title">
+          <h1>知識圖譜</h1>
+          <span class="sub">拖曳節點會拉扯鄰居；點一下看內容，點兩下開啟完整卡片</span>
+        </div>
+        ${queryBar()}
         <a class="btn btn--ghost btn--sm" href="#/kb">${icon('back')}回知識庫</a>
       </div>
-    </div>
-    ${queryBar()}
-    ${renderGraphHost({ key: 'global', scope: 'all', height: 680, rail: true })}`;
-  return { crumbs: [CRUMB, { label: '知識圖譜' }], body };
+      ${renderGraphHost({ key: 'global', scope: 'all', rail: true, fill: true })}
+    </div>`;
+  return { crumbs: [CRUMB, { label: '知識圖譜' }], body, full: true };
 }
 
 // ---------- 卡片頁 ----------

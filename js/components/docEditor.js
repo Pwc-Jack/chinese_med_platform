@@ -6,6 +6,7 @@
 // 表格結構操作（加/刪列欄）為純 DOM，不觸發重繪；提交才讀 DOM。
 // ============================================================
 import { renderMarkdown, splitSegments, inline, tableToMd, htmlToMd, inlineToMd } from '../lib/markdown.js';
+import { renderDocMd } from '../lib/docLinks.js';
 import { register, icon, esc } from '../dom.js';
 
 // ---- 唯讀檢視（可收合） ----
@@ -26,7 +27,7 @@ export function renderDocView(doc, ctx = {}) {
       <h3 data-action="doc-toggle" data-key="${key}">${esc(doc.title)}</h3>
       <div class="spacer"></div>${histBtn}${editBtn}
     </div>
-    <div class="card__body"><div class="doc md-body">${renderMarkdown(doc.md, anchor)}</div></div>
+    <div class="card__body"><div class="doc md-body">${renderDocMd(doc.md, anchor, store)}</div></div>
   </div>`;
 }
 
@@ -46,6 +47,9 @@ function tableEditor(seg) {
   </div>`;
 }
 
+// 編輯態刻意用 renderMarkdown 而非 renderDocMd（唯讀檢視才改寫來源檔案連結）：
+// 提交時 htmlToMd 會從 <a href> 反推回 [文字](href)，若編輯態也改寫，使用者一按
+// 「確認並提交」就會把 docs/source/… 這種部署路徑寫死進文件內容。
 export function renderDocEditor(doc, ctx = {}) {
   const { pid, store = 'moa' } = ctx;
   const anchor = `doc-${store}-${doc.id}`;

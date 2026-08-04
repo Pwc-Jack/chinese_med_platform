@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>B_draft_AD_pathogenesis_pathway_v2.md</title>
+<style>:root{--brand:#d04a02;--bg:#f5f4f2;--surface:#fff;--surface-2:#faf9f8;--border:#e8e6e3;
+  --border-strong:#d1cecb;--neutral-bg:#f0efed;--text:#2d2d2d;--text-2:#545454;--text-3:#8c8c8c;
+  --mono:"SF Mono","JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);line-height:1.6;
+  font-family:"Inter","PingFang TC","Microsoft JhengHei","Noto Sans TC",system-ui,sans-serif}
+header{background:var(--surface);border-bottom:1px solid var(--border);padding:14px 24px;
+  display:flex;align-items:center;gap:16px;flex-wrap:wrap;position:sticky;top:0;z-index:5}
+.tag{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--text-3)}
+h1.fname{margin:2px 0 0;font-size:17px;font-weight:650;word-break:break-all}
+.path{font-size:12px;color:var(--text-3);word-break:break-all;margin-top:3px}
+.spacer{margin-left:auto}
+a.btn,button.btn{display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:7px;
+  background:var(--brand);color:#fff;text-decoration:none;font-size:13px;font-weight:550;
+  white-space:nowrap;border:none;cursor:pointer;font-family:inherit}
+.seg{display:flex;border:1px solid var(--border-strong);border-radius:7px;overflow:hidden}
+.seg button{background:var(--surface);color:var(--text-2);border:none;padding:7px 14px;
+  font-size:13px;font-family:inherit;cursor:pointer}
+.seg button+button{border-left:1px solid var(--border)}
+.seg button.on{background:var(--brand);color:#fff}
+main{padding:28px 24px 64px;max-width:960px;margin:0 auto}
+.note{background:#fdf2e0;border:1px solid #f3d9a8;color:#8a5a00;border-radius:8px;
+  padding:11px 15px;font-size:13px;margin-bottom:18px}
+
+/* 原始碼檢視 */
+pre.raw{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:20px;
+  overflow-x:auto;font-size:12.5px;line-height:1.65;white-space:pre-wrap;word-break:break-word;
+  font-family:var(--mono)}
+
+/* 閱讀檢視（比照 app 的 .md-body） */
+.md-body{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:32px 36px}
+.md-body>:first-child{margin-top:0}
+.md-body h1{font-size:23px;margin:22px 0 10px}
+.md-body h2{font-size:18px;margin:22px 0 8px;padding-bottom:6px;border-bottom:1px solid var(--border)}
+.md-body h3{font-size:15.5px;margin:18px 0 6px}
+.md-body h4,.md-body h5,.md-body h6{font-size:14px;margin:14px 0 4px}
+.md-body p{margin:0 0 11px;color:var(--text-2)}
+.md-body ul,.md-body ol{margin:8px 0 12px;padding-left:24px;color:var(--text-2)}
+.md-body li{margin:4px 0}
+.md-body blockquote{border-left:3px solid var(--border-strong);margin:12px 0;padding:8px 16px;
+  color:var(--text-3);background:var(--surface-2);border-radius:0 8px 8px 0}
+.md-body hr{border:none;border-top:1px solid var(--border);margin:22px 0}
+.md-body a{color:var(--brand);text-decoration:underline}
+.md-body code{font-family:var(--mono);font-size:.88em;background:var(--neutral-bg);
+  padding:1px 5px;border-radius:4px}
+.md-body pre.code-block{background:#0f1729;color:#e6edf7;padding:14px 16px;border-radius:8px;
+  overflow:auto;font-family:var(--mono);font-size:12px;margin:12px 0;line-height:1.6}
+.md-body pre.code-block code{background:none;padding:0;color:inherit}
+.md-body .table-wrap{overflow-x:auto;margin:12px 0}
+.md-body table.tbl{width:100%;border-collapse:collapse;font-size:13px}
+.md-body table.tbl th,.md-body table.tbl td{border:1px solid var(--border);padding:7px 11px;
+  text-align:left;vertical-align:top}
+.md-body table.tbl th{background:var(--surface-2);font-weight:600;white-space:nowrap}
+.md-body table.tbl tr:nth-child(even) td{background:#fcfcfb}
+
+/* 兩種檢視切換 */
+body:not(.raw-mode) #raw{display:none}
+body.raw-mode #read{display:none}
+
+ul.files{list-style:none;padding:0;margin:0;background:var(--surface);
+  border:1px solid var(--border);border-radius:10px;overflow:hidden}
+ul.files li{border-bottom:1px solid var(--border)}
+ul.files li:last-child{border-bottom:none}
+ul.files a{display:flex;gap:12px;padding:11px 18px;text-decoration:none;color:var(--text);font-size:13.5px}
+ul.files a:hover{background:var(--bg)}
+ul.files .sz{margin-left:auto;color:var(--text-3);font-size:12px}</style>
+</head>
+<body>
+<header><div>
+      <div class="tag">來源檔案 · 12.4 KB</div>
+      <h1 class="fname">B_draft_AD_pathogenesis_pathway_v2.md</h1>
+      <div class="path">Research/20260709_chinese_medicine_demo/20260714_ad-pathogenesis-batch/knowledge_system/body</div>
+    </div><div class="spacer"></div><div class="seg">
+      <button id="t-read" class="on" type="button">閱讀</button>
+      <button id="t-raw" type="button">原始碼</button>
+    </div><a class="btn" href="B_draft_AD_pathogenesis_pathway_v2.md" download>下載原始檔</a></header>
+<main>
+<div id="read" class="md-body"><hr><p>schema_version: "1.0"<br>id: B_draft_AD_pathogenesis_pathway_v2<br>type: body<br>body_type: descriptive<br>name: "異位性皮膚炎(AD)致病 Pathway 全景圖 — Batch 0–6 全新重跑融合版(2026-07-14, Run A)"<br>status: wip<br>awaiting_professional_review: true<br>promotion_blocked_reason: "使用者決定(2026-07-13 承 2026-07-14 會議延續):內容正確性需先經專業人士驗證,才能 promote 進 20_Knowledge/40-Body/。在收到驗證結果前,本卡維持 draft/wip,不得升格。此為標準專案規範(見 memory: feedback-professional-review-before-promotion),非本 session 特例。"<br>created: 2026-07-14<br>updated: 2026-07-14<br>modules: []<br>related_lines: []<br>related_points: []<br>feedback_loops:</p><ul><li>"若 IL7R 白地驗證結果為陰性 → 回頭檢視 whitespace 榜的白地判定邏輯是否過度依賴遺傳證據單一維度"</li><li>"若 OVOL1/INPP5D/IL18R1/CYP24A1 的機轉缺口持續存在 → 需再開一輪針對性文獻搜尋,不必重跑全部 199 篇"</li><li>"若專利真實資料日後取得(The Lens token)→ D6 競品維度需重新計算,三榜排名可能變動,需重新產出本卡"</li><li>"Run B(作用機轉 MoA)完成後,應與本卡(致病機轉)交叉比對——已核准藥物的作用標的是否與本卡的 red_sea/emerging 象限一致"</li></ul><p>provenance:<br>  session_id: "20260714_ad-pathogenesis-batch"<br>  run: "A"<br>  source_files:</p><ul><li>"batch0_config.json"</li><li>"batch1_opentargets.md"</li><li>"batch2_pathways.md"</li><li>"batch3_evidence.md"</li><li>"batch4_competitive.md"</li><li>"batch5_ranking.md"</li><li>"batch6_screening_results.md"</li><li>"batch6_mechanism_map.md"</li><li>"batch6_sota_review.md"</li></ul><p>  generated_at: 2026-07-14<br>source_session: "20260714_ad-pathogenesis-batch"<br>supersedes: "../../20260713_ad-immunopathology/knowledge_system/body/B_draft_AD_pathogenesis_pathway.md (前一版,2026-07-13;本卡是 2026-07-14 會議決議下的完整重跑版,非增補)"<br>upstream_sessions:</p><ul><li>"Research/20260626_atopic-dermatitis-pathway-mapping/ (正式 9 步 pipeline,提供 PICO 與 347 篇系統性搜尋池,本次重新篩選)"</li><li>"Research/20260709_chinese_medicine_demo/20260713_ad-immunopathology/ (前一版融合卡,方法論參照,資料不沿用)"</li></ul><hr><h1>異位性皮膚炎(AD)致病 Pathway 全景圖(descriptive)</h1><blockquote>⏸️ <strong>狀態:暫緩 promote,等待專業驗證</strong>(標準專案規範,見 memory: feedback-professional-review-before-promotion)。內容(骨架 ranking + 文獻機轉表)已完成,但正確性尚未經領域專業人士審查。<strong>在收到驗證結果前,本卡不 promote 進 <code>20_Knowledge/40-Body/</code></strong>,僅留存於本 session 供內部參考。驗證通過後,請求 Claude 執行 promote。</blockquote><blockquote><strong>這是一次完整重跑,不是增補</strong>。2026-07-13/14 會議決議(Justin 的 To-Do List)要求 AD 致病機轉版本從 Batch 0 完整重新執行,不沿用 <code>20260713_ad-immunopathology</code> session 的既有產出。本卡融合的 Batch 1–5(資料庫骨架)與 Batch 6(文獻機轉表)<strong>全部是這次(2026-07-14)即時拉取/篩選的真實資料</strong>,方法論與前一版一致,但每一個數字、每一篇論文的篩選決定都是重新做的。</blockquote><hr><h2>一、PICO Outcome 逐項回答</h2><p>正式 pipeline session(20260626)的原始 PICO 定義了 4 項 Outcome 指標:</p>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>#</th><th>原始 Outcome 指標</th><th>本次達成度</th><th>證據位置</th></tr></thead><tbody><tr><td>1</td><td>相對於系統性搜尋準則的覆蓋率(不宣稱窮盡)</td><td>✅ 達成。骨架涵蓋 3,207 個 Open Targets 關聯靶點 + 17 條 pathway(KEGG 16+Reactome 1);機轉層系統性搜尋 347 篇 + 補充搜尋 24 篇,篩選納入 199 篇,15 篇全文精讀</td><td><code>batch1_opentargets.md</code>, <code>batch6_screening_results.md</code></td></tr><tr><td>2</td><td>每節點/邊的證據等級分布(established vs. frontier)</td><td>✅ 達成,但<strong>顆粒度不對等</strong>——骨架的「established」全部來自資料庫(D1–D6 分數),機轉表的「frontier」逐列有 PMID(50 列),但兩者尚未合併成單一圖結構的 edge-level 標記(見下方「已知限制」),與前一版狀況相同</td><td><code>batch5_ranking.md</code>(established)+ <code>batch6_mechanism_map.md</code>(frontier,逐列 PMID)</td></tr><tr><td>3</td><td>JAK-STAT 子模組真實動力學模擬(有/無 abrocitinib,真實 ChEMBL Ki/IC50)</td><td>❌ <strong>未執行</strong>。本次仍聚焦骨架+機轉表融合,動力學模擬屬於下一階段工作,誠實標記為缺口</td><td>—</td></tr><tr><td>4</td><td>可複現的 demo 報告格式,供後續評估是否做成 Skill</td><td>🟡 部分達成。Batch 1–5 有 8 個可重跑腳本(<code>scripts/fetch_*.py</code>, <code>build_*.py</code>);Batch 6 的篩選/機轉萃取是 agent 執行(6 個平行篩選 + 1 個校準稽核 + 1 個補充搜尋 + 3 個全文批次 + 1 個 SOTA 綜整),<strong>沒有腳本化</strong>,與前一版狀況相同</td><td><code>scripts/</code>(僅 Batch 1–5)</td></tr></tbody></table></div>
+<p><strong>結論</strong>:與前一版相同的達成模式(1 項完全達成、1 項顆粒度落差、1 項缺腳本化、1 項誠實標記未執行),但本次每個數字都是全新驗證過的,包含一次跨區塊評分校準稽核(見下)。</p><hr><h2>二、Batch 1–5 骨架摘要(2026-07-14 即時重新拉取)</h2><ul><li><strong>規模</strong>:3,207 個 Open Targets 關聯靶點(與上一輪一致,確認資料穩定)、17 條 pathway(KEGG 16 條主力 + Reactome 1 條補屏障軸)</li><li><strong>6 維評分</strong>(權重與前版一致:D1因果 0.30 / D2人類證據 0.15 / D3可成藥 0.20 / D4中心性 0.10 / D5安全 0.10 / D6競品 0.15):<ul><li>榜 A 綜合分 Top3:IL6R(0.709)、IL2(0.709)、FLG(0.684)</li><li>榜 B 驗證度榜(fast-follow):IL13(0.72,已核准藥物標的)</li><li>榜 C 白地榜(first-mover):FLG(0.554)、<strong>IL7R(0.536)</strong></li></ul></li><li><strong>STRING 中心性新發現</strong>:IL7R 是整體蛋白互作網路 degree 第 3 高(15),交叉驗證其結構重要性</li><li><strong>GWAS 新發現</strong>:OVOL1 是全表 GWAS 命中數第 2 高(31 次),遺傳證據強但落在 Open Targets 評分 top-150 窗口外(rank 174),此為方法論邊界而非資料缺漏</li><li><strong>已知限制(誠實記錄)</strong>:專利維度僅有 ChEMBL max_phase 代理分數,無結構化真實專利數(The Lens API token 不可用);OVOL1 因排名落在窗口外,本輪未計算其 D1–D6 綜合分</li></ul><p>詳見 <code>batch5_ranking.md</code>。</p><hr><h2>三、Batch 6 文獻機轉表摘要(2026-07-14 全新篩選)</h2><ul><li><strong>文獻基礎</strong>:347 篇系統性搜尋池(沿用 20260626 session 的搜尋結果,未重新執行搜尋——理由見 PLAN.md §6)→ <strong>6 個平行 agent 分區塊篩選 → 1 個校準稽核 agent 驗證跨區塊一致性</strong>(發現納入率原始分佈 32–67% 主要來自論文內容本身而非評分飄移)→ 179 篇納入 → 補充搜尋白地/新興象限找到 24 篇真實新論文 → 去重複(3 篇與既有池重複)→ <strong>最終 199 篇納入</strong></li><li><strong>全文精讀</strong>:15 篇優先論文(四象限均衡覆蓋),12 篇取得完整全文(80%),3 篇因出版商付費牆/機器人防護僅摘要</li><li><strong>機轉表規模</strong>:<strong>50 列 PMID 可追溯機轉</strong>(red_sea 13 / emerging 13 / whitespace 13 / barrier 11)+ <strong>8 項 beyond-scope 發現</strong> + 5 項誠實標記的覆蓋缺口</li><li><strong>beyond-scope 發現亮點</strong>:金黃色葡萄球菌 dysbiosis 驅動第二型發炎(PMID 38607026)、Oncostatin M 神經免疫癢覺軸(PMID 40677708/42220857)、催乳素神經內分泌軸活化角質細胞 CCL17(PMID 42009143)、pDC 保護性角色(PMID 42292369)、dupilumab 抗藥性標記物 ANKFN1(PMID 42062651)、OX40 作為嚴重度生物標記(PMID 42008513)</li><li><strong>誠實殘留缺口</strong>:<ul><li><strong>OVOL1</strong>(barrier):全篇合成僅 1 條真實機轉宣稱(IL-13/IL-4→STAT 阻斷 OVOL1 核轉位,PMID 35956047),且 Budu-Aggrey et al. 的 TWAS 分析在同一 locus 優先選了 MAP3K11 而非 OVOL1——證據薄弱且有爭議,不硬湊列數</li><li><strong>INPP5D</strong>(emerging):僅 1 篇小鼠功能研究(SHIP-1 缺失加劇過敏性皮膚發炎,非皮膚特異模型)+ GWAS/QTL locus 訊號,無人類 AD 特異的細胞×細胞激素分泌數據</li><li><strong>IL18R1</strong>(whitespace):證據指向 IL-18 配體本身與 IL18RAP locus,並非 IL18R1 受體鏈本身的直接機轉證據</li><li><strong>CYP24A1</strong>(whitespace):是維生素 D 代謝酶,不完全符合「細胞×誘導者×細胞激素」框架;因果方向(代償性 vs. 致病性)作者本身未解決</li><li><strong>IL7R</strong> 效應細胞激素輸出:遺傳證據強、作為 TSLPR 共受體的機轉合理,但本批文獻中沒有論文直接量測 IL7R 驅動的特定細胞激素分泌事件</li></ul></li></ul><p>詳見 <code>batch6_mechanism_map.md</code>(逐列 PMID)、<code>batch6_mechanism_map.json</code>(結構化)、<code>batch6_sota_review.md</code>(6 個主題綜述)。</p><hr><h2>四、方法論品質保證紀錄(本輪新增,前版沒有的步驟)</h2><p>本輪篩選使用 6 個獨立 agent 平行處理 347 篇論文池的不同區塊,事後發現各區塊納入率原始分佈從 32%(區塊 6)到 67%(區塊 2)不等,差距明顯。<strong>沒有直接接受這個結果</strong>,而是額外派出一個校準稽核 agent,對兩個極端區塊做完整重新評分、對其餘區塊做抽樣覆核。稽核結論:差距主要來自論文內容本身的切題程度差異(區塊 6 混入大量離題論文,如乳癌體學、狼瘡腎炎),而非評分者過嚴或過鬆——區塊 2 全部 58 篇零改判,區塊 6 僅 5 篇改判且方向雙向抵銷,不是系統性偏移。最終校正:納入 177→179。完整過程見 <code>data/screening_calibration_report.md</code>。</p><p>補充搜尋階段也發現並修正了 3 篇與既有池重複的論文(相同 DOI),已在匯出引用前移除,避免同一篇文獻在 BibTeX/APA 清單中出現兩次。</p><p>這兩個修正步驟本身就是本卡可信度的一部分——本輪工作對自己的產出做了主動查核,而非照單全收 agent 的初次輸出。</p><hr><h2>五、兩軌融合後的整合洞見</h2><ol><li><strong>IL7R 依然是全案最強的「骨架+文獻」雙重驗證標的</strong>——本輪重新拉取的 landscape ranking 仍把它列為白地榜第二(0.536),STRING 中心性新增了第三條獨立證據線(全網 degree 第 3 高),文獻機轉表補上了 TSLP/IL-7Rα-TSLPR 異二聚體驅動 Th2 分化的機轉(PMID 32712161, 21672057)。三條獨立證據鏈(資料庫排序 + 網路中心性 + 文獻機轉)在同一標的上收斂,是本次整合方法論上最有力的驗證案例。</li><li><strong>FLG 屏障軸的成藥性鴻溝依然存在,機轉表提供了更完整的分子細節</strong>——遺傳證據全庫第一卻無藥(骨架層已知),機轉表這次補上了 AHR 活化(tapinarof)誘導 IL-24 的路徑(PMID 33321923)與多重細胞激素(IFN-γ/TNF-α/IL-17)協同下調 FLG 的網路(PMID 35626720),但仍未回答「需要基因療法/mRNA/外泌體遞送等非傳統手段」這個真正的缺口。</li><li><strong>JAK-STAT 匯聚假說再次得到文獻證實</strong>——機轉表(red_sea 13 列)顯示幾乎所有 red_sea 細胞激素都經由同一組 JAK/STAT 組合傳遞訊號,這是 PICO Outcome #3(動力學模擬,本次未執行)的機轉基礎,留待後續工作。</li><li><strong>whitespace/emerging 象限的證據結構本輪更清楚</strong>——經過補充搜尋與誠實缺口標記後,現在可以明確區分「遺傳證據強但機轉未明」(IL18R1、CYP24A1、IL7R 效應端)與「有真實細胞×細胞激素機轉但仍是早期」(TNFSF4/OX40、IL1RL1/ST2)兩種不同性質的白地/新興標的,這對後續路線選擇(路線 A 驗證 vs. 純遺傳學支持)有直接意義。</li></ol><hr><h2>六、已知限制(誠實列出,不隱藏)</h2><ul><li><strong>骨架與機轉表尚未合併成單一圖結構</strong>——目前是兩份獨立文件(ranking 表 + 機轉表),PICO Outcome #2 要求的「每節點/邊證據等級」在概念上都有,但沒有一個統一的資料結構同時承載兩者。</li><li><strong>JAK-STAT 動力學模擬(PICO Outcome #3)完全未執行</strong>——與前一版狀況相同,判斷優先級較低而未做,不是忘記。</li><li><strong>15/199 篇全文比例僅 7.5%</strong>——比前一版(14/98,14.3%)比例更低,因為本輪納入池更大(199 vs 98)。其餘 184 篇維持篩選階段摘要,機轉表已標註哪些列是全文佐證、哪些是摘要推論。</li><li><strong>部分全文檔案是結構化研究筆記而非逐字重製</strong>——4 篇全文(Budu-AggreyEtAl2023、GriecoEtAl2025、BernaEtAl2020、KonishiEtAl2002)因避免大量重製版權期刊文字,採用保留關鍵數據但改寫為研究筆記的形式,詳見 <code>batch6_full_text/_access_log.md</code>。</li><li><strong>OVOL1 完全未被 Batch 5 的 6 維評分覆蓋</strong>(排名落在 top-150 窗口外),Batch 6 機轉表也僅有 1 條薄弱且有爭議的機轉宣稱——這是本輪最誠實的一個「知道但沒解決」的缺口。</li><li><strong>本卡尚未與 Run B(作用機轉 MoA)交叉比對</strong>——Run B 完成後應檢查已核准藥物標的與本卡 red_sea/emerging 象限的一致性,見上方 feedback_loops。</li></ul><hr><p>Files / 檔案:本卡(<code>B_draft_AD_pathogenesis_pathway_v2.md</code>)整合自 Batch 0–5(<code>batch0_config.*</code> ~ <code>batch5_ranking.*</code>)+ Batch 6(<code>batch6_screening_results.md</code> ~ <code>batch6_mechanism_map.*</code>)全部產出。</p></div>
+<pre id="raw" class="raw">---
+schema_version: &quot;1.0&quot;
+id: B_draft_AD_pathogenesis_pathway_v2
+type: body
+body_type: descriptive
+name: &quot;異位性皮膚炎(AD)致病 Pathway 全景圖 — Batch 0–6 全新重跑融合版(2026-07-14, Run A)&quot;
+status: wip
+awaiting_professional_review: true
+promotion_blocked_reason: &quot;使用者決定(2026-07-13 承 2026-07-14 會議延續):內容正確性需先經專業人士驗證,才能 promote 進 20_Knowledge/40-Body/。在收到驗證結果前,本卡維持 draft/wip,不得升格。此為標準專案規範(見 memory: feedback-professional-review-before-promotion),非本 session 特例。&quot;
+created: 2026-07-14
+updated: 2026-07-14
+modules: []
+related_lines: []
+related_points: []
+feedback_loops:
+  - &quot;若 IL7R 白地驗證結果為陰性 → 回頭檢視 whitespace 榜的白地判定邏輯是否過度依賴遺傳證據單一維度&quot;
+  - &quot;若 OVOL1/INPP5D/IL18R1/CYP24A1 的機轉缺口持續存在 → 需再開一輪針對性文獻搜尋,不必重跑全部 199 篇&quot;
+  - &quot;若專利真實資料日後取得(The Lens token)→ D6 競品維度需重新計算,三榜排名可能變動,需重新產出本卡&quot;
+  - &quot;Run B(作用機轉 MoA)完成後,應與本卡(致病機轉)交叉比對——已核准藥物的作用標的是否與本卡的 red_sea/emerging 象限一致&quot;
+provenance:
+  session_id: &quot;20260714_ad-pathogenesis-batch&quot;
+  run: &quot;A&quot;
+  source_files:
+    - &quot;batch0_config.json&quot;
+    - &quot;batch1_opentargets.md&quot;
+    - &quot;batch2_pathways.md&quot;
+    - &quot;batch3_evidence.md&quot;
+    - &quot;batch4_competitive.md&quot;
+    - &quot;batch5_ranking.md&quot;
+    - &quot;batch6_screening_results.md&quot;
+    - &quot;batch6_mechanism_map.md&quot;
+    - &quot;batch6_sota_review.md&quot;
+  generated_at: 2026-07-14
+source_session: &quot;20260714_ad-pathogenesis-batch&quot;
+supersedes: &quot;../../20260713_ad-immunopathology/knowledge_system/body/B_draft_AD_pathogenesis_pathway.md (前一版,2026-07-13;本卡是 2026-07-14 會議決議下的完整重跑版,非增補)&quot;
+upstream_sessions:
+  - &quot;Research/20260626_atopic-dermatitis-pathway-mapping/ (正式 9 步 pipeline,提供 PICO 與 347 篇系統性搜尋池,本次重新篩選)&quot;
+  - &quot;Research/20260709_chinese_medicine_demo/20260713_ad-immunopathology/ (前一版融合卡,方法論參照,資料不沿用)&quot;
+---
+
+# 異位性皮膚炎(AD)致病 Pathway 全景圖(descriptive)
+
+&gt; ⏸️ **狀態:暫緩 promote,等待專業驗證**(標準專案規範,見 memory: feedback-professional-review-before-promotion)。內容(骨架 ranking + 文獻機轉表)已完成,但正確性尚未經領域專業人士審查。**在收到驗證結果前,本卡不 promote 進 `20_Knowledge/40-Body/`**,僅留存於本 session 供內部參考。驗證通過後,請求 Claude 執行 promote。
+
+&gt; **這是一次完整重跑,不是增補**。2026-07-13/14 會議決議(Justin 的 To-Do List)要求 AD 致病機轉版本從 Batch 0 完整重新執行,不沿用 `20260713_ad-immunopathology` session 的既有產出。本卡融合的 Batch 1–5(資料庫骨架)與 Batch 6(文獻機轉表)**全部是這次(2026-07-14)即時拉取/篩選的真實資料**,方法論與前一版一致,但每一個數字、每一篇論文的篩選決定都是重新做的。
+
+---
+
+## 一、PICO Outcome 逐項回答
+
+正式 pipeline session(20260626)的原始 PICO 定義了 4 項 Outcome 指標:
+
+| # | 原始 Outcome 指標 | 本次達成度 | 證據位置 |
+|---|---|---|---|
+| 1 | 相對於系統性搜尋準則的覆蓋率(不宣稱窮盡) | ✅ 達成。骨架涵蓋 3,207 個 Open Targets 關聯靶點 + 17 條 pathway(KEGG 16+Reactome 1);機轉層系統性搜尋 347 篇 + 補充搜尋 24 篇,篩選納入 199 篇,15 篇全文精讀 | `batch1_opentargets.md`, `batch6_screening_results.md` |
+| 2 | 每節點/邊的證據等級分布(established vs. frontier) | ✅ 達成,但**顆粒度不對等**——骨架的「established」全部來自資料庫(D1–D6 分數),機轉表的「frontier」逐列有 PMID(50 列),但兩者尚未合併成單一圖結構的 edge-level 標記(見下方「已知限制」),與前一版狀況相同 | `batch5_ranking.md`(established)+ `batch6_mechanism_map.md`(frontier,逐列 PMID) |
+| 3 | JAK-STAT 子模組真實動力學模擬(有/無 abrocitinib,真實 ChEMBL Ki/IC50) | ❌ **未執行**。本次仍聚焦骨架+機轉表融合,動力學模擬屬於下一階段工作,誠實標記為缺口 | — |
+| 4 | 可複現的 demo 報告格式,供後續評估是否做成 Skill | 🟡 部分達成。Batch 1–5 有 8 個可重跑腳本(`scripts/fetch_*.py`, `build_*.py`);Batch 6 的篩選/機轉萃取是 agent 執行(6 個平行篩選 + 1 個校準稽核 + 1 個補充搜尋 + 3 個全文批次 + 1 個 SOTA 綜整),**沒有腳本化**,與前一版狀況相同 | `scripts/`(僅 Batch 1–5) |
+
+**結論**:與前一版相同的達成模式(1 項完全達成、1 項顆粒度落差、1 項缺腳本化、1 項誠實標記未執行),但本次每個數字都是全新驗證過的,包含一次跨區塊評分校準稽核(見下)。
+
+---
+
+## 二、Batch 1–5 骨架摘要(2026-07-14 即時重新拉取)
+
+- **規模**:3,207 個 Open Targets 關聯靶點(與上一輪一致,確認資料穩定)、17 條 pathway(KEGG 16 條主力 + Reactome 1 條補屏障軸)
+- **6 維評分**(權重與前版一致:D1因果 0.30 / D2人類證據 0.15 / D3可成藥 0.20 / D4中心性 0.10 / D5安全 0.10 / D6競品 0.15):
+  - 榜 A 綜合分 Top3:IL6R(0.709)、IL2(0.709)、FLG(0.684)
+  - 榜 B 驗證度榜(fast-follow):IL13(0.72,已核准藥物標的)
+  - 榜 C 白地榜(first-mover):FLG(0.554)、**IL7R(0.536)**
+- **STRING 中心性新發現**:IL7R 是整體蛋白互作網路 degree 第 3 高(15),交叉驗證其結構重要性
+- **GWAS 新發現**:OVOL1 是全表 GWAS 命中數第 2 高(31 次),遺傳證據強但落在 Open Targets 評分 top-150 窗口外(rank 174),此為方法論邊界而非資料缺漏
+- **已知限制(誠實記錄)**:專利維度僅有 ChEMBL max_phase 代理分數,無結構化真實專利數(The Lens API token 不可用);OVOL1 因排名落在窗口外,本輪未計算其 D1–D6 綜合分
+
+詳見 `batch5_ranking.md`。
+
+---
+
+## 三、Batch 6 文獻機轉表摘要(2026-07-14 全新篩選)
+
+- **文獻基礎**:347 篇系統性搜尋池(沿用 20260626 session 的搜尋結果,未重新執行搜尋——理由見 PLAN.md §6)→ **6 個平行 agent 分區塊篩選 → 1 個校準稽核 agent 驗證跨區塊一致性**(發現納入率原始分佈 32–67% 主要來自論文內容本身而非評分飄移)→ 179 篇納入 → 補充搜尋白地/新興象限找到 24 篇真實新論文 → 去重複(3 篇與既有池重複)→ **最終 199 篇納入**
+- **全文精讀**:15 篇優先論文(四象限均衡覆蓋),12 篇取得完整全文(80%),3 篇因出版商付費牆/機器人防護僅摘要
+- **機轉表規模**:**50 列 PMID 可追溯機轉**(red_sea 13 / emerging 13 / whitespace 13 / barrier 11)+ **8 項 beyond-scope 發現** + 5 項誠實標記的覆蓋缺口
+- **beyond-scope 發現亮點**:金黃色葡萄球菌 dysbiosis 驅動第二型發炎(PMID 38607026)、Oncostatin M 神經免疫癢覺軸(PMID 40677708/42220857)、催乳素神經內分泌軸活化角質細胞 CCL17(PMID 42009143)、pDC 保護性角色(PMID 42292369)、dupilumab 抗藥性標記物 ANKFN1(PMID 42062651)、OX40 作為嚴重度生物標記(PMID 42008513)
+- **誠實殘留缺口**:
+  - **OVOL1**(barrier):全篇合成僅 1 條真實機轉宣稱(IL-13/IL-4→STAT 阻斷 OVOL1 核轉位,PMID 35956047),且 Budu-Aggrey et al. 的 TWAS 分析在同一 locus 優先選了 MAP3K11 而非 OVOL1——證據薄弱且有爭議,不硬湊列數
+  - **INPP5D**(emerging):僅 1 篇小鼠功能研究(SHIP-1 缺失加劇過敏性皮膚發炎,非皮膚特異模型)+ GWAS/QTL locus 訊號,無人類 AD 特異的細胞×細胞激素分泌數據
+  - **IL18R1**(whitespace):證據指向 IL-18 配體本身與 IL18RAP locus,並非 IL18R1 受體鏈本身的直接機轉證據
+  - **CYP24A1**(whitespace):是維生素 D 代謝酶,不完全符合「細胞×誘導者×細胞激素」框架;因果方向(代償性 vs. 致病性)作者本身未解決
+  - **IL7R** 效應細胞激素輸出:遺傳證據強、作為 TSLPR 共受體的機轉合理,但本批文獻中沒有論文直接量測 IL7R 驅動的特定細胞激素分泌事件
+
+詳見 `batch6_mechanism_map.md`(逐列 PMID)、`batch6_mechanism_map.json`(結構化)、`batch6_sota_review.md`(6 個主題綜述)。
+
+---
+
+## 四、方法論品質保證紀錄(本輪新增,前版沒有的步驟)
+
+本輪篩選使用 6 個獨立 agent 平行處理 347 篇論文池的不同區塊,事後發現各區塊納入率原始分佈從 32%(區塊 6)到 67%(區塊 2)不等,差距明顯。**沒有直接接受這個結果**,而是額外派出一個校準稽核 agent,對兩個極端區塊做完整重新評分、對其餘區塊做抽樣覆核。稽核結論:差距主要來自論文內容本身的切題程度差異(區塊 6 混入大量離題論文,如乳癌體學、狼瘡腎炎),而非評分者過嚴或過鬆——區塊 2 全部 58 篇零改判,區塊 6 僅 5 篇改判且方向雙向抵銷,不是系統性偏移。最終校正:納入 177→179。完整過程見 `data/screening_calibration_report.md`。
+
+補充搜尋階段也發現並修正了 3 篇與既有池重複的論文(相同 DOI),已在匯出引用前移除,避免同一篇文獻在 BibTeX/APA 清單中出現兩次。
+
+這兩個修正步驟本身就是本卡可信度的一部分——本輪工作對自己的產出做了主動查核,而非照單全收 agent 的初次輸出。
+
+---
+
+## 五、兩軌融合後的整合洞見
+
+1. **IL7R 依然是全案最強的「骨架+文獻」雙重驗證標的**——本輪重新拉取的 landscape ranking 仍把它列為白地榜第二(0.536),STRING 中心性新增了第三條獨立證據線(全網 degree 第 3 高),文獻機轉表補上了 TSLP/IL-7Rα-TSLPR 異二聚體驅動 Th2 分化的機轉(PMID 32712161, 21672057)。三條獨立證據鏈(資料庫排序 + 網路中心性 + 文獻機轉)在同一標的上收斂,是本次整合方法論上最有力的驗證案例。
+
+2. **FLG 屏障軸的成藥性鴻溝依然存在,機轉表提供了更完整的分子細節**——遺傳證據全庫第一卻無藥(骨架層已知),機轉表這次補上了 AHR 活化(tapinarof)誘導 IL-24 的路徑(PMID 33321923)與多重細胞激素(IFN-γ/TNF-α/IL-17)協同下調 FLG 的網路(PMID 35626720),但仍未回答「需要基因療法/mRNA/外泌體遞送等非傳統手段」這個真正的缺口。
+
+3. **JAK-STAT 匯聚假說再次得到文獻證實**——機轉表(red_sea 13 列)顯示幾乎所有 red_sea 細胞激素都經由同一組 JAK/STAT 組合傳遞訊號,這是 PICO Outcome #3(動力學模擬,本次未執行)的機轉基礎,留待後續工作。
+
+4. **whitespace/emerging 象限的證據結構本輪更清楚**——經過補充搜尋與誠實缺口標記後,現在可以明確區分「遺傳證據強但機轉未明」(IL18R1、CYP24A1、IL7R 效應端)與「有真實細胞×細胞激素機轉但仍是早期」(TNFSF4/OX40、IL1RL1/ST2)兩種不同性質的白地/新興標的,這對後續路線選擇(路線 A 驗證 vs. 純遺傳學支持)有直接意義。
+
+---
+
+## 六、已知限制(誠實列出,不隱藏)
+
+- **骨架與機轉表尚未合併成單一圖結構**——目前是兩份獨立文件(ranking 表 + 機轉表),PICO Outcome #2 要求的「每節點/邊證據等級」在概念上都有,但沒有一個統一的資料結構同時承載兩者。
+- **JAK-STAT 動力學模擬(PICO Outcome #3)完全未執行**——與前一版狀況相同,判斷優先級較低而未做,不是忘記。
+- **15/199 篇全文比例僅 7.5%**——比前一版(14/98,14.3%)比例更低,因為本輪納入池更大(199 vs 98)。其餘 184 篇維持篩選階段摘要,機轉表已標註哪些列是全文佐證、哪些是摘要推論。
+- **部分全文檔案是結構化研究筆記而非逐字重製**——4 篇全文(Budu-AggreyEtAl2023、GriecoEtAl2025、BernaEtAl2020、KonishiEtAl2002)因避免大量重製版權期刊文字,採用保留關鍵數據但改寫為研究筆記的形式,詳見 `batch6_full_text/_access_log.md`。
+- **OVOL1 完全未被 Batch 5 的 6 維評分覆蓋**(排名落在 top-150 窗口外),Batch 6 機轉表也僅有 1 條薄弱且有爭議的機轉宣稱——這是本輪最誠實的一個「知道但沒解決」的缺口。
+- **本卡尚未與 Run B(作用機轉 MoA)交叉比對**——Run B 完成後應檢查已核准藥物標的與本卡 red_sea/emerging 象限的一致性,見上方 feedback_loops。
+
+---
+
+Files / 檔案:本卡(`B_draft_AD_pathogenesis_pathway_v2.md`)整合自 Batch 0–5(`batch0_config.*` ~ `batch5_ranking.*`)+ Batch 6(`batch6_screening_results.md` ~ `batch6_mechanism_map.*`)全部產出。
+</pre></main>
+<script>(function(){
+  var b=document.body, r=document.getElementById('t-raw'), d=document.getElementById('t-read');
+  if(!r||!d) return;
+  function set(raw){ b.classList.toggle('raw-mode',raw); r.classList.toggle('on',raw); d.classList.toggle('on',!raw); }
+  r.onclick=function(){set(true)}; d.onclick=function(){set(false)};
+})();</script>
+</body>
+</html>

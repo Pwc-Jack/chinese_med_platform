@@ -1,0 +1,4082 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>indications.json</title>
+<style>:root{--brand:#d04a02;--bg:#f5f4f2;--surface:#fff;--surface-2:#faf9f8;--border:#e8e6e3;
+  --border-strong:#d1cecb;--neutral-bg:#f0efed;--text:#2d2d2d;--text-2:#545454;--text-3:#8c8c8c;
+  --mono:"SF Mono","JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);line-height:1.6;
+  font-family:"Inter","PingFang TC","Microsoft JhengHei","Noto Sans TC",system-ui,sans-serif}
+header{background:var(--surface);border-bottom:1px solid var(--border);padding:14px 24px;
+  display:flex;align-items:center;gap:16px;flex-wrap:wrap;position:sticky;top:0;z-index:5}
+.tag{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--text-3)}
+h1.fname{margin:2px 0 0;font-size:17px;font-weight:650;word-break:break-all}
+.path{font-size:12px;color:var(--text-3);word-break:break-all;margin-top:3px}
+.spacer{margin-left:auto}
+a.btn,button.btn{display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:7px;
+  background:var(--brand);color:#fff;text-decoration:none;font-size:13px;font-weight:550;
+  white-space:nowrap;border:none;cursor:pointer;font-family:inherit}
+.seg{display:flex;border:1px solid var(--border-strong);border-radius:7px;overflow:hidden}
+.seg button{background:var(--surface);color:var(--text-2);border:none;padding:7px 14px;
+  font-size:13px;font-family:inherit;cursor:pointer}
+.seg button+button{border-left:1px solid var(--border)}
+.seg button.on{background:var(--brand);color:#fff}
+main{padding:28px 24px 64px;max-width:960px;margin:0 auto}
+.note{background:#fdf2e0;border:1px solid #f3d9a8;color:#8a5a00;border-radius:8px;
+  padding:11px 15px;font-size:13px;margin-bottom:18px}
+
+/* 原始碼檢視 */
+pre.raw{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:20px;
+  overflow-x:auto;font-size:12.5px;line-height:1.65;white-space:pre-wrap;word-break:break-word;
+  font-family:var(--mono)}
+
+/* 閱讀檢視（比照 app 的 .md-body） */
+.md-body{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:32px 36px}
+.md-body>:first-child{margin-top:0}
+.md-body h1{font-size:23px;margin:22px 0 10px}
+.md-body h2{font-size:18px;margin:22px 0 8px;padding-bottom:6px;border-bottom:1px solid var(--border)}
+.md-body h3{font-size:15.5px;margin:18px 0 6px}
+.md-body h4,.md-body h5,.md-body h6{font-size:14px;margin:14px 0 4px}
+.md-body p{margin:0 0 11px;color:var(--text-2)}
+.md-body ul,.md-body ol{margin:8px 0 12px;padding-left:24px;color:var(--text-2)}
+.md-body li{margin:4px 0}
+.md-body blockquote{border-left:3px solid var(--border-strong);margin:12px 0;padding:8px 16px;
+  color:var(--text-3);background:var(--surface-2);border-radius:0 8px 8px 0}
+.md-body hr{border:none;border-top:1px solid var(--border);margin:22px 0}
+.md-body a{color:var(--brand);text-decoration:underline}
+.md-body code{font-family:var(--mono);font-size:.88em;background:var(--neutral-bg);
+  padding:1px 5px;border-radius:4px}
+.md-body pre.code-block{background:#0f1729;color:#e6edf7;padding:14px 16px;border-radius:8px;
+  overflow:auto;font-family:var(--mono);font-size:12px;margin:12px 0;line-height:1.6}
+.md-body pre.code-block code{background:none;padding:0;color:inherit}
+.md-body .table-wrap{overflow-x:auto;margin:12px 0}
+.md-body table.tbl{width:100%;border-collapse:collapse;font-size:13px}
+.md-body table.tbl th,.md-body table.tbl td{border:1px solid var(--border);padding:7px 11px;
+  text-align:left;vertical-align:top}
+.md-body table.tbl th{background:var(--surface-2);font-weight:600;white-space:nowrap}
+.md-body table.tbl tr:nth-child(even) td{background:#fcfcfb}
+
+/* 兩種檢視切換 */
+body:not(.raw-mode) #raw{display:none}
+body.raw-mode #read{display:none}
+
+ul.files{list-style:none;padding:0;margin:0;background:var(--surface);
+  border:1px solid var(--border);border-radius:10px;overflow:hidden}
+ul.files li{border-bottom:1px solid var(--border)}
+ul.files li:last-child{border-bottom:none}
+ul.files a{display:flex;gap:12px;padding:11px 18px;text-decoration:none;color:var(--text);font-size:13.5px}
+ul.files a:hover{background:var(--bg)}
+ul.files .sz{margin-left:auto;color:var(--text-3);font-size:12px}</style>
+</head>
+<body>
+<header><div>
+      <div class="tag">來源檔案 · 4.4 MB</div>
+      <h1 class="fname">indications.json</h1>
+      <div class="path">Research/20260709_chinese_medicine_demo/20260729_qibaisan-indication-expansion/data</div>
+    </div><div class="spacer"></div><a class="btn" href="indications.json" download>下載原始檔</a></header>
+<main><div class="note">檔案較大（4.4 MB／共 197065 行），此處僅顯示前 4000 行。完整內容請下載原始檔。</div><pre class="raw">{
+  &quot;candidates&quot;: [
+    {
+      &quot;disease_id&quot;: &quot;MONDO_0005559&quot;,
+      &quot;disease&quot;: &quot;neurodegenerative disease&quot;,
+      &quot;therapeutic_areas&quot;: [
+        &quot;nervous system disorder&quot;
+      ],
+      &quot;n_target_hits&quot;: 168,
+      &quot;n_specific_target_hits&quot;: 128,
+      &quot;n_specific_hi_target_hits&quot;: 93,
+      &quot;n_compound_hits&quot;: 22,
+      &quot;n_herb_hits&quot;: 6,
+      &quot;compounds&quot;: [
+        &quot;Aristolochic acid I&quot;,
+        &quot;Asarinin&quot;,
+        &quot;Atractylenolide I&quot;,
+        &quot;Atractylenolide II&quot;,
+        &quot;Atractylenolide III&quot;,
+        &quot;Bergapten&quot;,
+        &quot;Byakangelicin&quot;,
+        &quot;Ergosterol peroxide&quot;,
+        &quot;Gallic acid&quot;,
+        &quot;Higenamine&quot;,
+        &quot;Imperatorin&quot;,
+        &quot;Isoimperatorin&quot;,
+        &quot;Methyleugenol&quot;,
+        &quot;Momordin I&quot;,
+        &quot;Oxypeucedanin&quot;,
+        &quot;Phellopterin&quot;,
+        &quot;Quercetin&quot;,
+        &quot;Resveratrol&quot;,
+        &quot;Safrole&quot;,
+        &quot;Sitogluside&quot;,
+        &quot;Xanthotoxin&quot;,
+        &quot;beta-Sitosterol&quot;
+      ],
+      &quot;herbs&quot;: [
+        &quot;白朮&quot;,
+        &quot;白芷&quot;,
+        &quot;白茯苓&quot;,
+        &quot;白蘞&quot;,
+        &quot;白附子&quot;,
+        &quot;細辛&quot;
+      ],
+      &quot;max_score&quot;: 0.5836,
+      &quot;best_datatype&quot;: &quot;affected_pathway&quot;,
+      &quot;evidence_flavor&quot;: &quot;affected_pathway&quot;,
+      &quot;driven_by_pan_compound&quot;: false,
+      &quot;targets&quot;: {
+        &quot;P04637&quot;: {
+          &quot;symbol&quot;: &quot;TP53&quot;,
+          &quot;score&quot;: 0.5836,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P04035&quot;: {
+          &quot;symbol&quot;: &quot;HMGCR&quot;,
+          &quot;score&quot;: 0.5702,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P12821&quot;: {
+          &quot;symbol&quot;: &quot;ACE&quot;,
+          &quot;score&quot;: 0.5636,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P07711&quot;: {
+          &quot;symbol&quot;: &quot;CTSL&quot;,
+          &quot;score&quot;: 0.5612,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P42345&quot;: {
+          &quot;symbol&quot;: &quot;MTOR&quot;,
+          &quot;score&quot;: 0.5593,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P05412&quot;: {
+          &quot;symbol&quot;: &quot;JUN&quot;,
+          &quot;score&quot;: 0.5582,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P55789&quot;: {
+          &quot;symbol&quot;: &quot;GFER&quot;,
+          &quot;score&quot;: 0.5551,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q99714&quot;: {
+          &quot;symbol&quot;: &quot;HSD17B10&quot;,
+          &quot;score&quot;: 0.5545,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P11802&quot;: {
+          &quot;symbol&quot;: &quot;CDK4&quot;,
+          &quot;score&quot;: 0.5543,
+          &quot;is_pan&quot;: true
+        },
+        &quot;O60341&quot;: {
+          &quot;symbol&quot;: &quot;KDM1A&quot;,
+          &quot;score&quot;: 0.5493,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P53350&quot;: {
+          &quot;symbol&quot;: &quot;PLK1&quot;,
+          &quot;score&quot;: 0.5446,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P01106&quot;: {
+          &quot;symbol&quot;: &quot;MYC&quot;,
+          &quot;score&quot;: 0.5436,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P08047&quot;: {
+          &quot;symbol&quot;: &quot;SP1&quot;,
+          &quot;score&quot;: 0.5421,
+          &quot;is_pan&quot;: false
+        },
+        &quot;O14757&quot;: {
+          &quot;symbol&quot;: &quot;CHEK1&quot;,
+          &quot;score&quot;: 0.5417,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q9NZ45&quot;: {
+          &quot;symbol&quot;: &quot;CISD1&quot;,
+          &quot;score&quot;: 0.5389,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q16637&quot;: {
+          &quot;symbol&quot;: &quot;SMN1&quot;,
+          &quot;score&quot;: 0.5362,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P22303&quot;: {
+          &quot;symbol&quot;: &quot;ACHE&quot;,
+          &quot;score&quot;: 0.5349,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P11309&quot;: {
+          &quot;symbol&quot;: &quot;PIM1&quot;,
+          &quot;score&quot;: 0.5342,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P29274&quot;: {
+          &quot;symbol&quot;: &quot;ADORA2A&quot;,
+          &quot;score&quot;: 0.5338,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P49137&quot;: {
+          &quot;symbol&quot;: &quot;MAPKAPK2&quot;,
+          &quot;score&quot;: 0.5338,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P06493&quot;: {
+          &quot;symbol&quot;: &quot;CDK1&quot;,
+          &quot;score&quot;: 0.5332,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P18031&quot;: {
+          &quot;symbol&quot;: &quot;PTPN1&quot;,
+          &quot;score&quot;: 0.5323,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P27986&quot;: {
+          &quot;symbol&quot;: &quot;PIK3R1&quot;,
+          &quot;score&quot;: 0.5322,
+          &quot;is_pan&quot;: true
+        },
+        &quot;Q07817&quot;: {
+          &quot;symbol&quot;: &quot;BCL2L1&quot;,
+          &quot;score&quot;: 0.5286,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P49841&quot;: {
+          &quot;symbol&quot;: &quot;GSK3B&quot;,
+          &quot;score&quot;: 0.5268,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q96EB6&quot;: {
+          &quot;symbol&quot;: &quot;SIRT1&quot;,
+          &quot;score&quot;: 0.525,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P06241&quot;: {
+          &quot;symbol&quot;: &quot;FYN&quot;,
+          &quot;score&quot;: 0.5249,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P11387&quot;: {
+          &quot;symbol&quot;: &quot;TOP1&quot;,
+          &quot;score&quot;: 0.5211,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P68400&quot;: {
+          &quot;symbol&quot;: &quot;CSNK2A1&quot;,
+          &quot;score&quot;: 0.5207,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P23443&quot;: {
+          &quot;symbol&quot;: &quot;RPS6KB1&quot;,
+          &quot;score&quot;: 0.5136,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P42858&quot;: {
+          &quot;symbol&quot;: &quot;HTT&quot;,
+          &quot;score&quot;: 0.5077,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P21731&quot;: {
+          &quot;symbol&quot;: &quot;TBXA2R&quot;,
+          &quot;score&quot;: 0.505,
+          &quot;is_pan&quot;: false
+        },
+        &quot;O00255&quot;: {
+          &quot;symbol&quot;: &quot;MEN1&quot;,
+          &quot;score&quot;: 0.5034,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P00519&quot;: {
+          &quot;symbol&quot;: &quot;ABL1&quot;,
+          &quot;score&quot;: 0.5025,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P35869&quot;: {
+          &quot;symbol&quot;: &quot;AHR&quot;,
+          &quot;score&quot;: 0.5004,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P07339&quot;: {
+          &quot;symbol&quot;: &quot;CTSD&quot;,
+          &quot;score&quot;: 0.4998,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q00534&quot;: {
+          &quot;symbol&quot;: &quot;CDK6&quot;,
+          &quot;score&quot;: 0.4944,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P00390&quot;: {
+          &quot;symbol&quot;: &quot;GSR&quot;,
+          &quot;score&quot;: 0.4934,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q14432&quot;: {
+          &quot;symbol&quot;: &quot;PDE3A&quot;,
+          &quot;score&quot;: 0.4927,
+          &quot;is_pan&quot;: true
+        },
+        &quot;O75164&quot;: {
+          &quot;symbol&quot;: &quot;KDM4A&quot;,
+          &quot;score&quot;: 0.4881,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q00535&quot;: {
+          &quot;symbol&quot;: &quot;CDK5&quot;,
+          &quot;score&quot;: 0.4776,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q03405&quot;: {
+          &quot;symbol&quot;: &quot;PLAUR&quot;,
+          &quot;score&quot;: 0.4722,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P31749&quot;: {
+          &quot;symbol&quot;: &quot;AKT1&quot;,
+          &quot;score&quot;: 0.4714,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P11021&quot;: {
+          &quot;symbol&quot;: &quot;HSPA5&quot;,
+          &quot;score&quot;: 0.4667,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q16539&quot;: {
+          &quot;symbol&quot;: &quot;MAPK14&quot;,
+          &quot;score&quot;: 0.4644,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P27695&quot;: {
+          &quot;symbol&quot;: &quot;APEX1&quot;,
+          &quot;score&quot;: 0.4644,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P21728&quot;: {
+          &quot;symbol&quot;: &quot;DRD1&quot;,
+          &quot;score&quot;: 0.4628,
+          &quot;is_pan&quot;: false
+        },
+        &quot;O43524&quot;: {
+          &quot;symbol&quot;: &quot;FOXO3&quot;,
+          &quot;score&quot;: 0.4608,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q96FL8&quot;: {
+          &quot;symbol&quot;: &quot;SLC47A1&quot;,
+          &quot;score&quot;: 0.4605,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P53778&quot;: {
+          &quot;symbol&quot;: &quot;MAPK12&quot;,
+          &quot;score&quot;: 0.4594,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q01196&quot;: {
+          &quot;symbol&quot;: &quot;RUNX1&quot;,
+          &quot;score&quot;: 0.4581,
+          &quot;is_pan&quot;: true
+        },
+        &quot;Q12809&quot;: {
+          &quot;symbol&quot;: &quot;KCNH2&quot;,
+          &quot;score&quot;: 0.456,
+          &quot;is_pan&quot;: true
+        },
+        &quot;Q13148&quot;: {
+          &quot;symbol&quot;: &quot;TARDBP&quot;,
+          &quot;score&quot;: 0.4531,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P54132&quot;: {
+          &quot;symbol&quot;: &quot;BLM&quot;,
+          &quot;score&quot;: 0.4523,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P13945&quot;: {
+          &quot;symbol&quot;: &quot;ADRB3&quot;,
+          &quot;score&quot;: 0.4495,
+          &quot;is_pan&quot;: true
+        },
+        &quot;O94782&quot;: {
+          &quot;symbol&quot;: &quot;USP1&quot;,
+          &quot;score&quot;: 0.4467,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q01959&quot;: {
+          &quot;symbol&quot;: &quot;SLC6A3&quot;,
+          &quot;score&quot;: 0.4429,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P18825&quot;: {
+          &quot;symbol&quot;: &quot;ADRA2C&quot;,
+          &quot;score&quot;: 0.4426,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P00742&quot;: {
+          &quot;symbol&quot;: &quot;F10&quot;,
+          &quot;score&quot;: 0.4417,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q03181&quot;: {
+          &quot;symbol&quot;: &quot;PPARD&quot;,
+          &quot;score&quot;: 0.4415,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P22748&quot;: {
+          &quot;symbol&quot;: &quot;CA4&quot;,
+          &quot;score&quot;: 0.4391,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P27487&quot;: {
+          &quot;symbol&quot;: &quot;DPP4&quot;,
+          &quot;score&quot;: 0.4373,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P28482&quot;: {
+          &quot;symbol&quot;: &quot;MAPK1&quot;,
+          &quot;score&quot;: 0.4354,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P00533&quot;: {
+          &quot;symbol&quot;: &quot;EGFR&quot;,
+          &quot;score&quot;: 0.4352,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P07550&quot;: {
+          &quot;symbol&quot;: &quot;ADRB2&quot;,
+          &quot;score&quot;: 0.4237,
+          &quot;is_pan&quot;: true
+        },
+        &quot;Q02880&quot;: {
+          &quot;symbol&quot;: &quot;TOP2B&quot;,
+          &quot;score&quot;: 0.4214,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P51151&quot;: {
+          &quot;symbol&quot;: &quot;RAB9A&quot;,
+          &quot;score&quot;: 0.4067,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P48547&quot;: {
+          &quot;symbol&quot;: &quot;KCNC1&quot;,
+          &quot;score&quot;: 0.4066,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P11169&quot;: {
+          &quot;symbol&quot;: &quot;SLC2A3&quot;,
+          &quot;score&quot;: 0.4056,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q96KQ7&quot;: {
+          &quot;symbol&quot;: &quot;EHMT2&quot;,
+          &quot;score&quot;: 0.4045,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q9UBN7&quot;: {
+          &quot;symbol&quot;: &quot;HDAC6&quot;,
+          &quot;score&quot;: 0.3931,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q9NWT6&quot;: {
+          &quot;symbol&quot;: &quot;HIF1AN&quot;,
+          &quot;score&quot;: 0.3884,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P18089&quot;: {
+          &quot;symbol&quot;: &quot;ADRA2B&quot;,
+          &quot;score&quot;: 0.3873,
+          &quot;is_pan&quot;: true
+        },
+        &quot;Q9Y271&quot;: {
+          &quot;symbol&quot;: &quot;CYSLTR1&quot;,
+          &quot;score&quot;: 0.3841,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P45983&quot;: {
+          &quot;symbol&quot;: &quot;MAPK8&quot;,
+          &quot;score&quot;: 0.3752,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P35610&quot;: {
+          &quot;symbol&quot;: &quot;SOAT1&quot;,
+          &quot;score&quot;: 0.3749,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P16083&quot;: {
+          &quot;symbol&quot;: &quot;NQO2&quot;,
+          &quot;score&quot;: 0.3736,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P24941&quot;: {
+          &quot;symbol&quot;: &quot;CDK2&quot;,
+          &quot;score&quot;: 0.3736,
+          &quot;is_pan&quot;: false
+        },
+        &quot;O94925&quot;: {
+          &quot;symbol&quot;: &quot;GLS&quot;,
+          &quot;score&quot;: 0.3719,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q9Y5N1&quot;: {
+          &quot;symbol&quot;: &quot;HRH3&quot;,
+          &quot;score&quot;: 0.3718,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P22001&quot;: {
+          &quot;symbol&quot;: &quot;KCNA3&quot;,
+          &quot;score&quot;: 0.3715,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P16152&quot;: {
+          &quot;symbol&quot;: &quot;CBR1&quot;,
+          &quot;score&quot;: 0.3708,
+          &quot;is_pan&quot;: false
+        },
+        &quot;O75496&quot;: {
+          &quot;symbol&quot;: &quot;GMNN&quot;,
+          &quot;score&quot;: 0.3704,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P16389&quot;: {
+          &quot;symbol&quot;: &quot;KCNA2&quot;,
+          &quot;score&quot;: 0.3702,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P15121&quot;: {
+          &quot;symbol&quot;: &quot;AKR1B1&quot;,
+          &quot;score&quot;: 0.3701,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q03164&quot;: {
+          &quot;symbol&quot;: &quot;KMT2A&quot;,
+          &quot;score&quot;: 0.3699,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P17658&quot;: {
+          &quot;symbol&quot;: &quot;KCNA6&quot;,
+          &quot;score&quot;: 0.3696,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P22460&quot;: {
+          &quot;symbol&quot;: &quot;KCNA5&quot;,
+          &quot;score&quot;: 0.3696,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q09470&quot;: {
+          &quot;symbol&quot;: &quot;KCNA1&quot;,
+          &quot;score&quot;: 0.3696,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P83916&quot;: {
+          &quot;symbol&quot;: &quot;CBX1&quot;,
+          &quot;score&quot;: 0.3694,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P17252&quot;: {
+          &quot;symbol&quot;: &quot;PRKCA&quot;,
+          &quot;score&quot;: 0.3685,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P07900&quot;: {
+          &quot;symbol&quot;: &quot;HSP90AA1&quot;,
+          &quot;score&quot;: 0.364,
+          &quot;is_pan&quot;: false
+        },
+        &quot;O00141&quot;: {
+          &quot;symbol&quot;: &quot;SGK1&quot;,
+          &quot;score&quot;: 0.3639,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P30411&quot;: {
+          &quot;symbol&quot;: &quot;BDKRB2&quot;,
+          &quot;score&quot;: 0.3618,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q16790&quot;: {
+          &quot;symbol&quot;: &quot;CA9&quot;,
+          &quot;score&quot;: 0.3614,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P08246&quot;: {
+          &quot;symbol&quot;: &quot;ELANE&quot;,
+          &quot;score&quot;: 0.3609,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q9NUW8&quot;: {
+          &quot;symbol&quot;: &quot;TDP1&quot;,
+          &quot;score&quot;: 0.3596,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P28335&quot;: {
+          &quot;symbol&quot;: &quot;HTR2C&quot;,
+          &quot;score&quot;: 0.3582,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P10828&quot;: {
+          &quot;symbol&quot;: &quot;THRB&quot;,
+          &quot;score&quot;: 0.3566,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P21452&quot;: {
+          &quot;symbol&quot;: &quot;TACR2&quot;,
+          &quot;score&quot;: 0.3555,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q16236&quot;: {
+          &quot;symbol&quot;: &quot;NFE2L2&quot;,
+          &quot;score&quot;: 0.3542,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P30988&quot;: {
+          &quot;symbol&quot;: &quot;CALCR&quot;,
+          &quot;score&quot;: 0.3533,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P25100&quot;: {
+          &quot;symbol&quot;: &quot;ADRA1D&quot;,
+          &quot;score&quot;: 0.3527,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P06746&quot;: {
+          &quot;symbol&quot;: &quot;POLB&quot;,
+          &quot;score&quot;: 0.3516,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q11130&quot;: {
+          &quot;symbol&quot;: &quot;FUT7&quot;,
+          &quot;score&quot;: 0.3498,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q16665&quot;: {
+          &quot;symbol&quot;: &quot;HIF1A&quot;,
+          &quot;score&quot;: 0.3485,
+          &quot;is_pan&quot;: false
+        },
+        &quot;O15118&quot;: {
+          &quot;symbol&quot;: &quot;NPC1&quot;,
+          &quot;score&quot;: 0.3391,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q92830&quot;: {
+          &quot;symbol&quot;: &quot;KAT2A&quot;,
+          &quot;score&quot;: 0.3389,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P18054&quot;: {
+          &quot;symbol&quot;: &quot;ALOX12&quot;,
+          &quot;score&quot;: 0.335,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P08172&quot;: {
+          &quot;symbol&quot;: &quot;CHRM2&quot;,
+          &quot;score&quot;: 0.3274,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q13093&quot;: {
+          &quot;symbol&quot;: &quot;PLA2G7&quot;,
+          &quot;score&quot;: 0.3226,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P43166&quot;: {
+          &quot;symbol&quot;: &quot;CA7&quot;,
+          &quot;score&quot;: 0.3215,
+          &quot;is_pan&quot;: false
+        },
+        &quot;O75582&quot;: {
+          &quot;symbol&quot;: &quot;RPS6KA5&quot;,
+          &quot;score&quot;: 0.3202,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P28223&quot;: {
+          &quot;symbol&quot;: &quot;HTR2A&quot;,
+          &quot;score&quot;: 0.3127,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P11926&quot;: {
+          &quot;symbol&quot;: &quot;ODC1&quot;,
+          &quot;score&quot;: 0.3115,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P27338&quot;: {
+          &quot;symbol&quot;: &quot;MAOB&quot;,
+          &quot;score&quot;: 0.3085,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P00915&quot;: {
+          &quot;symbol&quot;: &quot;CA1&quot;,
+          &quot;score&quot;: 0.3065,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P21554&quot;: {
+          &quot;symbol&quot;: &quot;CNR1&quot;,
+          &quot;score&quot;: 0.3055,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P32238&quot;: {
+          &quot;symbol&quot;: &quot;CCKAR&quot;,
+          &quot;score&quot;: 0.3053,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P11229&quot;: {
+          &quot;symbol&quot;: &quot;CHRM1&quot;,
+          &quot;score&quot;: 0.3052,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P37288&quot;: {
+          &quot;symbol&quot;: &quot;AVPR1A&quot;,
+          &quot;score&quot;: 0.3035,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P35236&quot;: {
+          &quot;symbol&quot;: &quot;PTPN7&quot;,
+          &quot;score&quot;: 0.2965,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P84022&quot;: {
+          &quot;symbol&quot;: &quot;SMAD3&quot;,
+          &quot;score&quot;: 0.2929,
+          &quot;is_pan&quot;: true
+        },
+        &quot;Q9UNA4&quot;: {
+          &quot;symbol&quot;: &quot;POLI&quot;,
+          &quot;score&quot;: 0.287,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q8N1Q1&quot;: {
+          &quot;symbol&quot;: &quot;CA13&quot;,
+          &quot;score&quot;: 0.2868,
+          &quot;is_pan&quot;: false
+        },
+        &quot;O75874&quot;: {
+          &quot;symbol&quot;: &quot;IDH1&quot;,
+          &quot;score&quot;: 0.2866,
+          &quot;is_pan&quot;: true
+        },
+        &quot;Q99720&quot;: {
+          &quot;symbol&quot;: &quot;SIGMAR1&quot;,
+          &quot;score&quot;: 0.2857,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P41143&quot;: {
+          &quot;symbol&quot;: &quot;OPRD1&quot;,
+          &quot;score&quot;: 0.2804,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P04626&quot;: {
+          &quot;symbol&quot;: &quot;ERBB2&quot;,
+          &quot;score&quot;: 0.275,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P14416&quot;: {
+          &quot;symbol&quot;: &quot;DRD2&quot;,
+          &quot;score&quot;: 0.2746,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P00918&quot;: {
+          &quot;symbol&quot;: &quot;CA2&quot;,
+          &quot;score&quot;: 0.2739,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P12931&quot;: {
+          &quot;symbol&quot;: &quot;SRC&quot;,
+          &quot;score&quot;: 0.2722,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P28074&quot;: {
+          &quot;symbol&quot;: &quot;PSMB5&quot;,
+          &quot;score&quot;: 0.2687,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P46063&quot;: {
+          &quot;symbol&quot;: &quot;RECQL&quot;,
+          &quot;score&quot;: 0.2675,
+          &quot;is_pan&quot;: false
+        },
+        &quot;O15264&quot;: {
+          &quot;symbol&quot;: &quot;MAPK13&quot;,
+          &quot;score&quot;: 0.2642,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P05067&quot;: {
+          &quot;symbol&quot;: &quot;APP&quot;,
+          &quot;score&quot;: 0.2635,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P34969&quot;: {
+          &quot;symbol&quot;: &quot;HTR7&quot;,
+          &quot;score&quot;: 0.2623,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P63092&quot;: {
+          &quot;symbol&quot;: &quot;GNAS&quot;,
+          &quot;score&quot;: 0.2616,
+          &quot;is_pan&quot;: true
+        },
+        &quot;Q15759&quot;: {
+          &quot;symbol&quot;: &quot;MAPK11&quot;,
+          &quot;score&quot;: 0.2577,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q99700&quot;: {
+          &quot;symbol&quot;: &quot;ATXN2&quot;,
+          &quot;score&quot;: 0.2557,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P35372&quot;: {
+          &quot;symbol&quot;: &quot;OPRM1&quot;,
+          &quot;score&quot;: 0.2539,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P43220&quot;: {
+          &quot;symbol&quot;: &quot;GLP1R&quot;,
+          &quot;score&quot;: 0.2537,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P0DMS8&quot;: {
+          &quot;symbol&quot;: &quot;ADORA3&quot;,
+          &quot;score&quot;: 0.2535,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q96RI1&quot;: {
+          &quot;symbol&quot;: &quot;NR1H4&quot;,
+          &quot;score&quot;: 0.2504,
+          &quot;is_pan&quot;: false
+        },
+        &quot;O75604&quot;: {
+          &quot;symbol&quot;: &quot;USP2&quot;,
+          &quot;score&quot;: 0.2449,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q9NR56&quot;: {
+          &quot;symbol&quot;: &quot;MBNL1&quot;,
+          &quot;score&quot;: 0.2442,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P56817&quot;: {
+          &quot;symbol&quot;: &quot;BACE1&quot;,
+          &quot;score&quot;: 0.2439,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P0DP23&quot;: {
+          &quot;symbol&quot;: &quot;CALM2&quot;,
+          &quot;score&quot;: 0.2431,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P07451&quot;: {
+          &quot;symbol&quot;: &quot;CA3&quot;,
+          &quot;score&quot;: 0.2406,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P06401&quot;: {
+          &quot;symbol&quot;: &quot;PGR&quot;,
+          &quot;score&quot;: 0.2371,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P14679&quot;: {
+          &quot;symbol&quot;: &quot;TYR&quot;,
+          &quot;score&quot;: 0.2277,
+          &quot;is_pan&quot;: true
+        },
+        &quot;O75828&quot;: {
+          &quot;symbol&quot;: &quot;CBR3&quot;,
+          &quot;score&quot;: 0.2222,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P10636&quot;: {
+          &quot;symbol&quot;: &quot;MAPT&quot;,
+          &quot;score&quot;: 0.2222,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P04054&quot;: {
+          &quot;symbol&quot;: &quot;PLA2G1B&quot;,
+          &quot;score&quot;: 0.2116,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q9Y2D0&quot;: {
+          &quot;symbol&quot;: &quot;CA5B&quot;,
+          &quot;score&quot;: 0.2116,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P06239&quot;: {
+          &quot;symbol&quot;: &quot;LCK&quot;,
+          &quot;score&quot;: 0.2027,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P17948&quot;: {
+          &quot;symbol&quot;: &quot;FLT1&quot;,
+          &quot;score&quot;: 0.1965,
+          &quot;is_pan&quot;: true
+        },
+        &quot;Q9NTG7&quot;: {
+          &quot;symbol&quot;: &quot;SIRT3&quot;,
+          &quot;score&quot;: 0.1917,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P47989&quot;: {
+          &quot;symbol&quot;: &quot;XDH&quot;,
+          &quot;score&quot;: 0.1894,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P35968&quot;: {
+          &quot;symbol&quot;: &quot;KDR&quot;,
+          &quot;score&quot;: 0.1893,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P10253&quot;: {
+          &quot;symbol&quot;: &quot;GAA&quot;,
+          &quot;score&quot;: 0.1778,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P25103&quot;: {
+          &quot;symbol&quot;: &quot;TACR1&quot;,
+          &quot;score&quot;: 0.1762,
+          &quot;is_pan&quot;: false
+        },
+        &quot;O94956&quot;: {
+          &quot;symbol&quot;: &quot;SLCO2B1&quot;,
+          &quot;score&quot;: 0.1724,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P33527&quot;: {
+          &quot;symbol&quot;: &quot;ABCC1&quot;,
+          &quot;score&quot;: 0.1706,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P16473&quot;: {
+          &quot;symbol&quot;: &quot;TSHR&quot;,
+          &quot;score&quot;: 0.1523,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P37231&quot;: {
+          &quot;symbol&quot;: &quot;PPARG&quot;,
+          &quot;score&quot;: 0.1359,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P08236&quot;: {
+          &quot;symbol&quot;: &quot;GUSB&quot;,
+          &quot;score&quot;: 0.1302,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P37059&quot;: {
+          &quot;symbol&quot;: &quot;HSD17B2&quot;,
+          &quot;score&quot;: 0.1034,
+          &quot;is_pan&quot;: false
+        }
+      }
+    },
+    {
+      &quot;disease_id&quot;: &quot;MONDO_0004975&quot;,
+      &quot;disease&quot;: &quot;Alzheimer disease&quot;,
+      &quot;therapeutic_areas&quot;: [
+        &quot;nervous system disorder&quot;,
+        &quot;phenotype&quot;,
+        &quot;psychiatric disorder&quot;
+      ],
+      &quot;n_target_hits&quot;: 110,
+      &quot;n_specific_target_hits&quot;: 71,
+      &quot;n_specific_hi_target_hits&quot;: 30,
+      &quot;n_compound_hits&quot;: 22,
+      &quot;n_herb_hits&quot;: 6,
+      &quot;compounds&quot;: [
+        &quot;Aristolochic acid I&quot;,
+        &quot;Asarinin&quot;,
+        &quot;Atractylenolide I&quot;,
+        &quot;Atractylenolide II&quot;,
+        &quot;Atractylenolide III&quot;,
+        &quot;Batatasin III&quot;,
+        &quot;Bergapten&quot;,
+        &quot;Byakangelicin&quot;,
+        &quot;Gallic acid&quot;,
+        &quot;Higenamine&quot;,
+        &quot;Imperatorin&quot;,
+        &quot;Isoimperatorin&quot;,
+        &quot;Methyleugenol&quot;,
+        &quot;Momordin I&quot;,
+        &quot;Oxypeucedanin&quot;,
+        &quot;Phellopterin&quot;,
+        &quot;Quercetin&quot;,
+        &quot;Resveratrol&quot;,
+        &quot;Safrole&quot;,
+        &quot;Sitogluside&quot;,
+        &quot;Xanthotoxin&quot;,
+        &quot;beta-Sitosterol&quot;
+      ],
+      &quot;herbs&quot;: [
+        &quot;白朮&quot;,
+        &quot;白芨&quot;,
+        &quot;白芷&quot;,
+        &quot;白蘞&quot;,
+        &quot;白附子&quot;,
+        &quot;細辛&quot;
+      ],
+      &quot;max_score&quot;: 0.8065,
+      &quot;best_datatype&quot;: &quot;literature&quot;,
+      &quot;evidence_flavor&quot;: &quot;literature_driven&quot;,
+      &quot;driven_by_pan_compound&quot;: false,
+      &quot;targets&quot;: {
+        &quot;P05067&quot;: {
+          &quot;symbol&quot;: &quot;APP&quot;,
+          &quot;score&quot;: 0.8065,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q00535&quot;: {
+          &quot;symbol&quot;: &quot;CDK5&quot;,
+          &quot;score&quot;: 0.6803,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P22303&quot;: {
+          &quot;symbol&quot;: &quot;ACHE&quot;,
+          &quot;score&quot;: 0.6337,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P06276&quot;: {
+          &quot;symbol&quot;: &quot;BCHE&quot;,
+          &quot;score&quot;: 0.6274,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q01959&quot;: {
+          &quot;symbol&quot;: &quot;SLC6A3&quot;,
+          &quot;score&quot;: 0.6198,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P04035&quot;: {
+          &quot;symbol&quot;: &quot;HMGCR&quot;,
+          &quot;score&quot;: 0.5852,
+          &quot;is_pan&quot;: true
+        },
+        &quot;O43524&quot;: {
+          &quot;symbol&quot;: &quot;FOXO3&quot;,
+          &quot;score&quot;: 0.5746,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P18089&quot;: {
+          &quot;symbol&quot;: &quot;ADRA2B&quot;,
+          &quot;score&quot;: 0.5637,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P23975&quot;: {
+          &quot;symbol&quot;: &quot;SLC6A2&quot;,
+          &quot;score&quot;: 0.5574,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P49841&quot;: {
+          &quot;symbol&quot;: &quot;GSK3B&quot;,
+          &quot;score&quot;: 0.5543,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P11802&quot;: {
+          &quot;symbol&quot;: &quot;CDK4&quot;,
+          &quot;score&quot;: 0.5435,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P53350&quot;: {
+          &quot;symbol&quot;: &quot;PLK1&quot;,
+          &quot;score&quot;: 0.5434,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P12821&quot;: {
+          &quot;symbol&quot;: &quot;ACE&quot;,
+          &quot;score&quot;: 0.5306,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P06493&quot;: {
+          &quot;symbol&quot;: &quot;CDK1&quot;,
+          &quot;score&quot;: 0.5263,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P04637&quot;: {
+          &quot;symbol&quot;: &quot;TP53&quot;,
+          &quot;score&quot;: 0.4972,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P42345&quot;: {
+          &quot;symbol&quot;: &quot;MTOR&quot;,
+          &quot;score&quot;: 0.495,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P18825&quot;: {
+          &quot;symbol&quot;: &quot;ADRA2C&quot;,
+          &quot;score&quot;: 0.4886,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P08913&quot;: {
+          &quot;symbol&quot;: &quot;ADRA2A&quot;,
+          &quot;score&quot;: 0.4866,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P18031&quot;: {
+          &quot;symbol&quot;: &quot;PTPN1&quot;,
+          &quot;score&quot;: 0.475,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P27986&quot;: {
+          &quot;symbol&quot;: &quot;PIK3R1&quot;,
+          &quot;score&quot;: 0.4661,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P28335&quot;: {
+          &quot;symbol&quot;: &quot;HTR2C&quot;,
+          &quot;score&quot;: 0.4435,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P00533&quot;: {
+          &quot;symbol&quot;: &quot;EGFR&quot;,
+          &quot;score&quot;: 0.4267,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P37231&quot;: {
+          &quot;symbol&quot;: &quot;PPARG&quot;,
+          &quot;score&quot;: 0.4179,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P28223&quot;: {
+          &quot;symbol&quot;: &quot;HTR2A&quot;,
+          &quot;score&quot;: 0.4175,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P50406&quot;: {
+          &quot;symbol&quot;: &quot;HTR6&quot;,
+          &quot;score&quot;: 0.4159,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P56817&quot;: {
+          &quot;symbol&quot;: &quot;BACE1&quot;,
+          &quot;score&quot;: 0.4139,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P21728&quot;: {
+          &quot;symbol&quot;: &quot;DRD1&quot;,
+          &quot;score&quot;: 0.4125,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P11229&quot;: {
+          &quot;symbol&quot;: &quot;CHRM1&quot;,
+          &quot;score&quot;: 0.4089,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P43220&quot;: {
+          &quot;symbol&quot;: &quot;GLP1R&quot;,
+          &quot;score&quot;: 0.4056,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P08908&quot;: {
+          &quot;symbol&quot;: &quot;HTR1A&quot;,
+          &quot;score&quot;: 0.3992,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P31645&quot;: {
+          &quot;symbol&quot;: &quot;SLC6A4&quot;,
+          &quot;score&quot;: 0.3968,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P14416&quot;: {
+          &quot;symbol&quot;: &quot;DRD2&quot;,
+          &quot;score&quot;: 0.3946,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P35354&quot;: {
+          &quot;symbol&quot;: &quot;PTGS2&quot;,
+          &quot;score&quot;: 0.3911,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P05412&quot;: {
+          &quot;symbol&quot;: &quot;JUN&quot;,
+          &quot;score&quot;: 0.3903,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P02545&quot;: {
+          &quot;symbol&quot;: &quot;LMNA&quot;,
+          &quot;score&quot;: 0.3891,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P07711&quot;: {
+          &quot;symbol&quot;: &quot;CTSL&quot;,
+          &quot;score&quot;: 0.3874,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P04150&quot;: {
+          &quot;symbol&quot;: &quot;NR3C1&quot;,
+          &quot;score&quot;: 0.3852,
+          &quot;is_pan&quot;: true
+        },
+        &quot;Q99720&quot;: {
+          &quot;symbol&quot;: &quot;SIGMAR1&quot;,
+          &quot;score&quot;: 0.3794,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P23219&quot;: {
+          &quot;symbol&quot;: &quot;PTGS1&quot;,
+          &quot;score&quot;: 0.3756,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P10636&quot;: {
+          &quot;symbol&quot;: &quot;MAPT&quot;,
+          &quot;score&quot;: 0.3739,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q9NPH5&quot;: {
+          &quot;symbol&quot;: &quot;NOX4&quot;,
+          &quot;score&quot;: 0.3707,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q92731&quot;: {
+          &quot;symbol&quot;: &quot;ESR2&quot;,
+          &quot;score&quot;: 0.37,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P13945&quot;: {
+          &quot;symbol&quot;: &quot;ADRB3&quot;,
+          &quot;score&quot;: 0.3696,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P03372&quot;: {
+          &quot;symbol&quot;: &quot;ESR1&quot;,
+          &quot;score&quot;: 0.364,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P24941&quot;: {
+          &quot;symbol&quot;: &quot;CDK2&quot;,
+          &quot;score&quot;: 0.3609,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P20309&quot;: {
+          &quot;symbol&quot;: &quot;CHRM3&quot;,
+          &quot;score&quot;: 0.3604,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P14867&quot;: {
+          &quot;symbol&quot;: &quot;GABRA1&quot;,
+          &quot;score&quot;: 0.3569,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P21554&quot;: {
+          &quot;symbol&quot;: &quot;CNR1&quot;,
+          &quot;score&quot;: 0.3563,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P51151&quot;: {
+          &quot;symbol&quot;: &quot;RAB9A&quot;,
+          &quot;score&quot;: 0.3514,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P35462&quot;: {
+          &quot;symbol&quot;: &quot;DRD3&quot;,
+          &quot;score&quot;: 0.3499,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P08172&quot;: {
+          &quot;symbol&quot;: &quot;CHRM2&quot;,
+          &quot;score&quot;: 0.3472,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P21917&quot;: {
+          &quot;symbol&quot;: &quot;DRD4&quot;,
+          &quot;score&quot;: 0.3457,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q9Y271&quot;: {
+          &quot;symbol&quot;: &quot;CYSLTR1&quot;,
+          &quot;score&quot;: 0.3431,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P03956&quot;: {
+          &quot;symbol&quot;: &quot;MMP1&quot;,
+          &quot;score&quot;: 0.3379,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q16539&quot;: {
+          &quot;symbol&quot;: &quot;MAPK14&quot;,
+          &quot;score&quot;: 0.337,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P11309&quot;: {
+          &quot;symbol&quot;: &quot;PIM1&quot;,
+          &quot;score&quot;: 0.3336,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P08173&quot;: {
+          &quot;symbol&quot;: &quot;CHRM4&quot;,
+          &quot;score&quot;: 0.3313,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P06401&quot;: {
+          &quot;symbol&quot;: &quot;PGR&quot;,
+          &quot;score&quot;: 0.322,
+          &quot;is_pan&quot;: true
+        },
+        &quot;Q16665&quot;: {
+          &quot;symbol&quot;: &quot;HIF1A&quot;,
+          &quot;score&quot;: 0.3218,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P00519&quot;: {
+          &quot;symbol&quot;: &quot;ABL1&quot;,
+          &quot;score&quot;: 0.3199,
+          &quot;is_pan&quot;: true
+        },
+        &quot;Q14432&quot;: {
+          &quot;symbol&quot;: &quot;PDE3A&quot;,
+          &quot;score&quot;: 0.3109,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P47870&quot;: {
+          &quot;symbol&quot;: &quot;GABRB2&quot;,
+          &quot;score&quot;: 0.2972,
+          &quot;is_pan&quot;: true
+        },
+        &quot;O76074&quot;: {
+          &quot;symbol&quot;: &quot;PDE5A&quot;,
+          &quot;score&quot;: 0.295,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P10275&quot;: {
+          &quot;symbol&quot;: &quot;AR&quot;,
+          &quot;score&quot;: 0.2883,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P11473&quot;: {
+          &quot;symbol&quot;: &quot;VDR&quot;,
+          &quot;score&quot;: 0.2866,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P31749&quot;: {
+          &quot;symbol&quot;: &quot;AKT1&quot;,
+          &quot;score&quot;: 0.2814,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P04626&quot;: {
+          &quot;symbol&quot;: &quot;ERBB2&quot;,
+          &quot;score&quot;: 0.2805,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P27487&quot;: {
+          &quot;symbol&quot;: &quot;DPP4&quot;,
+          &quot;score&quot;: 0.279,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q99700&quot;: {
+          &quot;symbol&quot;: &quot;ATXN2&quot;,
+          &quot;score&quot;: 0.2651,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q9Y3Z3&quot;: {
+          &quot;symbol&quot;: &quot;SAMHD1&quot;,
+          &quot;score&quot;: 0.2516,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P22748&quot;: {
+          &quot;symbol&quot;: &quot;CA4&quot;,
+          &quot;score&quot;: 0.2398,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q03181&quot;: {
+          &quot;symbol&quot;: &quot;PPARD&quot;,
+          &quot;score&quot;: 0.232,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P78536&quot;: {
+          &quot;symbol&quot;: &quot;ADAM17&quot;,
+          &quot;score&quot;: 0.2312,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P24557&quot;: {
+          &quot;symbol&quot;: &quot;TBXAS1&quot;,
+          &quot;score&quot;: 0.2293,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P08236&quot;: {
+          &quot;symbol&quot;: &quot;GUSB&quot;,
+          &quot;score&quot;: 0.2293,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q9NZ45&quot;: {
+          &quot;symbol&quot;: &quot;CISD1&quot;,
+          &quot;score&quot;: 0.2002,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P25103&quot;: {
+          &quot;symbol&quot;: &quot;TACR1&quot;,
+          &quot;score&quot;: 0.1946,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P34969&quot;: {
+          &quot;symbol&quot;: &quot;HTR7&quot;,
+          &quot;score&quot;: 0.184,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q03405&quot;: {
+          &quot;symbol&quot;: &quot;PLAUR&quot;,
+          &quot;score&quot;: 0.1551,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P27338&quot;: {
+          &quot;symbol&quot;: &quot;MAOB&quot;,
+          &quot;score&quot;: 0.1331,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P51681&quot;: {
+          &quot;symbol&quot;: &quot;CCR5&quot;,
+          &quot;score&quot;: 0.128,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P06241&quot;: {
+          &quot;symbol&quot;: &quot;FYN&quot;,
+          &quot;score&quot;: 0.1258,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q9UBN7&quot;: {
+          &quot;symbol&quot;: &quot;HDAC6&quot;,
+          &quot;score&quot;: 0.123,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q13093&quot;: {
+          &quot;symbol&quot;: &quot;PLA2G7&quot;,
+          &quot;score&quot;: 0.1212,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q9Y5N1&quot;: {
+          &quot;symbol&quot;: &quot;HRH3&quot;,
+          &quot;score&quot;: 0.121,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q13148&quot;: {
+          &quot;symbol&quot;: &quot;TARDBP&quot;,
+          &quot;score&quot;: 0.1207,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q16236&quot;: {
+          &quot;symbol&quot;: &quot;NFE2L2&quot;,
+          &quot;score&quot;: 0.1198,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P19838&quot;: {
+          &quot;symbol&quot;: &quot;NFKB1&quot;,
+          &quot;score&quot;: 0.1178,
+          &quot;is_pan&quot;: true
+        },
+        &quot;Q96EB6&quot;: {
+          &quot;symbol&quot;: &quot;SIRT1&quot;,
+          &quot;score&quot;: 0.1173,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P35869&quot;: {
+          &quot;symbol&quot;: &quot;AHR&quot;,
+          &quot;score&quot;: 0.1172,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P02768&quot;: {
+          &quot;symbol&quot;: &quot;ALB&quot;,
+          &quot;score&quot;: 0.1165,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P07550&quot;: {
+          &quot;symbol&quot;: &quot;ADRB2&quot;,
+          &quot;score&quot;: 0.115,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P14780&quot;: {
+          &quot;symbol&quot;: &quot;MMP9&quot;,
+          &quot;score&quot;: 0.1144,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q13526&quot;: {
+          &quot;symbol&quot;: &quot;PIN1&quot;,
+          &quot;score&quot;: 0.1141,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P37840&quot;: {
+          &quot;symbol&quot;: &quot;SNCA&quot;,
+          &quot;score&quot;: 0.1109,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q9NTG7&quot;: {
+          &quot;symbol&quot;: &quot;SIRT3&quot;,
+          &quot;score&quot;: 0.1106,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P10145&quot;: {
+          &quot;symbol&quot;: &quot;CXCL8&quot;,
+          &quot;score&quot;: 0.1102,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P07900&quot;: {
+          &quot;symbol&quot;: &quot;HSP90AA1&quot;,
+          &quot;score&quot;: 0.1098,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P21397&quot;: {
+          &quot;symbol&quot;: &quot;MAOA&quot;,
+          &quot;score&quot;: 0.1097,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q8IXJ6&quot;: {
+          &quot;symbol&quot;: &quot;SIRT2&quot;,
+          &quot;score&quot;: 0.1095,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P28907&quot;: {
+          &quot;symbol&quot;: &quot;CD38&quot;,
+          &quot;score&quot;: 0.1091,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P11511&quot;: {
+          &quot;symbol&quot;: &quot;CYP19A1&quot;,
+          &quot;score&quot;: 0.1082,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P29274&quot;: {
+          &quot;symbol&quot;: &quot;ADORA2A&quot;,
+          &quot;score&quot;: 0.1071,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P07339&quot;: {
+          &quot;symbol&quot;: &quot;CTSD&quot;,
+          &quot;score&quot;: 0.107,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P12931&quot;: {
+          &quot;symbol&quot;: &quot;SRC&quot;,
+          &quot;score&quot;: 0.1061,
+          &quot;is_pan&quot;: true
+        },
+        &quot;Q96KQ7&quot;: {
+          &quot;symbol&quot;: &quot;EHMT2&quot;,
+          &quot;score&quot;: 0.1056,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P49840&quot;: {
+          &quot;symbol&quot;: &quot;GSK3A&quot;,
+          &quot;score&quot;: 0.1048,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P06746&quot;: {
+          &quot;symbol&quot;: &quot;POLB&quot;,
+          &quot;score&quot;: 0.1047,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q07869&quot;: {
+          &quot;symbol&quot;: &quot;PPARA&quot;,
+          &quot;score&quot;: 0.1041,
+          &quot;is_pan&quot;: false
+        },
+        &quot;O00141&quot;: {
+          &quot;symbol&quot;: &quot;SGK1&quot;,
+          &quot;score&quot;: 0.1004,
+          &quot;is_pan&quot;: false
+        }
+      }
+    },
+    {
+      &quot;disease_id&quot;: &quot;MONDO_0005180&quot;,
+      &quot;disease&quot;: &quot;Parkinson disease&quot;,
+      &quot;therapeutic_areas&quot;: [
+        &quot;genetic, familial or congenital disease&quot;,
+        &quot;nervous system disorder&quot;
+      ],
+      &quot;n_target_hits&quot;: 80,
+      &quot;n_specific_target_hits&quot;: 50,
+      &quot;n_specific_hi_target_hits&quot;: 30,
+      &quot;n_compound_hits&quot;: 19,
+      &quot;n_herb_hits&quot;: 6,
+      &quot;compounds&quot;: [
+        &quot;Aristolochic acid I&quot;,
+        &quot;Asarinin&quot;,
+        &quot;Atractylenolide I&quot;,
+        &quot;Batatasin III&quot;,
+        &quot;Bergapten&quot;,
+        &quot;Gallic acid&quot;,
+        &quot;Higenamine&quot;,
+        &quot;Imperatorin&quot;,
+        &quot;Isoimperatorin&quot;,
+        &quot;Methyleugenol&quot;,
+        &quot;Momordin I&quot;,
+        &quot;Oxypeucedanin&quot;,
+        &quot;Phellopterin&quot;,
+        &quot;Quercetin&quot;,
+        &quot;Resveratrol&quot;,
+        &quot;Safrole&quot;,
+        &quot;Sitogluside&quot;,
+        &quot;Xanthotoxin&quot;,
+        &quot;beta-Sitosterol&quot;
+      ],
+      &quot;herbs&quot;: [
+        &quot;白朮&quot;,
+        &quot;白芨&quot;,
+        &quot;白芷&quot;,
+        &quot;白蘞&quot;,
+        &quot;白附子&quot;,
+        &quot;細辛&quot;
+      ],
+      &quot;max_score&quot;: 0.7445,
+      &quot;best_datatype&quot;: &quot;literature&quot;,
+      &quot;evidence_flavor&quot;: &quot;literature_driven&quot;,
+      &quot;driven_by_pan_compound&quot;: false,
+      &quot;targets&quot;: {
+        &quot;P04062&quot;: {
+          &quot;symbol&quot;: &quot;GBA1&quot;,
+          &quot;score&quot;: 0.7445,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P37840&quot;: {
+          &quot;symbol&quot;: &quot;SNCA&quot;,
+          &quot;score&quot;: 0.7107,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P11229&quot;: {
+          &quot;symbol&quot;: &quot;CHRM1&quot;,
+          &quot;score&quot;: 0.6652,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P14416&quot;: {
+          &quot;symbol&quot;: &quot;DRD2&quot;,
+          &quot;score&quot;: 0.6326,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P35462&quot;: {
+          &quot;symbol&quot;: &quot;DRD3&quot;,
+          &quot;score&quot;: 0.6309,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P21728&quot;: {
+          &quot;symbol&quot;: &quot;DRD1&quot;,
+          &quot;score&quot;: 0.6288,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P27338&quot;: {
+          &quot;symbol&quot;: &quot;MAOB&quot;,
+          &quot;score&quot;: 0.6281,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P22303&quot;: {
+          &quot;symbol&quot;: &quot;ACHE&quot;,
+          &quot;score&quot;: 0.6164,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P21917&quot;: {
+          &quot;symbol&quot;: &quot;DRD4&quot;,
+          &quot;score&quot;: 0.6148,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P29274&quot;: {
+          &quot;symbol&quot;: &quot;ADORA2A&quot;,
+          &quot;score&quot;: 0.6099,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P06276&quot;: {
+          &quot;symbol&quot;: &quot;BCHE&quot;,
+          &quot;score&quot;: 0.6099,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P10636&quot;: {
+          &quot;symbol&quot;: &quot;MAPT&quot;,
+          &quot;score&quot;: 0.6096,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P08588&quot;: {
+          &quot;symbol&quot;: &quot;ADRB1&quot;,
+          &quot;score&quot;: 0.5665,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P28223&quot;: {
+          &quot;symbol&quot;: &quot;HTR2A&quot;,
+          &quot;score&quot;: 0.5622,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P20309&quot;: {
+          &quot;symbol&quot;: &quot;CHRM3&quot;,
+          &quot;score&quot;: 0.5468,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P28335&quot;: {
+          &quot;symbol&quot;: &quot;HTR2C&quot;,
+          &quot;score&quot;: 0.5451,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P49841&quot;: {
+          &quot;symbol&quot;: &quot;GSK3B&quot;,
+          &quot;score&quot;: 0.5442,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P08172&quot;: {
+          &quot;symbol&quot;: &quot;CHRM2&quot;,
+          &quot;score&quot;: 0.5383,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P23975&quot;: {
+          &quot;symbol&quot;: &quot;SLC6A2&quot;,
+          &quot;score&quot;: 0.5359,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P53350&quot;: {
+          &quot;symbol&quot;: &quot;PLK1&quot;,
+          &quot;score&quot;: 0.5283,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P11802&quot;: {
+          &quot;symbol&quot;: &quot;CDK4&quot;,
+          &quot;score&quot;: 0.5276,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P06493&quot;: {
+          &quot;symbol&quot;: &quot;CDK1&quot;,
+          &quot;score&quot;: 0.5235,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P04035&quot;: {
+          &quot;symbol&quot;: &quot;HMGCR&quot;,
+          &quot;score&quot;: 0.5215,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P42345&quot;: {
+          &quot;symbol&quot;: &quot;MTOR&quot;,
+          &quot;score&quot;: 0.4897,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P35367&quot;: {
+          &quot;symbol&quot;: &quot;HRH1&quot;,
+          &quot;score&quot;: 0.488,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P04637&quot;: {
+          &quot;symbol&quot;: &quot;TP53&quot;,
+          &quot;score&quot;: 0.4795,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P18031&quot;: {
+          &quot;symbol&quot;: &quot;PTPN1&quot;,
+          &quot;score&quot;: 0.4718,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P28907&quot;: {
+          &quot;symbol&quot;: &quot;CD38&quot;,
+          &quot;score&quot;: 0.4622,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P27986&quot;: {
+          &quot;symbol&quot;: &quot;PIK3R1&quot;,
+          &quot;score&quot;: 0.4575,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P13945&quot;: {
+          &quot;symbol&quot;: &quot;ADRB3&quot;,
+          &quot;score&quot;: 0.4508,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P18089&quot;: {
+          &quot;symbol&quot;: &quot;ADRA2B&quot;,
+          &quot;score&quot;: 0.446,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P06241&quot;: {
+          &quot;symbol&quot;: &quot;FYN&quot;,
+          &quot;score&quot;: 0.4264,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P08908&quot;: {
+          &quot;symbol&quot;: &quot;HTR1A&quot;,
+          &quot;score&quot;: 0.4115,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P25100&quot;: {
+          &quot;symbol&quot;: &quot;ADRA1D&quot;,
+          &quot;score&quot;: 0.392,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P07711&quot;: {
+          &quot;symbol&quot;: &quot;CTSL&quot;,
+          &quot;score&quot;: 0.3878,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P07550&quot;: {
+          &quot;symbol&quot;: &quot;ADRB2&quot;,
+          &quot;score&quot;: 0.3872,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P35348&quot;: {
+          &quot;symbol&quot;: &quot;ADRA1A&quot;,
+          &quot;score&quot;: 0.3807,
+          &quot;is_pan&quot;: true
+        },
+        &quot;Q00535&quot;: {
+          &quot;symbol&quot;: &quot;CDK5&quot;,
+          &quot;score&quot;: 0.379,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P31645&quot;: {
+          &quot;symbol&quot;: &quot;SLC6A4&quot;,
+          &quot;score&quot;: 0.3789,
+          &quot;is_pan&quot;: true
+        },
+        &quot;Q9Y271&quot;: {
+          &quot;symbol&quot;: &quot;CYSLTR1&quot;,
+          &quot;score&quot;: 0.3671,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P18825&quot;: {
+          &quot;symbol&quot;: &quot;ADRA2C&quot;,
+          &quot;score&quot;: 0.367,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P08913&quot;: {
+          &quot;symbol&quot;: &quot;ADRA2A&quot;,
+          &quot;score&quot;: 0.3659,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P24941&quot;: {
+          &quot;symbol&quot;: &quot;CDK2&quot;,
+          &quot;score&quot;: 0.3513,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P51151&quot;: {
+          &quot;symbol&quot;: &quot;RAB9A&quot;,
+          &quot;score&quot;: 0.3487,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q01959&quot;: {
+          &quot;symbol&quot;: &quot;SLC6A3&quot;,
+          &quot;score&quot;: 0.3318,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P43220&quot;: {
+          &quot;symbol&quot;: &quot;GLP1R&quot;,
+          &quot;score&quot;: 0.3286,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q16665&quot;: {
+          &quot;symbol&quot;: &quot;HIF1A&quot;,
+          &quot;score&quot;: 0.3185,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P30542&quot;: {
+          &quot;symbol&quot;: &quot;ADORA1&quot;,
+          &quot;score&quot;: 0.3175,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P14867&quot;: {
+          &quot;symbol&quot;: &quot;GABRA1&quot;,
+          &quot;score&quot;: 0.3174,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P11309&quot;: {
+          &quot;symbol&quot;: &quot;PIM1&quot;,
+          &quot;score&quot;: 0.3174,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q16539&quot;: {
+          &quot;symbol&quot;: &quot;MAPK14&quot;,
+          &quot;score&quot;: 0.3157,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P0DMS8&quot;: {
+          &quot;symbol&quot;: &quot;ADORA3&quot;,
+          &quot;score&quot;: 0.3138,
+          &quot;is_pan&quot;: false
+        },
+        &quot;O76074&quot;: {
+          &quot;symbol&quot;: &quot;PDE5A&quot;,
+          &quot;score&quot;: 0.3117,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P21554&quot;: {
+          &quot;symbol&quot;: &quot;CNR1&quot;,
+          &quot;score&quot;: 0.3088,
+          &quot;is_pan&quot;: true
+        },
+        &quot;Q99700&quot;: {
+          &quot;symbol&quot;: &quot;ATXN2&quot;,
+          &quot;score&quot;: 0.3086,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P47870&quot;: {
+          &quot;symbol&quot;: &quot;GABRB2&quot;,
+          &quot;score&quot;: 0.2983,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P04626&quot;: {
+          &quot;symbol&quot;: &quot;ERBB2&quot;,
+          &quot;score&quot;: 0.2841,
+          &quot;is_pan&quot;: true
+        },
+        &quot;Q9Y5N1&quot;: {
+          &quot;symbol&quot;: &quot;HRH3&quot;,
+          &quot;score&quot;: 0.2839,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P37231&quot;: {
+          &quot;symbol&quot;: &quot;PPARG&quot;,
+          &quot;score&quot;: 0.2772,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P31749&quot;: {
+          &quot;symbol&quot;: &quot;AKT1&quot;,
+          &quot;score&quot;: 0.2744,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P24557&quot;: {
+          &quot;symbol&quot;: &quot;TBXAS1&quot;,
+          &quot;score&quot;: 0.2565,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P22748&quot;: {
+          &quot;symbol&quot;: &quot;CA4&quot;,
+          &quot;score&quot;: 0.2518,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q9NZ45&quot;: {
+          &quot;symbol&quot;: &quot;CISD1&quot;,
+          &quot;score&quot;: 0.2151,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P11926&quot;: {
+          &quot;symbol&quot;: &quot;ODC1&quot;,
+          &quot;score&quot;: 0.2004,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P25103&quot;: {
+          &quot;symbol&quot;: &quot;TACR1&quot;,
+          &quot;score&quot;: 0.1948,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P34969&quot;: {
+          &quot;symbol&quot;: &quot;HTR7&quot;,
+          &quot;score&quot;: 0.1838,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q03405&quot;: {
+          &quot;symbol&quot;: &quot;PLAUR&quot;,
+          &quot;score&quot;: 0.153,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q13148&quot;: {
+          &quot;symbol&quot;: &quot;TARDBP&quot;,
+          &quot;score&quot;: 0.1471,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P11473&quot;: {
+          &quot;symbol&quot;: &quot;VDR&quot;,
+          &quot;score&quot;: 0.1348,
+          &quot;is_pan&quot;: true
+        },
+        &quot;Q16236&quot;: {
+          &quot;symbol&quot;: &quot;NFE2L2&quot;,
+          &quot;score&quot;: 0.118,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q96EB6&quot;: {
+          &quot;symbol&quot;: &quot;SIRT1&quot;,
+          &quot;score&quot;: 0.1171,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q8IXJ6&quot;: {
+          &quot;symbol&quot;: &quot;SIRT2&quot;,
+          &quot;score&quot;: 0.1133,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P58335&quot;: {
+          &quot;symbol&quot;: &quot;ANTXR2&quot;,
+          &quot;score&quot;: 0.1118,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q99720&quot;: {
+          &quot;symbol&quot;: &quot;SIGMAR1&quot;,
+          &quot;score&quot;: 0.1101,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P11021&quot;: {
+          &quot;symbol&quot;: &quot;HSPA5&quot;,
+          &quot;score&quot;: 0.1079,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P02768&quot;: {
+          &quot;symbol&quot;: &quot;ALB&quot;,
+          &quot;score&quot;: 0.1077,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q9NPH5&quot;: {
+          &quot;symbol&quot;: &quot;NOX4&quot;,
+          &quot;score&quot;: 0.1059,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P00352&quot;: {
+          &quot;symbol&quot;: &quot;ALDH1A1&quot;,
+          &quot;score&quot;: 0.1052,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P14780&quot;: {
+          &quot;symbol&quot;: &quot;MMP9&quot;,
+          &quot;score&quot;: 0.1044,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q9UBN7&quot;: {
+          &quot;symbol&quot;: &quot;HDAC6&quot;,
+          &quot;score&quot;: 0.1041,
+          &quot;is_pan&quot;: false
+        }
+      }
+    },
+    {
+      &quot;disease_id&quot;: &quot;MONDO_0003847&quot;,
+      &quot;disease&quot;: &quot;hereditary disease&quot;,
+      &quot;therapeutic_areas&quot;: [
+        &quot;genetic, familial or congenital disease&quot;
+      ],
+      &quot;n_target_hits&quot;: 91,
+      &quot;n_specific_target_hits&quot;: 67,
+      &quot;n_specific_hi_target_hits&quot;: 29,
+      &quot;n_compound_hits&quot;: 21,
+      &quot;n_herb_hits&quot;: 7,
+      &quot;compounds&quot;: [
+        &quot;Aristolochic acid I&quot;,
+        &quot;Asarinin&quot;,
+        &quot;Atractylenolide II&quot;,
+        &quot;Atractylenolide III&quot;,
+        &quot;Batatasin III&quot;,
+        &quot;Bergapten&quot;,
+        &quot;Ergosterol peroxide&quot;,
+        &quot;Gallic acid&quot;,
+        &quot;Higenamine&quot;,
+        &quot;Imperatorin&quot;,
+        &quot;Isoimperatorin&quot;,
+        &quot;Methyleugenol&quot;,
+        &quot;Momordin I&quot;,
+        &quot;Oxypeucedanin&quot;,
+        &quot;Phellopterin&quot;,
+        &quot;Quercetin&quot;,
+        &quot;Resveratrol&quot;,
+        &quot;Safrole&quot;,
+        &quot;Sitogluside&quot;,
+        &quot;Xanthotoxin&quot;,
+        &quot;beta-Sitosterol&quot;
+      ],
+      &quot;herbs&quot;: [
+        &quot;白朮&quot;,
+        &quot;白芨&quot;,
+        &quot;白芷&quot;,
+        &quot;白茯苓&quot;,
+        &quot;白蘞&quot;,
+        &quot;白附子&quot;,
+        &quot;細辛&quot;
+      ],
+      &quot;max_score&quot;: 0.5563,
+      &quot;best_datatype&quot;: &quot;genetic_association&quot;,
+      &quot;evidence_flavor&quot;: &quot;genetic_driven&quot;,
+      &quot;driven_by_pan_compound&quot;: false,
+      &quot;targets&quot;: {
+        &quot;Q03164&quot;: {
+          &quot;symbol&quot;: &quot;KMT2A&quot;,
+          &quot;score&quot;: 0.5563,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P63092&quot;: {
+          &quot;symbol&quot;: &quot;GNAS&quot;,
+          &quot;score&quot;: 0.545,
+          &quot;is_pan&quot;: true
+        },
+        &quot;Q01196&quot;: {
+          &quot;symbol&quot;: &quot;RUNX1&quot;,
+          &quot;score&quot;: 0.5426,
+          &quot;is_pan&quot;: true
+        },
+        &quot;O15118&quot;: {
+          &quot;symbol&quot;: &quot;NPC1&quot;,
+          &quot;score&quot;: 0.5384,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P11413&quot;: {
+          &quot;symbol&quot;: &quot;G6PD&quot;,
+          &quot;score&quot;: 0.5319,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P14679&quot;: {
+          &quot;symbol&quot;: &quot;TYR&quot;,
+          &quot;score&quot;: 0.5314,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P16389&quot;: {
+          &quot;symbol&quot;: &quot;KCNA2&quot;,
+          &quot;score&quot;: 0.5233,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P14867&quot;: {
+          &quot;symbol&quot;: &quot;GABRA1&quot;,
+          &quot;score&quot;: 0.5174,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P68400&quot;: {
+          &quot;symbol&quot;: &quot;CSNK2A1&quot;,
+          &quot;score&quot;: 0.5164,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P27986&quot;: {
+          &quot;symbol&quot;: &quot;PIK3R1&quot;,
+          &quot;score&quot;: 0.5128,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P04792&quot;: {
+          &quot;symbol&quot;: &quot;HSPB1&quot;,
+          &quot;score&quot;: 0.5098,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P42345&quot;: {
+          &quot;symbol&quot;: &quot;MTOR&quot;,
+          &quot;score&quot;: 0.5073,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P16473&quot;: {
+          &quot;symbol&quot;: &quot;TSHR&quot;,
+          &quot;score&quot;: 0.4982,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q09470&quot;: {
+          &quot;symbol&quot;: &quot;KCNA1&quot;,
+          &quot;score&quot;: 0.4951,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q01453&quot;: {
+          &quot;symbol&quot;: &quot;PMP22&quot;,
+          &quot;score&quot;: 0.4937,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q99720&quot;: {
+          &quot;symbol&quot;: &quot;SIGMAR1&quot;,
+          &quot;score&quot;: 0.4847,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P02545&quot;: {
+          &quot;symbol&quot;: &quot;LMNA&quot;,
+          &quot;score&quot;: 0.4832,
+          &quot;is_pan&quot;: true
+        },
+        &quot;Q9Y3Z3&quot;: {
+          &quot;symbol&quot;: &quot;SAMHD1&quot;,
+          &quot;score&quot;: 0.4771,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P47870&quot;: {
+          &quot;symbol&quot;: &quot;GABRB2&quot;,
+          &quot;score&quot;: 0.4729,
+          &quot;is_pan&quot;: true
+        },
+        &quot;Q92887&quot;: {
+          &quot;symbol&quot;: &quot;ABCC2&quot;,
+          &quot;score&quot;: 0.4717,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P55789&quot;: {
+          &quot;symbol&quot;: &quot;GFER&quot;,
+          &quot;score&quot;: 0.4696,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P48547&quot;: {
+          &quot;symbol&quot;: &quot;KCNC1&quot;,
+          &quot;score&quot;: 0.4655,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q9UIF8&quot;: {
+          &quot;symbol&quot;: &quot;BAZ2B&quot;,
+          &quot;score&quot;: 0.4527,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q00796&quot;: {
+          &quot;symbol&quot;: &quot;SORD&quot;,
+          &quot;score&quot;: 0.451,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P21397&quot;: {
+          &quot;symbol&quot;: &quot;MAOA&quot;,
+          &quot;score&quot;: 0.4504,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q08209&quot;: {
+          &quot;symbol&quot;: &quot;PPP3CA&quot;,
+          &quot;score&quot;: 0.4478,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P08246&quot;: {
+          &quot;symbol&quot;: &quot;ELANE&quot;,
+          &quot;score&quot;: 0.4187,
+          &quot;is_pan&quot;: false
+        },
+        &quot;O95342&quot;: {
+          &quot;symbol&quot;: &quot;ABCB11&quot;,
+          &quot;score&quot;: 0.4178,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P12821&quot;: {
+          &quot;symbol&quot;: &quot;ACE&quot;,
+          &quot;score&quot;: 0.4169,
+          &quot;is_pan&quot;: true
+        },
+        &quot;Q9Y253&quot;: {
+          &quot;symbol&quot;: &quot;POLH&quot;,
+          &quot;score&quot;: 0.4164,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P10275&quot;: {
+          &quot;symbol&quot;: &quot;AR&quot;,
+          &quot;score&quot;: 0.4156,
+          &quot;is_pan&quot;: true
+        },
+        &quot;Q14432&quot;: {
+          &quot;symbol&quot;: &quot;PDE3A&quot;,
+          &quot;score&quot;: 0.4155,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P08236&quot;: {
+          &quot;symbol&quot;: &quot;GUSB&quot;,
+          &quot;score&quot;: 0.415,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P10828&quot;: {
+          &quot;symbol&quot;: &quot;THRB&quot;,
+          &quot;score&quot;: 0.3933,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P10253&quot;: {
+          &quot;symbol&quot;: &quot;GAA&quot;,
+          &quot;score&quot;: 0.3427,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P22001&quot;: {
+          &quot;symbol&quot;: &quot;KCNA3&quot;,
+          &quot;score&quot;: 0.3412,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P78536&quot;: {
+          &quot;symbol&quot;: &quot;ADAM17&quot;,
+          &quot;score&quot;: 0.3408,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P07339&quot;: {
+          &quot;symbol&quot;: &quot;CTSD&quot;,
+          &quot;score&quot;: 0.3405,
+          &quot;is_pan&quot;: false
+        },
+        &quot;O94925&quot;: {
+          &quot;symbol&quot;: &quot;GLS&quot;,
+          &quot;score&quot;: 0.3401,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q99714&quot;: {
+          &quot;symbol&quot;: &quot;HSD17B10&quot;,
+          &quot;score&quot;: 0.327,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P28482&quot;: {
+          &quot;symbol&quot;: &quot;MAPK1&quot;,
+          &quot;score&quot;: 0.3177,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P04062&quot;: {
+          &quot;symbol&quot;: &quot;GBA1&quot;,
+          &quot;score&quot;: 0.2682,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P00734&quot;: {
+          &quot;symbol&quot;: &quot;F2&quot;,
+          &quot;score&quot;: 0.2678,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P28335&quot;: {
+          &quot;symbol&quot;: &quot;HTR2C&quot;,
+          &quot;score&quot;: 0.2674,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P08575&quot;: {
+          &quot;symbol&quot;: &quot;PTPRC&quot;,
+          &quot;score&quot;: 0.1956,
+          &quot;is_pan&quot;: true
+        },
+        &quot;O60341&quot;: {
+          &quot;symbol&quot;: &quot;KDM1A&quot;,
+          &quot;score&quot;: 0.1956,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P19838&quot;: {
+          &quot;symbol&quot;: &quot;NFKB1&quot;,
+          &quot;score&quot;: 0.1954,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P31749&quot;: {
+          &quot;symbol&quot;: &quot;AKT1&quot;,
+          &quot;score&quot;: 0.1952,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P47989&quot;: {
+          &quot;symbol&quot;: &quot;XDH&quot;,
+          &quot;score&quot;: 0.195,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P51570&quot;: {
+          &quot;symbol&quot;: &quot;GALK1&quot;,
+          &quot;score&quot;: 0.1945,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q99700&quot;: {
+          &quot;symbol&quot;: &quot;ATXN2&quot;,
+          &quot;score&quot;: 0.1944,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P00519&quot;: {
+          &quot;symbol&quot;: &quot;ABL1&quot;,
+          &quot;score&quot;: 0.1943,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P05067&quot;: {
+          &quot;symbol&quot;: &quot;APP&quot;,
+          &quot;score&quot;: 0.1941,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P06276&quot;: {
+          &quot;symbol&quot;: &quot;BCHE&quot;,
+          &quot;score&quot;: 0.194,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q10471&quot;: {
+          &quot;symbol&quot;: &quot;GALNT2&quot;,
+          &quot;score&quot;: 0.1938,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P11473&quot;: {
+          &quot;symbol&quot;: &quot;VDR&quot;,
+          &quot;score&quot;: 0.1936,
+          &quot;is_pan&quot;: true
+        },
+        &quot;Q03431&quot;: {
+          &quot;symbol&quot;: &quot;PTH1R&quot;,
+          &quot;score&quot;: 0.1936,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P04035&quot;: {
+          &quot;symbol&quot;: &quot;HMGCR&quot;,
+          &quot;score&quot;: 0.1935,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P42226&quot;: {
+          &quot;symbol&quot;: &quot;STAT6&quot;,
+          &quot;score&quot;: 0.1934,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P80365&quot;: {
+          &quot;symbol&quot;: &quot;HSD11B2&quot;,
+          &quot;score&quot;: 0.1933,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P24557&quot;: {
+          &quot;symbol&quot;: &quot;TBXAS1&quot;,
+          &quot;score&quot;: 0.1932,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P22460&quot;: {
+          &quot;symbol&quot;: &quot;KCNA5&quot;,
+          &quot;score&quot;: 0.1931,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P58335&quot;: {
+          &quot;symbol&quot;: &quot;ANTXR2&quot;,
+          &quot;score&quot;: 0.193,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P02768&quot;: {
+          &quot;symbol&quot;: &quot;ALB&quot;,
+          &quot;score&quot;: 0.193,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q01959&quot;: {
+          &quot;symbol&quot;: &quot;SLC6A3&quot;,
+          &quot;score&quot;: 0.1926,
+          &quot;is_pan&quot;: true
+        },
+        &quot;Q96RI1&quot;: {
+          &quot;symbol&quot;: &quot;NR1H4&quot;,
+          &quot;score&quot;: 0.1925,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P35218&quot;: {
+          &quot;symbol&quot;: &quot;CA5A&quot;,
+          &quot;score&quot;: 0.1925,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P15428&quot;: {
+          &quot;symbol&quot;: &quot;HPGD&quot;,
+          &quot;score&quot;: 0.1925,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P21731&quot;: {
+          &quot;symbol&quot;: &quot;TBXA2R&quot;,
+          &quot;score&quot;: 0.1924,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P17658&quot;: {
+          &quot;symbol&quot;: &quot;KCNA6&quot;,
+          &quot;score&quot;: 0.1918,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P51449&quot;: {
+          &quot;symbol&quot;: &quot;RORC&quot;,
+          &quot;score&quot;: 0.1913,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q13148&quot;: {
+          &quot;symbol&quot;: &quot;TARDBP&quot;,
+          &quot;score&quot;: 0.1911,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P00742&quot;: {
+          &quot;symbol&quot;: &quot;F10&quot;,
+          &quot;score&quot;: 0.1909,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P25101&quot;: {
+          &quot;symbol&quot;: &quot;EDNRA&quot;,
+          &quot;score&quot;: 0.1909,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P00918&quot;: {
+          &quot;symbol&quot;: &quot;CA2&quot;,
+          &quot;score&quot;: 0.1908,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P10636&quot;: {
+          &quot;symbol&quot;: &quot;MAPT&quot;,
+          &quot;score&quot;: 0.1907,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P11926&quot;: {
+          &quot;symbol&quot;: &quot;ODC1&quot;,
+          &quot;score&quot;: 0.1902,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P37231&quot;: {
+          &quot;symbol&quot;: &quot;PPARG&quot;,
+          &quot;score&quot;: 0.1891,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P11511&quot;: {
+          &quot;symbol&quot;: &quot;CYP19A1&quot;,
+          &quot;score&quot;: 0.1877,
+          &quot;is_pan&quot;: false
+        },
+        &quot;O75496&quot;: {
+          &quot;symbol&quot;: &quot;GMNN&quot;,
+          &quot;score&quot;: 0.1859,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q9NWT6&quot;: {
+          &quot;symbol&quot;: &quot;HIF1AN&quot;,
+          &quot;score&quot;: 0.1852,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P49840&quot;: {
+          &quot;symbol&quot;: &quot;GSK3A&quot;,
+          &quot;score&quot;: 0.183,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P42858&quot;: {
+          &quot;symbol&quot;: &quot;HTT&quot;,
+          &quot;score&quot;: 0.1828,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P27695&quot;: {
+          &quot;symbol&quot;: &quot;APEX1&quot;,
+          &quot;score&quot;: 0.161,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q16637&quot;: {
+          &quot;symbol&quot;: &quot;SMN1&quot;,
+          &quot;score&quot;: 0.1509,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P37840&quot;: {
+          &quot;symbol&quot;: &quot;SNCA&quot;,
+          &quot;score&quot;: 0.1503,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P69905&quot;: {
+          &quot;symbol&quot;: &quot;HBA2&quot;,
+          &quot;score&quot;: 0.149,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P0DP23&quot;: {
+          &quot;symbol&quot;: &quot;CALM2&quot;,
+          &quot;score&quot;: 0.1488,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q9UBT6&quot;: {
+          &quot;symbol&quot;: &quot;POLK&quot;,
+          &quot;score&quot;: 0.1478,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q12809&quot;: {
+          &quot;symbol&quot;: &quot;KCNH2&quot;,
+          &quot;score&quot;: 0.1197,
+          &quot;is_pan&quot;: true
+        },
+        &quot;Q02880&quot;: {
+          &quot;symbol&quot;: &quot;TOP2B&quot;,
+          &quot;score&quot;: 0.1183,
+          &quot;is_pan&quot;: true
+        }
+      }
+    },
+    {
+      &quot;disease_id&quot;: &quot;MONDO_0005148&quot;,
+      &quot;disease&quot;: &quot;type 2 diabetes mellitus&quot;,
+      &quot;therapeutic_areas&quot;: [
+        &quot;endocrine system disorder&quot;,
+        &quot;gastrointestinal disease&quot;,
+        &quot;nutritional or metabolic disease&quot;,
+        &quot;phenotype&quot;
+      ],
+      &quot;n_target_hits&quot;: 89,
+      &quot;n_specific_target_hits&quot;: 52,
+      &quot;n_specific_hi_target_hits&quot;: 25,
+      &quot;n_compound_hits&quot;: 23,
+      &quot;n_herb_hits&quot;: 7,
+      &quot;compounds&quot;: [
+        &quot;Aristolochic acid I&quot;,
+        &quot;Asarinin&quot;,
+        &quot;Atractylenolide I&quot;,
+        &quot;Atractylenolide II&quot;,
+        &quot;Atractylenolide III&quot;,
+        &quot;Batatasin III&quot;,
+        &quot;Bergapten&quot;,
+        &quot;Byakangelicin&quot;,
+        &quot;Ergosterol peroxide&quot;,
+        &quot;Gallic acid&quot;,
+        &quot;Higenamine&quot;,
+        &quot;Imperatorin&quot;,
+        &quot;Isoimperatorin&quot;,
+        &quot;Methyleugenol&quot;,
+        &quot;Momordin I&quot;,
+        &quot;Oxypeucedanin&quot;,
+        &quot;Phellopterin&quot;,
+        &quot;Quercetin&quot;,
+        &quot;Resveratrol&quot;,
+        &quot;Safrole&quot;,
+        &quot;Sitogluside&quot;,
+        &quot;Xanthotoxin&quot;,
+        &quot;beta-Sitosterol&quot;
+      ],
+      &quot;herbs&quot;: [
+        &quot;白朮&quot;,
+        &quot;白芨&quot;,
+        &quot;白芷&quot;,
+        &quot;白茯苓&quot;,
+        &quot;白蘞&quot;,
+        &quot;白附子&quot;,
+        &quot;細辛&quot;
+      ],
+      &quot;max_score&quot;: 0.8583,
+      &quot;best_datatype&quot;: &quot;clinical&quot;,
+      &quot;evidence_flavor&quot;: &quot;clinical_driven&quot;,
+      &quot;driven_by_pan_compound&quot;: false,
+      &quot;targets&quot;: {
+        &quot;P37231&quot;: {
+          &quot;symbol&quot;: &quot;PPARG&quot;,
+          &quot;score&quot;: 0.8583,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P43220&quot;: {
+          &quot;symbol&quot;: &quot;GLP1R&quot;,
+          &quot;score&quot;: 0.7607,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P27487&quot;: {
+          &quot;symbol&quot;: &quot;DPP4&quot;,
+          &quot;score&quot;: 0.6365,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P04035&quot;: {
+          &quot;symbol&quot;: &quot;HMGCR&quot;,
+          &quot;score&quot;: 0.6347,
+          &quot;is_pan&quot;: true
+        },
+        &quot;Q07869&quot;: {
+          &quot;symbol&quot;: &quot;PPARA&quot;,
+          &quot;score&quot;: 0.6262,
+          &quot;is_pan&quot;: false
+        },
+        &quot;O43451&quot;: {
+          &quot;symbol&quot;: &quot;MGAM&quot;,
+          &quot;score&quot;: 0.6054,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P10253&quot;: {
+          &quot;symbol&quot;: &quot;GAA&quot;,
+          &quot;score&quot;: 0.5837,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P17538&quot;: {
+          &quot;symbol&quot;: &quot;CTRB1&quot;,
+          &quot;score&quot;: 0.5825,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P12821&quot;: {
+          &quot;symbol&quot;: &quot;ACE&quot;,
+          &quot;score&quot;: 0.5389,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P14416&quot;: {
+          &quot;symbol&quot;: &quot;DRD2&quot;,
+          &quot;score&quot;: 0.5068,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P32245&quot;: {
+          &quot;symbol&quot;: &quot;MC4R&quot;,
+          &quot;score&quot;: 0.5054,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q9NR56&quot;: {
+          &quot;symbol&quot;: &quot;MBNL1&quot;,
+          &quot;score&quot;: 0.5028,
+          &quot;is_pan&quot;: false
+        },
+        &quot;O00167&quot;: {
+          &quot;symbol&quot;: &quot;EYA2&quot;,
+          &quot;score&quot;: 0.4972,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P30988&quot;: {
+          &quot;symbol&quot;: &quot;CALCR&quot;,
+          &quot;score&quot;: 0.4917,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P21917&quot;: {
+          &quot;symbol&quot;: &quot;DRD4&quot;,
+          &quot;score&quot;: 0.4759,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P35462&quot;: {
+          &quot;symbol&quot;: &quot;DRD3&quot;,
+          &quot;score&quot;: 0.4695,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P01106&quot;: {
+          &quot;symbol&quot;: &quot;MYC&quot;,
+          &quot;score&quot;: 0.467,
+          &quot;is_pan&quot;: true
+        },
+        &quot;Q14432&quot;: {
+          &quot;symbol&quot;: &quot;PDE3A&quot;,
+          &quot;score&quot;: 0.4598,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P08588&quot;: {
+          &quot;symbol&quot;: &quot;ADRB1&quot;,
+          &quot;score&quot;: 0.4498,
+          &quot;is_pan&quot;: true
+        },
+        &quot;Q08209&quot;: {
+          &quot;symbol&quot;: &quot;PPP3CA&quot;,
+          &quot;score&quot;: 0.4479,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P27986&quot;: {
+          &quot;symbol&quot;: &quot;PIK3R1&quot;,
+          &quot;score&quot;: 0.4337,
+          &quot;is_pan&quot;: true
+        },
+        &quot;O15118&quot;: {
+          &quot;symbol&quot;: &quot;NPC1&quot;,
+          &quot;score&quot;: 0.4262,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P11473&quot;: {
+          &quot;symbol&quot;: &quot;VDR&quot;,
+          &quot;score&quot;: 0.4252,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P84022&quot;: {
+          &quot;symbol&quot;: &quot;SMAD3&quot;,
+          &quot;score&quot;: 0.4244,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P21554&quot;: {
+          &quot;symbol&quot;: &quot;CNR1&quot;,
+          &quot;score&quot;: 0.4192,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P35354&quot;: {
+          &quot;symbol&quot;: &quot;PTGS2&quot;,
+          &quot;score&quot;: 0.4141,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P10275&quot;: {
+          &quot;symbol&quot;: &quot;AR&quot;,
+          &quot;score&quot;: 0.4129,
+          &quot;is_pan&quot;: true
+        },
+        &quot;Q03181&quot;: {
+          &quot;symbol&quot;: &quot;PPARD&quot;,
+          &quot;score&quot;: 0.4026,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P08913&quot;: {
+          &quot;symbol&quot;: &quot;ADRA2A&quot;,
+          &quot;score&quot;: 0.3996,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P23219&quot;: {
+          &quot;symbol&quot;: &quot;PTGS1&quot;,
+          &quot;score&quot;: 0.3957,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P00918&quot;: {
+          &quot;symbol&quot;: &quot;CA2&quot;,
+          &quot;score&quot;: 0.3762,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P47870&quot;: {
+          &quot;symbol&quot;: &quot;GABRB2&quot;,
+          &quot;score&quot;: 0.3718,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P14867&quot;: {
+          &quot;symbol&quot;: &quot;GABRA1&quot;,
+          &quot;score&quot;: 0.3713,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P22748&quot;: {
+          &quot;symbol&quot;: &quot;CA4&quot;,
+          &quot;score&quot;: 0.3656,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P03372&quot;: {
+          &quot;symbol&quot;: &quot;ESR1&quot;,
+          &quot;score&quot;: 0.3654,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P04150&quot;: {
+          &quot;symbol&quot;: &quot;NR3C1&quot;,
+          &quot;score&quot;: 0.365,
+          &quot;is_pan&quot;: true
+        },
+        &quot;Q96RI1&quot;: {
+          &quot;symbol&quot;: &quot;NR1H4&quot;,
+          &quot;score&quot;: 0.3598,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P14151&quot;: {
+          &quot;symbol&quot;: &quot;SELL&quot;,
+          &quot;score&quot;: 0.353,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P23975&quot;: {
+          &quot;symbol&quot;: &quot;SLC6A2&quot;,
+          &quot;score&quot;: 0.347,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P50052&quot;: {
+          &quot;symbol&quot;: &quot;AGTR2&quot;,
+          &quot;score&quot;: 0.3312,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P42858&quot;: {
+          &quot;symbol&quot;: &quot;HTT&quot;,
+          &quot;score&quot;: 0.3274,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P03956&quot;: {
+          &quot;symbol&quot;: &quot;MMP1&quot;,
+          &quot;score&quot;: 0.318,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P10828&quot;: {
+          &quot;symbol&quot;: &quot;THRB&quot;,
+          &quot;score&quot;: 0.3161,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P47989&quot;: {
+          &quot;symbol&quot;: &quot;XDH&quot;,
+          &quot;score&quot;: 0.3113,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P00742&quot;: {
+          &quot;symbol&quot;: &quot;F10&quot;,
+          &quot;score&quot;: 0.3084,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P06401&quot;: {
+          &quot;symbol&quot;: &quot;PGR&quot;,
+          &quot;score&quot;: 0.3063,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P11511&quot;: {
+          &quot;symbol&quot;: &quot;CYP19A1&quot;,
+          &quot;score&quot;: 0.3054,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P27815&quot;: {
+          &quot;symbol&quot;: &quot;PDE4A&quot;,
+          &quot;score&quot;: 0.2952,
+          &quot;is_pan&quot;: false
+        },
+        &quot;O76074&quot;: {
+          &quot;symbol&quot;: &quot;PDE5A&quot;,
+          &quot;score&quot;: 0.2907,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P31645&quot;: {
+          &quot;symbol&quot;: &quot;SLC6A4&quot;,
+          &quot;score&quot;: 0.2848,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P25100&quot;: {
+          &quot;symbol&quot;: &quot;ADRA1D&quot;,
+          &quot;score&quot;: 0.2848,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P35367&quot;: {
+          &quot;symbol&quot;: &quot;HRH1&quot;,
+          &quot;score&quot;: 0.2816,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P42345&quot;: {
+          &quot;symbol&quot;: &quot;MTOR&quot;,
+          &quot;score&quot;: 0.2804,
+          &quot;is_pan&quot;: true
+        },
+        &quot;Q01959&quot;: {
+          &quot;symbol&quot;: &quot;SLC6A3&quot;,
+          &quot;score&quot;: 0.2799,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P28335&quot;: {
+          &quot;symbol&quot;: &quot;HTR2C&quot;,
+          &quot;score&quot;: 0.2763,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P41143&quot;: {
+          &quot;symbol&quot;: &quot;OPRD1&quot;,
+          &quot;score&quot;: 0.2726,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q9UIF8&quot;: {
+          &quot;symbol&quot;: &quot;BAZ2B&quot;,
+          &quot;score&quot;: 0.2669,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P18089&quot;: {
+          &quot;symbol&quot;: &quot;ADRA2B&quot;,
+          &quot;score&quot;: 0.2669,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P35372&quot;: {
+          &quot;symbol&quot;: &quot;OPRM1&quot;,
+          &quot;score&quot;: 0.2647,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P41145&quot;: {
+          &quot;symbol&quot;: &quot;OPRK1&quot;,
+          &quot;score&quot;: 0.2608,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P18825&quot;: {
+          &quot;symbol&quot;: &quot;ADRA2C&quot;,
+          &quot;score&quot;: 0.2603,
+          &quot;is_pan&quot;: true
+        },
+        &quot;Q9UBN7&quot;: {
+          &quot;symbol&quot;: &quot;HDAC6&quot;,
+          &quot;score&quot;: 0.2601,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P83916&quot;: {
+          &quot;symbol&quot;: &quot;CBX1&quot;,
+          &quot;score&quot;: 0.2466,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P07550&quot;: {
+          &quot;symbol&quot;: &quot;ADRB2&quot;,
+          &quot;score&quot;: 0.246,
+          &quot;is_pan&quot;: true
+        },
+        &quot;Q03431&quot;: {
+          &quot;symbol&quot;: &quot;PTH1R&quot;,
+          &quot;score&quot;: 0.2336,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P23443&quot;: {
+          &quot;symbol&quot;: &quot;RPS6KB1&quot;,
+          &quot;score&quot;: 0.2123,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q00613&quot;: {
+          &quot;symbol&quot;: &quot;HSF1&quot;,
+          &quot;score&quot;: 0.2101,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P04062&quot;: {
+          &quot;symbol&quot;: &quot;GBA1&quot;,
+          &quot;score&quot;: 0.2029,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P11387&quot;: {
+          &quot;symbol&quot;: &quot;TOP1&quot;,
+          &quot;score&quot;: 0.2027,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P45983&quot;: {
+          &quot;symbol&quot;: &quot;MAPK8&quot;,
+          &quot;score&quot;: 0.2003,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P63092&quot;: {
+          &quot;symbol&quot;: &quot;GNAS&quot;,
+          &quot;score&quot;: 0.1982,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P10636&quot;: {
+          &quot;symbol&quot;: &quot;MAPT&quot;,
+          &quot;score&quot;: 0.1678,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q9UBT6&quot;: {
+          &quot;symbol&quot;: &quot;POLK&quot;,
+          &quot;score&quot;: 0.1447,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q16236&quot;: {
+          &quot;symbol&quot;: &quot;NFE2L2&quot;,
+          &quot;score&quot;: 0.1362,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q96EB6&quot;: {
+          &quot;symbol&quot;: &quot;SIRT1&quot;,
+          &quot;score&quot;: 0.136,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P28845&quot;: {
+          &quot;symbol&quot;: &quot;HSD11B1&quot;,
+          &quot;score&quot;: 0.1322,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P18031&quot;: {
+          &quot;symbol&quot;: &quot;PTPN1&quot;,
+          &quot;score&quot;: 0.1233,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q8IXJ6&quot;: {
+          &quot;symbol&quot;: &quot;SIRT2&quot;,
+          &quot;score&quot;: 0.1223,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q13093&quot;: {
+          &quot;symbol&quot;: &quot;PLA2G7&quot;,
+          &quot;score&quot;: 0.1209,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P41597&quot;: {
+          &quot;symbol&quot;: &quot;CCR2&quot;,
+          &quot;score&quot;: 0.1181,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P19838&quot;: {
+          &quot;symbol&quot;: &quot;NFKB1&quot;,
+          &quot;score&quot;: 0.1175,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P25101&quot;: {
+          &quot;symbol&quot;: &quot;EDNRA&quot;,
+          &quot;score&quot;: 0.1153,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P22303&quot;: {
+          &quot;symbol&quot;: &quot;ACHE&quot;,
+          &quot;score&quot;: 0.1125,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P49841&quot;: {
+          &quot;symbol&quot;: &quot;GSK3B&quot;,
+          &quot;score&quot;: 0.1123,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P02768&quot;: {
+          &quot;symbol&quot;: &quot;ALB&quot;,
+          &quot;score&quot;: 0.112,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P14780&quot;: {
+          &quot;symbol&quot;: &quot;MMP9&quot;,
+          &quot;score&quot;: 0.1089,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P07339&quot;: {
+          &quot;symbol&quot;: &quot;CTSD&quot;,
+          &quot;score&quot;: 0.1058,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P10145&quot;: {
+          &quot;symbol&quot;: &quot;CXCL8&quot;,
+          &quot;score&quot;: 0.1041,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P29466&quot;: {
+          &quot;symbol&quot;: &quot;CASP1&quot;,
+          &quot;score&quot;: 0.1021,
+          &quot;is_pan&quot;: false
+        }
+      }
+    },
+    {
+      &quot;disease_id&quot;: &quot;MONDO_0005070&quot;,
+      &quot;disease&quot;: &quot;neoplasm&quot;,
+      &quot;therapeutic_areas&quot;: [
+        &quot;cancer or benign tumor&quot;
+      ],
+      &quot;n_target_hits&quot;: 159,
+      &quot;n_specific_target_hits&quot;: 111,
+      &quot;n_specific_hi_target_hits&quot;: 22,
+      &quot;n_compound_hits&quot;: 20,
+      &quot;n_herb_hits&quot;: 6,
+      &quot;compounds&quot;: [
+        &quot;Aristolochic acid I&quot;,
+        &quot;Atractylenolide I&quot;,
+        &quot;Atractylenolide II&quot;,
+        &quot;Atractylenolide III&quot;,
+        &quot;Bergapten&quot;,
+        &quot;Byakangelicin&quot;,
+        &quot;Ergosterol peroxide&quot;,
+        &quot;Gallic acid&quot;,
+        &quot;Higenamine&quot;,
+        &quot;Imperatorin&quot;,
+        &quot;Isoimperatorin&quot;,
+        &quot;Methyleugenol&quot;,
+        &quot;Momordin I&quot;,
+        &quot;Phellopterin&quot;,
+        &quot;Quercetin&quot;,
+        &quot;Resveratrol&quot;,
+        &quot;Safrole&quot;,
+        &quot;Sitogluside&quot;,
+        &quot;Xanthotoxin&quot;,
+        &quot;beta-Sitosterol&quot;
+      ],
+      &quot;herbs&quot;: [
+        &quot;白朮&quot;,
+        &quot;白芷&quot;,
+        &quot;白茯苓&quot;,
+        &quot;白蘞&quot;,
+        &quot;白附子&quot;,
+        &quot;細辛&quot;
+      ],
+      &quot;max_score&quot;: 0.6825,
+      &quot;best_datatype&quot;: &quot;literature&quot;,
+      &quot;evidence_flavor&quot;: &quot;literature_driven&quot;,
+      &quot;driven_by_pan_compound&quot;: false,
+      &quot;targets&quot;: {
+        &quot;P35968&quot;: {
+          &quot;symbol&quot;: &quot;KDR&quot;,
+          &quot;score&quot;: 0.6825,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P10275&quot;: {
+          &quot;symbol&quot;: &quot;AR&quot;,
+          &quot;score&quot;: 0.6805,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P04626&quot;: {
+          &quot;symbol&quot;: &quot;ERBB2&quot;,
+          &quot;score&quot;: 0.6778,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P03372&quot;: {
+          &quot;symbol&quot;: &quot;ESR1&quot;,
+          &quot;score&quot;: 0.6595,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P00533&quot;: {
+          &quot;symbol&quot;: &quot;EGFR&quot;,
+          &quot;score&quot;: 0.6512,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P08581&quot;: {
+          &quot;symbol&quot;: &quot;MET&quot;,
+          &quot;score&quot;: 0.6304,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P00519&quot;: {
+          &quot;symbol&quot;: &quot;ABL1&quot;,
+          &quot;score&quot;: 0.6239,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P11388&quot;: {
+          &quot;symbol&quot;: &quot;TOP2A&quot;,
+          &quot;score&quot;: 0.6171,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P17948&quot;: {
+          &quot;symbol&quot;: &quot;FLT1&quot;,
+          &quot;score&quot;: 0.6107,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P11387&quot;: {
+          &quot;symbol&quot;: &quot;TOP1&quot;,
+          &quot;score&quot;: 0.6038,
+          &quot;is_pan&quot;: true
+        },
+        &quot;Q02880&quot;: {
+          &quot;symbol&quot;: &quot;TOP2B&quot;,
+          &quot;score&quot;: 0.5846,
+          &quot;is_pan&quot;: true
+        },
+        &quot;Q9UBN7&quot;: {
+          &quot;symbol&quot;: &quot;HDAC6&quot;,
+          &quot;score&quot;: 0.5725,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q00534&quot;: {
+          &quot;symbol&quot;: &quot;CDK6&quot;,
+          &quot;score&quot;: 0.5715,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P11511&quot;: {
+          &quot;symbol&quot;: &quot;CYP19A1&quot;,
+          &quot;score&quot;: 0.5559,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q9Y3Z3&quot;: {
+          &quot;symbol&quot;: &quot;SAMHD1&quot;,
+          &quot;score&quot;: 0.5424,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P11802&quot;: {
+          &quot;symbol&quot;: &quot;CDK4&quot;,
+          &quot;score&quot;: 0.5422,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P12931&quot;: {
+          &quot;symbol&quot;: &quot;SRC&quot;,
+          &quot;score&quot;: 0.5378,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P06239&quot;: {
+          &quot;symbol&quot;: &quot;LCK&quot;,
+          &quot;score&quot;: 0.4981,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P28907&quot;: {
+          &quot;symbol&quot;: &quot;CD38&quot;,
+          &quot;score&quot;: 0.4924,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P06401&quot;: {
+          &quot;symbol&quot;: &quot;PGR&quot;,
+          &quot;score&quot;: 0.4921,
+          &quot;is_pan&quot;: true
+        },
+        &quot;Q92731&quot;: {
+          &quot;symbol&quot;: &quot;ESR2&quot;,
+          &quot;score&quot;: 0.4917,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P28074&quot;: {
+          &quot;symbol&quot;: &quot;PSMB5&quot;,
+          &quot;score&quot;: 0.4795,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P31749&quot;: {
+          &quot;symbol&quot;: &quot;AKT1&quot;,
+          &quot;score&quot;: 0.4723,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P42345&quot;: {
+          &quot;symbol&quot;: &quot;MTOR&quot;,
+          &quot;score&quot;: 0.4372,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P51679&quot;: {
+          &quot;symbol&quot;: &quot;CCR4&quot;,
+          &quot;score&quot;: 0.4226,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P35354&quot;: {
+          &quot;symbol&quot;: &quot;PTGS2&quot;,
+          &quot;score&quot;: 0.4183,
+          &quot;is_pan&quot;: true
+        },
+        &quot;Q07817&quot;: {
+          &quot;symbol&quot;: &quot;BCL2L1&quot;,
+          &quot;score&quot;: 0.4146,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P17252&quot;: {
+          &quot;symbol&quot;: &quot;PRKCA&quot;,
+          &quot;score&quot;: 0.4078,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q12809&quot;: {
+          &quot;symbol&quot;: &quot;KCNH2&quot;,
+          &quot;score&quot;: 0.3967,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P06241&quot;: {
+          &quot;symbol&quot;: &quot;FYN&quot;,
+          &quot;score&quot;: 0.3966,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P25103&quot;: {
+          &quot;symbol&quot;: &quot;TACR1&quot;,
+          &quot;score&quot;: 0.3959,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P11926&quot;: {
+          &quot;symbol&quot;: &quot;ODC1&quot;,
+          &quot;score&quot;: 0.3958,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P00390&quot;: {
+          &quot;symbol&quot;: &quot;GSR&quot;,
+          &quot;score&quot;: 0.3932,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P22001&quot;: {
+          &quot;symbol&quot;: &quot;KCNA3&quot;,
+          &quot;score&quot;: 0.3911,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q15759&quot;: {
+          &quot;symbol&quot;: &quot;MAPK11&quot;,
+          &quot;score&quot;: 0.3895,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q09470&quot;: {
+          &quot;symbol&quot;: &quot;KCNA1&quot;,
+          &quot;score&quot;: 0.3872,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P22460&quot;: {
+          &quot;symbol&quot;: &quot;KCNA5&quot;,
+          &quot;score&quot;: 0.3849,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q14432&quot;: {
+          &quot;symbol&quot;: &quot;PDE3A&quot;,
+          &quot;score&quot;: 0.3799,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P16389&quot;: {
+          &quot;symbol&quot;: &quot;KCNA2&quot;,
+          &quot;score&quot;: 0.3779,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P48547&quot;: {
+          &quot;symbol&quot;: &quot;KCNC1&quot;,
+          &quot;score&quot;: 0.3755,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P69905&quot;: {
+          &quot;symbol&quot;: &quot;HBA2&quot;,
+          &quot;score&quot;: 0.3719,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P17658&quot;: {
+          &quot;symbol&quot;: &quot;KCNA6&quot;,
+          &quot;score&quot;: 0.3708,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P04637&quot;: {
+          &quot;symbol&quot;: &quot;TP53&quot;,
+          &quot;score&quot;: 0.3412,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P37231&quot;: {
+          &quot;symbol&quot;: &quot;PPARG&quot;,
+          &quot;score&quot;: 0.3297,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P14679&quot;: {
+          &quot;symbol&quot;: &quot;TYR&quot;,
+          &quot;score&quot;: 0.2967,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P07550&quot;: {
+          &quot;symbol&quot;: &quot;ADRB2&quot;,
+          &quot;score&quot;: 0.2865,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P13945&quot;: {
+          &quot;symbol&quot;: &quot;ADRB3&quot;,
+          &quot;score&quot;: 0.2853,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P08588&quot;: {
+          &quot;symbol&quot;: &quot;ADRB1&quot;,
+          &quot;score&quot;: 0.2717,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P18825&quot;: {
+          &quot;symbol&quot;: &quot;ADRA2C&quot;,
+          &quot;score&quot;: 0.2667,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P08913&quot;: {
+          &quot;symbol&quot;: &quot;ADRA2A&quot;,
+          &quot;score&quot;: 0.2663,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P35348&quot;: {
+          &quot;symbol&quot;: &quot;ADRA1A&quot;,
+          &quot;score&quot;: 0.262,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P25100&quot;: {
+          &quot;symbol&quot;: &quot;ADRA1D&quot;,
+          &quot;score&quot;: 0.2612,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P18089&quot;: {
+          &quot;symbol&quot;: &quot;ADRA2B&quot;,
+          &quot;score&quot;: 0.2611,
+          &quot;is_pan&quot;: true
+        },
+        &quot;O00255&quot;: {
+          &quot;symbol&quot;: &quot;MEN1&quot;,
+          &quot;score&quot;: 0.2559,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P27986&quot;: {
+          &quot;symbol&quot;: &quot;PIK3R1&quot;,
+          &quot;score&quot;: 0.2418,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P84022&quot;: {
+          &quot;symbol&quot;: &quot;SMAD3&quot;,
+          &quot;score&quot;: 0.2275,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P63092&quot;: {
+          &quot;symbol&quot;: &quot;GNAS&quot;,
+          &quot;score&quot;: 0.2258,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P28482&quot;: {
+          &quot;symbol&quot;: &quot;MAPK1&quot;,
+          &quot;score&quot;: 0.2164,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P08575&quot;: {
+          &quot;symbol&quot;: &quot;PTPRC&quot;,
+          &quot;score&quot;: 0.2149,
+          &quot;is_pan&quot;: true
+        },
+        &quot;Q03164&quot;: {
+          &quot;symbol&quot;: &quot;KMT2A&quot;,
+          &quot;score&quot;: 0.2142,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P01106&quot;: {
+          &quot;symbol&quot;: &quot;MYC&quot;,
+          &quot;score&quot;: 0.2067,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P11309&quot;: {
+          &quot;symbol&quot;: &quot;PIM1&quot;,
+          &quot;score&quot;: 0.1741,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q9NPH5&quot;: {
+          &quot;symbol&quot;: &quot;NOX4&quot;,
+          &quot;score&quot;: 0.1671,
+          &quot;is_pan&quot;: false
+        },
+        &quot;O75874&quot;: {
+          &quot;symbol&quot;: &quot;IDH1&quot;,
+          &quot;score&quot;: 0.1508,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P27361&quot;: {
+          &quot;symbol&quot;: &quot;MAPK3&quot;,
+          &quot;score&quot;: 0.1504,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P07900&quot;: {
+          &quot;symbol&quot;: &quot;HSP90AA1&quot;,
+          &quot;score&quot;: 0.1481,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P42226&quot;: {
+          &quot;symbol&quot;: &quot;STAT6&quot;,
+          &quot;score&quot;: 0.1468,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P18031&quot;: {
+          &quot;symbol&quot;: &quot;PTPN1&quot;,
+          &quot;score&quot;: 0.1468,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P49841&quot;: {
+          &quot;symbol&quot;: &quot;GSK3B&quot;,
+          &quot;score&quot;: 0.1384,
+          &quot;is_pan&quot;: false
+        },
+        &quot;O94925&quot;: {
+          &quot;symbol&quot;: &quot;GLS&quot;,
+          &quot;score&quot;: 0.1311,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P08238&quot;: {
+          &quot;symbol&quot;: &quot;HSP90AB1&quot;,
+          &quot;score&quot;: 0.13,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q16236&quot;: {
+          &quot;symbol&quot;: &quot;NFE2L2&quot;,
+          &quot;score&quot;: 0.1297,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q00535&quot;: {
+          &quot;symbol&quot;: &quot;CDK5&quot;,
+          &quot;score&quot;: 0.1272,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P24941&quot;: {
+          &quot;symbol&quot;: &quot;CDK2&quot;,
+          &quot;score&quot;: 0.1265,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P06493&quot;: {
+          &quot;symbol&quot;: &quot;CDK1&quot;,
+          &quot;score&quot;: 0.1263,
+          &quot;is_pan&quot;: false
+        },
+        &quot;O14757&quot;: {
+          &quot;symbol&quot;: &quot;CHEK1&quot;,
+          &quot;score&quot;: 0.1238,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P23443&quot;: {
+          &quot;symbol&quot;: &quot;RPS6KB1&quot;,
+          &quot;score&quot;: 0.1222,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P10145&quot;: {
+          &quot;symbol&quot;: &quot;CXCL8&quot;,
+          &quot;score&quot;: 0.1217,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q16665&quot;: {
+          &quot;symbol&quot;: &quot;HIF1A&quot;,
+          &quot;score&quot;: 0.1211,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P19838&quot;: {
+          &quot;symbol&quot;: &quot;NFKB1&quot;,
+          &quot;score&quot;: 0.1209,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P02768&quot;: {
+          &quot;symbol&quot;: &quot;ALB&quot;,
+          &quot;score&quot;: 0.1209,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q16790&quot;: {
+          &quot;symbol&quot;: &quot;CA9&quot;,
+          &quot;score&quot;: 0.1207,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P14780&quot;: {
+          &quot;symbol&quot;: &quot;MMP9&quot;,
+          &quot;score&quot;: 0.1206,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P25025&quot;: {
+          &quot;symbol&quot;: &quot;CXCR2&quot;,
+          &quot;score&quot;: 0.1203,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q03405&quot;: {
+          &quot;symbol&quot;: &quot;PLAUR&quot;,
+          &quot;score&quot;: 0.1201,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P00352&quot;: {
+          &quot;symbol&quot;: &quot;ALDH1A1&quot;,
+          &quot;score&quot;: 0.1201,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P35869&quot;: {
+          &quot;symbol&quot;: &quot;AHR&quot;,
+          &quot;score&quot;: 0.12,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P41597&quot;: {
+          &quot;symbol&quot;: &quot;CCR2&quot;,
+          &quot;score&quot;: 0.1199,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q96EB6&quot;: {
+          &quot;symbol&quot;: &quot;SIRT1&quot;,
+          &quot;score&quot;: 0.1198,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P53350&quot;: {
+          &quot;symbol&quot;: &quot;PLK1&quot;,
+          &quot;score&quot;: 0.1198,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P27487&quot;: {
+          &quot;symbol&quot;: &quot;DPP4&quot;,
+          &quot;score&quot;: 0.1196,
+          &quot;is_pan&quot;: false
+        },
+        &quot;O60341&quot;: {
+          &quot;symbol&quot;: &quot;KDM1A&quot;,
+          &quot;score&quot;: 0.1196,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P45983&quot;: {
+          &quot;symbol&quot;: &quot;MAPK8&quot;,
+          &quot;score&quot;: 0.1193,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P11021&quot;: {
+          &quot;symbol&quot;: &quot;HSPA5&quot;,
+          &quot;score&quot;: 0.1192,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P29274&quot;: {
+          &quot;symbol&quot;: &quot;ADORA2A&quot;,
+          &quot;score&quot;: 0.1191,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P02545&quot;: {
+          &quot;symbol&quot;: &quot;LMNA&quot;,
+          &quot;score&quot;: 0.1187,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P03956&quot;: {
+          &quot;symbol&quot;: &quot;MMP1&quot;,
+          &quot;score&quot;: 0.1186,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P11413&quot;: {
+          &quot;symbol&quot;: &quot;G6PD&quot;,
+          &quot;score&quot;: 0.1185,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P51681&quot;: {
+          &quot;symbol&quot;: &quot;CCR5&quot;,
+          &quot;score&quot;: 0.1183,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P27695&quot;: {
+          &quot;symbol&quot;: &quot;APEX1&quot;,
+          &quot;score&quot;: 0.1183,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P78536&quot;: {
+          &quot;symbol&quot;: &quot;ADAM17&quot;,
+          &quot;score&quot;: 0.1178,
+          &quot;is_pan&quot;: false
+        },
+        &quot;O43524&quot;: {
+          &quot;symbol&quot;: &quot;FOXO3&quot;,
+          &quot;score&quot;: 0.1176,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P11473&quot;: {
+          &quot;symbol&quot;: &quot;VDR&quot;,
+          &quot;score&quot;: 0.1176,
+          &quot;is_pan&quot;: true
+        },
+        &quot;Q01196&quot;: {
+          &quot;symbol&quot;: &quot;RUNX1&quot;,
+          &quot;score&quot;: 0.1174,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P25024&quot;: {
+          &quot;symbol&quot;: &quot;CXCR1&quot;,
+          &quot;score&quot;: 0.1172,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q07869&quot;: {
+          &quot;symbol&quot;: &quot;PPARA&quot;,
+          &quot;score&quot;: 0.1168,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q00613&quot;: {
+          &quot;symbol&quot;: &quot;HSF1&quot;,
+          &quot;score&quot;: 0.1164,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P07711&quot;: {
+          &quot;symbol&quot;: &quot;CTSL&quot;,
+          &quot;score&quot;: 0.116,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q9NTG7&quot;: {
+          &quot;symbol&quot;: &quot;SIRT3&quot;,
+          &quot;score&quot;: 0.1159,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P16109&quot;: {
+          &quot;symbol&quot;: &quot;SELP&quot;,
+          &quot;score&quot;: 0.1159,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P16581&quot;: {
+          &quot;symbol&quot;: &quot;SELE&quot;,
+          &quot;score&quot;: 0.1156,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q96KQ7&quot;: {
+          &quot;symbol&quot;: &quot;EHMT2&quot;,
+          &quot;score&quot;: 0.1155,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q13526&quot;: {
+          &quot;symbol&quot;: &quot;PIN1&quot;,
+          &quot;score&quot;: 0.1155,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q8IXJ6&quot;: {
+          &quot;symbol&quot;: &quot;SIRT2&quot;,
+          &quot;score&quot;: 0.1155,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P11169&quot;: {
+          &quot;symbol&quot;: &quot;SLC2A3&quot;,
+          &quot;score&quot;: 0.1153,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P22083&quot;: {
+          &quot;symbol&quot;: &quot;FUT4&quot;,
+          &quot;score&quot;: 0.1152,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P14151&quot;: {
+          &quot;symbol&quot;: &quot;SELL&quot;,
+          &quot;score&quot;: 0.1152,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q16539&quot;: {
+          &quot;symbol&quot;: &quot;MAPK14&quot;,
+          &quot;score&quot;: 0.1149,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P33527&quot;: {
+          &quot;symbol&quot;: &quot;ABCC1&quot;,
+          &quot;score&quot;: 0.1144,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P29466&quot;: {
+          &quot;symbol&quot;: &quot;CASP1&quot;,
+          &quot;score&quot;: 0.1142,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P43220&quot;: {
+          &quot;symbol&quot;: &quot;GLP1R&quot;,
+          &quot;score&quot;: 0.1142,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P35610&quot;: {
+          &quot;symbol&quot;: &quot;SOAT1&quot;,
+          &quot;score&quot;: 0.1137,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P05412&quot;: {
+          &quot;symbol&quot;: &quot;JUN&quot;,
+          &quot;score&quot;: 0.1136,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q15118&quot;: {
+          &quot;symbol&quot;: &quot;PDK1&quot;,
+          &quot;score&quot;: 0.1135,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q96RI1&quot;: {
+          &quot;symbol&quot;: &quot;NR1H4&quot;,
+          &quot;score&quot;: 0.1135,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P49137&quot;: {
+          &quot;symbol&quot;: &quot;MAPKAPK2&quot;,
+          &quot;score&quot;: 0.1127,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P04792&quot;: {
+          &quot;symbol&quot;: &quot;HSPB1&quot;,
+          &quot;score&quot;: 0.1127,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q03181&quot;: {
+          &quot;symbol&quot;: &quot;PPARD&quot;,
+          &quot;score&quot;: 0.1124,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P12821&quot;: {
+          &quot;symbol&quot;: &quot;ACE&quot;,
+          &quot;score&quot;: 0.1123,
+          &quot;is_pan&quot;: true
+        },
+        &quot;O76074&quot;: {
+          &quot;symbol&quot;: &quot;PDE5A&quot;,
+          &quot;score&quot;: 0.1122,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P25105&quot;: {
+          &quot;symbol&quot;: &quot;PTAFR&quot;,
+          &quot;score&quot;: 0.1121,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P51449&quot;: {
+          &quot;symbol&quot;: &quot;RORC&quot;,
+          &quot;score&quot;: 0.1115,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q16637&quot;: {
+          &quot;symbol&quot;: &quot;SMN1&quot;,
+          &quot;score&quot;: 0.111,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P07339&quot;: {
+          &quot;symbol&quot;: &quot;CTSD&quot;,
+          &quot;score&quot;: 0.1104,
+          &quot;is_pan&quot;: false
+        },
+        &quot;O75604&quot;: {
+          &quot;symbol&quot;: &quot;USP2&quot;,
+          &quot;score&quot;: 0.1104,
+          &quot;is_pan&quot;: false
+        },
+        &quot;O15118&quot;: {
+          &quot;symbol&quot;: &quot;NPC1&quot;,
+          &quot;score&quot;: 0.1101,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P22748&quot;: {
+          &quot;symbol&quot;: &quot;CA4&quot;,
+          &quot;score&quot;: 0.1099,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P04035&quot;: {
+          &quot;symbol&quot;: &quot;HMGCR&quot;,
+          &quot;score&quot;: 0.1095,
+          &quot;is_pan&quot;: true
+        },
+        &quot;Q04760&quot;: {
+          &quot;symbol&quot;: &quot;GLO1&quot;,
+          &quot;score&quot;: 0.1094,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q8IW41&quot;: {
+          &quot;symbol&quot;: &quot;MAPKAPK5&quot;,
+          &quot;score&quot;: 0.1093,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P21554&quot;: {
+          &quot;symbol&quot;: &quot;CNR1&quot;,
+          &quot;score&quot;: 0.1079,
+          &quot;is_pan&quot;: true
+        },
+        &quot;O75164&quot;: {
+          &quot;symbol&quot;: &quot;KDM4A&quot;,
+          &quot;score&quot;: 0.1077,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q9NR56&quot;: {
+          &quot;symbol&quot;: &quot;MBNL1&quot;,
+          &quot;score&quot;: 0.1073,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q9NPD5&quot;: {
+          &quot;symbol&quot;: &quot;SLCO1B3&quot;,
+          &quot;score&quot;: 0.1071,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P08047&quot;: {
+          &quot;symbol&quot;: &quot;SP1&quot;,
+          &quot;score&quot;: 0.1066,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P16473&quot;: {
+          &quot;symbol&quot;: &quot;TSHR&quot;,
+          &quot;score&quot;: 0.1064,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P09917&quot;: {
+          &quot;symbol&quot;: &quot;ALOX5&quot;,
+          &quot;score&quot;: 0.1063,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P05067&quot;: {
+          &quot;symbol&quot;: &quot;APP&quot;,
+          &quot;score&quot;: 0.1057,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P47989&quot;: {
+          &quot;symbol&quot;: &quot;XDH&quot;,
+          &quot;score&quot;: 0.1055,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P27338&quot;: {
+          &quot;symbol&quot;: &quot;MAOB&quot;,
+          &quot;score&quot;: 0.1046,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P15428&quot;: {
+          &quot;symbol&quot;: &quot;HPGD&quot;,
+          &quot;score&quot;: 0.1045,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P06746&quot;: {
+          &quot;symbol&quot;: &quot;POLB&quot;,
+          &quot;score&quot;: 0.1039,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P00742&quot;: {
+          &quot;symbol&quot;: &quot;F10&quot;,
+          &quot;score&quot;: 0.1038,
+          &quot;is_pan&quot;: false
+        },
+        &quot;O00167&quot;: {
+          &quot;symbol&quot;: &quot;EYA2&quot;,
+          &quot;score&quot;: 0.1035,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P14416&quot;: {
+          &quot;symbol&quot;: &quot;DRD2&quot;,
+          &quot;score&quot;: 0.1035,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P49840&quot;: {
+          &quot;symbol&quot;: &quot;GSK3A&quot;,
+          &quot;score&quot;: 0.1034,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P15121&quot;: {
+          &quot;symbol&quot;: &quot;AKR1B1&quot;,
+          &quot;score&quot;: 0.102,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P21397&quot;: {
+          &quot;symbol&quot;: &quot;MAOA&quot;,
+          &quot;score&quot;: 0.1011,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q03431&quot;: {
+          &quot;symbol&quot;: &quot;PTH1R&quot;,
+          &quot;score&quot;: 0.101,
+          &quot;is_pan&quot;: false
+        }
+      }
+    },
+    {
+      &quot;disease_id&quot;: &quot;MONDO_0002009&quot;,
+      &quot;disease&quot;: &quot;major depressive disorder&quot;,
+      &quot;therapeutic_areas&quot;: [
+        &quot;nervous system disorder&quot;,
+        &quot;psychiatric disorder&quot;
+      ],
+      &quot;n_target_hits&quot;: 67,
+      &quot;n_specific_target_hits&quot;: 37,
+      &quot;n_specific_hi_target_hits&quot;: 20,
+      &quot;n_compound_hits&quot;: 21,
+      &quot;n_herb_hits&quot;: 6,
+      &quot;compounds&quot;: [
+        &quot;Aristolochic acid I&quot;,
+        &quot;Asarinin&quot;,
+        &quot;Atractylenolide I&quot;,
+        &quot;Atractylenolide II&quot;,
+        &quot;Atractylenolide III&quot;,
+        &quot;Batatasin III&quot;,
+        &quot;Bergapten&quot;,
+        &quot;Gallic acid&quot;,
+        &quot;Higenamine&quot;,
+        &quot;Imperatorin&quot;,
+        &quot;Isoimperatorin&quot;,
+        &quot;Methyleugenol&quot;,
+        &quot;Momordin I&quot;,
+        &quot;Oxypeucedanin&quot;,
+        &quot;Phellopterin&quot;,
+        &quot;Quercetin&quot;,
+        &quot;Resveratrol&quot;,
+        &quot;Safrole&quot;,
+        &quot;Sitogluside&quot;,
+        &quot;Xanthotoxin&quot;,
+        &quot;beta-Sitosterol&quot;
+      ],
+      &quot;herbs&quot;: [
+        &quot;白朮&quot;,
+        &quot;白芨&quot;,
+        &quot;白芷&quot;,
+        &quot;白蘞&quot;,
+        &quot;白附子&quot;,
+        &quot;細辛&quot;
+      ],
+      &quot;max_score&quot;: 0.7364,
+      &quot;best_datatype&quot;: &quot;clinical&quot;,
+      &quot;evidence_flavor&quot;: &quot;clinical_driven&quot;,
+      &quot;driven_by_pan_compound&quot;: false,
+      &quot;targets&quot;: {
+        &quot;P14416&quot;: {
+          &quot;symbol&quot;: &quot;DRD2&quot;,
+          &quot;score&quot;: 0.7364,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P28223&quot;: {
+          &quot;symbol&quot;: &quot;HTR2A&quot;,
+          &quot;score&quot;: 0.7028,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P14867&quot;: {
+          &quot;symbol&quot;: &quot;GABRA1&quot;,
+          &quot;score&quot;: 0.6701,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P31645&quot;: {
+          &quot;symbol&quot;: &quot;SLC6A4&quot;,
+          &quot;score&quot;: 0.6366,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P08908&quot;: {
+          &quot;symbol&quot;: &quot;HTR1A&quot;,
+          &quot;score&quot;: 0.6284,
+          &quot;is_pan&quot;: false
+        },
+        &quot;Q01959&quot;: {
+          &quot;symbol&quot;: &quot;SLC6A3&quot;,
+          &quot;score&quot;: 0.6259,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P23975&quot;: {
+          &quot;symbol&quot;: &quot;SLC6A2&quot;,
+          &quot;score&quot;: 0.6237,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P35462&quot;: {
+          &quot;symbol&quot;: &quot;DRD3&quot;,
+          &quot;score&quot;: 0.6124,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P21917&quot;: {
+          &quot;symbol&quot;: &quot;DRD4&quot;,
+          &quot;score&quot;: 0.6103,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P28335&quot;: {
+          &quot;symbol&quot;: &quot;HTR2C&quot;,
+          &quot;score&quot;: 0.6102,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P47870&quot;: {
+          &quot;symbol&quot;: &quot;GABRB2&quot;,
+          &quot;score&quot;: 0.6085,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P08913&quot;: {
+          &quot;symbol&quot;: &quot;ADRA2A&quot;,
+          &quot;score&quot;: 0.608,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P18825&quot;: {
+          &quot;symbol&quot;: &quot;ADRA2C&quot;,
+          &quot;score&quot;: 0.607,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P21397&quot;: {
+          &quot;symbol&quot;: &quot;MAOA&quot;,
+          &quot;score&quot;: 0.6058,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P18089&quot;: {
+          &quot;symbol&quot;: &quot;ADRA2B&quot;,
+          &quot;score&quot;: 0.6053,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P27338&quot;: {
+          &quot;symbol&quot;: &quot;MAOB&quot;,
+          &quot;score&quot;: 0.5928,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P41145&quot;: {
+          &quot;symbol&quot;: &quot;OPRK1&quot;,
+          &quot;score&quot;: 0.5835,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P35372&quot;: {
+          &quot;symbol&quot;: &quot;OPRM1&quot;,
+          &quot;score&quot;: 0.5805,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P21728&quot;: {
+          &quot;symbol&quot;: &quot;DRD1&quot;,
+          &quot;score&quot;: 0.566,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P49841&quot;: {
+          &quot;symbol&quot;: &quot;GSK3B&quot;,
+          &quot;score&quot;: 0.5601,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P41143&quot;: {
+          &quot;symbol&quot;: &quot;OPRD1&quot;,
+          &quot;score&quot;: 0.5586,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P49840&quot;: {
+          &quot;symbol&quot;: &quot;GSK3A&quot;,
+          &quot;score&quot;: 0.5369,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P35367&quot;: {
+          &quot;symbol&quot;: &quot;HRH1&quot;,
+          &quot;score&quot;: 0.5342,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P41595&quot;: {
+          &quot;symbol&quot;: &quot;HTR2B&quot;,
+          &quot;score&quot;: 0.508,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P35348&quot;: {
+          &quot;symbol&quot;: &quot;ADRA1A&quot;,
+          &quot;score&quot;: 0.4995,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P25100&quot;: {
+          &quot;symbol&quot;: &quot;ADRA1D&quot;,
+          &quot;score&quot;: 0.493,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P50406&quot;: {
+          &quot;symbol&quot;: &quot;HTR6&quot;,
+          &quot;score&quot;: 0.4826,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P34969&quot;: {
+          &quot;symbol&quot;: &quot;HTR7&quot;,
+          &quot;score&quot;: 0.4797,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P03372&quot;: {
+          &quot;symbol&quot;: &quot;ESR1&quot;,
+          &quot;score&quot;: 0.4654,
+          &quot;is_pan&quot;: true
+        },
+        &quot;Q92731&quot;: {
+          &quot;symbol&quot;: &quot;ESR2&quot;,
+          &quot;score&quot;: 0.4237,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P25103&quot;: {
+          &quot;symbol&quot;: &quot;TACR1&quot;,
+          &quot;score&quot;: 0.4129,
+          &quot;is_pan&quot;: false
+        },
+        &quot;P11229&quot;: {
+          &quot;symbol&quot;: &quot;CHRM1&quot;,
+          &quot;score&quot;: 0.4053,
+          &quot;is_pan&quot;: true
+        },
+        &quot;P13945&quot;: {
+          &quot;symbol&quot;: &quot;ADRB3&quot;,</pre></main>
+
+</body>
+</html>

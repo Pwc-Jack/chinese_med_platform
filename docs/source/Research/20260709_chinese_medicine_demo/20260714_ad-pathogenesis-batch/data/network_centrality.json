@@ -1,0 +1,894 @@
+{
+  "method": "bipartite pathway↔target,networkx betweenness_centrality (normalized)。top_hub_targets_ad = 證據過濾後的 AD 相關樞紐(建議採用);top_hub_targets_topology = 完整拓撲(含 MAPK/PIK3/NFKB 泛用骨架,betweenness 高但 AD 分數低,勿直接當靶點)",
+  "graph_display": {
+    "nodes": 64,
+    "edges": 169,
+    "pathway_nodes": 16,
+    "target_nodes": 48
+  },
+  "graph_full": {
+    "target_nodes": 295
+  },
+  "top_hub_targets_ad": [
+    {
+      "id": "IL6",
+      "label": "IL6",
+      "axis": "immune",
+      "betweenness": 0.0532,
+      "degree_cent": 0.127,
+      "degree_raw": 8,
+      "n_pathways": 8,
+      "score": 0.257,
+      "cross_axis": true
+    },
+    {
+      "id": "IL1R1",
+      "label": "IL1R1",
+      "axis": "immune",
+      "betweenness": 0.0496,
+      "degree_cent": 0.0635,
+      "degree_raw": 4,
+      "n_pathways": 4,
+      "score": 0.276,
+      "cross_axis": true
+    },
+    {
+      "id": "IL4",
+      "label": "IL4",
+      "axis": "immune",
+      "betweenness": 0.0452,
+      "degree_cent": 0.127,
+      "degree_raw": 8,
+      "n_pathways": 8,
+      "score": 0.272,
+      "cross_axis": true
+    },
+    {
+      "id": "IL1RAP",
+      "label": "IL1RAP",
+      "axis": "immune",
+      "betweenness": 0.0384,
+      "degree_cent": 0.0476,
+      "degree_raw": 3,
+      "n_pathways": 3,
+      "score": 0.101,
+      "cross_axis": true
+    },
+    {
+      "id": "RARA",
+      "label": "RARA",
+      "axis": "immune",
+      "betweenness": 0.0358,
+      "degree_cent": 0.0317,
+      "degree_raw": 2,
+      "n_pathways": 2,
+      "score": 0.376,
+      "cross_axis": true
+    },
+    {
+      "id": "RXRA",
+      "label": "RXRA",
+      "axis": "hub",
+      "betweenness": 0.0337,
+      "degree_cent": 0.0476,
+      "degree_raw": 3,
+      "n_pathways": 3,
+      "score": 0.387,
+      "cross_axis": true
+    },
+    {
+      "id": "SYK",
+      "label": "SYK",
+      "axis": "hub",
+      "betweenness": 0.0332,
+      "degree_cent": 0.0476,
+      "degree_raw": 3,
+      "n_pathways": 3,
+      "score": 0.111,
+      "cross_axis": true
+    },
+    {
+      "id": "PRKCQ",
+      "label": "PRKCQ",
+      "axis": "immune",
+      "betweenness": 0.0276,
+      "degree_cent": 0.0476,
+      "degree_raw": 3,
+      "n_pathways": 3,
+      "score": 0.49,
+      "cross_axis": true
+    },
+    {
+      "id": "JAK1",
+      "label": "JAK1",
+      "axis": "immune",
+      "betweenness": 0.0272,
+      "degree_cent": 0.0952,
+      "degree_raw": 6,
+      "n_pathways": 6,
+      "score": 0.599,
+      "cross_axis": true
+    },
+    {
+      "id": "NFKBIA",
+      "label": "NFKBIA",
+      "axis": "immune",
+      "betweenness": 0.0249,
+      "degree_cent": 0.0952,
+      "degree_raw": 6,
+      "n_pathways": 6,
+      "score": 0.17,
+      "cross_axis": true
+    },
+    {
+      "id": "CREB5",
+      "label": "CREB5",
+      "axis": "hub",
+      "betweenness": 0.0244,
+      "degree_cent": 0.0317,
+      "degree_raw": 2,
+      "n_pathways": 2,
+      "score": 0.46,
+      "cross_axis": true
+    },
+    {
+      "id": "IL4R",
+      "label": "IL4R",
+      "axis": "immune",
+      "betweenness": 0.0194,
+      "degree_cent": 0.0952,
+      "degree_raw": 6,
+      "n_pathways": 6,
+      "score": 0.61,
+      "cross_axis": true
+    },
+    {
+      "id": "IL2RA",
+      "label": "IL2RA",
+      "axis": "immune",
+      "betweenness": 0.0194,
+      "degree_cent": 0.0952,
+      "degree_raw": 6,
+      "n_pathways": 6,
+      "score": 0.412,
+      "cross_axis": true
+    },
+    {
+      "id": "IL5",
+      "label": "IL5",
+      "axis": "immune",
+      "betweenness": 0.0191,
+      "degree_cent": 0.0952,
+      "degree_raw": 6,
+      "n_pathways": 6,
+      "score": 0.156,
+      "cross_axis": false
+    },
+    {
+      "id": "JAK2",
+      "label": "JAK2",
+      "axis": "immune",
+      "betweenness": 0.0162,
+      "degree_cent": 0.0794,
+      "degree_raw": 5,
+      "n_pathways": 5,
+      "score": 0.585,
+      "cross_axis": true
+    },
+    {
+      "id": "JAK3",
+      "label": "JAK3",
+      "axis": "immune",
+      "betweenness": 0.0162,
+      "degree_cent": 0.0794,
+      "degree_raw": 5,
+      "n_pathways": 5,
+      "score": 0.578,
+      "cross_axis": true
+    },
+    {
+      "id": "TYK2",
+      "label": "TYK2",
+      "axis": "immune",
+      "betweenness": 0.0161,
+      "degree_cent": 0.0794,
+      "degree_raw": 5,
+      "n_pathways": 5,
+      "score": 0.581,
+      "cross_axis": true
+    },
+    {
+      "id": "IL13",
+      "label": "IL13",
+      "axis": "immune",
+      "betweenness": 0.0152,
+      "degree_cent": 0.0794,
+      "degree_raw": 5,
+      "n_pathways": 5,
+      "score": 0.728,
+      "cross_axis": false
+    },
+    {
+      "id": "IL2",
+      "label": "IL2",
+      "axis": "immune",
+      "betweenness": 0.0152,
+      "degree_cent": 0.0794,
+      "degree_raw": 5,
+      "n_pathways": 5,
+      "score": 0.35,
+      "cross_axis": true
+    },
+    {
+      "id": "IL6R",
+      "label": "IL6R",
+      "axis": "immune",
+      "betweenness": 0.014,
+      "degree_cent": 0.0794,
+      "degree_raw": 5,
+      "n_pathways": 5,
+      "score": 0.554,
+      "cross_axis": true
+    },
+    {
+      "id": "TRPV1",
+      "label": "TRPV1",
+      "axis": "itch",
+      "betweenness": 0.0139,
+      "degree_cent": 0.0317,
+      "degree_raw": 2,
+      "n_pathways": 2,
+      "score": 0.299,
+      "cross_axis": false
+    },
+    {
+      "id": "HRH1",
+      "label": "HRH1",
+      "axis": "itch",
+      "betweenness": 0.0139,
+      "degree_cent": 0.0317,
+      "degree_raw": 2,
+      "n_pathways": 2,
+      "score": 0.588,
+      "cross_axis": false
+    },
+    {
+      "id": "IL3",
+      "label": "IL3",
+      "axis": "immune",
+      "betweenness": 0.0127,
+      "degree_cent": 0.0794,
+      "degree_raw": 5,
+      "n_pathways": 5,
+      "score": 0.338,
+      "cross_axis": true
+    },
+    {
+      "id": "CSF2",
+      "label": "CSF2",
+      "axis": "immune",
+      "betweenness": 0.0123,
+      "degree_cent": 0.0794,
+      "degree_raw": 5,
+      "n_pathways": 5,
+      "score": 0.248,
+      "cross_axis": false
+    },
+    {
+      "id": "IL12B",
+      "label": "IL12B",
+      "axis": "immune",
+      "betweenness": 0.0088,
+      "degree_cent": 0.0635,
+      "degree_raw": 4,
+      "n_pathways": 4,
+      "score": 0.105,
+      "cross_axis": true
+    },
+    {
+      "id": "IL17A",
+      "label": "IL17A",
+      "axis": "immune",
+      "betweenness": 0.0081,
+      "degree_cent": 0.0476,
+      "degree_raw": 3,
+      "n_pathways": 3,
+      "score": 0.3,
+      "cross_axis": false
+    },
+    {
+      "id": "OPRM1",
+      "label": "OPRM1",
+      "axis": "barrier",
+      "betweenness": 0.008,
+      "degree_cent": 0.0317,
+      "degree_raw": 2,
+      "n_pathways": 2,
+      "score": 0.101,
+      "cross_axis": true
+    },
+    {
+      "id": "IL7R",
+      "label": "IL7R",
+      "axis": "immune",
+      "betweenness": 0.0068,
+      "degree_cent": 0.0635,
+      "degree_raw": 4,
+      "n_pathways": 4,
+      "score": 0.553,
+      "cross_axis": true
+    },
+    {
+      "id": "STAT3",
+      "label": "STAT3",
+      "axis": "immune",
+      "betweenness": 0.0058,
+      "degree_cent": 0.0476,
+      "degree_raw": 3,
+      "n_pathways": 3,
+      "score": 0.117,
+      "cross_axis": false
+    },
+    {
+      "id": "IL22",
+      "label": "IL22",
+      "axis": "immune",
+      "betweenness": 0.0046,
+      "degree_cent": 0.0476,
+      "degree_raw": 3,
+      "n_pathways": 3,
+      "score": 0.53,
+      "cross_axis": false
+    },
+    {
+      "id": "IL23A",
+      "label": "IL23A",
+      "axis": "immune",
+      "betweenness": 0.0046,
+      "degree_cent": 0.0476,
+      "degree_raw": 3,
+      "n_pathways": 3,
+      "score": 0.103,
+      "cross_axis": false
+    },
+    {
+      "id": "IL18",
+      "label": "IL18",
+      "axis": "microbial",
+      "betweenness": 0.0038,
+      "degree_cent": 0.0317,
+      "degree_raw": 2,
+      "n_pathways": 2,
+      "score": 0.113,
+      "cross_axis": true
+    },
+    {
+      "id": "CCR7",
+      "label": "CCR7",
+      "axis": "immune",
+      "betweenness": 0.0028,
+      "degree_cent": 0.0317,
+      "degree_raw": 2,
+      "n_pathways": 2,
+      "score": 0.189,
+      "cross_axis": false
+    },
+    {
+      "id": "CCR4",
+      "label": "CCR4",
+      "axis": "immune",
+      "betweenness": 0.0028,
+      "degree_cent": 0.0317,
+      "degree_raw": 2,
+      "n_pathways": 2,
+      "score": 0.136,
+      "cross_axis": false
+    },
+    {
+      "id": "STAT6",
+      "label": "STAT6",
+      "axis": "immune",
+      "betweenness": 0.0027,
+      "degree_cent": 0.0476,
+      "degree_raw": 3,
+      "n_pathways": 3,
+      "score": 0.203,
+      "cross_axis": false
+    },
+    {
+      "id": "FASLG",
+      "label": "FASLG",
+      "axis": "hub",
+      "betweenness": 0.0026,
+      "degree_cent": 0.0317,
+      "degree_raw": 2,
+      "n_pathways": 2,
+      "score": 0.292,
+      "cross_axis": true
+    },
+    {
+      "id": "HLA-DRB5",
+      "label": "HLA-DRB5",
+      "axis": "immune",
+      "betweenness": 0.0024,
+      "degree_cent": 0.0476,
+      "degree_raw": 3,
+      "n_pathways": 3,
+      "score": 0.143,
+      "cross_axis": false
+    },
+    {
+      "id": "TRAF3",
+      "label": "TRAF3",
+      "axis": "microbial",
+      "betweenness": 0.0013,
+      "degree_cent": 0.0476,
+      "degree_raw": 3,
+      "n_pathways": 3,
+      "score": 0.442,
+      "cross_axis": true
+    },
+    {
+      "id": "IL1A",
+      "label": "IL1A",
+      "axis": "immune",
+      "betweenness": 0.0006,
+      "degree_cent": 0.0317,
+      "degree_raw": 2,
+      "n_pathways": 2,
+      "score": 0.114,
+      "cross_axis": false
+    },
+    {
+      "id": "TNFAIP3",
+      "label": "TNFAIP3",
+      "axis": "microbial",
+      "betweenness": 0.0005,
+      "degree_cent": 0.0317,
+      "degree_raw": 2,
+      "n_pathways": 2,
+      "score": 0.186,
+      "cross_axis": true
+    },
+    {
+      "id": "IL15",
+      "label": "IL15",
+      "axis": "immune",
+      "betweenness": 0.0005,
+      "degree_cent": 0.0317,
+      "degree_raw": 2,
+      "n_pathways": 2,
+      "score": 0.232,
+      "cross_axis": false
+    },
+    {
+      "id": "CSF2RB",
+      "label": "CSF2RB",
+      "axis": "immune",
+      "betweenness": 0.0005,
+      "degree_cent": 0.0317,
+      "degree_raw": 2,
+      "n_pathways": 2,
+      "score": 0.411,
+      "cross_axis": false
+    },
+    {
+      "id": "TSLP",
+      "label": "TSLP",
+      "axis": "immune",
+      "betweenness": 0.0005,
+      "degree_cent": 0.0317,
+      "degree_raw": 2,
+      "n_pathways": 2,
+      "score": 0.103,
+      "cross_axis": false
+    },
+    {
+      "id": "IL31",
+      "label": "IL31",
+      "axis": "immune",
+      "betweenness": 0.0005,
+      "degree_cent": 0.0317,
+      "degree_raw": 2,
+      "n_pathways": 2,
+      "score": 0.179,
+      "cross_axis": false
+    },
+    {
+      "id": "IL31RA",
+      "label": "IL31RA",
+      "axis": "immune",
+      "betweenness": 0.0005,
+      "degree_cent": 0.0317,
+      "degree_raw": 2,
+      "n_pathways": 2,
+      "score": 0.536,
+      "cross_axis": false
+    },
+    {
+      "id": "GATA3",
+      "label": "GATA3",
+      "axis": "immune",
+      "betweenness": 0.0004,
+      "degree_cent": 0.0317,
+      "degree_raw": 2,
+      "n_pathways": 2,
+      "score": 0.342,
+      "cross_axis": false
+    },
+    {
+      "id": "CD247",
+      "label": "CD247",
+      "axis": "immune",
+      "betweenness": 0.0004,
+      "degree_cent": 0.0317,
+      "degree_raw": 2,
+      "n_pathways": 2,
+      "score": 0.281,
+      "cross_axis": false
+    },
+    {
+      "id": "TBX21",
+      "label": "TBX21",
+      "axis": "immune",
+      "betweenness": 0.0004,
+      "degree_cent": 0.0317,
+      "degree_raw": 2,
+      "n_pathways": 2,
+      "score": 0.28,
+      "cross_axis": false
+    }
+  ],
+  "top_hub_pathways": [
+    {
+      "id": "hsa04659",
+      "label": "Th17",
+      "axis": "immune",
+      "betweenness": 0.2727,
+      "degree_cent": 0.3968,
+      "degree_raw": 25
+    },
+    {
+      "id": "hsa04060",
+      "label": "Cytokine-receptor",
+      "axis": "immune",
+      "betweenness": 0.2564,
+      "degree_cent": 0.4286,
+      "degree_raw": 27
+    },
+    {
+      "id": "hsa04630",
+      "label": "JAK-STAT",
+      "axis": "immune",
+      "betweenness": 0.1505,
+      "degree_cent": 0.3968,
+      "degree_raw": 25
+    },
+    {
+      "id": "hsa04151",
+      "label": "PI3K-Akt",
+      "axis": "hub",
+      "betweenness": 0.1359,
+      "degree_cent": 0.2381,
+      "degree_raw": 15
+    },
+    {
+      "id": "hsa04658",
+      "label": "Th1/Th2",
+      "axis": "immune",
+      "betweenness": 0.0922,
+      "degree_cent": 0.2857,
+      "degree_raw": 18
+    },
+    {
+      "id": "hsa04750",
+      "label": "TRP channels",
+      "axis": "itch",
+      "betweenness": 0.0862,
+      "degree_cent": 0.0794,
+      "degree_raw": 5
+    },
+    {
+      "id": "hsa04657",
+      "label": "IL-17",
+      "axis": "immune",
+      "betweenness": 0.0427,
+      "degree_cent": 0.1429,
+      "degree_raw": 9
+    },
+    {
+      "id": "hsa04640",
+      "label": "Hematopoietic lineage",
+      "axis": "immune",
+      "betweenness": 0.0359,
+      "degree_cent": 0.1905,
+      "degree_raw": 12
+    },
+    {
+      "id": "hsa04915",
+      "label": "Estrogen",
+      "axis": "barrier",
+      "betweenness": 0.0352,
+      "degree_cent": 0.0476,
+      "degree_raw": 3
+    },
+    {
+      "id": "hsa04621",
+      "label": "NOD-like",
+      "axis": "microbial",
+      "betweenness": 0.0269,
+      "degree_cent": 0.1111,
+      "degree_raw": 7
+    },
+    {
+      "id": "hsa04664",
+      "label": "FcεRI (IgE/mast)",
+      "axis": "immune",
+      "betweenness": 0.0172,
+      "degree_cent": 0.0952,
+      "degree_raw": 6
+    },
+    {
+      "id": "hsa04062",
+      "label": "Chemokine",
+      "axis": "immune",
+      "betweenness": 0.0128,
+      "degree_cent": 0.0952,
+      "degree_raw": 6
+    },
+    {
+      "id": "hsa04620",
+      "label": "Toll-like",
+      "axis": "microbial",
+      "betweenness": 0.0121,
+      "degree_cent": 0.0952,
+      "degree_raw": 6
+    },
+    {
+      "id": "hsa04080",
+      "label": "Neuroactive R",
+      "axis": "itch",
+      "betweenness": 0.0062,
+      "degree_cent": 0.0476,
+      "degree_raw": 3
+    },
+    {
+      "id": "hsa04976",
+      "label": "Bile secretion",
+      "axis": "control",
+      "betweenness": 0.0,
+      "degree_cent": 0.0159,
+      "degree_raw": 1
+    },
+    {
+      "id": "hsa04613",
+      "label": "NET formation",
+      "axis": "microbial",
+      "betweenness": 0.0,
+      "degree_cent": 0.0159,
+      "degree_raw": 1
+    }
+  ],
+  "top_hub_targets_topology": [
+    {
+      "id": "MAPK3",
+      "label": "MAPK3",
+      "axis": "immune",
+      "betweenness": 0.0152,
+      "degree_cent": 0.0323,
+      "degree_raw": 10,
+      "n_pathways": 10,
+      "score": 0.011,
+      "cross_axis": true
+    },
+    {
+      "id": "MAPK1",
+      "label": "MAPK1",
+      "axis": "immune",
+      "betweenness": 0.0152,
+      "degree_cent": 0.0323,
+      "degree_raw": 10,
+      "n_pathways": 10,
+      "score": 0.007,
+      "cross_axis": true
+    },
+    {
+      "id": "PIK3R1",
+      "label": "PIK3R1",
+      "axis": "immune",
+      "betweenness": 0.0123,
+      "degree_cent": 0.0258,
+      "degree_raw": 8,
+      "n_pathways": 8,
+      "score": 0.003,
+      "cross_axis": true
+    },
+    {
+      "id": "PIK3CD",
+      "label": "PIK3CD",
+      "axis": "immune",
+      "betweenness": 0.0123,
+      "degree_cent": 0.0258,
+      "degree_raw": 8,
+      "n_pathways": 8,
+      "score": 0.003,
+      "cross_axis": true
+    },
+    {
+      "id": "PIK3CA",
+      "label": "PIK3CA",
+      "axis": "immune",
+      "betweenness": 0.0123,
+      "degree_cent": 0.0258,
+      "degree_raw": 8,
+      "n_pathways": 8,
+      "score": 0.015,
+      "cross_axis": true
+    },
+    {
+      "id": "IL6",
+      "label": "IL6",
+      "axis": "immune",
+      "betweenness": 0.0116,
+      "degree_cent": 0.0258,
+      "degree_raw": 8,
+      "n_pathways": 8,
+      "score": 0.257,
+      "cross_axis": true
+    },
+    {
+      "id": "IL1B",
+      "label": "IL1B",
+      "axis": "immune",
+      "betweenness": 0.0109,
+      "degree_cent": 0.0226,
+      "degree_raw": 7,
+      "n_pathways": 7,
+      "score": 0.097,
+      "cross_axis": true
+    },
+    {
+      "id": "RELA",
+      "label": "RELA",
+      "axis": "immune",
+      "betweenness": 0.0108,
+      "degree_cent": 0.0258,
+      "degree_raw": 8,
+      "n_pathways": 8,
+      "score": 0.01,
+      "cross_axis": true
+    },
+    {
+      "id": "NFKB1",
+      "label": "NFKB1",
+      "axis": "immune",
+      "betweenness": 0.0108,
+      "degree_cent": 0.0258,
+      "degree_raw": 8,
+      "n_pathways": 8,
+      "score": 0.025,
+      "cross_axis": true
+    },
+    {
+      "id": "IL4",
+      "label": "IL4",
+      "axis": "immune",
+      "betweenness": 0.0097,
+      "degree_cent": 0.0258,
+      "degree_raw": 8,
+      "n_pathways": 8,
+      "score": 0.272,
+      "cross_axis": true
+    },
+    {
+      "id": "MAPK14",
+      "label": "MAPK14",
+      "axis": "immune",
+      "betweenness": 0.0088,
+      "degree_cent": 0.0258,
+      "degree_raw": 8,
+      "n_pathways": 8,
+      "score": 0.003,
+      "cross_axis": true
+    },
+    {
+      "id": "AKT1",
+      "label": "AKT1",
+      "axis": "immune",
+      "betweenness": 0.0084,
+      "degree_cent": 0.0226,
+      "degree_raw": 7,
+      "n_pathways": 7,
+      "score": 0.021,
+      "cross_axis": true
+    },
+    {
+      "id": "IKBKB",
+      "label": "IKBKB",
+      "axis": "immune",
+      "betweenness": 0.0069,
+      "degree_cent": 0.0226,
+      "degree_raw": 7,
+      "n_pathways": 7,
+      "score": 0.01,
+      "cross_axis": true
+    },
+    {
+      "id": "PLCG1",
+      "label": "PLCG1",
+      "axis": "immune",
+      "betweenness": 0.0069,
+      "degree_cent": 0.0194,
+      "degree_raw": 6,
+      "n_pathways": 6,
+      "score": 0.007,
+      "cross_axis": true
+    },
+    {
+      "id": "CHUK",
+      "label": "CHUK",
+      "axis": "immune",
+      "betweenness": 0.0069,
+      "degree_cent": 0.0226,
+      "degree_raw": 7,
+      "n_pathways": 7,
+      "score": 0.045,
+      "cross_axis": true
+    },
+    {
+      "id": "IKBKG",
+      "label": "IKBKG",
+      "axis": "immune",
+      "betweenness": 0.0069,
+      "degree_cent": 0.0226,
+      "degree_raw": 7,
+      "n_pathways": 7,
+      "score": 0.053,
+      "cross_axis": true
+    },
+    {
+      "id": "GHR",
+      "label": "GHR",
+      "axis": "immune",
+      "betweenness": 0.0066,
+      "degree_cent": 0.0129,
+      "degree_raw": 4,
+      "n_pathways": 4,
+      "score": 0.003,
+      "cross_axis": true
+    },
+    {
+      "id": "GH1",
+      "label": "GH1",
+      "axis": "immune",
+      "betweenness": 0.0066,
+      "degree_cent": 0.0129,
+      "degree_raw": 4,
+      "n_pathways": 4,
+      "score": 0.022,
+      "cross_axis": true
+    },
+    {
+      "id": "RAF1",
+      "label": "RAF1",
+      "axis": "immune",
+      "betweenness": 0.0066,
+      "degree_cent": 0.0194,
+      "degree_raw": 6,
+      "n_pathways": 6,
+      "score": 0.007,
+      "cross_axis": true
+    },
+    {
+      "id": "PRL",
+      "label": "PRL",
+      "axis": "immune",
+      "betweenness": 0.0066,
+      "degree_cent": 0.0129,
+      "degree_raw": 4,
+      "n_pathways": 4,
+      "score": 0.043,
+      "cross_axis": true
+    }
+  ]
+}

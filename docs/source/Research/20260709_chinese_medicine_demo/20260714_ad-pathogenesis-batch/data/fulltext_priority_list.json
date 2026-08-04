@@ -1,0 +1,137 @@
+[
+  {
+    "citation_key": "Guttman-YasskyEtAl2023",
+    "title": "The Role of Janus Kinase Signaling in the Pathology of Atopic Dermatitis.",
+    "doi": "10.1016/j.jaci.2023.07.010",
+    "pubmed_id": "37536511",
+    "url": "https://www.semanticscholar.org/paper/8ead4f7fd1faa2a0cf2909427f85a3ff20577f25",
+    "composite": 5.0,
+    "zone": "red_sea"
+  },
+  {
+    "citation_key": "TsiogkaEtAl2022",
+    "title": "The JAK/STAT Pathway and Its Selective Inhibition in the Treatment of Atopic Dermatitis: A Systematic Review",
+    "doi": "10.3390/jcm11154431",
+    "pubmed_id": "35956047",
+    "url": "https://www.semanticscholar.org/paper/1e1a1e7020cc2335c86993a1235779ba13339db0",
+    "composite": 4.8,
+    "zone": "red_sea"
+  },
+  {
+    "citation_key": "SadrolashrafiEtAl2024",
+    "title": "An OX-Tra’Ordinary Tale: The Role of OX40 and OX40L in Atopic Dermatitis",
+    "doi": "10.3390/cells13070587",
+    "pubmed_id": "38607026",
+    "url": "https://www.semanticscholar.org/paper/a36f48dcdf46c2794ec27c39f41e772592dcd5d2",
+    "composite": 4.5,
+    "zone": "emerging"
+  },
+  {
+    "citation_key": "CroftEtAl2024",
+    "title": "OX40 in the Pathogenesis of Atopic Dermatitis—A New Therapeutic Target",
+    "doi": "10.1007/s40257-023-00838-9",
+    "pubmed_id": "38236520",
+    "url": "https://doi.org/10.1007/s40257-023-00838-9",
+    "composite": 4.7,
+    "zone": "emerging"
+  },
+  {
+    "citation_key": "MeestersEtAl2025",
+    "title": "Dissecting key contributions of TH2 and TH17 cytokines to atopic dermatitis pathophysiology.",
+    "doi": "10.1016/j.jaci.2025.05.007",
+    "pubmed_id": "40409379",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40409379/",
+    "composite": 4.8,
+    "zone": "emerging"
+  },
+  {
+    "citation_key": "Budu-AggreyEtAl2023",
+    "title": "European and multi-ancestry genome-wide association meta-analysis of atopic dermatitis highlights importance of systemic immune regulation",
+    "doi": "10.1038/s41467-023-41180-2",
+    "pubmed_id": "37794016",
+    "url": "https://doi.org/10.1038/s41467-023-41180-2",
+    "composite": 4.8,
+    "zone": "whitespace"
+  },
+  {
+    "citation_key": "GriecoEtAl2025",
+    "title": "Transcriptomic Profiling of Lesional and Perilesional Skin in Atopic Dermatitis Suggests Barrier Dysfunction, Inflammatory Activation, and Alterations to Vitamin D Metabolism",
+    "doi": "10.3390/ijms26136152",
+    "pubmed_id": "40649943",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12249519/",
+    "composite": 4.7,
+    "zone": "whitespace"
+  },
+  {
+    "citation_key": "BernaEtAl2020",
+    "title": "Thymic Stromal Lymphopoietin and IL7R Variants are Associated with Persistent Atopic Dermatitis",
+    "doi": "10.1016/j.jid.2020.05.119",
+    "pubmed_id": "32712161",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7855148/",
+    "composite": 4.5,
+    "zone": "whitespace"
+  },
+  {
+    "citation_key": "ZhaoYiu2024",
+    "title": "Genetically proxied IL-6 receptor inhibition is associated with increased risk of atopic dermatitis",
+    "doi": "10.1016/j.jaci.2024.05.016",
+    "pubmed_id": "38801923",
+    "url": "https://www.jacionline.org/article/S0091-6749(24)00554-2/fulltext",
+    "composite": 4.7,
+    "zone": "whitespace"
+  },
+  {
+    "citation_key": "KonishiEtAl2002",
+    "title": "IL-18 contributes to the spontaneous development of atopic dermatitis-like inflammatory skin lesion independently of IgE/stat6 under specific pathogen-free conditions",
+    "doi": "10.1073/pnas.152337799",
+    "pubmed_id": "12151598",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/12151598/",
+    "composite": 3.8,
+    "zone": "whitespace"
+  },
+  {
+    "citation_key": "OlivaEtAl2025",
+    "title": "Integration of GWAS, QTLs and keratinocyte functional assays reveals molecular mechanisms of atopic dermatitis.",
+    "doi": "10.1038/s41467-025-58310-7",
+    "pubmed_id": "40164604",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40164604/",
+    "composite": 5.0,
+    "zone": "barrier"
+  },
+  {
+    "citation_key": "Sroka-TomaszewskaTrzeciak2021",
+    "title": "Molecular Mechanisms of Atopic Dermatitis Pathogenesis",
+    "doi": "10.3390/ijms22084130",
+    "pubmed_id": "33923629",
+    "url": "https://doi.org/10.3390/ijms22084130",
+    "composite": 4.7,
+    "zone": "barrier"
+  },
+  {
+    "citation_key": "MartinEtAl2020",
+    "title": "Genetics and Epigenetics of Atopic Dermatitis: An Updated Systematic Review",
+    "doi": "10.3390/genes11040442",
+    "pubmed_id": "32325630",
+    "url": "https://doi.org/10.3390/genes11040442",
+    "composite": 4.8,
+    "zone": "barrier"
+  },
+  {
+    "citation_key": "DasEtAl2022",
+    "title": "Keratinocytes: An Enigmatic Factor in Atopic Dermatitis",
+    "doi": "10.3390/cells11101683",
+    "pubmed_id": "35626720",
+    "url": "https://doi.org/10.3390/cells11101683",
+    "composite": 4.5,
+    "zone": "barrier"
+  },
+  {
+    "citation_key": "WeidingerEtAl2025",
+    "title": "Phase 2b randomized clinical trial of amlitelimab, an anti-OX40 ligand antibody, in patients with moderate-to-severe atopic dermatitis",
+    "doi": "10.1016/j.jaci.2024.10.031",
+    "pubmed_id": "39522654",
+    "url": "https://www.jacionline.org/article/S0091-6749(24)01175-8/fulltext",
+    "composite": 5.0,
+    "zone": "emerging"
+  }
+]

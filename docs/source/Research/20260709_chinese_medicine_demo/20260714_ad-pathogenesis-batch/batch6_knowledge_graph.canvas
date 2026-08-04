@@ -1,0 +1,400 @@
+{
+  "nodes": [
+    {
+      "id": "overview",
+      "type": "file",
+      "file": "batch6_sota_review.md",
+      "x": 1000,
+      "y": -20,
+      "width": 900,
+      "height": 150,
+      "color": "6"
+    },
+    {
+      "id": "theme1",
+      "type": "group",
+      "x": 0,
+      "y": 260,
+      "width": 900,
+      "height": 210,
+      "label": "Theme 1 · JAK-STAT / Th2 核心訊號 (red_sea)"
+    },
+    {
+      "id": "Guttman-YasskyEtAl2023",
+      "type": "file",
+      "file": "batch6_full_text/Guttman-YasskyEtAl2023.md",
+      "x": 60,
+      "y": 330,
+      "width": 780,
+      "height": 90,
+      "color": "3"
+    },
+    {
+      "id": "theme2",
+      "type": "group",
+      "x": 1000,
+      "y": 260,
+      "width": 900,
+      "height": 320,
+      "label": "Theme 2 · OX40 / 警報素新興軸 (emerging)"
+    },
+    {
+      "id": "CroftEtAl2024",
+      "type": "file",
+      "file": "batch6_full_text/CroftEtAl2024.md",
+      "x": 1060,
+      "y": 330,
+      "width": 780,
+      "height": 90,
+      "color": "3"
+    },
+    {
+      "id": "SadrolashrafiEtAl2024",
+      "type": "file",
+      "file": "batch6_full_text/SadrolashrafiEtAl2024.md",
+      "x": 1060,
+      "y": 440,
+      "width": 780,
+      "height": 90,
+      "color": "3"
+    },
+    {
+      "id": "theme3",
+      "type": "group",
+      "x": 2000,
+      "y": 260,
+      "width": 900,
+      "height": 540,
+      "label": "Theme 3 · 白地標的 IL6R/IL7R/IL18/CYP24A1 (whitespace)"
+    },
+    {
+      "id": "BernaEtAl2020",
+      "type": "file",
+      "file": "batch6_full_text/BernaEtAl2020.md",
+      "x": 2060,
+      "y": 330,
+      "width": 780,
+      "height": 90,
+      "color": "4"
+    },
+    {
+      "id": "GriecoEtAl2025",
+      "type": "file",
+      "file": "batch6_full_text/GriecoEtAl2025.md",
+      "x": 2060,
+      "y": 440,
+      "width": 780,
+      "height": 90,
+      "color": "4"
+    },
+    {
+      "id": "ZhaoYiu2024",
+      "type": "file",
+      "file": "batch6_full_text/ZhaoYiu2024.md",
+      "x": 2060,
+      "y": 550,
+      "width": 780,
+      "height": 90,
+      "color": "4"
+    },
+    {
+      "id": "KonishiEtAl2002",
+      "type": "file",
+      "file": "batch6_full_text/KonishiEtAl2002.md",
+      "x": 2060,
+      "y": 660,
+      "width": 780,
+      "height": 90,
+      "color": "1"
+    },
+    {
+      "id": "theme4",
+      "type": "group",
+      "x": 0,
+      "y": 1060,
+      "width": 900,
+      "height": 430,
+      "label": "Theme 4 · 屏障 / 角質細胞生物學 (barrier)"
+    },
+    {
+      "id": "DasEtAl2022",
+      "type": "file",
+      "file": "batch6_full_text/DasEtAl2022.md",
+      "x": 60,
+      "y": 1130,
+      "width": 780,
+      "height": 90,
+      "color": "3"
+    },
+    {
+      "id": "MeestersEtAl2025",
+      "type": "file",
+      "file": "batch6_full_text/MeestersEtAl2025.md",
+      "x": 60,
+      "y": 1240,
+      "width": 780,
+      "height": 90,
+      "color": "1"
+    },
+    {
+      "id": "Sroka-TomaszewskaTrzeciak2021",
+      "type": "file",
+      "file": "batch6_full_text/Sroka-TomaszewskaTrzeciak2021.md",
+      "x": 60,
+      "y": 1350,
+      "width": 780,
+      "height": 90,
+      "color": "3"
+    },
+    {
+      "id": "theme5",
+      "type": "group",
+      "x": 1000,
+      "y": 1060,
+      "width": 900,
+      "height": 430,
+      "label": "Theme 5 · 遺傳學 / GWAS 架構 (cross-zone)"
+    },
+    {
+      "id": "OlivaEtAl2025",
+      "type": "file",
+      "file": "batch6_full_text/OlivaEtAl2025.md",
+      "x": 1060,
+      "y": 1130,
+      "width": 780,
+      "height": 90,
+      "color": "4"
+    },
+    {
+      "id": "Budu-AggreyEtAl2023",
+      "type": "file",
+      "file": "batch6_full_text/Budu-AggreyEtAl2023.md",
+      "x": 1060,
+      "y": 1240,
+      "width": 780,
+      "height": 90,
+      "color": "4"
+    },
+    {
+      "id": "MartinEtAl2020",
+      "type": "file",
+      "file": "batch6_full_text/MartinEtAl2020.md",
+      "x": 1060,
+      "y": 1350,
+      "width": 780,
+      "height": 90,
+      "color": "3"
+    },
+    {
+      "id": "theme6",
+      "type": "group",
+      "x": 2000,
+      "y": 1060,
+      "width": 900,
+      "height": 320,
+      "label": "Theme 6 · 生物製劑 / 小分子臨床試驗證據"
+    },
+    {
+      "id": "TsiogkaEtAl2022",
+      "type": "file",
+      "file": "batch6_full_text/TsiogkaEtAl2022.md",
+      "x": 2060,
+      "y": 1130,
+      "width": 780,
+      "height": 90,
+      "color": "3"
+    },
+    {
+      "id": "WeidingerEtAl2025",
+      "type": "file",
+      "file": "batch6_full_text/WeidingerEtAl2025.md",
+      "x": 2060,
+      "y": 1240,
+      "width": 780,
+      "height": 90,
+      "color": "1"
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge-overview-theme1",
+      "fromNode": "overview",
+      "toNode": "theme1",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "label": "synthesizes",
+      "color": "6"
+    },
+    {
+      "id": "edge-overview-theme2",
+      "fromNode": "overview",
+      "toNode": "theme2",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "label": "synthesizes",
+      "color": "6"
+    },
+    {
+      "id": "edge-overview-theme3",
+      "fromNode": "overview",
+      "toNode": "theme3",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "label": "synthesizes",
+      "color": "6"
+    },
+    {
+      "id": "edge-overview-theme4",
+      "fromNode": "overview",
+      "toNode": "theme4",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "label": "synthesizes",
+      "color": "6"
+    },
+    {
+      "id": "edge-overview-theme5",
+      "fromNode": "overview",
+      "toNode": "theme5",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "label": "synthesizes",
+      "color": "6"
+    },
+    {
+      "id": "edge-overview-theme6",
+      "fromNode": "overview",
+      "toNode": "theme6",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "label": "synthesizes",
+      "color": "6"
+    },
+    {
+      "id": "edge-CroftEtAl2024-SadrolashrafiEtAl2024",
+      "fromNode": "CroftEtAl2024",
+      "toNode": "SadrolashrafiEtAl2024",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "label": "shared topic: OX40/OX40L review",
+      "color": "4"
+    },
+    {
+      "id": "edge-CroftEtAl2024-WeidingerEtAl2025",
+      "fromNode": "CroftEtAl2024",
+      "toNode": "WeidingerEtAl2025",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "reviews amlitelimab RCT evidence",
+      "color": "1"
+    },
+    {
+      "id": "edge-SadrolashrafiEtAl2024-WeidingerEtAl2025",
+      "fromNode": "SadrolashrafiEtAl2024",
+      "toNode": "WeidingerEtAl2025",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "cites amlitelimab phase-2 durability",
+      "color": "1"
+    },
+    {
+      "id": "edge-TsiogkaEtAl2022-Guttman-YasskyEtAl2023",
+      "fromNode": "TsiogkaEtAl2022",
+      "toNode": "Guttman-YasskyEtAl2023",
+      "fromSide": "top",
+      "toSide": "bottom",
+      "label": "shared JAK-STAT / JAK1 axis",
+      "color": "3"
+    },
+    {
+      "id": "edge-OlivaEtAl2025-Budu-AggreyEtAl2023",
+      "fromNode": "OlivaEtAl2025",
+      "toNode": "Budu-AggreyEtAl2023",
+      "fromSide": "top",
+      "toSide": "bottom",
+      "label": "builds on / replicates GWAS loci",
+      "color": "4"
+    },
+    {
+      "id": "edge-OlivaEtAl2025-MeestersEtAl2025",
+      "fromNode": "OlivaEtAl2025",
+      "toNode": "MeestersEtAl2025",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "shared keratinocyte IL-13/IL-22 assay",
+      "color": "4"
+    },
+    {
+      "id": "edge-MeestersEtAl2025-DasEtAl2022",
+      "fromNode": "MeestersEtAl2025",
+      "toNode": "DasEtAl2022",
+      "fromSide": "top",
+      "toSide": "bottom",
+      "label": "keratinocyte biology (shared theme)",
+      "color": "3"
+    },
+    {
+      "id": "edge-MeestersEtAl2025-TsiogkaEtAl2022",
+      "fromNode": "MeestersEtAl2025",
+      "toNode": "TsiogkaEtAl2022",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "tofacitinib / JAK inhibition link",
+      "color": "1"
+    },
+    {
+      "id": "edge-Budu-AggreyEtAl2023-ZhaoYiu2024",
+      "fromNode": "Budu-AggreyEtAl2023",
+      "toNode": "ZhaoYiu2024",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "IL6R locus -> MR causal test",
+      "color": "4"
+    },
+    {
+      "id": "edge-Budu-AggreyEtAl2023-BernaEtAl2020",
+      "fromNode": "Budu-AggreyEtAl2023",
+      "toNode": "BernaEtAl2020",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "IL7R / TSLP genetics (shared)",
+      "color": "4"
+    },
+    {
+      "id": "edge-KonishiEtAl2002-Budu-AggreyEtAl2023",
+      "fromNode": "KonishiEtAl2002",
+      "toNode": "Budu-AggreyEtAl2023",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "IL-18 mechanism <-> IL18RAP locus",
+      "color": "1"
+    },
+    {
+      "id": "edge-Sroka-TomaszewskaTrzeciak2021-MartinEtAl2020",
+      "fromNode": "Sroka-TomaszewskaTrzeciak2021",
+      "toNode": "MartinEtAl2020",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "label": "genetics/epigenetics review overlap",
+      "color": "3"
+    },
+    {
+      "id": "edge-SadrolashrafiEtAl2024-TsiogkaEtAl2022",
+      "fromNode": "SadrolashrafiEtAl2024",
+      "toNode": "TsiogkaEtAl2022",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "contrast: OX40 upstream vs JAK downstream",
+      "color": "1"
+    },
+    {
+      "id": "edge-GriecoEtAl2025-OlivaEtAl2025",
+      "fromNode": "GriecoEtAl2025",
+      "toNode": "OlivaEtAl2025",
+      "fromSide": "top",
+      "toSide": "bottom",
+      "label": "CYP24A1/keratinocyte barrier (shared)",
+      "color": "4"
+    }
+  ]
+}

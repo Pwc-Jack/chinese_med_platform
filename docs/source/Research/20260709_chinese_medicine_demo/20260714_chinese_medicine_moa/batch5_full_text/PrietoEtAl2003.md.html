@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PrietoEtAl2003.md</title>
+<style>:root{--brand:#d04a02;--bg:#f5f4f2;--surface:#fff;--surface-2:#faf9f8;--border:#e8e6e3;
+  --border-strong:#d1cecb;--neutral-bg:#f0efed;--text:#2d2d2d;--text-2:#545454;--text-3:#8c8c8c;
+  --mono:"SF Mono","JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);line-height:1.6;
+  font-family:"Inter","PingFang TC","Microsoft JhengHei","Noto Sans TC",system-ui,sans-serif}
+header{background:var(--surface);border-bottom:1px solid var(--border);padding:14px 24px;
+  display:flex;align-items:center;gap:16px;flex-wrap:wrap;position:sticky;top:0;z-index:5}
+.tag{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--text-3)}
+h1.fname{margin:2px 0 0;font-size:17px;font-weight:650;word-break:break-all}
+.path{font-size:12px;color:var(--text-3);word-break:break-all;margin-top:3px}
+.spacer{margin-left:auto}
+a.btn,button.btn{display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:7px;
+  background:var(--brand);color:#fff;text-decoration:none;font-size:13px;font-weight:550;
+  white-space:nowrap;border:none;cursor:pointer;font-family:inherit}
+.seg{display:flex;border:1px solid var(--border-strong);border-radius:7px;overflow:hidden}
+.seg button{background:var(--surface);color:var(--text-2);border:none;padding:7px 14px;
+  font-size:13px;font-family:inherit;cursor:pointer}
+.seg button+button{border-left:1px solid var(--border)}
+.seg button.on{background:var(--brand);color:#fff}
+main{padding:28px 24px 64px;max-width:960px;margin:0 auto}
+.note{background:#fdf2e0;border:1px solid #f3d9a8;color:#8a5a00;border-radius:8px;
+  padding:11px 15px;font-size:13px;margin-bottom:18px}
+
+/* 原始碼檢視 */
+pre.raw{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:20px;
+  overflow-x:auto;font-size:12.5px;line-height:1.65;white-space:pre-wrap;word-break:break-word;
+  font-family:var(--mono)}
+
+/* 閱讀檢視（比照 app 的 .md-body） */
+.md-body{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:32px 36px}
+.md-body>:first-child{margin-top:0}
+.md-body h1{font-size:23px;margin:22px 0 10px}
+.md-body h2{font-size:18px;margin:22px 0 8px;padding-bottom:6px;border-bottom:1px solid var(--border)}
+.md-body h3{font-size:15.5px;margin:18px 0 6px}
+.md-body h4,.md-body h5,.md-body h6{font-size:14px;margin:14px 0 4px}
+.md-body p{margin:0 0 11px;color:var(--text-2)}
+.md-body ul,.md-body ol{margin:8px 0 12px;padding-left:24px;color:var(--text-2)}
+.md-body li{margin:4px 0}
+.md-body blockquote{border-left:3px solid var(--border-strong);margin:12px 0;padding:8px 16px;
+  color:var(--text-3);background:var(--surface-2);border-radius:0 8px 8px 0}
+.md-body hr{border:none;border-top:1px solid var(--border);margin:22px 0}
+.md-body a{color:var(--brand);text-decoration:underline}
+.md-body code{font-family:var(--mono);font-size:.88em;background:var(--neutral-bg);
+  padding:1px 5px;border-radius:4px}
+.md-body pre.code-block{background:#0f1729;color:#e6edf7;padding:14px 16px;border-radius:8px;
+  overflow:auto;font-family:var(--mono);font-size:12px;margin:12px 0;line-height:1.6}
+.md-body pre.code-block code{background:none;padding:0;color:inherit}
+.md-body .table-wrap{overflow-x:auto;margin:12px 0}
+.md-body table.tbl{width:100%;border-collapse:collapse;font-size:13px}
+.md-body table.tbl th,.md-body table.tbl td{border:1px solid var(--border);padding:7px 11px;
+  text-align:left;vertical-align:top}
+.md-body table.tbl th{background:var(--surface-2);font-weight:600;white-space:nowrap}
+.md-body table.tbl tr:nth-child(even) td{background:#fcfcfb}
+
+/* 兩種檢視切換 */
+body:not(.raw-mode) #raw{display:none}
+body.raw-mode #read{display:none}
+
+ul.files{list-style:none;padding:0;margin:0;background:var(--surface);
+  border:1px solid var(--border);border-radius:10px;overflow:hidden}
+ul.files li{border-bottom:1px solid var(--border)}
+ul.files li:last-child{border-bottom:none}
+ul.files a{display:flex;gap:12px;padding:11px 18px;text-decoration:none;color:var(--text);font-size:13.5px}
+ul.files a:hover{background:var(--bg)}
+ul.files .sz{margin-left:auto;color:var(--text-3);font-size:12px}</style>
+</head>
+<body>
+<header><div>
+      <div class="tag">來源檔案 · 3.6 KB</div>
+      <h1 class="fname">PrietoEtAl2003.md</h1>
+      <div class="path">Research/20260709_chinese_medicine_demo/20260714_chinese_medicine_moa/batch5_full_text</div>
+    </div><div class="spacer"></div><div class="seg">
+      <button id="t-read" class="on" type="button">閱讀</button>
+      <button id="t-raw" type="button">原始碼</button>
+    </div><a class="btn" href="PrietoEtAl2003.md" download>下載原始檔</a></header>
+<main>
+<div id="read" class="md-body"><hr><p>citation_key: "PrietoEtAl2003"<br>title: "Influence of traditional Chinese anti-inflammatory medicinal plants on leukocyte and platelet functions"<br>authors: "Prieto JM, Recio MC, Giner RM, Máñez S, Giner-Larza EM, Ríos JL"<br>year: 2003<br>doi: "10.1211/0022357021620"<br>source: "PubMed (PMID 14604471) — not deposited in PMC; publisher (J Pharm Pharmacol, Oxford University Press/Wiley archive) is paywalled with no open-access route found"<br>access_level: "abstract-only"<br>retrieved_date: "2026-07-14"</p><hr><h1>Influence of traditional Chinese anti-inflammatory medicinal plants on leukocyte and platelet functions</h1><p><strong>Journal:</strong> The Journal of Pharmacy and Pharmacology, 2003 Sep;55(9):1275-82.<br><strong>PMID:</strong> 14604471</p><h2>Access note</h2><p>This 2003 paper is not available in PubMed Central and no open-access copy (publisher, repository, or preprint) could be located. It is behind the J Pharm Pharmacol paywall. Per the access hierarchy, only the abstract (from PubMed) is reproduced below. For full text, manual retrieval via institutional access or interlibrary loan would be required, using DOI 10.1211/0022357021620.</p><h2>Abstract</h2><p>The enzymes 5-lipoxygenase and elastase are therapeutic targets in dermatological disorders such as psoriasis. Fifteen extracts from traditional Chinese medicinal plants used to treat topical inflammations were screened for their inhibitory effect on lipoxygenase, cyclooxygenase and elastase activity in intact leukocytes and platelets. <em>Astragalus membranaceus</em>, <em>Forsythia suspensa</em> and <em>Poria cocos</em> inhibited 5-lipoxygenase, with IC50 values of 141, 80 and 141 microg/mL, respectively. The latter two species, along with <em>Angelica dahurica</em> and <em>Angelica pubescens</em>, also inhibited elastase (IC50 values of 80, 123, 68 and 93 microg/mL, respectively), while <em>A. pubescens</em>, <em>Atractylodes macrocephala</em>, <em>Lentinus edodes</em>, <em>Rehmannia glutinosa</em> and <em>Paeonia lactiflora</em> selectively inhibited 12-(S)-HHTrE production, a valid marker of cyclooxygenase activity. The inhibition of phospholipase A2 activity by <em>P. cocos</em> is discussed. Dehydrotumulosic and pachymic acids, which have been isolated from <em>P. cocos</em>, were shown to inhibit leukotriene B4 release. The results indicate that both <em>P. cocos</em> and <em>F. suspensa</em> are potentially valuable species in the management of skin pathologies involving chronic inflammation.</p><h2>Relevance note (for 白茯苓 Baifuling / Poria cocos MoA synthesis)</h2><p>This is the earliest identified source directly linking a <em>Poria cocos</em> (Baifuling)-derived triterpenoid — pachymic acid — to inhibition of leukotriene B4 (LTB4) release, alongside a related compound, dehydrotumulosic acid. It also documents 5-lipoxygenase and leukocyte elastase inhibition by the whole <em>P. cocos</em> extract (IC50 141 and 80 µg/mL respectively), providing an early pharmacological rationale for <em>P. cocos</em>'s traditional anti-inflammatory / topical inflammation use. Study design: in vitro screening across intact human leukocytes/platelets and rat models, comparative across 15 TCM species.</p><h2>Metadata (from PubMed MEDLINE record)</h2><ul><li>MeSH highlights: Anti-Inflammatory Agents/pharmacology; Arachidonate 5-Lipoxygenase/metabolism; Arachidonate 12-Lipoxygenase/metabolism; Blood Platelets/drug effects; Cyclooxygenase 1/metabolism; Drugs, Chinese Herbal/pharmacology; Leukocyte Elastase/metabolism; Leukocytes/drug effects/enzymology; Phospholipases A/metabolism; Plant Extracts/isolation &amp; purification/pharmacology</li><li>Publication types: Comparative Study; Journal Article; Research Support, Non-U.S. Gov't</li><li>Affiliation: Departament de Farmacologia, Facultat de Farmàcia, Universitat de València, Burjassot, Spain.</li></ul></div>
+<pre id="raw" class="raw">---
+citation_key: &quot;PrietoEtAl2003&quot;
+title: &quot;Influence of traditional Chinese anti-inflammatory medicinal plants on leukocyte and platelet functions&quot;
+authors: &quot;Prieto JM, Recio MC, Giner RM, Máñez S, Giner-Larza EM, Ríos JL&quot;
+year: 2003
+doi: &quot;10.1211/0022357021620&quot;
+source: &quot;PubMed (PMID 14604471) — not deposited in PMC; publisher (J Pharm Pharmacol, Oxford University Press/Wiley archive) is paywalled with no open-access route found&quot;
+access_level: &quot;abstract-only&quot;
+retrieved_date: &quot;2026-07-14&quot;
+---
+
+# Influence of traditional Chinese anti-inflammatory medicinal plants on leukocyte and platelet functions
+
+**Journal:** The Journal of Pharmacy and Pharmacology, 2003 Sep;55(9):1275-82.
+**PMID:** 14604471
+
+## Access note
+
+This 2003 paper is not available in PubMed Central and no open-access copy (publisher, repository, or preprint) could be located. It is behind the J Pharm Pharmacol paywall. Per the access hierarchy, only the abstract (from PubMed) is reproduced below. For full text, manual retrieval via institutional access or interlibrary loan would be required, using DOI 10.1211/0022357021620.
+
+## Abstract
+
+The enzymes 5-lipoxygenase and elastase are therapeutic targets in dermatological disorders such as psoriasis. Fifteen extracts from traditional Chinese medicinal plants used to treat topical inflammations were screened for their inhibitory effect on lipoxygenase, cyclooxygenase and elastase activity in intact leukocytes and platelets. *Astragalus membranaceus*, *Forsythia suspensa* and *Poria cocos* inhibited 5-lipoxygenase, with IC50 values of 141, 80 and 141 microg/mL, respectively. The latter two species, along with *Angelica dahurica* and *Angelica pubescens*, also inhibited elastase (IC50 values of 80, 123, 68 and 93 microg/mL, respectively), while *A. pubescens*, *Atractylodes macrocephala*, *Lentinus edodes*, *Rehmannia glutinosa* and *Paeonia lactiflora* selectively inhibited 12-(S)-HHTrE production, a valid marker of cyclooxygenase activity. The inhibition of phospholipase A2 activity by *P. cocos* is discussed. Dehydrotumulosic and pachymic acids, which have been isolated from *P. cocos*, were shown to inhibit leukotriene B4 release. The results indicate that both *P. cocos* and *F. suspensa* are potentially valuable species in the management of skin pathologies involving chronic inflammation.
+
+## Relevance note (for 白茯苓 Baifuling / Poria cocos MoA synthesis)
+
+This is the earliest identified source directly linking a *Poria cocos* (Baifuling)-derived triterpenoid — pachymic acid — to inhibition of leukotriene B4 (LTB4) release, alongside a related compound, dehydrotumulosic acid. It also documents 5-lipoxygenase and leukocyte elastase inhibition by the whole *P. cocos* extract (IC50 141 and 80 µg/mL respectively), providing an early pharmacological rationale for *P. cocos*'s traditional anti-inflammatory / topical inflammation use. Study design: in vitro screening across intact human leukocytes/platelets and rat models, comparative across 15 TCM species.
+
+## Metadata (from PubMed MEDLINE record)
+
+- MeSH highlights: Anti-Inflammatory Agents/pharmacology; Arachidonate 5-Lipoxygenase/metabolism; Arachidonate 12-Lipoxygenase/metabolism; Blood Platelets/drug effects; Cyclooxygenase 1/metabolism; Drugs, Chinese Herbal/pharmacology; Leukocyte Elastase/metabolism; Leukocytes/drug effects/enzymology; Phospholipases A/metabolism; Plant Extracts/isolation &amp; purification/pharmacology
+- Publication types: Comparative Study; Journal Article; Research Support, Non-U.S. Gov't
+- Affiliation: Departament de Farmacologia, Facultat de Farmàcia, Universitat de València, Burjassot, Spain.
+</pre></main>
+<script>(function(){
+  var b=document.body, r=document.getElementById('t-raw'), d=document.getElementById('t-read');
+  if(!r||!d) return;
+  function set(raw){ b.classList.toggle('raw-mode',raw); r.classList.toggle('on',raw); d.classList.toggle('on',!raw); }
+  r.onclick=function(){set(true)}; d.onclick=function(){set(false)};
+})();</script>
+</body>
+</html>

@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>batch0_config.json</title>
+<style>:root{--brand:#d04a02;--bg:#f5f4f2;--surface:#fff;--surface-2:#faf9f8;--border:#e8e6e3;
+  --border-strong:#d1cecb;--neutral-bg:#f0efed;--text:#2d2d2d;--text-2:#545454;--text-3:#8c8c8c;
+  --mono:"SF Mono","JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);line-height:1.6;
+  font-family:"Inter","PingFang TC","Microsoft JhengHei","Noto Sans TC",system-ui,sans-serif}
+header{background:var(--surface);border-bottom:1px solid var(--border);padding:14px 24px;
+  display:flex;align-items:center;gap:16px;flex-wrap:wrap;position:sticky;top:0;z-index:5}
+.tag{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--text-3)}
+h1.fname{margin:2px 0 0;font-size:17px;font-weight:650;word-break:break-all}
+.path{font-size:12px;color:var(--text-3);word-break:break-all;margin-top:3px}
+.spacer{margin-left:auto}
+a.btn,button.btn{display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:7px;
+  background:var(--brand);color:#fff;text-decoration:none;font-size:13px;font-weight:550;
+  white-space:nowrap;border:none;cursor:pointer;font-family:inherit}
+.seg{display:flex;border:1px solid var(--border-strong);border-radius:7px;overflow:hidden}
+.seg button{background:var(--surface);color:var(--text-2);border:none;padding:7px 14px;
+  font-size:13px;font-family:inherit;cursor:pointer}
+.seg button+button{border-left:1px solid var(--border)}
+.seg button.on{background:var(--brand);color:#fff}
+main{padding:28px 24px 64px;max-width:960px;margin:0 auto}
+.note{background:#fdf2e0;border:1px solid #f3d9a8;color:#8a5a00;border-radius:8px;
+  padding:11px 15px;font-size:13px;margin-bottom:18px}
+
+/* 原始碼檢視 */
+pre.raw{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:20px;
+  overflow-x:auto;font-size:12.5px;line-height:1.65;white-space:pre-wrap;word-break:break-word;
+  font-family:var(--mono)}
+
+/* 閱讀檢視（比照 app 的 .md-body） */
+.md-body{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:32px 36px}
+.md-body>:first-child{margin-top:0}
+.md-body h1{font-size:23px;margin:22px 0 10px}
+.md-body h2{font-size:18px;margin:22px 0 8px;padding-bottom:6px;border-bottom:1px solid var(--border)}
+.md-body h3{font-size:15.5px;margin:18px 0 6px}
+.md-body h4,.md-body h5,.md-body h6{font-size:14px;margin:14px 0 4px}
+.md-body p{margin:0 0 11px;color:var(--text-2)}
+.md-body ul,.md-body ol{margin:8px 0 12px;padding-left:24px;color:var(--text-2)}
+.md-body li{margin:4px 0}
+.md-body blockquote{border-left:3px solid var(--border-strong);margin:12px 0;padding:8px 16px;
+  color:var(--text-3);background:var(--surface-2);border-radius:0 8px 8px 0}
+.md-body hr{border:none;border-top:1px solid var(--border);margin:22px 0}
+.md-body a{color:var(--brand);text-decoration:underline}
+.md-body code{font-family:var(--mono);font-size:.88em;background:var(--neutral-bg);
+  padding:1px 5px;border-radius:4px}
+.md-body pre.code-block{background:#0f1729;color:#e6edf7;padding:14px 16px;border-radius:8px;
+  overflow:auto;font-family:var(--mono);font-size:12px;margin:12px 0;line-height:1.6}
+.md-body pre.code-block code{background:none;padding:0;color:inherit}
+.md-body .table-wrap{overflow-x:auto;margin:12px 0}
+.md-body table.tbl{width:100%;border-collapse:collapse;font-size:13px}
+.md-body table.tbl th,.md-body table.tbl td{border:1px solid var(--border);padding:7px 11px;
+  text-align:left;vertical-align:top}
+.md-body table.tbl th{background:var(--surface-2);font-weight:600;white-space:nowrap}
+.md-body table.tbl tr:nth-child(even) td{background:#fcfcfb}
+
+/* 兩種檢視切換 */
+body:not(.raw-mode) #raw{display:none}
+body.raw-mode #read{display:none}
+
+ul.files{list-style:none;padding:0;margin:0;background:var(--surface);
+  border:1px solid var(--border);border-radius:10px;overflow:hidden}
+ul.files li{border-bottom:1px solid var(--border)}
+ul.files li:last-child{border-bottom:none}
+ul.files a{display:flex;gap:12px;padding:11px 18px;text-decoration:none;color:var(--text);font-size:13.5px}
+ul.files a:hover{background:var(--bg)}
+ul.files .sz{margin-left:auto;color:var(--text-3);font-size:12px}</style>
+</head>
+<body>
+<header><div>
+      <div class="tag">來源檔案 · 4.7 KB</div>
+      <h1 class="fname">batch0_config.json</h1>
+      <div class="path">Research/20260709_chinese_medicine_demo/20260714_ad-pathogenesis-batch</div>
+    </div><div class="spacer"></div><a class="btn" href="batch0_config.json" download>下載原始檔</a></header>
+<main><pre class="raw">{
+  &quot;session_id&quot;: &quot;20260714_ad-pathogenesis-batch&quot;,
+  &quot;run&quot;: &quot;A&quot;,
+  &quot;run_label&quot;: &quot;Pathogenesis / 致病機轉&quot;,
+  &quot;topic&quot;: &quot;Atopic dermatitis pathogenesis pathway landscape: full pipeline rerun from scratch (Open Targets skeleton -&gt; 3 pathway DBs -&gt; evidence augmentation -&gt; ChEMBL+patents -&gt; 6-dim ranking -&gt; research agent literature mechanism mapping), Batch 0-6 convention&quot;,
+  &quot;topic_original&quot;: &quot;Justin 會議決議:AD 致病機轉版本,從 Batch 0 完整重跑一遍(不沿用 20260713 session 的既有產出),前端定版為 Batch 0-6 共 7 個檢查點,每個 Batch 都是研究人員的確認點&quot;,
+  &quot;date&quot;: &quot;2026-07-14&quot;,
+  &quot;status&quot;: &quot;in_progress&quot;,
+  &quot;current_batch&quot;: 0,
+  &quot;methodology_reference&quot;: &quot;Research/20260709_chinese_medicine_demo/20260708_acne-immunopathology/PLAN.md (方法論基準), Research/20260709_chinese_medicine_demo/20260713_ad-immunopathology/PLAN.md (前一版 AD 產出,本次不沿用其資料,僅供方法論比對)&quot;,
+  &quot;rerun_policy&quot;: {
+    &quot;decision&quot;: &quot;full_rerun_from_scratch&quot;,
+    &quot;decided_by&quot;: &quot;user, 2026-07-13/14 meeting follow-up&quot;,
+    &quot;meaning&quot;: &quot;Batch 1-5 的所有 API 拉取 (Open Targets / KEGG / Reactome / WikiPathways / STRING / GWAS Catalog / ChEMBL / 專利) 皆重新呼叫真實來源,不複製 20260630 或 20260713 session 已算好的分數。Batch 6 的文獻篩選/全文/機轉表同樣重新執行,不搬用 20260713 session 的 step3_r~step6_r 產出。&quot;,
+    &quot;not_meaning&quot;: &quot;不代表 PICO 或 target_zones 定義要重新發明——沿用已驗證過的 disease anchors 與四象限定義(見下),因為這些是研究範疇的定義,不是可重跑的資料&quot;
+  },
+  &quot;disease_anchors&quot;: {
+    &quot;opentargets_disease_id&quot;: &quot;MONDO_0004980&quot;,
+    &quot;opentargets_disease_id_legacy&quot;: &quot;EFO_0000274 (obsolete, superseded by MONDO_0004980)&quot;,
+    &quot;mondo&quot;: &quot;MONDO:0004980&quot;,
+    &quot;mesh&quot;: &quot;D003876&quot;,
+    &quot;kegg_disease_id&quot;: &quot;H01358&quot;
+  },
+  &quot;pico&quot;: {
+    &quot;population&quot;: &quot;Lesional AD skin cells: keratinocytes, sebocyte-adjacent barrier cells, ILC2, Th2/Th22 cells, dendritic cells, mast cells&quot;,
+    &quot;intervention&quot;: &quot;Cytokine/alarmin-driven inflammatory signaling axes anchored to the target landscape's four zones&quot;,
+    &quot;comparison&quot;: &quot;Non-lesional / normal skin; other inflammatory skin diseases&quot;,
+    &quot;outcome&quot;: &quot;PMID-traceable cell x inducer x cytokine x disease mechanism table, plus a re-derived 6-dimension target ranking with full provenance&quot;,
+    &quot;setting&quot;: &quot;Human AD lesional skin; in-vitro keratinocyte/ILC2/Th2 co-culture studies&quot;,
+    &quot;timeframe&quot;: &quot;2015-2026&quot;
+  },
+  &quot;target_zones&quot;: {
+    &quot;red_sea&quot;: [&quot;IL13&quot;, &quot;IL4R&quot;, &quot;IL31RA&quot;, &quot;JAK1&quot;, &quot;JAK2&quot;, &quot;TYK2&quot;],
+    &quot;emerging&quot;: [&quot;TNFSF4&quot;, &quot;IL1RL1&quot;, &quot;INPP5D&quot;, &quot;IL22&quot;],
+    &quot;whitespace&quot;: [&quot;IL7R&quot;, &quot;IL6R&quot;, &quot;IL18R1&quot;, &quot;CYP24A1&quot;],
+    &quot;barrier&quot;: [&quot;FLG&quot;, &quot;OVOL1&quot;],
+    &quot;note&quot;: &quot;四象限標的清單本身是上一輪 Batch 5 ranking 的結果,這次會用全新拉取的資料重新算 ranking——若新分數把某個標的移出/移入某象限,以這次(2026-07-14)重算的結果為準,本表僅作為研究範疇的起點參照&quot;
+  },
+  &quot;batch_naming_convention&quot;: {
+    &quot;batch0&quot;: &quot;Config / PICO — batch0_config.json, batch0_config.md&quot;,
+    &quot;batch1&quot;: &quot;Open Targets skeleton (L0) — batch1_opentargets.json, batch1_opentargets.md&quot;,
+    &quot;batch2&quot;: &quot;Pathway DBs: KEGG+Reactome+WikiPathways (L1) — batch2_pathways.json, batch2_pathways.md&quot;,
+    &quot;batch3&quot;: &quot;Evidence augmentation: STRING+GWAS+literature (L3) — batch3_evidence.json, batch3_evidence.md&quot;,
+    &quot;batch4&quot;: &quot;Competitive layer: ChEMBL+patents+MoA direction (L4) — batch4_competitive.json, batch4_competitive.md&quot;,
+    &quot;batch5&quot;: &quot;6-dim ranking + knowledge graph (L5) — batch5_ranking.json, batch5_ranking.md, batch5_knowledge_graph.canvas&quot;,
+    &quot;batch6&quot;: &quot;Research agent: search-&gt;screen-&gt;export-&gt;fulltext-&gt;sota-&gt;mechanism map — batch6_search_queries.md, batch6_raw_papers.json, batch6_screening_results.md, batch6_shortlist.json, batch6_references_apa.md, batch6_citation_keys.md, batch6_references.bib, batch6_full_text/, batch6_sota_review.md, batch6_mechanism_map.json, batch6_mechanism_map.md, batch6_knowledge_graph.canvas&quot;,
+    &quot;final&quot;: &quot;knowledge_system/body/B_draft_AD_pathogenesis_pathway_v2.md (fuses Batch 5 + Batch 6), batch_manifest.json (top-level status index for frontend)&quot;,
+    &quot;consistency_note&quot;: &quot;此命名規則同時套用在 Run B (MoA, 20260714_ad-moa-batch/),讓前端可以用同一組 batchN_* pattern 讀兩個 run&quot;
+  },
+  &quot;checkpoint_model&quot;: {
+    &quot;audience&quot;: &quot;researcher (使用者本人), not external client&quot;,
+    &quot;interaction&quot;: &quot;每個 Batch 0-6 完成後,前端呈現該 Batch 的輸出,使用者確認無誤後按下 confirm 才進入下一個 Batch&quot;,
+    &quot;supersedes&quot;: &quot;先前為外部客戶設計的 4 個選擇性 Decision Point (DP1-DP4) 模型,現在每個 Batch 都是檢查點&quot;
+  }
+}
+</pre></main>
+
+</body>
+</html>

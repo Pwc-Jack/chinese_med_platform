@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>build_pathway_network.py</title>
+<style>:root{--brand:#d04a02;--bg:#f5f4f2;--surface:#fff;--surface-2:#faf9f8;--border:#e8e6e3;
+  --border-strong:#d1cecb;--neutral-bg:#f0efed;--text:#2d2d2d;--text-2:#545454;--text-3:#8c8c8c;
+  --mono:"SF Mono","JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);line-height:1.6;
+  font-family:"Inter","PingFang TC","Microsoft JhengHei","Noto Sans TC",system-ui,sans-serif}
+header{background:var(--surface);border-bottom:1px solid var(--border);padding:14px 24px;
+  display:flex;align-items:center;gap:16px;flex-wrap:wrap;position:sticky;top:0;z-index:5}
+.tag{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--text-3)}
+h1.fname{margin:2px 0 0;font-size:17px;font-weight:650;word-break:break-all}
+.path{font-size:12px;color:var(--text-3);word-break:break-all;margin-top:3px}
+.spacer{margin-left:auto}
+a.btn,button.btn{display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:7px;
+  background:var(--brand);color:#fff;text-decoration:none;font-size:13px;font-weight:550;
+  white-space:nowrap;border:none;cursor:pointer;font-family:inherit}
+.seg{display:flex;border:1px solid var(--border-strong);border-radius:7px;overflow:hidden}
+.seg button{background:var(--surface);color:var(--text-2);border:none;padding:7px 14px;
+  font-size:13px;font-family:inherit;cursor:pointer}
+.seg button+button{border-left:1px solid var(--border)}
+.seg button.on{background:var(--brand);color:#fff}
+main{padding:28px 24px 64px;max-width:960px;margin:0 auto}
+.note{background:#fdf2e0;border:1px solid #f3d9a8;color:#8a5a00;border-radius:8px;
+  padding:11px 15px;font-size:13px;margin-bottom:18px}
+
+/* 原始碼檢視 */
+pre.raw{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:20px;
+  overflow-x:auto;font-size:12.5px;line-height:1.65;white-space:pre-wrap;word-break:break-word;
+  font-family:var(--mono)}
+
+/* 閱讀檢視（比照 app 的 .md-body） */
+.md-body{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:32px 36px}
+.md-body>:first-child{margin-top:0}
+.md-body h1{font-size:23px;margin:22px 0 10px}
+.md-body h2{font-size:18px;margin:22px 0 8px;padding-bottom:6px;border-bottom:1px solid var(--border)}
+.md-body h3{font-size:15.5px;margin:18px 0 6px}
+.md-body h4,.md-body h5,.md-body h6{font-size:14px;margin:14px 0 4px}
+.md-body p{margin:0 0 11px;color:var(--text-2)}
+.md-body ul,.md-body ol{margin:8px 0 12px;padding-left:24px;color:var(--text-2)}
+.md-body li{margin:4px 0}
+.md-body blockquote{border-left:3px solid var(--border-strong);margin:12px 0;padding:8px 16px;
+  color:var(--text-3);background:var(--surface-2);border-radius:0 8px 8px 0}
+.md-body hr{border:none;border-top:1px solid var(--border);margin:22px 0}
+.md-body a{color:var(--brand);text-decoration:underline}
+.md-body code{font-family:var(--mono);font-size:.88em;background:var(--neutral-bg);
+  padding:1px 5px;border-radius:4px}
+.md-body pre.code-block{background:#0f1729;color:#e6edf7;padding:14px 16px;border-radius:8px;
+  overflow:auto;font-family:var(--mono);font-size:12px;margin:12px 0;line-height:1.6}
+.md-body pre.code-block code{background:none;padding:0;color:inherit}
+.md-body .table-wrap{overflow-x:auto;margin:12px 0}
+.md-body table.tbl{width:100%;border-collapse:collapse;font-size:13px}
+.md-body table.tbl th,.md-body table.tbl td{border:1px solid var(--border);padding:7px 11px;
+  text-align:left;vertical-align:top}
+.md-body table.tbl th{background:var(--surface-2);font-weight:600;white-space:nowrap}
+.md-body table.tbl tr:nth-child(even) td{background:#fcfcfb}
+
+/* 兩種檢視切換 */
+body:not(.raw-mode) #raw{display:none}
+body.raw-mode #read{display:none}
+
+ul.files{list-style:none;padding:0;margin:0;background:var(--surface);
+  border:1px solid var(--border);border-radius:10px;overflow:hidden}
+ul.files li{border-bottom:1px solid var(--border)}
+ul.files li:last-child{border-bottom:none}
+ul.files a{display:flex;gap:12px;padding:11px 18px;text-decoration:none;color:var(--text);font-size:13.5px}
+ul.files a:hover{background:var(--bg)}
+ul.files .sz{margin-left:auto;color:var(--text-3);font-size:12px}</style>
+</head>
+<body>
+<header><div>
+      <div class="tag">來源檔案 · 11.6 KB</div>
+      <h1 class="fname">build_pathway_network.py</h1>
+      <div class="path">Research/20260709_chinese_medicine_demo/20260714_ad-pathogenesis-batch/scripts</div>
+    </div><div class="spacer"></div><a class="btn" href="build_pathway_network.py" download>下載原始檔</a></header>
+<main><pre class="raw">#!/usr/bin/env python3
+&quot;&quot;&quot;
+build_pathway_network.py — Batch 3 步驟2:Pathway↔Target 網路中心性
+
+輸入:
+  data/kegg_pathways.json     (16 條 KEGG pathway → AD 靶點 + overall_score)
+  data/ranking_scored.json    (每個靶點六維分數,補 target metadata)
+
+方法:
+  建 bipartite 網路 = 16 個 pathway 節點 + 「跨 ≥2 條 pathway」的靶點節點。
+  單一 pathway 的靶點是 degree-1 葉節點、對 betweenness 無貢獻,故排除以聚焦樞紐。
+  在此 induced 子圖上算 degree / betweenness centrality。
+    - 高 degree 靶點 = 出現在多條通路的共享核心(免疫軸的 JAK/TYK 家族)
+    - 高 betweenness 靶點 = 橋接不同「軸」的關鍵樞紐(如 IL31RA 免疫↔癢覺)
+
+輸出:
+  data/network_centrality.json          中心性排名(餵 D4 維度 + 找 hub)
+  data/pathway_network_cytoscape.json   Cytoscape.js elements(可匯入桌面 Cytoscape / py4cytoscape)
+  data/pathway_network_viz.json         互動 Artifact 用的內嵌資料(含 layout 座標)
+&quot;&quot;&quot;
+import json
+import os
+from collections import Counter
+import networkx as nx
+
+HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+DATA = os.path.join(HERE, &quot;data&quot;)
+
+# --- pathway → 三大軸(對應 Kabashima trinity,來自 step2_pathway_layer.md)---
+AXIS = {
+    &quot;hsa04630&quot;: &quot;immune&quot;, &quot;hsa04060&quot;: &quot;immune&quot;, &quot;hsa04658&quot;: &quot;immune&quot;,
+    &quot;hsa04659&quot;: &quot;immune&quot;, &quot;hsa04657&quot;: &quot;immune&quot;, &quot;hsa04640&quot;: &quot;immune&quot;,
+    &quot;hsa04062&quot;: &quot;immune&quot;, &quot;hsa04664&quot;: &quot;immune&quot;,          # Fc epsilon RI(過敏,歸免疫)
+    &quot;hsa04080&quot;: &quot;itch&quot;,   &quot;hsa04750&quot;: &quot;itch&quot;,             # 癢覺/神經軸
+    &quot;hsa04621&quot;: &quot;microbial&quot;, &quot;hsa04620&quot;: &quot;microbial&quot;, &quot;hsa04613&quot;: &quot;microbial&quot;,
+    &quot;hsa04151&quot;: &quot;hub&quot;,                                    # PI3K-Akt 訊號樞紐
+    &quot;hsa04915&quot;: &quot;barrier&quot;,                                # Estrogen(屏障/弱)
+    &quot;hsa04976&quot;: &quot;control&quot;,                                # Bile secretion(對照組)
+}
+AXIS_LABEL = {
+    &quot;immune&quot;: &quot;免疫/發炎軸&quot;, &quot;itch&quot;: &quot;癢覺/神經軸&quot;, &quot;microbial&quot;: &quot;微生物/先天免疫軸&quot;,
+    &quot;hub&quot;: &quot;訊號樞紐&quot;, &quot;barrier&quot;: &quot;屏障軸(弱)&quot;, &quot;control&quot;: &quot;對照組&quot;,
+}
+AXIS_COLOR = {
+    &quot;immune&quot;: &quot;#e5484d&quot;, &quot;itch&quot;: &quot;#8e4ec6&quot;, &quot;microbial&quot;: &quot;#12a594&quot;,
+    &quot;hub&quot;: &quot;#f76b15&quot;, &quot;barrier&quot;: &quot;#3e63dd&quot;, &quot;control&quot;: &quot;#8b8d98&quot;,
+}
+
+SHORT = {  # 縮短 pathway 顯示名
+    &quot;hsa04630&quot;: &quot;JAK-STAT&quot;, &quot;hsa04060&quot;: &quot;Cytokine-receptor&quot;, &quot;hsa04658&quot;: &quot;Th1/Th2&quot;,
+    &quot;hsa04659&quot;: &quot;Th17&quot;, &quot;hsa04657&quot;: &quot;IL-17&quot;, &quot;hsa04640&quot;: &quot;Hematopoietic lineage&quot;,
+    &quot;hsa04062&quot;: &quot;Chemokine&quot;, &quot;hsa04664&quot;: &quot;FcεRI (IgE/mast)&quot;, &quot;hsa04080&quot;: &quot;Neuroactive R&quot;,
+    &quot;hsa04750&quot;: &quot;TRP channels&quot;, &quot;hsa04621&quot;: &quot;NOD-like&quot;, &quot;hsa04620&quot;: &quot;Toll-like&quot;,
+    &quot;hsa04613&quot;: &quot;NET formation&quot;, &quot;hsa04151&quot;: &quot;PI3K-Akt&quot;, &quot;hsa04915&quot;: &quot;Estrogen&quot;,
+    &quot;hsa04976&quot;: &quot;Bile secretion&quot;,
+}
+
+DEGREE_MIN = 2      # 靶點須跨 ≥2 條 pathway 才算橋接
+SCORE_MIN = 0.10    # 顯示圖:橋接靶點還須 AD 分數 ≥ 此值(濾掉 MAPK/PIK3/NFKB 泛用骨架)
+TOP_PER_PW = 3      # 顯示圖:每條 pathway 至少納入 top-N 靶點(保證每軸有代表,結構可讀)
+
+
+def main():
+    kp = json.load(open(os.path.join(DATA, &quot;kegg_pathways.json&quot;)))
+    pathways = kp[&quot;pathways&quot;]
+
+    # 靶點分數 metadata(六維)
+    try:
+        ranking = {r[&quot;symbol&quot;]: r for r in json.load(open(os.path.join(DATA, &quot;ranking_scored.json&quot;)))}
+    except FileNotFoundError:
+        ranking = {}
+
+    # --- 統計每個靶點跨幾條 pathway(在這 16 條裡)---
+    tgt_pw = {}          # symbol -&gt; {pid: score}
+    for pid, p in pathways.items():
+        for t in p[&quot;ad_targets&quot;]:
+            tgt_pw.setdefault(t[&quot;symbol&quot;], {})[pid] = t[&quot;overall_score&quot;]
+
+    bridges = {s: d for s, d in tgt_pw.items() if len(d) &gt;= DEGREE_MIN}
+
+    def build(target_set):
+        &quot;&quot;&quot;建 bipartite 圖:16 pathway + 指定靶點集合。&quot;&quot;&quot;
+        g = nx.Graph()
+        for pid, p in pathways.items():
+            axes = set()  # 供 cross-axis 判定
+            g.add_node(pid, kind=&quot;pathway&quot;, label=SHORT.get(pid, p[&quot;name&quot;]),
+                       full_name=p[&quot;name&quot;], axis=AXIS.get(pid, &quot;immune&quot;),
+                       coverage=p.get(&quot;ad_target_coverage&quot;), n_targets=p[&quot;ad_target_count&quot;])
+        for sym in target_set:
+            pdict = tgt_pw[sym]
+            # 靶點的「家軸」= 其所屬 pathway 最多的那個軸(多數決;overall_score 逐通路相同,不能拿來分軸)
+            axis_ct = Counter(AXIS.get(pid, &quot;immune&quot;) for pid in pdict)
+            home_axis = axis_ct.most_common(1)[0][0]
+            r = ranking.get(sym, {})
+            g.add_node(sym, kind=&quot;target&quot;, label=sym, axis=home_axis,
+                       cross_axis=len(axis_ct) &gt; 1, score=round(max(pdict.values()), 3),
+                       n_pathways=len(pdict), ot_score=r.get(&quot;ot_score&quot;))
+            for pid, sc in pdict.items():
+                g.add_edge(pid, sym, weight=round(sc, 3))
+        d = nx.degree_centrality(g)
+        b = nx.betweenness_centrality(g, weight=None, normalized=True)
+        for n in g.nodes():
+            g.nodes[n][&quot;degree_cent&quot;] = round(d[n], 4)
+            g.nodes[n][&quot;betweenness&quot;] = round(b[n], 4)
+            g.nodes[n][&quot;degree_raw&quot;] = g.degree(n)
+        return g
+
+    # (a) 完整拓撲圖:全部 295 個橋接靶點 → 保留 raw 拓撲排名(含泛用骨架,附警語)
+    G_full = build(set(bridges))
+
+    # (b) 顯示圖:證據過濾(分數達標)∪ 每條 pathway 的 top-N → 可讀、AD 相關
+    display = {s for s, pd in bridges.items() if max(pd.values()) &gt;= SCORE_MIN}
+    for pid, p in pathways.items():
+        for t in sorted(p[&quot;ad_targets&quot;], key=lambda x: x[&quot;overall_score&quot;], reverse=True)[:TOP_PER_PW]:
+            if len(tgt_pw[t[&quot;symbol&quot;]]) &gt;= DEGREE_MIN:   # 仍要求可橋接(避免孤立葉)
+                display.add(t[&quot;symbol&quot;])
+    G = build(display)
+
+    print(f&quot;[info] 16 條 pathway 共 {len(tgt_pw)} 個 AD 靶點&quot;)
+    print(f&quot;[info] 跨≥{DEGREE_MIN}通路橋接靶點 = {len(bridges)}(完整拓撲圖)&quot;)
+    print(f&quot;[info] 顯示圖(分數≥{SCORE_MIN} ∪ 每通路top{TOP_PER_PW})= {len(display)} 個靶點&quot;)
+
+    # --- layout(spring,固定 seed 可重現)---
+    pos = nx.spring_layout(G, seed=42, k=1.1, iterations=200)
+    xs = [p[0] for p in pos.values()]; ys = [p[1] for p in pos.values()]
+    minx, maxx = min(xs), max(xs); miny, maxy = min(ys), max(ys)
+    W, H = 1600, 1100
+
+    def sx(x): return round((x - minx) / (maxx - minx) * (W - 160) + 80, 1)
+    def sy(y): return round((y - miny) / (maxy - miny) * (H - 160) + 80, 1)
+
+    # === 輸出 1:中心性排名 ===
+    def rank(graph, kind, key):
+        rows = [(n, d) for n, d in graph.nodes(data=True) if d[&quot;kind&quot;] == kind]
+        rows.sort(key=lambda kv: kv[1][key], reverse=True)
+        return [{&quot;id&quot;: n, &quot;label&quot;: d[&quot;label&quot;], &quot;axis&quot;: d[&quot;axis&quot;],
+                 &quot;betweenness&quot;: d[&quot;betweenness&quot;], &quot;degree_cent&quot;: d[&quot;degree_cent&quot;],
+                 &quot;degree_raw&quot;: d[&quot;degree_raw&quot;],
+                 **({&quot;n_pathways&quot;: d.get(&quot;n_pathways&quot;), &quot;score&quot;: d.get(&quot;score&quot;),
+                     &quot;cross_axis&quot;: d.get(&quot;cross_axis&quot;)} if kind == &quot;target&quot; else {})}
+                for n, d in rows]
+
+    centrality = {
+        &quot;method&quot;: &quot;bipartite pathway↔target,networkx betweenness_centrality (normalized)。&quot;
+                  &quot;top_hub_targets_ad = 證據過濾後的 AD 相關樞紐(建議採用);&quot;
+                  &quot;top_hub_targets_topology = 完整拓撲(含 MAPK/PIK3/NFKB 泛用骨架,betweenness 高但 AD 分數低,勿直接當靶點)&quot;,
+        &quot;graph_display&quot;: {&quot;nodes&quot;: G.number_of_nodes(), &quot;edges&quot;: G.number_of_edges(),
+                          &quot;pathway_nodes&quot;: 16, &quot;target_nodes&quot;: len(display)},
+        &quot;graph_full&quot;: {&quot;target_nodes&quot;: len(bridges)},
+        &quot;top_hub_targets_ad&quot;: rank(G, &quot;target&quot;, &quot;betweenness&quot;),
+        &quot;top_hub_pathways&quot;: rank(G, &quot;pathway&quot;, &quot;betweenness&quot;),
+        &quot;top_hub_targets_topology&quot;: rank(G_full, &quot;target&quot;, &quot;betweenness&quot;)[:20],
+    }
+    json.dump(centrality, open(os.path.join(DATA, &quot;network_centrality.json&quot;), &quot;w&quot;),
+              ensure_ascii=False, indent=2)
+
+    # === 輸出 2:Cytoscape.js elements(可匯入桌面 Cytoscape / py4cytoscape）===
+    cy_nodes = [{&quot;data&quot;: {&quot;id&quot;: n, &quot;label&quot;: d[&quot;label&quot;], &quot;kind&quot;: d[&quot;kind&quot;],
+                          &quot;axis&quot;: d[&quot;axis&quot;], &quot;axis_label&quot;: AXIS_LABEL[d[&quot;axis&quot;]],
+                          &quot;betweenness&quot;: d[&quot;betweenness&quot;], &quot;degree_cent&quot;: d[&quot;degree_cent&quot;],
+                          &quot;degree_raw&quot;: d[&quot;degree_raw&quot;],
+                          **({k: d[k] for k in (&quot;full_name&quot;, &quot;coverage&quot;, &quot;n_targets&quot;) if k in d}
+                             if d[&quot;kind&quot;] == &quot;pathway&quot;
+                             else {&quot;cross_axis&quot;: d.get(&quot;cross_axis&quot;),
+                                   **{k: d[k] for k in (&quot;score&quot;, &quot;n_pathways&quot;, &quot;ot_score&quot;) if d.get(k) is not None}})},
+                 &quot;position&quot;: {&quot;x&quot;: sx(pos[n][0]), &quot;y&quot;: sy(pos[n][1])}}
+                for n, d in G.nodes(data=True)]
+    cy_edges = [{&quot;data&quot;: {&quot;id&quot;: f&quot;e{i}&quot;, &quot;source&quot;: u, &quot;target&quot;: v, &quot;weight&quot;: d[&quot;weight&quot;]}}
+                for i, (u, v, d) in enumerate(G.edges(data=True))]
+    json.dump({&quot;elements&quot;: {&quot;nodes&quot;: cy_nodes, &quot;edges&quot;: cy_edges}},
+              open(os.path.join(DATA, &quot;pathway_network_cytoscape.json&quot;), &quot;w&quot;),
+              ensure_ascii=False, indent=2)
+
+    # === 輸出 3:Artifact 內嵌 viz 資料 ===
+    max_btw_t = max((d[&quot;betweenness&quot;] for n, d in G.nodes(data=True) if d[&quot;kind&quot;] == &quot;target&quot;), default=1) or 1
+    max_btw_p = max((d[&quot;betweenness&quot;] for n, d in G.nodes(data=True) if d[&quot;kind&quot;] == &quot;pathway&quot;), default=1) or 1
+    viz_nodes = []
+    for n, d in G.nodes(data=True):
+        base = 14 if d[&quot;kind&quot;] == &quot;target&quot; else 26
+        scale = (d[&quot;betweenness&quot;] / (max_btw_t if d[&quot;kind&quot;] == &quot;target&quot; else max_btw_p))
+        # 跨軸橋接靶點用專屬金色(它們是連接不同軸的關鍵,不該被塞進單一軸)
+        color = &quot;#d4a017&quot; if (d[&quot;kind&quot;] == &quot;target&quot; and d.get(&quot;cross_axis&quot;)) else AXIS_COLOR[d[&quot;axis&quot;]]
+        viz_nodes.append({
+            &quot;id&quot;: n, &quot;label&quot;: d[&quot;label&quot;], &quot;kind&quot;: d[&quot;kind&quot;], &quot;axis&quot;: d[&quot;axis&quot;],
+            &quot;axisLabel&quot;: AXIS_LABEL[d[&quot;axis&quot;]], &quot;color&quot;: color,
+            &quot;x&quot;: sx(pos[n][0]), &quot;y&quot;: sy(pos[n][1]),
+            &quot;r&quot;: round(base + scale * (34 if d[&quot;kind&quot;] == &quot;pathway&quot; else 22), 1),
+            &quot;btw&quot;: d[&quot;betweenness&quot;], &quot;deg&quot;: d[&quot;degree_raw&quot;], &quot;degCent&quot;: d[&quot;degree_cent&quot;],
+            &quot;score&quot;: d.get(&quot;score&quot;), &quot;nPath&quot;: d.get(&quot;n_pathways&quot;),
+            &quot;ot&quot;: d.get(&quot;ot_score&quot;), &quot;crossAxis&quot;: bool(d.get(&quot;cross_axis&quot;)),
+            &quot;fullName&quot;: d.get(&quot;full_name&quot;), &quot;coverage&quot;: d.get(&quot;coverage&quot;),
+        })
+    viz = {&quot;nodes&quot;: viz_nodes,
+           &quot;edges&quot;: [{&quot;s&quot;: u, &quot;t&quot;: v, &quot;w&quot;: d[&quot;weight&quot;]} for u, v, d in G.edges(data=True)],
+           &quot;axisLabel&quot;: AXIS_LABEL, &quot;axisColor&quot;: AXIS_COLOR, &quot;W&quot;: W, &quot;H&quot;: H}
+    json.dump(viz, open(os.path.join(DATA, &quot;pathway_network_viz.json&quot;), &quot;w&quot;),
+              ensure_ascii=False, indent=2)
+
+    # --- 終端摘要 ---
+    print(f&quot;\n[顯示網路] {G.number_of_nodes()} 節點 / {G.number_of_edges()} 邊&quot;)
+    print(&quot;\n=== Top 12 AD 相關橋接靶點(證據過濾後 betweenness,★=跨軸橋接)===&quot;)
+    print(f&quot;{'靶點':&lt;10}{'軸':&lt;16}{'betw':&gt;8}{'跨通路':&gt;7}{'分數':&gt;8}  跨軸&quot;)
+    for r in centrality[&quot;top_hub_targets_ad&quot;][:12]:
+        star = &quot;★&quot; if r.get(&quot;cross_axis&quot;) else &quot;&quot;
+        print(f&quot;{r['label']:&lt;10}{AXIS_LABEL[r['axis']]:&lt;14}{r['betweenness']:&gt;8.4f}&quot;
+              f&quot;{r['n_pathways']:&gt;7}{(r['score'] or 0):&gt;8.3f}   {star}&quot;)
+    print(&quot;\n=== Top 6 樞紐 pathway(betweenness)===&quot;)
+    for r in centrality[&quot;top_hub_pathways&quot;][:6]:
+        print(f&quot;{r['label']:&lt;22}{AXIS_LABEL[r['axis']]:&lt;14}{r['betweenness']:&gt;8.4f}  deg={r['degree_raw']}&quot;)
+    print(&quot;\n[對照] 完整拓撲 Top5(泛用骨架,勿當靶點):&quot;,
+          &quot;, &quot;.join(r[&quot;label&quot;] for r in centrality[&quot;top_hub_targets_topology&quot;][:5]))
+    print(f&quot;\n[輸出] data/network_centrality.json / pathway_network_cytoscape.json / pathway_network_viz.json&quot;)
+
+
+if __name__ == &quot;__main__&quot;:
+    main()
+</pre></main>
+
+</body>
+</html>

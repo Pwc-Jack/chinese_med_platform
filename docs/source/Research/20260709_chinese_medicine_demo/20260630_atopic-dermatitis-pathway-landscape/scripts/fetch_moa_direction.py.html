@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>fetch_moa_direction.py</title>
+<style>:root{--brand:#d04a02;--bg:#f5f4f2;--surface:#fff;--surface-2:#faf9f8;--border:#e8e6e3;
+  --border-strong:#d1cecb;--neutral-bg:#f0efed;--text:#2d2d2d;--text-2:#545454;--text-3:#8c8c8c;
+  --mono:"SF Mono","JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);line-height:1.6;
+  font-family:"Inter","PingFang TC","Microsoft JhengHei","Noto Sans TC",system-ui,sans-serif}
+header{background:var(--surface);border-bottom:1px solid var(--border);padding:14px 24px;
+  display:flex;align-items:center;gap:16px;flex-wrap:wrap;position:sticky;top:0;z-index:5}
+.tag{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--text-3)}
+h1.fname{margin:2px 0 0;font-size:17px;font-weight:650;word-break:break-all}
+.path{font-size:12px;color:var(--text-3);word-break:break-all;margin-top:3px}
+.spacer{margin-left:auto}
+a.btn,button.btn{display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:7px;
+  background:var(--brand);color:#fff;text-decoration:none;font-size:13px;font-weight:550;
+  white-space:nowrap;border:none;cursor:pointer;font-family:inherit}
+.seg{display:flex;border:1px solid var(--border-strong);border-radius:7px;overflow:hidden}
+.seg button{background:var(--surface);color:var(--text-2);border:none;padding:7px 14px;
+  font-size:13px;font-family:inherit;cursor:pointer}
+.seg button+button{border-left:1px solid var(--border)}
+.seg button.on{background:var(--brand);color:#fff}
+main{padding:28px 24px 64px;max-width:960px;margin:0 auto}
+.note{background:#fdf2e0;border:1px solid #f3d9a8;color:#8a5a00;border-radius:8px;
+  padding:11px 15px;font-size:13px;margin-bottom:18px}
+
+/* 原始碼檢視 */
+pre.raw{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:20px;
+  overflow-x:auto;font-size:12.5px;line-height:1.65;white-space:pre-wrap;word-break:break-word;
+  font-family:var(--mono)}
+
+/* 閱讀檢視（比照 app 的 .md-body） */
+.md-body{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:32px 36px}
+.md-body>:first-child{margin-top:0}
+.md-body h1{font-size:23px;margin:22px 0 10px}
+.md-body h2{font-size:18px;margin:22px 0 8px;padding-bottom:6px;border-bottom:1px solid var(--border)}
+.md-body h3{font-size:15.5px;margin:18px 0 6px}
+.md-body h4,.md-body h5,.md-body h6{font-size:14px;margin:14px 0 4px}
+.md-body p{margin:0 0 11px;color:var(--text-2)}
+.md-body ul,.md-body ol{margin:8px 0 12px;padding-left:24px;color:var(--text-2)}
+.md-body li{margin:4px 0}
+.md-body blockquote{border-left:3px solid var(--border-strong);margin:12px 0;padding:8px 16px;
+  color:var(--text-3);background:var(--surface-2);border-radius:0 8px 8px 0}
+.md-body hr{border:none;border-top:1px solid var(--border);margin:22px 0}
+.md-body a{color:var(--brand);text-decoration:underline}
+.md-body code{font-family:var(--mono);font-size:.88em;background:var(--neutral-bg);
+  padding:1px 5px;border-radius:4px}
+.md-body pre.code-block{background:#0f1729;color:#e6edf7;padding:14px 16px;border-radius:8px;
+  overflow:auto;font-family:var(--mono);font-size:12px;margin:12px 0;line-height:1.6}
+.md-body pre.code-block code{background:none;padding:0;color:inherit}
+.md-body .table-wrap{overflow-x:auto;margin:12px 0}
+.md-body table.tbl{width:100%;border-collapse:collapse;font-size:13px}
+.md-body table.tbl th,.md-body table.tbl td{border:1px solid var(--border);padding:7px 11px;
+  text-align:left;vertical-align:top}
+.md-body table.tbl th{background:var(--surface-2);font-weight:600;white-space:nowrap}
+.md-body table.tbl tr:nth-child(even) td{background:#fcfcfb}
+
+/* 兩種檢視切換 */
+body:not(.raw-mode) #raw{display:none}
+body.raw-mode #read{display:none}
+
+ul.files{list-style:none;padding:0;margin:0;background:var(--surface);
+  border:1px solid var(--border);border-radius:10px;overflow:hidden}
+ul.files li{border-bottom:1px solid var(--border)}
+ul.files li:last-child{border-bottom:none}
+ul.files a{display:flex;gap:12px;padding:11px 18px;text-decoration:none;color:var(--text);font-size:13.5px}
+ul.files a:hover{background:var(--bg)}
+ul.files .sz{margin-left:auto;color:var(--text-3);font-size:12px}</style>
+</head>
+<body>
+<header><div>
+      <div class="tag">來源檔案 · 4.4 KB</div>
+      <h1 class="fname">fetch_moa_direction.py</h1>
+      <div class="path">Research/20260709_chinese_medicine_demo/20260630_atopic-dermatitis-pathway-landscape/scripts</div>
+    </div><div class="spacer"></div><a class="btn" href="fetch_moa_direction.py" download>下載原始檔</a></header>
+<main><pre class="raw">#!/usr/bin/env python3
+&quot;&quot;&quot;
+L6 補丁 — 靶點方向性 (MoA direction: activate vs inhibit)
+堵住 ranking 最大漏洞:排出重要靶點卻不知該 agonize 還是 antagonize。
+
+方向性來源 (依可靠度):
+  1. ChEMBL action_type — 已有藥的靶點,直接讀 INHIBITOR/AGONIST/... (最可靠)
+  2. 無藥白地靶點 — 無藥物可參照,標 &quot;unknown (待實驗/MR 確認)&quot;;
+     這是誠實反映:白地靶點沒有方向硬證據,正是它&quot;白地&quot;的一部分。
+     附生物學提示 (受體/配體/激酶類別) 供人工判讀,但不偽造確定性。
+可重跑:python3 fetch_moa_direction.py
+&quot;&quot;&quot;
+import requests, json, os, time
+from collections import Counter
+
+OUT_DIR = os.path.join(os.path.dirname(__file__), &quot;..&quot;, &quot;data&quot;)
+CHEMBL = &quot;https://www.ebi.ac.uk/chembl/api/data&quot;
+
+def chembl_action_types(tid):
+    &quot;&quot;&quot;回傳該靶點所有藥物的 action_type 分布。&quot;&quot;&quot;
+    r = requests.get(f&quot;{CHEMBL}/mechanism&quot;,
+        params={&quot;target_chembl_id&quot;: tid, &quot;format&quot;: &quot;json&quot;, &quot;limit&quot;: 200}, timeout=90)
+    r.raise_for_status()
+    ms = r.json().get(&quot;mechanisms&quot;, [])
+    at = Counter(m.get(&quot;action_type&quot;) for m in ms if m.get(&quot;action_type&quot;))
+    return dict(at)
+
+def infer_direction(action_types):
+    &quot;&quot;&quot;從 action_type 分布推 activate / inhibit / mixed。&quot;&quot;&quot;
+    if not action_types:
+        return None
+    activating = {&quot;AGONIST&quot;, &quot;PARTIAL AGONIST&quot;, &quot;POSITIVE ALLOSTERIC MODULATOR&quot;,
+                  &quot;ACTIVATOR&quot;, &quot;POSITIVE MODULATOR&quot;, &quot;OPENER&quot;}
+    inhibiting = {&quot;INHIBITOR&quot;, &quot;ANTAGONIST&quot;, &quot;NEGATIVE ALLOSTERIC MODULATOR&quot;,
+                  &quot;BLOCKER&quot;, &quot;NEGATIVE MODULATOR&quot;, &quot;DEGRADER&quot;, &quot;INVERSE AGONIST&quot;}
+    act = sum(v for k, v in action_types.items() if k in activating)
+    inh = sum(v for k, v in action_types.items() if k in inhibiting)
+    if inh and not act:
+        return &quot;inhibit&quot;
+    if act and not inh:
+        return &quot;activate&quot;
+    if act and inh:
+        return &quot;mixed&quot;
+    return &quot;other&quot;
+
+def biology_hint(name):
+    &quot;&quot;&quot;給無藥靶點的生物學提示(不偽造方向,只提示類別)。&quot;&quot;&quot;
+    n = name.lower()
+    if &quot;receptor&quot; in n:
+        return &quot;受體:AD 多為過度發炎 → 通常需 antagonize/block(待確認)&quot;
+    if &quot;kinase&quot; in n:
+        return &quot;激酶:通常 inhibit(待確認)&quot;
+    if &quot;interleukin&quot; in n and &quot;receptor&quot; not in n:
+        return &quot;細胞激素配體:通常中和/neutralize(待確認)&quot;
+    if &quot;filaggrin&quot; in n or &quot;keratin&quot; in n:
+        return &quot;屏障結構蛋白:方向是『恢復/補充』非抑制,非傳統 agonist/antagonist&quot;
+    return &quot;無藥可參照 → 方向待實驗/孟德爾隨機化確認&quot;
+
+def main():
+    comp = json.load(open(os.path.join(OUT_DIR, &quot;competitive_batch4.json&quot;)))[&quot;competitive&quot;]
+    ot = {t[&quot;symbol&quot;]: t for t in json.load(open(os.path.join(OUT_DIR, &quot;opentargets_targets.json&quot;)))[&quot;targets&quot;]}
+
+    result = {}
+    from_drug, from_hint = 0, 0
+    for sym, c in comp.items():
+        tid = c.get(&quot;chembl_id&quot;)
+        name = ot.get(sym, {}).get(&quot;name&quot;, &quot;&quot;)
+        entry = {&quot;symbol&quot;: sym, &quot;name&quot;: name}
+        ats = chembl_action_types(tid) if tid else {}
+        direction = infer_direction(ats)
+        if direction:
+            entry[&quot;direction&quot;] = direction
+            entry[&quot;source&quot;] = &quot;ChEMBL action_type&quot;
+            entry[&quot;action_types&quot;] = ats
+            from_drug += 1
+        else:
+            entry[&quot;direction&quot;] = &quot;unknown&quot;
+            entry[&quot;source&quot;] = &quot;no drug — 待實驗/MR&quot;
+            entry[&quot;biology_hint&quot;] = biology_hint(name)
+            from_hint += 1
+        result[sym] = entry
+        time.sleep(0.12)
+
+    path = os.path.join(OUT_DIR, &quot;moa_direction.json&quot;)
+    with open(path, &quot;w&quot;) as f:
+        json.dump(result, f, indent=2, ensure_ascii=False)
+
+    # 摘要
+    print(f&quot;方向性補完:{len(result)} 靶點 | 來自藥物 {from_drug} | 無藥待確認 {from_hint}&quot;)
+    print(&quot;\n=== 白地靶點的方向性(最關鍵:這些沒藥,方向是真缺口)===&quot;)
+    whitespace = [&quot;IL7R&quot;, &quot;IL6R&quot;, &quot;IL2RA&quot;, &quot;IL18R1&quot;, &quot;FLG&quot;, &quot;OVOL1&quot;, &quot;CYP24A1&quot;]
+    for s in whitespace:
+        if s in result:
+            e = result[s]
+            print(f&quot;  {s:8s} {e['direction']:10s} | {e.get('biology_hint', e['source'])}&quot;)
+    print(&quot;\n=== 已驗證靶點方向(對照,應與已知藥一致)===&quot;)
+    for s in [&quot;JAK1&quot;, &quot;IL13&quot;, &quot;IL4R&quot;, &quot;IL31RA&quot;, &quot;TYK2&quot;, &quot;HRH1&quot;, &quot;AHR&quot;]:
+        if s in result:
+            e = result[s]
+            print(f&quot;  {s:8s} {e['direction']:10s} | {e.get('action_types', {})}&quot;)
+    print(f&quot;\nSaved → {path}&quot;)
+
+if __name__ == &quot;__main__&quot;:
+    main()
+</pre></main>
+
+</body>
+</html>

@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>fetch_opentargets.py</title>
+<style>:root{--brand:#d04a02;--bg:#f5f4f2;--surface:#fff;--surface-2:#faf9f8;--border:#e8e6e3;
+  --border-strong:#d1cecb;--neutral-bg:#f0efed;--text:#2d2d2d;--text-2:#545454;--text-3:#8c8c8c;
+  --mono:"SF Mono","JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);line-height:1.6;
+  font-family:"Inter","PingFang TC","Microsoft JhengHei","Noto Sans TC",system-ui,sans-serif}
+header{background:var(--surface);border-bottom:1px solid var(--border);padding:14px 24px;
+  display:flex;align-items:center;gap:16px;flex-wrap:wrap;position:sticky;top:0;z-index:5}
+.tag{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--text-3)}
+h1.fname{margin:2px 0 0;font-size:17px;font-weight:650;word-break:break-all}
+.path{font-size:12px;color:var(--text-3);word-break:break-all;margin-top:3px}
+.spacer{margin-left:auto}
+a.btn,button.btn{display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:7px;
+  background:var(--brand);color:#fff;text-decoration:none;font-size:13px;font-weight:550;
+  white-space:nowrap;border:none;cursor:pointer;font-family:inherit}
+.seg{display:flex;border:1px solid var(--border-strong);border-radius:7px;overflow:hidden}
+.seg button{background:var(--surface);color:var(--text-2);border:none;padding:7px 14px;
+  font-size:13px;font-family:inherit;cursor:pointer}
+.seg button+button{border-left:1px solid var(--border)}
+.seg button.on{background:var(--brand);color:#fff}
+main{padding:28px 24px 64px;max-width:960px;margin:0 auto}
+.note{background:#fdf2e0;border:1px solid #f3d9a8;color:#8a5a00;border-radius:8px;
+  padding:11px 15px;font-size:13px;margin-bottom:18px}
+
+/* 原始碼檢視 */
+pre.raw{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:20px;
+  overflow-x:auto;font-size:12.5px;line-height:1.65;white-space:pre-wrap;word-break:break-word;
+  font-family:var(--mono)}
+
+/* 閱讀檢視（比照 app 的 .md-body） */
+.md-body{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:32px 36px}
+.md-body>:first-child{margin-top:0}
+.md-body h1{font-size:23px;margin:22px 0 10px}
+.md-body h2{font-size:18px;margin:22px 0 8px;padding-bottom:6px;border-bottom:1px solid var(--border)}
+.md-body h3{font-size:15.5px;margin:18px 0 6px}
+.md-body h4,.md-body h5,.md-body h6{font-size:14px;margin:14px 0 4px}
+.md-body p{margin:0 0 11px;color:var(--text-2)}
+.md-body ul,.md-body ol{margin:8px 0 12px;padding-left:24px;color:var(--text-2)}
+.md-body li{margin:4px 0}
+.md-body blockquote{border-left:3px solid var(--border-strong);margin:12px 0;padding:8px 16px;
+  color:var(--text-3);background:var(--surface-2);border-radius:0 8px 8px 0}
+.md-body hr{border:none;border-top:1px solid var(--border);margin:22px 0}
+.md-body a{color:var(--brand);text-decoration:underline}
+.md-body code{font-family:var(--mono);font-size:.88em;background:var(--neutral-bg);
+  padding:1px 5px;border-radius:4px}
+.md-body pre.code-block{background:#0f1729;color:#e6edf7;padding:14px 16px;border-radius:8px;
+  overflow:auto;font-family:var(--mono);font-size:12px;margin:12px 0;line-height:1.6}
+.md-body pre.code-block code{background:none;padding:0;color:inherit}
+.md-body .table-wrap{overflow-x:auto;margin:12px 0}
+.md-body table.tbl{width:100%;border-collapse:collapse;font-size:13px}
+.md-body table.tbl th,.md-body table.tbl td{border:1px solid var(--border);padding:7px 11px;
+  text-align:left;vertical-align:top}
+.md-body table.tbl th{background:var(--surface-2);font-weight:600;white-space:nowrap}
+.md-body table.tbl tr:nth-child(even) td{background:#fcfcfb}
+
+/* 兩種檢視切換 */
+body:not(.raw-mode) #raw{display:none}
+body.raw-mode #read{display:none}
+
+ul.files{list-style:none;padding:0;margin:0;background:var(--surface);
+  border:1px solid var(--border);border-radius:10px;overflow:hidden}
+ul.files li{border-bottom:1px solid var(--border)}
+ul.files li:last-child{border-bottom:none}
+ul.files a{display:flex;gap:12px;padding:11px 18px;text-decoration:none;color:var(--text);font-size:13.5px}
+ul.files a:hover{background:var(--bg)}
+ul.files .sz{margin-left:auto;color:var(--text-3);font-size:12px}</style>
+</head>
+<body>
+<header><div>
+      <div class="tag">來源檔案 · 3.2 KB</div>
+      <h1 class="fname">fetch_opentargets.py</h1>
+      <div class="path">Research/20260709_chinese_medicine_demo/20260714_ad-pathogenesis-batch/scripts</div>
+    </div><div class="spacer"></div><a class="btn" href="fetch_opentargets.py" download>下載原始檔</a></header>
+<main><pre class="raw">#!/usr/bin/env python3
+&quot;&quot;&quot;
+Batch 1 — Open Targets 骨架拉取
+異位性皮膚炎 (atopic eczema) = MONDO_0004980 (現行 Open Targets ID;EFO_0000274 已 obsolete)
+抓全部關聯靶點的 overallScore + datatypeScores,存成 JSON 供後續 ranking 使用。
+
+可重跑:直接 python3 fetch_opentargets.py
+&quot;&quot;&quot;
+import requests, json, time, sys, os
+
+URL = &quot;https://api.platform.opentargets.org/api/v4/graphql&quot;
+DISEASE_ID = &quot;MONDO_0004980&quot;   # atopic eczema / atopic dermatitis
+PAGE_SIZE = 500
+TOP_N = 150                     # 存進 ranking 的數量;全表另存
+OUT_DIR = os.path.join(os.path.dirname(__file__), &quot;..&quot;, &quot;data&quot;)
+
+QUERY = &quot;&quot;&quot;
+query($efoId: String!, $index: Int!, $size: Int!){
+  disease(efoId:$efoId){
+    id name
+    associatedTargets(page:{index:$index,size:$size}){
+      count
+      rows{
+        target{
+          id approvedSymbol approvedName biotype
+          tractability{ label modality value }
+        }
+        score
+        datatypeScores{ id score }
+      }
+    }
+  }
+}
+&quot;&quot;&quot;
+
+def fetch_all():
+    rows, index, total = [], 0, None
+    while True:
+        r = requests.post(URL, json={&quot;query&quot;: QUERY,
+              &quot;variables&quot;: {&quot;efoId&quot;: DISEASE_ID, &quot;index&quot;: index, &quot;size&quot;: PAGE_SIZE}}, timeout=90)
+        r.raise_for_status()
+        d = r.json()[&quot;data&quot;][&quot;disease&quot;]
+        if total is None:
+            total = d[&quot;associatedTargets&quot;][&quot;count&quot;]
+            print(f&quot;Disease: {d['id']} {d['name']} | total associated targets = {total}&quot;)
+        batch = d[&quot;associatedTargets&quot;][&quot;rows&quot;]
+        rows.extend(batch)
+        print(f&quot;  page {index}: +{len(batch)} (cum {len(rows)}/{total})&quot;)
+        if len(rows) &gt;= total or not batch:
+            break
+        index += 1
+        time.sleep(0.3)
+    return total, rows
+
+def flatten(row):
+    t = row[&quot;target&quot;]
+    dts = {x[&quot;id&quot;]: round(x[&quot;score&quot;], 4) for x in row[&quot;datatypeScores&quot;]}
+    # tractability: 取 small molecule / antibody 的最高 bucket 證據
+    tract = {}
+    for tr in (t.get(&quot;tractability&quot;) or []):
+        if tr.get(&quot;value&quot;):
+            tract.setdefault(tr[&quot;modality&quot;], []).append(tr[&quot;label&quot;])
+    return {
+        &quot;ensembl_id&quot;: t[&quot;id&quot;],
+        &quot;symbol&quot;: t[&quot;approvedSymbol&quot;],
+        &quot;name&quot;: t[&quot;approvedName&quot;],
+        &quot;biotype&quot;: t.get(&quot;biotype&quot;),
+        &quot;overall_score&quot;: round(row[&quot;score&quot;], 4),
+        &quot;datatype_scores&quot;: dts,
+        &quot;tractability&quot;: tract,
+    }
+
+if __name__ == &quot;__main__&quot;:
+    os.makedirs(OUT_DIR, exist_ok=True)
+    total, rows = fetch_all()
+    flat = [flatten(r) for r in rows]
+    flat.sort(key=lambda x: x[&quot;overall_score&quot;], reverse=True)
+
+    # 全表
+    full_path = os.path.join(OUT_DIR, &quot;opentargets_targets_full.json&quot;)
+    with open(full_path, &quot;w&quot;) as f:
+        json.dump({&quot;disease_id&quot;: DISEASE_ID, &quot;disease_name&quot;: &quot;atopic eczema&quot;,
+                   &quot;total&quot;: total, &quot;targets&quot;: flat}, f, indent=2, ensure_ascii=False)
+    # top-N
+    top_path = os.path.join(OUT_DIR, &quot;opentargets_targets.json&quot;)
+    with open(top_path, &quot;w&quot;) as f:
+        json.dump({&quot;disease_id&quot;: DISEASE_ID, &quot;disease_name&quot;: &quot;atopic eczema&quot;,
+                   &quot;total&quot;: total, &quot;top_n&quot;: TOP_N, &quot;targets&quot;: flat[:TOP_N]},
+                  f, indent=2, ensure_ascii=False)
+    print(f&quot;\nSaved {len(flat)} targets → {full_path}&quot;)
+    print(f&quot;Saved top {TOP_N} → {top_path}&quot;)
+</pre></main>
+
+</body>
+</html>

@@ -1,0 +1,796 @@
+{
+  "batch": 3,
+  "run": "A",
+  "session_id": "20260714_ad-pathogenesis-batch",
+  "date": "2026-07-14",
+  "sources": {
+    "reactome_barrier": {
+      "status": "success",
+      "api": "reactome.org/ContentService"
+    },
+    "string": {
+      "status": "success",
+      "api": "string-db.org/api",
+      "params": "top 120 OT targets, required_score>=700"
+    },
+    "gwas_catalog": {
+      "status": "success",
+      "api": "ebi.ac.uk/gwas/api/search/downloads",
+      "n_associations": 2201
+    }
+  },
+  "reactome_barrier": {
+    "R-HSA-6809371": {
+      "name": "Formation of the cornified envelope",
+      "total_genes": 129,
+      "ad_targets": [
+        {
+          "symbol": "FLG",
+          "overall_score": 0.8149
+        },
+        {
+          "symbol": "DSC1",
+          "overall_score": 0.3673
+        },
+        {
+          "symbol": "LCE5A",
+          "overall_score": 0.2562
+        },
+        {
+          "symbol": "KRT24",
+          "overall_score": 0.161
+        },
+        {
+          "symbol": "SPRR2D",
+          "overall_score": 0.1293
+        },
+        {
+          "symbol": "LCE3A",
+          "overall_score": 0.1045
+        },
+        {
+          "symbol": "SPRR1B",
+          "overall_score": 0.0987
+        },
+        {
+          "symbol": "DSP",
+          "overall_score": 0.0929
+        },
+        {
+          "symbol": "IVL",
+          "overall_score": 0.0861
+        },
+        {
+          "symbol": "RPTN",
+          "overall_score": 0.0837
+        },
+        {
+          "symbol": "LELP1",
+          "overall_score": 0.0803
+        },
+        {
+          "symbol": "LORICRIN",
+          "overall_score": 0.0606
+        },
+        {
+          "symbol": "DSC3",
+          "overall_score": 0.0565
+        },
+        {
+          "symbol": "KRT2",
+          "overall_score": 0.0558
+        },
+        {
+          "symbol": "DSG4",
+          "overall_score": 0.053
+        },
+        {
+          "symbol": "SPRR2G",
+          "overall_score": 0.0501
+        },
+        {
+          "symbol": "CDSN",
+          "overall_score": 0.0497
+        },
+        {
+          "symbol": "LCE1C",
+          "overall_score": 0.0487
+        },
+        {
+          "symbol": "SPINK5",
+          "overall_score": 0.0474
+        },
+        {
+          "symbol": "DSG3",
+          "overall_score": 0.0469
+        },
+        {
+          "symbol": "PKP3",
+          "overall_score": 0.0434
+        },
+        {
+          "symbol": "KRT14",
+          "overall_score": 0.0433
+        },
+        {
+          "symbol": "KRT4",
+          "overall_score": 0.0425
+        },
+        {
+          "symbol": "DSG1",
+          "overall_score": 0.0424
+        },
+        {
+          "symbol": "SPRR2B",
+          "overall_score": 0.0419
+        },
+        {
+          "symbol": "KRT76",
+          "overall_score": 0.0415
+        },
+        {
+          "symbol": "KRT9",
+          "overall_score": 0.041
+        },
+        {
+          "symbol": "DSC2",
+          "overall_score": 0.04
+        },
+        {
+          "symbol": "LCE3E",
+          "overall_score": 0.0381
+        },
+        {
+          "symbol": "LCE1D",
+          "overall_score": 0.0378
+        },
+        {
+          "symbol": "LCE1A",
+          "overall_score": 0.0373
+        },
+        {
+          "symbol": "KRT10",
+          "overall_score": 0.0355
+        },
+        {
+          "symbol": "LCE1B",
+          "overall_score": 0.0326
+        },
+        {
+          "symbol": "SPRR2A",
+          "overall_score": 0.0318
+        },
+        {
+          "symbol": "LCE3B",
+          "overall_score": 0.0275
+        },
+        {
+          "symbol": "LCE4A",
+          "overall_score": 0.0269
+        },
+        {
+          "symbol": "SPRR3",
+          "overall_score": 0.0257
+        },
+        {
+          "symbol": "LCE1E",
+          "overall_score": 0.0255
+        },
+        {
+          "symbol": "LCE3D",
+          "overall_score": 0.0233
+        },
+        {
+          "symbol": "CSTA",
+          "overall_score": 0.0196
+        },
+        {
+          "symbol": "LCE2B",
+          "overall_score": 0.0187
+        },
+        {
+          "symbol": "KRT16",
+          "overall_score": 0.0156
+        },
+        {
+          "symbol": "PI3",
+          "overall_score": 0.0154
+        },
+        {
+          "symbol": "KLK5",
+          "overall_score": 0.0154
+        },
+        {
+          "symbol": "CASP14",
+          "overall_score": 0.0133
+        },
+        {
+          "symbol": "KRT6A",
+          "overall_score": 0.0095
+        },
+        {
+          "symbol": "KRT1",
+          "overall_score": 0.0094
+        },
+        {
+          "symbol": "KLK12",
+          "overall_score": 0.0092
+        },
+        {
+          "symbol": "KRT17",
+          "overall_score": 0.0084
+        },
+        {
+          "symbol": "TGM1",
+          "overall_score": 0.0084
+        },
+        {
+          "symbol": "PKP2",
+          "overall_score": 0.0084
+        },
+        {
+          "symbol": "LCE3C",
+          "overall_score": 0.0074
+        },
+        {
+          "symbol": "TCHH",
+          "overall_score": 0.0074
+        },
+        {
+          "symbol": "KRT19",
+          "overall_score": 0.0074
+        },
+        {
+          "symbol": "KRT23",
+          "overall_score": 0.0067
+        },
+        {
+          "symbol": "KRT77",
+          "overall_score": 0.0064
+        },
+        {
+          "symbol": "KLK14",
+          "overall_score": 0.0052
+        },
+        {
+          "symbol": "FURIN",
+          "overall_score": 0.0046
+        },
+        {
+          "symbol": "KRT75",
+          "overall_score": 0.0044
+        },
+        {
+          "symbol": "PRSS8",
+          "overall_score": 0.0043
+        },
+        {
+          "symbol": "KRT5",
+          "overall_score": 0.0039
+        },
+        {
+          "symbol": "KRT80",
+          "overall_score": 0.0036
+        },
+        {
+          "symbol": "CAPN1",
+          "overall_score": 0.0034
+        },
+        {
+          "symbol": "EVPL",
+          "overall_score": 0.003
+        },
+        {
+          "symbol": "KRT79",
+          "overall_score": 0.0029
+        },
+        {
+          "symbol": "KLK8",
+          "overall_score": 0.0028
+        },
+        {
+          "symbol": "SPINK6",
+          "overall_score": 0.0028
+        },
+        {
+          "symbol": "KLK13",
+          "overall_score": 0.0028
+        },
+        {
+          "symbol": "KRT15",
+          "overall_score": 0.0027
+        },
+        {
+          "symbol": "KRT33A",
+          "overall_score": 0.0025
+        },
+        {
+          "symbol": "KRT34",
+          "overall_score": 0.0023
+        },
+        {
+          "symbol": "KRT31",
+          "overall_score": 0.0023
+        },
+        {
+          "symbol": "ST14",
+          "overall_score": 0.0022
+        },
+        {
+          "symbol": "PPL",
+          "overall_score": 0.0015
+        },
+        {
+          "symbol": "KRT72",
+          "overall_score": 0.0015
+        },
+        {
+          "symbol": "SPINK9",
+          "overall_score": 0.0015
+        },
+        {
+          "symbol": "KRT86",
+          "overall_score": 0.0013
+        },
+        {
+          "symbol": "KRT33B",
+          "overall_score": 0.0011
+        }
+      ]
+    },
+    "R-HSA-6805567": {
+      "name": "Keratinization",
+      "total_genes": 217,
+      "ad_targets": [
+        {
+          "symbol": "FLG",
+          "overall_score": 0.8149
+        },
+        {
+          "symbol": "DSC1",
+          "overall_score": 0.3673
+        },
+        {
+          "symbol": "LCE5A",
+          "overall_score": 0.2562
+        },
+        {
+          "symbol": "KRT24",
+          "overall_score": 0.161
+        },
+        {
+          "symbol": "SPRR2D",
+          "overall_score": 0.1293
+        },
+        {
+          "symbol": "LCE3A",
+          "overall_score": 0.1045
+        },
+        {
+          "symbol": "SPRR1B",
+          "overall_score": 0.0987
+        },
+        {
+          "symbol": "DSP",
+          "overall_score": 0.0929
+        },
+        {
+          "symbol": "IVL",
+          "overall_score": 0.0861
+        },
+        {
+          "symbol": "RPTN",
+          "overall_score": 0.0837
+        },
+        {
+          "symbol": "LELP1",
+          "overall_score": 0.0803
+        },
+        {
+          "symbol": "LORICRIN",
+          "overall_score": 0.0606
+        },
+        {
+          "symbol": "DSC3",
+          "overall_score": 0.0565
+        },
+        {
+          "symbol": "KRT2",
+          "overall_score": 0.0558
+        },
+        {
+          "symbol": "DSG4",
+          "overall_score": 0.053
+        },
+        {
+          "symbol": "SPRR2G",
+          "overall_score": 0.0501
+        },
+        {
+          "symbol": "CDSN",
+          "overall_score": 0.0497
+        },
+        {
+          "symbol": "LCE1C",
+          "overall_score": 0.0487
+        },
+        {
+          "symbol": "SPINK5",
+          "overall_score": 0.0474
+        },
+        {
+          "symbol": "DSG3",
+          "overall_score": 0.0469
+        },
+        {
+          "symbol": "PKP3",
+          "overall_score": 0.0434
+        },
+        {
+          "symbol": "KRT14",
+          "overall_score": 0.0433
+        },
+        {
+          "symbol": "KRT4",
+          "overall_score": 0.0425
+        },
+        {
+          "symbol": "DSG1",
+          "overall_score": 0.0424
+        },
+        {
+          "symbol": "SPRR2B",
+          "overall_score": 0.0419
+        },
+        {
+          "symbol": "KRT76",
+          "overall_score": 0.0415
+        },
+        {
+          "symbol": "KRT9",
+          "overall_score": 0.041
+        },
+        {
+          "symbol": "DSC2",
+          "overall_score": 0.04
+        },
+        {
+          "symbol": "LCE3E",
+          "overall_score": 0.0381
+        },
+        {
+          "symbol": "LCE1D",
+          "overall_score": 0.0378
+        },
+        {
+          "symbol": "LCE1A",
+          "overall_score": 0.0373
+        },
+        {
+          "symbol": "KRT10",
+          "overall_score": 0.0355
+        },
+        {
+          "symbol": "LCE1B",
+          "overall_score": 0.0326
+        },
+        {
+          "symbol": "SPRR2A",
+          "overall_score": 0.0318
+        },
+        {
+          "symbol": "LCE3B",
+          "overall_score": 0.0275
+        },
+        {
+          "symbol": "LCE4A",
+          "overall_score": 0.0269
+        },
+        {
+          "symbol": "SPRR3",
+          "overall_score": 0.0257
+        },
+        {
+          "symbol": "LCE1E",
+          "overall_score": 0.0255
+        },
+        {
+          "symbol": "LCE3D",
+          "overall_score": 0.0233
+        },
+        {
+          "symbol": "CSTA",
+          "overall_score": 0.0196
+        },
+        {
+          "symbol": "LCE2B",
+          "overall_score": 0.0187
+        },
+        {
+          "symbol": "KRT16",
+          "overall_score": 0.0156
+        },
+        {
+          "symbol": "PI3",
+          "overall_score": 0.0154
+        },
+        {
+          "symbol": "KLK5",
+          "overall_score": 0.0154
+        },
+        {
+          "symbol": "CASP14",
+          "overall_score": 0.0133
+        },
+        {
+          "symbol": "KRT6A",
+          "overall_score": 0.0095
+        },
+        {
+          "symbol": "KRT1",
+          "overall_score": 0.0094
+        },
+        {
+          "symbol": "KLK12",
+          "overall_score": 0.0092
+        },
+        {
+          "symbol": "KRT17",
+          "overall_score": 0.0084
+        },
+        {
+          "symbol": "TGM1",
+          "overall_score": 0.0084
+        },
+        {
+          "symbol": "PKP2",
+          "overall_score": 0.0084
+        },
+        {
+          "symbol": "LCE3C",
+          "overall_score": 0.0074
+        },
+        {
+          "symbol": "TCHH",
+          "overall_score": 0.0074
+        },
+        {
+          "symbol": "KRT19",
+          "overall_score": 0.0074
+        },
+        {
+          "symbol": "KRT23",
+          "overall_score": 0.0067
+        },
+        {
+          "symbol": "KRT77",
+          "overall_score": 0.0064
+        },
+        {
+          "symbol": "KLK14",
+          "overall_score": 0.0052
+        },
+        {
+          "symbol": "KRTAP2-2",
+          "overall_score": 0.005
+        },
+        {
+          "symbol": "FURIN",
+          "overall_score": 0.0046
+        },
+        {
+          "symbol": "KRT75",
+          "overall_score": 0.0044
+        },
+        {
+          "symbol": "PRSS8",
+          "overall_score": 0.0043
+        },
+        {
+          "symbol": "KRT5",
+          "overall_score": 0.0039
+        },
+        {
+          "symbol": "KRTAP4-9",
+          "overall_score": 0.0037
+        },
+        {
+          "symbol": "KRTAP3-3",
+          "overall_score": 0.0036
+        },
+        {
+          "symbol": "KRT80",
+          "overall_score": 0.0036
+        },
+        {
+          "symbol": "CAPN1",
+          "overall_score": 0.0034
+        },
+        {
+          "symbol": "KRTAP4-7",
+          "overall_score": 0.0034
+        },
+        {
+          "symbol": "KRTAP4-1",
+          "overall_score": 0.0033
+        },
+        {
+          "symbol": "KRTAP4-3",
+          "overall_score": 0.0031
+        },
+        {
+          "symbol": "EVPL",
+          "overall_score": 0.003
+        },
+        {
+          "symbol": "KRTAP1-1",
+          "overall_score": 0.0029
+        },
+        {
+          "symbol": "KRT79",
+          "overall_score": 0.0029
+        },
+        {
+          "symbol": "KLK8",
+          "overall_score": 0.0028
+        },
+        {
+          "symbol": "SPINK6",
+          "overall_score": 0.0028
+        },
+        {
+          "symbol": "KLK13",
+          "overall_score": 0.0028
+        },
+        {
+          "symbol": "KRTAP2-4",
+          "overall_score": 0.0027
+        },
+        {
+          "symbol": "KRTAP19-1",
+          "overall_score": 0.0027
+        },
+        {
+          "symbol": "KRT15",
+          "overall_score": 0.0027
+        },
+        {
+          "symbol": "KRTAP9-3",
+          "overall_score": 0.0026
+        },
+        {
+          "symbol": "KRT33A",
+          "overall_score": 0.0025
+        },
+        {
+          "symbol": "KRTAP3-1",
+          "overall_score": 0.0024
+        },
+        {
+          "symbol": "KRTAP1-5",
+          "overall_score": 0.0024
+        },
+        {
+          "symbol": "KRT34",
+          "overall_score": 0.0023
+        },
+        {
+          "symbol": "KRT31",
+          "overall_score": 0.0023
+        },
+        {
+          "symbol": "ST14",
+          "overall_score": 0.0022
+        },
+        {
+          "symbol": "KRTAP9-9",
+          "overall_score": 0.0021
+        },
+        {
+          "symbol": "KRTAP4-2",
+          "overall_score": 0.0021
+        },
+        {
+          "symbol": "KRTAP9-4",
+          "overall_score": 0.002
+        },
+        {
+          "symbol": "KRTAP4-4",
+          "overall_score": 0.002
+        },
+        {
+          "symbol": "KRTAP3-2",
+          "overall_score": 0.0019
+        },
+        {
+          "symbol": "KRTAP4-8",
+          "overall_score": 0.0017
+        },
+        {
+          "symbol": "KRTAP4-6",
+          "overall_score": 0.0016
+        },
+        {
+          "symbol": "KRTAP17-1",
+          "overall_score": 0.0016
+        },
+        {
+          "symbol": "PPL",
+          "overall_score": 0.0015
+        },
+        {
+          "symbol": "KRT72",
+          "overall_score": 0.0015
+        },
+        {
+          "symbol": "SPINK9",
+          "overall_score": 0.0015
+        },
+        {
+          "symbol": "KRTAP2-1",
+          "overall_score": 0.0014
+        },
+        {
+          "symbol": "KRTAP19-3",
+          "overall_score": 0.0013
+        },
+        {
+          "symbol": "KRT86",
+          "overall_score": 0.0013
+        },
+        {
+          "symbol": "KRT33B",
+          "overall_score": 0.0011
+        }
+      ]
+    }
+  },
+  "string_degree_top20": {
+    "IL2": 19,
+    "IL13": 16,
+    "IL7R": 15,
+    "IL2RA": 15,
+    "JAK1": 14,
+    "IL4R": 13,
+    "TYK2": 12,
+    "IL22": 12,
+    "JAK2": 12,
+    "IL17A": 11,
+    "IL3": 11,
+    "GATA3": 10,
+    "IL6R": 10,
+    "JAK3": 10,
+    "CSF2RB": 8,
+    "RORC": 7,
+    "RXRA": 7,
+    "IRF4": 6,
+    "RXRG": 6,
+    "RARA": 6
+  },
+  "gwas_top20": {
+    "EMSY": 43,
+    "OVOL1": 31,
+    "HLA-DQA1": 30,
+    "CLEC16A": 29,
+    "IL18R1": 26,
+    "IL2RA": 26,
+    "IL13": 25,
+    "RTEL1-TNFRSF6B": 25,
+    "SMARCE1": 23,
+    "IL1RL1": 22,
+    "RTEL1": 22,
+    "CCR7": 22,
+    "FLG": 20,
+    "ETS1": 20,
+    "GLB1": 20,
+    "PRR5L": 18,
+    "IL7R": 18,
+    "BLTP1": 17,
+    "D2HGDH": 17,
+    "SMAD3": 16
+  },
+  "gwas_summary": {
+    "n_associations": 2201,
+    "mapped_genes_total": 370
+  }
+}

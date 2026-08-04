@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ZhaoYiu2024.md</title>
+<style>:root{--brand:#d04a02;--bg:#f5f4f2;--surface:#fff;--surface-2:#faf9f8;--border:#e8e6e3;
+  --border-strong:#d1cecb;--neutral-bg:#f0efed;--text:#2d2d2d;--text-2:#545454;--text-3:#8c8c8c;
+  --mono:"SF Mono","JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);line-height:1.6;
+  font-family:"Inter","PingFang TC","Microsoft JhengHei","Noto Sans TC",system-ui,sans-serif}
+header{background:var(--surface);border-bottom:1px solid var(--border);padding:14px 24px;
+  display:flex;align-items:center;gap:16px;flex-wrap:wrap;position:sticky;top:0;z-index:5}
+.tag{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--text-3)}
+h1.fname{margin:2px 0 0;font-size:17px;font-weight:650;word-break:break-all}
+.path{font-size:12px;color:var(--text-3);word-break:break-all;margin-top:3px}
+.spacer{margin-left:auto}
+a.btn,button.btn{display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:7px;
+  background:var(--brand);color:#fff;text-decoration:none;font-size:13px;font-weight:550;
+  white-space:nowrap;border:none;cursor:pointer;font-family:inherit}
+.seg{display:flex;border:1px solid var(--border-strong);border-radius:7px;overflow:hidden}
+.seg button{background:var(--surface);color:var(--text-2);border:none;padding:7px 14px;
+  font-size:13px;font-family:inherit;cursor:pointer}
+.seg button+button{border-left:1px solid var(--border)}
+.seg button.on{background:var(--brand);color:#fff}
+main{padding:28px 24px 64px;max-width:960px;margin:0 auto}
+.note{background:#fdf2e0;border:1px solid #f3d9a8;color:#8a5a00;border-radius:8px;
+  padding:11px 15px;font-size:13px;margin-bottom:18px}
+
+/* 原始碼檢視 */
+pre.raw{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:20px;
+  overflow-x:auto;font-size:12.5px;line-height:1.65;white-space:pre-wrap;word-break:break-word;
+  font-family:var(--mono)}
+
+/* 閱讀檢視（比照 app 的 .md-body） */
+.md-body{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:32px 36px}
+.md-body>:first-child{margin-top:0}
+.md-body h1{font-size:23px;margin:22px 0 10px}
+.md-body h2{font-size:18px;margin:22px 0 8px;padding-bottom:6px;border-bottom:1px solid var(--border)}
+.md-body h3{font-size:15.5px;margin:18px 0 6px}
+.md-body h4,.md-body h5,.md-body h6{font-size:14px;margin:14px 0 4px}
+.md-body p{margin:0 0 11px;color:var(--text-2)}
+.md-body ul,.md-body ol{margin:8px 0 12px;padding-left:24px;color:var(--text-2)}
+.md-body li{margin:4px 0}
+.md-body blockquote{border-left:3px solid var(--border-strong);margin:12px 0;padding:8px 16px;
+  color:var(--text-3);background:var(--surface-2);border-radius:0 8px 8px 0}
+.md-body hr{border:none;border-top:1px solid var(--border);margin:22px 0}
+.md-body a{color:var(--brand);text-decoration:underline}
+.md-body code{font-family:var(--mono);font-size:.88em;background:var(--neutral-bg);
+  padding:1px 5px;border-radius:4px}
+.md-body pre.code-block{background:#0f1729;color:#e6edf7;padding:14px 16px;border-radius:8px;
+  overflow:auto;font-family:var(--mono);font-size:12px;margin:12px 0;line-height:1.6}
+.md-body pre.code-block code{background:none;padding:0;color:inherit}
+.md-body .table-wrap{overflow-x:auto;margin:12px 0}
+.md-body table.tbl{width:100%;border-collapse:collapse;font-size:13px}
+.md-body table.tbl th,.md-body table.tbl td{border:1px solid var(--border);padding:7px 11px;
+  text-align:left;vertical-align:top}
+.md-body table.tbl th{background:var(--surface-2);font-weight:600;white-space:nowrap}
+.md-body table.tbl tr:nth-child(even) td{background:#fcfcfb}
+
+/* 兩種檢視切換 */
+body:not(.raw-mode) #raw{display:none}
+body.raw-mode #read{display:none}
+
+ul.files{list-style:none;padding:0;margin:0;background:var(--surface);
+  border:1px solid var(--border);border-radius:10px;overflow:hidden}
+ul.files li{border-bottom:1px solid var(--border)}
+ul.files li:last-child{border-bottom:none}
+ul.files a{display:flex;gap:12px;padding:11px 18px;text-decoration:none;color:var(--text);font-size:13.5px}
+ul.files a:hover{background:var(--bg)}
+ul.files .sz{margin-left:auto;color:var(--text-3);font-size:12px}</style>
+</head>
+<body>
+<header><div>
+      <div class="tag">來源檔案 · 4.3 KB</div>
+      <h1 class="fname">ZhaoYiu2024.md</h1>
+      <div class="path">Research/20260709_chinese_medicine_demo/20260714_ad-pathogenesis-batch/batch6_full_text</div>
+    </div><div class="spacer"></div><div class="seg">
+      <button id="t-read" class="on" type="button">閱讀</button>
+      <button id="t-raw" type="button">原始碼</button>
+    </div><a class="btn" href="ZhaoYiu2024.md" download>下載原始檔</a></header>
+<main>
+<div id="read" class="md-body"><hr><p>citation_key: "ZhaoYiu2024"<br>title: "Genetically proxied IL-6 receptor inhibition is associated with increased risk of atopic dermatitis"<br>authors: "Zhao SS, Yiu ZZN"<br>year: 2024<br>doi: "10.1016/j.jaci.2024.05.016"<br>source: "PubMed abstract only; publisher (Journal of Allergy and Clinical Immunology / Elsevier / ScienceDirect / jacionline.org) is paywalled — no PMC deposit found (Europe PMC record confirms inEPMC: N, isOpenAccess: N), and all publisher/ScienceDirect URLs returned bot-protection pages (Cloudflare challenge / empty JS shell) rather than article content"<br>access_level: "abstract-only"<br>retrieved_date: "2026-07-14"</p><hr><h1>Genetically proxied IL-6 receptor inhibition is associated with increased risk of atopic dermatitis</h1><p><strong>ABSTRACT-ONLY — full text not accessible.</strong> This article (J Allergy Clin Immunol. 2024 Sep;154(3):666-669, Epub 2024 May 25) has no PubMed Central deposit and sits behind the Elsevier/ScienceDirect paywall; direct fetch attempts against <code>doi.org</code>, <code>linkinghub.elsevier.com</code>, <code>sciencedirect.com</code>, and <code>jacionline.org</code> were blocked by bot/access-control pages. For full text, use institutional access (library proxy / Elsevier subscription) at:</p><ul><li>DOI: https://doi.org/10.1016/j.jaci.2024.05.016</li><li>PubMed: https://pubmed.ncbi.nlm.nih.gov/38801923/</li></ul><h2>Abstract</h2><p><strong>Background:</strong> Dermatitis has been reported after initiation of IL-6 receptor (IL-6R) inhibitors (IL-6Ri), while genetic association studies of atopic dermatitis (AD) have implicated IL-6R pathway signaling. However, causality remains unclear. As the indications for IL-6Ri expand, so do the clinical importance of determining whether there is mechanistic evidence linking it to AD.</p><p><strong>Objective:</strong> To examine the association between IL-6Ri and risk of AD.</p><p><strong>Methods:</strong> To genetically mimic IL-6Ri, the authors selected single-nucleotide polymorphisms within or near the <em>IL6R</em> gene associated with C-reactive protein at genome-wide significance among 343,524 individuals. Genetic data were obtained from 10,788 individuals with AD and 30,047 controls of European ancestry. Inverse-variance-weighted and pleiotropy-robust Mendelian randomization methods were used, with genetic confounding examined via colocalization. Analyses were replicated using 13,473 Finnish and 2,385 East Asian individuals with AD. Results from the three independent analyses were pooled by meta-analysis.</p><p><strong>Results:</strong> Genetically proxied IL-6Ri was associated with increased risk of AD (odds ratio [OR] = 1.78 per 4.4-mg/L reduction in C-reactive protein level [95% CI = 1.28–2.48] [P = 6.5 × 10⁻⁴]). Results were replicated using Finnish outcome data (OR = 2.07 [95% CI = 1.58–2.72] [P = 1.57 × 10⁻⁷]) and East Asian data (OR = 1.68 [95% CI = 1.12–2.54] [P = .013]). Meta-analysis of the three independent populations gave OR = 1.89 (95% CI = 1.57–2.28, P = 2.68 × 10⁻¹¹) with no evidence of heterogeneity (P = .65). No statistical evidence was found for pleiotropy or genetic confounding.</p><p><strong>Conclusion:</strong> This genetic investigation provides consistent evidence, across independent multi-ancestry populations, that IL-6R signaling is causally implicated in AD susceptibility. Clinicians should remain vigilant for adverse effects resembling AD when using IL-6R inhibitors for immune-mediated inflammatory diseases.</p><h2>Metadata</h2><ul><li>Authors/affiliations: Sizheng Grace Zhao (Centre for Musculoskeletal Research, University of Manchester); Zenas Z. N. Yiu (Dermatology Centre, Salford Royal Hospital, Northern Care Alliance NHS Foundation Trust, Manchester)</li><li>Funding: NIHR Manchester Biomedical Research Centre (NIHR203308); NIHR Clinical Lectureship (S.S.Z.); Versus Arthritis (21173, 21754, 21755)</li><li>Conflicts of interest: none declared</li><li>PMID: 38801923</li></ul><h2>Notes for downstream synthesis</h2><p>This is a Mendelian randomization study providing genetic-causal-inference evidence that IL-6R pathway signaling (the same pathway targeted by drugs like tocilizumab/sarilumab) is causally linked to AD risk — directly complementary to the <em>IL6R</em> locus reported in the Budu-Aggrey et al. (2023) AD GWAS in this same batch (rs12133641 near <em>IL6R</em>, "Cytokine signalling in immune system"). Only the abstract was retrievable; Methods/Results detail beyond what is in the abstract (e.g., full colocalization results, sensitivity analyses) requires institutional access.</p></div>
+<pre id="raw" class="raw">---
+citation_key: &quot;ZhaoYiu2024&quot;
+title: &quot;Genetically proxied IL-6 receptor inhibition is associated with increased risk of atopic dermatitis&quot;
+authors: &quot;Zhao SS, Yiu ZZN&quot;
+year: 2024
+doi: &quot;10.1016/j.jaci.2024.05.016&quot;
+source: &quot;PubMed abstract only; publisher (Journal of Allergy and Clinical Immunology / Elsevier / ScienceDirect / jacionline.org) is paywalled — no PMC deposit found (Europe PMC record confirms inEPMC: N, isOpenAccess: N), and all publisher/ScienceDirect URLs returned bot-protection pages (Cloudflare challenge / empty JS shell) rather than article content&quot;
+access_level: &quot;abstract-only&quot;
+retrieved_date: &quot;2026-07-14&quot;
+---
+
+# Genetically proxied IL-6 receptor inhibition is associated with increased risk of atopic dermatitis
+
+**ABSTRACT-ONLY — full text not accessible.** This article (J Allergy Clin Immunol. 2024 Sep;154(3):666-669, Epub 2024 May 25) has no PubMed Central deposit and sits behind the Elsevier/ScienceDirect paywall; direct fetch attempts against `doi.org`, `linkinghub.elsevier.com`, `sciencedirect.com`, and `jacionline.org` were blocked by bot/access-control pages. For full text, use institutional access (library proxy / Elsevier subscription) at:
+
+- DOI: https://doi.org/10.1016/j.jaci.2024.05.016
+- PubMed: https://pubmed.ncbi.nlm.nih.gov/38801923/
+
+## Abstract
+
+**Background:** Dermatitis has been reported after initiation of IL-6 receptor (IL-6R) inhibitors (IL-6Ri), while genetic association studies of atopic dermatitis (AD) have implicated IL-6R pathway signaling. However, causality remains unclear. As the indications for IL-6Ri expand, so do the clinical importance of determining whether there is mechanistic evidence linking it to AD.
+
+**Objective:** To examine the association between IL-6Ri and risk of AD.
+
+**Methods:** To genetically mimic IL-6Ri, the authors selected single-nucleotide polymorphisms within or near the *IL6R* gene associated with C-reactive protein at genome-wide significance among 343,524 individuals. Genetic data were obtained from 10,788 individuals with AD and 30,047 controls of European ancestry. Inverse-variance-weighted and pleiotropy-robust Mendelian randomization methods were used, with genetic confounding examined via colocalization. Analyses were replicated using 13,473 Finnish and 2,385 East Asian individuals with AD. Results from the three independent analyses were pooled by meta-analysis.
+
+**Results:** Genetically proxied IL-6Ri was associated with increased risk of AD (odds ratio [OR] = 1.78 per 4.4-mg/L reduction in C-reactive protein level [95% CI = 1.28–2.48] [P = 6.5 × 10⁻⁴]). Results were replicated using Finnish outcome data (OR = 2.07 [95% CI = 1.58–2.72] [P = 1.57 × 10⁻⁷]) and East Asian data (OR = 1.68 [95% CI = 1.12–2.54] [P = .013]). Meta-analysis of the three independent populations gave OR = 1.89 (95% CI = 1.57–2.28, P = 2.68 × 10⁻¹¹) with no evidence of heterogeneity (P = .65). No statistical evidence was found for pleiotropy or genetic confounding.
+
+**Conclusion:** This genetic investigation provides consistent evidence, across independent multi-ancestry populations, that IL-6R signaling is causally implicated in AD susceptibility. Clinicians should remain vigilant for adverse effects resembling AD when using IL-6R inhibitors for immune-mediated inflammatory diseases.
+
+## Metadata
+
+- Authors/affiliations: Sizheng Grace Zhao (Centre for Musculoskeletal Research, University of Manchester); Zenas Z. N. Yiu (Dermatology Centre, Salford Royal Hospital, Northern Care Alliance NHS Foundation Trust, Manchester)
+- Funding: NIHR Manchester Biomedical Research Centre (NIHR203308); NIHR Clinical Lectureship (S.S.Z.); Versus Arthritis (21173, 21754, 21755)
+- Conflicts of interest: none declared
+- PMID: 38801923
+
+## Notes for downstream synthesis
+This is a Mendelian randomization study providing genetic-causal-inference evidence that IL-6R pathway signaling (the same pathway targeted by drugs like tocilizumab/sarilumab) is causally linked to AD risk — directly complementary to the *IL6R* locus reported in the Budu-Aggrey et al. (2023) AD GWAS in this same batch (rs12133641 near *IL6R*, &quot;Cytokine signalling in immune system&quot;). Only the abstract was retrievable; Methods/Results detail beyond what is in the abstract (e.g., full colocalization results, sensitivity analyses) requires institutional access.
+</pre></main>
+<script>(function(){
+  var b=document.body, r=document.getElementById('t-raw'), d=document.getElementById('t-read');
+  if(!r||!d) return;
+  function set(raw){ b.classList.toggle('raw-mode',raw); r.classList.toggle('on',raw); d.classList.toggle('on',!raw); }
+  r.onclick=function(){set(true)}; d.onclick=function(){set(false)};
+})();</script>
+</body>
+</html>

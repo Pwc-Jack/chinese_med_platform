@@ -1,0 +1,83 @@
+{
+  "nodes": [
+    {"id": "legend", "type": "text", "x": 0, "y": -260, "width": 1200, "height": 180,
+     "text": "# BHLA-18 六味藥 MoA Knowledge Graph — Legend\n\n**Color = evidence tier** (per batch6_sota_review.md Theme 2/3):\n- 🔴 color \"1\" = strong direct AD/skin/keratinocyte/mast-cell model\n- 🟡 color \"3\" = general anti-inflammatory / non-skin / cross-tissue / indirect model\n- 🟣 color \"6\" = toxicity, safety, or pro-inflammatory counter-evidence\n\nGroups = herbs. File nodes = papers actually read in `batch5_full_text/`. Edges = compound → mechanism (M#) → paper."},
+
+    {"id": "txt_stat_hypothesis", "type": "text", "x": 0, "y": 900, "width": 1340, "height": 160, "color": "1",
+     "text": "★ Cross-herb STAT convergence hypothesis (beyond-GT)\n白朮 ATL III → p-STAT3/5/6 (MSEtAl2017, ZEtAl2023) + 白蘞 Ampelopsis extract → STAT3 (BakEtAl2023) + 白蘞 gallic acid → SOCS3↑ (JAK/STAT brake). Extends the prior 2-herb hint (白芷 Phellopterin→STAT3, external session) to a 3rd herb within this session. See batch6_recall_comparison.md §7."},
+
+    {"id": "grp_baizhu", "type": "group", "x": 0, "y": 0, "width": 400, "height": 660, "label": "白朮 Baizhu (Atractylodes macrocephala)"},
+    {"id": "hdr_baizhu", "type": "text", "x": 20, "y": 40, "width": 360, "height": 100, "color": "1",
+     "text": "**Compound: Atractylenolide III (ATL III)**\nKey axis: TSLP → pSTAT6/MDM2 → HMC-1 mast cell (AD-relevant, tier 1)"},
+    {"id": "file_MSEtAl2017", "type": "file", "file": "batch5_full_text/MSEtAl2017.md", "x": 20, "y": 160, "width": 360, "height": 140, "color": "1"},
+    {"id": "file_THEtAl2011", "type": "file", "file": "batch5_full_text/THEtAl2011.md", "x": 20, "y": 320, "width": 360, "height": 140, "color": "3"},
+    {"id": "file_ZEtAl2023", "type": "file", "file": "batch5_full_text/ZEtAl2023.md", "x": 20, "y": 480, "width": 360, "height": 140, "color": "3"},
+
+    {"id": "grp_baiji", "type": "group", "x": 460, "y": 0, "width": 400, "height": 660, "label": "白芨 Baiji (Bletilla striata)"},
+    {"id": "hdr_baiji", "type": "text", "x": 480, "y": 40, "width": 360, "height": 100, "color": "3",
+     "text": "**Compound: coelonin / militarine**\nAll evidence tier 3: RAW264.7 / acute lung injury / BV-2 microglia. Hits Word GT but no skin model."},
+    {"id": "file_FEtAl2019", "type": "file", "file": "batch5_full_text/FEtAl2019.md", "x": 480, "y": 160, "width": 360, "height": 140, "color": "3"},
+    {"id": "file_CEtAl2021", "type": "file", "file": "batch5_full_text/CEtAl2021.md", "x": 480, "y": 320, "width": 360, "height": 140, "color": "3"},
+    {"id": "file_XEtAl2024", "type": "file", "file": "batch5_full_text/XEtAl2024.md", "x": 480, "y": 480, "width": 360, "height": 140, "color": "3"},
+
+    {"id": "grp_bailian", "type": "group", "x": 920, "y": 0, "width": 400, "height": 660, "label": "白蘞 Bailian (Ampelopsis japonica / brevipedunculata)"},
+    {"id": "hdr_bailian", "type": "text", "x": 940, "y": 40, "width": 360, "height": 100, "color": "1",
+     "text": "**Compound: gallic acid / EEAJ / ABE-M**\nStrongest-evidenced herb: 3× tier-1 direct skin/AD models, plus STAT3 hit."},
+    {"id": "file_HuZhou2021", "type": "file", "file": "batch5_full_text/HuZhou2021.md", "x": 940, "y": 160, "width": 360, "height": 140, "color": "1"},
+    {"id": "file_OhEtAl2022", "type": "file", "file": "batch5_full_text/OhEtAl2022.md", "x": 940, "y": 320, "width": 360, "height": 140, "color": "1"},
+    {"id": "file_BakEtAl2023", "type": "file", "file": "batch5_full_text/BakEtAl2023.md", "x": 940, "y": 480, "width": 360, "height": 140, "color": "1"},
+
+    {"id": "grp_baifuling", "type": "group", "x": 1380, "y": 0, "width": 400, "height": 820, "label": "白茯苓 Baifuling (Poria cocos)"},
+    {"id": "hdr_baifuling", "type": "text", "x": 1400, "y": 40, "width": 360, "height": 100, "color": "1",
+     "text": "**Compound: Pachymic acid / Poria bark extract**\nMixed tiers: AhR-Treg is direct AD (tier1); LTB4 and SIRT6/ERK-p38 mechanisms are non-skin/cross-tissue (tier3)."},
+    {"id": "file_PrietoEtAl2003", "type": "file", "file": "batch5_full_text/PrietoEtAl2003.md", "x": 1400, "y": 160, "width": 360, "height": 140, "color": "3"},
+    {"id": "file_BaeEtAl2016", "type": "file", "file": "batch5_full_text/BaeEtAl2016.md", "x": 1400, "y": 320, "width": 360, "height": 140, "color": "1"},
+    {"id": "file_WuEtAl2023", "type": "file", "file": "batch5_full_text/WuEtAl2023.md", "x": 1400, "y": 480, "width": 360, "height": 140, "color": "3"},
+    {"id": "file_LiEtAl2015", "type": "text", "x": 1400, "y": 640, "width": 360, "height": 140, "color": "3",
+     "text": "**PMID 25936656 (LiEtAl2015)** — NOT fetched to batch5_full_text (not in fulltext_priority_list.json). Cross-tissue caveat sourced from batch3_screening_results.md screening-stage note only: PA↓IL-1/IL-6/TNF-α via ERK/p38 is from an **H9c2 cardiomyocyte** model, not skin."},
+
+    {"id": "grp_baifuzi", "type": "group", "x": 1840, "y": 0, "width": 400, "height": 660, "label": "白附子 Baifuzi (Typhonium giganteum 禹白附 / Aconitum coreanum 关白附)"},
+    {"id": "hdr_baifuzi", "type": "text", "x": 1860, "y": 40, "width": 360, "height": 100, "color": "6",
+     "text": "**Compound: Typhonium lectin (TGL) / KMPS-2E polysaccharide / Aconitum diterpenoid alkaloids**\nTwo-lineage identity problem; toxicity-dominant verdict, no AD/skin data."},
+    {"id": "file_WEtAl2017", "type": "file", "file": "batch5_full_text/WEtAl2017.md", "x": 1860, "y": 160, "width": 360, "height": 140, "color": "6"},
+    {"id": "file_XEtAl2014", "type": "file", "file": "batch5_full_text/XEtAl2014.md", "x": 1860, "y": 320, "width": 360, "height": 140, "color": "3"},
+    {"id": "file_TEtAl2022", "type": "file", "file": "batch5_full_text/TEtAl2022.md", "x": 1860, "y": 480, "width": 360, "height": 140, "color": "6"},
+
+    {"id": "grp_xixin", "type": "group", "x": 2300, "y": 0, "width": 400, "height": 660, "label": "細辛 Xixin (Asarum sieboldii / heterotropoides)"},
+    {"id": "hdr_xixin", "type": "text", "x": 2320, "y": 40, "width": 360, "height": 100, "color": "6",
+     "text": "**Compound: BS012 (combo) / Asarum lignans / essential oil**\nStrongest 'new' AD case (combination) but neuro/hepato/nephrotoxic load; toxicity caveat prominent."},
+    {"id": "file_GEtAl2024", "type": "file", "file": "batch5_full_text/GEtAl2024.md", "x": 2320, "y": 160, "width": 360, "height": 140, "color": "1"},
+    {"id": "file_Tal2022", "type": "file", "file": "batch5_full_text/Tal.2022.md", "x": 2320, "y": 320, "width": 360, "height": 140, "color": "3"},
+    {"id": "file_YEtAl2023", "type": "file", "file": "batch5_full_text/YEtAl2023.md", "x": 2320, "y": 480, "width": 360, "height": 140, "color": "6"}
+  ],
+  "edges": [
+    {"id": "e1", "fromNode": "hdr_baizhu", "toNode": "file_MSEtAl2017", "label": "M1: pSTAT6/MDM2↓→TSLP mast cell"},
+    {"id": "e2", "fromNode": "hdr_baizhu", "toNode": "file_THEtAl2011", "label": "M2: IL-6↓ via p38/JNK/NF-κB"},
+    {"id": "e3", "fromNode": "hdr_baizhu", "toNode": "file_ZEtAl2023", "label": "M3/M4: MAPK/NF-κB + STAT3"},
+
+    {"id": "e4", "fromNode": "hdr_baiji", "toNode": "file_FEtAl2019", "label": "M5/M6: NF-κB p65 + PTEN/AKT"},
+    {"id": "e5", "fromNode": "hdr_baiji", "toNode": "file_CEtAl2021", "label": "M7: NF-κB, knockout-validated"},
+    {"id": "e6", "fromNode": "hdr_baiji", "toNode": "file_XEtAl2024", "label": "M8: NF-κB, PM2.5"},
+
+    {"id": "e7", "fromNode": "hdr_bailian", "toNode": "file_HuZhou2021", "label": "M9: Th17/Treg, SOCS3↑"},
+    {"id": "e8", "fromNode": "hdr_bailian", "toNode": "file_OhEtAl2022", "label": "M10: TNF-α/IL-6/MCP-1↓"},
+    {"id": "e9", "fromNode": "hdr_bailian", "toNode": "file_BakEtAl2023", "label": "M11: STAT3, CCL17/22↓"},
+
+    {"id": "e10", "fromNode": "hdr_baifuling", "toNode": "file_PrietoEtAl2003", "label": "M12: LTB4/5-LOX↓"},
+    {"id": "e11", "fromNode": "hdr_baifuling", "toNode": "file_BaeEtAl2016", "label": "M14: AhR-Treg"},
+    {"id": "e12", "fromNode": "hdr_baifuling", "toNode": "file_WuEtAl2023", "label": "M13: SIRT6/NF-κB (chondrocyte)"},
+    {"id": "e13", "fromNode": "hdr_baifuling", "toNode": "file_LiEtAl2015", "label": "M15: ERK/p38 (H9c2, cross-tissue)"},
+
+    {"id": "e14", "fromNode": "hdr_baifuzi", "toNode": "file_WEtAl2017", "label": "M16: TGL pro-inflammatory (TOXIC)"},
+    {"id": "e15", "fromNode": "hdr_baifuzi", "toNode": "file_XEtAl2014", "label": "M17: KMPS-2E NF-κB↓ (关白附)"},
+    {"id": "e16", "fromNode": "hdr_baifuzi", "toNode": "file_TEtAl2022", "label": "M18: aconitine alkaloid toxicity"},
+
+    {"id": "e17", "fromNode": "hdr_xixin", "toNode": "file_GEtAl2024", "label": "M19: TSLP/IL-4/IL-17↓ (combo)"},
+    {"id": "e18", "fromNode": "hdr_xixin", "toNode": "file_Tal2022", "label": "M20: ERK/NF-κB"},
+    {"id": "e19", "fromNode": "hdr_xixin", "toNode": "file_YEtAl2023", "label": "M21: anti-inflammatory + neurotoxic"},
+
+    {"id": "e20", "fromNode": "txt_stat_hypothesis", "toNode": "file_MSEtAl2017", "label": "STAT5/6"},
+    {"id": "e21", "fromNode": "txt_stat_hypothesis", "toNode": "file_ZEtAl2023", "label": "STAT3 (asthma)"},
+    {"id": "e22", "fromNode": "txt_stat_hypothesis", "toNode": "file_BakEtAl2023", "label": "STAT3"}
+  ]
+}

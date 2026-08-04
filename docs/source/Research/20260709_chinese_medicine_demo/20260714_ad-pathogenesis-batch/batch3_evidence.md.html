@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>batch3_evidence.md</title>
+<style>:root{--brand:#d04a02;--bg:#f5f4f2;--surface:#fff;--surface-2:#faf9f8;--border:#e8e6e3;
+  --border-strong:#d1cecb;--neutral-bg:#f0efed;--text:#2d2d2d;--text-2:#545454;--text-3:#8c8c8c;
+  --mono:"SF Mono","JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);line-height:1.6;
+  font-family:"Inter","PingFang TC","Microsoft JhengHei","Noto Sans TC",system-ui,sans-serif}
+header{background:var(--surface);border-bottom:1px solid var(--border);padding:14px 24px;
+  display:flex;align-items:center;gap:16px;flex-wrap:wrap;position:sticky;top:0;z-index:5}
+.tag{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--text-3)}
+h1.fname{margin:2px 0 0;font-size:17px;font-weight:650;word-break:break-all}
+.path{font-size:12px;color:var(--text-3);word-break:break-all;margin-top:3px}
+.spacer{margin-left:auto}
+a.btn,button.btn{display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:7px;
+  background:var(--brand);color:#fff;text-decoration:none;font-size:13px;font-weight:550;
+  white-space:nowrap;border:none;cursor:pointer;font-family:inherit}
+.seg{display:flex;border:1px solid var(--border-strong);border-radius:7px;overflow:hidden}
+.seg button{background:var(--surface);color:var(--text-2);border:none;padding:7px 14px;
+  font-size:13px;font-family:inherit;cursor:pointer}
+.seg button+button{border-left:1px solid var(--border)}
+.seg button.on{background:var(--brand);color:#fff}
+main{padding:28px 24px 64px;max-width:960px;margin:0 auto}
+.note{background:#fdf2e0;border:1px solid #f3d9a8;color:#8a5a00;border-radius:8px;
+  padding:11px 15px;font-size:13px;margin-bottom:18px}
+
+/* 原始碼檢視 */
+pre.raw{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:20px;
+  overflow-x:auto;font-size:12.5px;line-height:1.65;white-space:pre-wrap;word-break:break-word;
+  font-family:var(--mono)}
+
+/* 閱讀檢視（比照 app 的 .md-body） */
+.md-body{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:32px 36px}
+.md-body>:first-child{margin-top:0}
+.md-body h1{font-size:23px;margin:22px 0 10px}
+.md-body h2{font-size:18px;margin:22px 0 8px;padding-bottom:6px;border-bottom:1px solid var(--border)}
+.md-body h3{font-size:15.5px;margin:18px 0 6px}
+.md-body h4,.md-body h5,.md-body h6{font-size:14px;margin:14px 0 4px}
+.md-body p{margin:0 0 11px;color:var(--text-2)}
+.md-body ul,.md-body ol{margin:8px 0 12px;padding-left:24px;color:var(--text-2)}
+.md-body li{margin:4px 0}
+.md-body blockquote{border-left:3px solid var(--border-strong);margin:12px 0;padding:8px 16px;
+  color:var(--text-3);background:var(--surface-2);border-radius:0 8px 8px 0}
+.md-body hr{border:none;border-top:1px solid var(--border);margin:22px 0}
+.md-body a{color:var(--brand);text-decoration:underline}
+.md-body code{font-family:var(--mono);font-size:.88em;background:var(--neutral-bg);
+  padding:1px 5px;border-radius:4px}
+.md-body pre.code-block{background:#0f1729;color:#e6edf7;padding:14px 16px;border-radius:8px;
+  overflow:auto;font-family:var(--mono);font-size:12px;margin:12px 0;line-height:1.6}
+.md-body pre.code-block code{background:none;padding:0;color:inherit}
+.md-body .table-wrap{overflow-x:auto;margin:12px 0}
+.md-body table.tbl{width:100%;border-collapse:collapse;font-size:13px}
+.md-body table.tbl th,.md-body table.tbl td{border:1px solid var(--border);padding:7px 11px;
+  text-align:left;vertical-align:top}
+.md-body table.tbl th{background:var(--surface-2);font-weight:600;white-space:nowrap}
+.md-body table.tbl tr:nth-child(even) td{background:#fcfcfb}
+
+/* 兩種檢視切換 */
+body:not(.raw-mode) #raw{display:none}
+body.raw-mode #read{display:none}
+
+ul.files{list-style:none;padding:0;margin:0;background:var(--surface);
+  border:1px solid var(--border);border-radius:10px;overflow:hidden}
+ul.files li{border-bottom:1px solid var(--border)}
+ul.files li:last-child{border-bottom:none}
+ul.files a{display:flex;gap:12px;padding:11px 18px;text-decoration:none;color:var(--text);font-size:13.5px}
+ul.files a:hover{background:var(--bg)}
+ul.files .sz{margin-left:auto;color:var(--text-3);font-size:12px}</style>
+</head>
+<body>
+<header><div>
+      <div class="tag">來源檔案 · 2.8 KB</div>
+      <h1 class="fname">batch3_evidence.md</h1>
+      <div class="path">Research/20260709_chinese_medicine_demo/20260714_ad-pathogenesis-batch</div>
+    </div><div class="spacer"></div><div class="seg">
+      <button id="t-read" class="on" type="button">閱讀</button>
+      <button id="t-raw" type="button">原始碼</button>
+    </div><a class="btn" href="batch3_evidence.md" download>下載原始檔</a></header>
+<main>
+<div id="read" class="md-body"><hr><p>session_id: "20260714_ad-pathogenesis-batch"<br>run: "A"<br>batch: 3<br>date: "2026-07-14"<br>status: "complete"</p><hr><h1>Batch 3 — 證據增補(L3:STRING+GWAS+文獻)</h1><blockquote>Run: <strong>A — 致病機轉 Pathogenesis</strong><br>前一步:<a href="batch2_pathways.md.html" target="_blank" rel="noreferrer">Batch 2 — Pathway 庫</a><br>下一步:Batch 4 — 競品層(ChEMBL+專利)</blockquote><h2>這個 Batch 做了什麼</h2><p>三個即時 API 拉取,補強 D1(因果關聯)、D2(人類證據)、D4(中心性)三個評分維度:</p><ol><li><strong>Reactome 屏障軸</strong>:補 KEGG 未涵蓋的 cornified envelope(R-HSA-6809371)+ Keratinization(R-HSA-6805567)兩條通路</li><li><strong>STRING 蛋白互作網路</strong>:對 Open Targets top 120 靶點算高信心(score≥0.7)網路中心性(degree),找出結構性 hub 基因</li><li><strong>GWAS Catalog</strong>:下載 AD genome-wide 顯著關聯,統計每個基因的關聯次數,強化遺傳因果證據</li></ol><h2>Reactome 屏障軸</h2>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>Pathway</th><th>總基因數</th><th>AD 靶點數</th><th>Top 基因</th></tr></thead><tbody><tr><td>Formation of the cornified envelope (R-HSA-6809371)</td><td>129</td><td>78</td><td>FLG, DSC1, LCE5A, KRT24, SPRR2D, LCE3A</td></tr><tr><td>Keratinization (R-HSA-6805567)</td><td>217</td><td>100</td><td>FLG, DSC1, LCE5A, KRT24, SPRR2D, LCE3A</td></tr></tbody></table></div>
+<h2>STRING 網路中心性(Top 15 hub,degree = 連結數)</h2>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>Rank</th><th>Gene</th><th>Degree</th></tr></thead><tbody><tr><td>1</td><td>IL2</td><td>19</td></tr><tr><td>2</td><td>IL13</td><td>16</td></tr><tr><td>3</td><td>IL7R</td><td>15</td></tr><tr><td>3</td><td>IL2RA</td><td>15</td></tr><tr><td>5</td><td>JAK1</td><td>14</td></tr><tr><td>6</td><td>IL4R</td><td>13</td></tr><tr><td>7</td><td>TYK2</td><td>12</td></tr><tr><td>7</td><td>IL22</td><td>12</td></tr><tr><td>7</td><td>JAK2</td><td>12</td></tr><tr><td>10</td><td>IL17A</td><td>11</td></tr><tr><td>10</td><td>IL3</td><td>11</td></tr><tr><td>12</td><td>GATA3</td><td>10</td></tr><tr><td>12</td><td>IL6R</td><td>10</td></tr><tr><td>12</td><td>JAK3</td><td>10</td></tr><tr><td>15</td><td>CSF2RB</td><td>8</td></tr></tbody></table></div>
+<p><strong>觀察</strong>:whitespace 象限的 IL7R 是全網路第 3 高 degree(15)——結構重要性高但目前零 AD 藥物,強化其作為白地標的的論證。</p><h2>GWAS Catalog(2,201 筆關聯,947 個 mapped genes,370 個落在 AD 靶點清單內)</h2>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>Rank</th><th>Gene</th><th>關聯次數</th></tr></thead><tbody><tr><td>1</td><td>EMSY</td><td>43</td></tr><tr><td>2</td><td>OVOL1</td><td>31</td></tr><tr><td>3</td><td>HLA-DQA1</td><td>30</td></tr><tr><td>4</td><td>CLEC16A</td><td>29</td></tr><tr><td>5</td><td>IL18R1</td><td>26</td></tr><tr><td>5</td><td>IL2RA</td><td>26</td></tr><tr><td>7</td><td>IL13</td><td>25</td></tr><tr><td>7</td><td>RTEL1-TNFRSF6B</td><td>25</td></tr><tr><td>9</td><td>SMARCE1</td><td>23</td></tr><tr><td>10</td><td>IL1RL1</td><td>22</td></tr><tr><td>10</td><td>RTEL1</td><td>22</td></tr><tr><td>10</td><td>CCR7</td><td>22</td></tr><tr><td>13</td><td>FLG</td><td>20</td></tr><tr><td>13</td><td>ETS1</td><td>20</td></tr><tr><td>13</td><td>GLB1</td><td>20</td></tr></tbody></table></div>
+<p><strong>觀察</strong>:barrier 象限的 OVOL1 是全表第 2 高 GWAS 命中數(31 次)——雖然 Open Targets overallScore 排名僅第 174(見 Batch 1),但遺傳因果證據非常強,是「D1 高、D3 低(不可成藥)」的典型 barrier 標的。whitespace 象限的 IL18R1 同樣有高 GWAS 命中(26 次)。</p><h2>與上一輪(2026-06-30)比對</h2><p>GWAS associations 總筆數(2,201)與上一輪一致,STRING top hub 清單也一致(IL2/IL13/IL7R 皆在前列)——確認這次即時拉取的證據層資料穩定且真實。</p><h2>下一步</h2><p>Batch 4 — 用 ChEMBL 抓每個標的的藥物開發階段,並嘗試專利擁擠度資料(The Lens,若 token 卡住退 ChEMBL max_phase 代理)。</p><hr><p>Files / 檔案: <code>batch3_evidence.md</code>, <code>batch3_evidence.json</code><br>Next / 下一步: Batch 4 — 競品層</p></div>
+<pre id="raw" class="raw">---
+session_id: &quot;20260714_ad-pathogenesis-batch&quot;
+run: &quot;A&quot;
+batch: 3
+date: &quot;2026-07-14&quot;
+status: &quot;complete&quot;
+---
+
+# Batch 3 — 證據增補(L3:STRING+GWAS+文獻)
+
+&gt; Run: **A — 致病機轉 Pathogenesis**
+&gt; 前一步:[Batch 2 — Pathway 庫](./batch2_pathways.md)
+&gt; 下一步:Batch 4 — 競品層(ChEMBL+專利)
+
+## 這個 Batch 做了什麼
+
+三個即時 API 拉取,補強 D1(因果關聯)、D2(人類證據)、D4(中心性)三個評分維度:
+
+1. **Reactome 屏障軸**:補 KEGG 未涵蓋的 cornified envelope(R-HSA-6809371)+ Keratinization(R-HSA-6805567)兩條通路
+2. **STRING 蛋白互作網路**:對 Open Targets top 120 靶點算高信心(score≥0.7)網路中心性(degree),找出結構性 hub 基因
+3. **GWAS Catalog**:下載 AD genome-wide 顯著關聯,統計每個基因的關聯次數,強化遺傳因果證據
+
+## Reactome 屏障軸
+
+| Pathway | 總基因數 | AD 靶點數 | Top 基因 |
+|---|---|---|---|
+| Formation of the cornified envelope (R-HSA-6809371) | 129 | 78 | FLG, DSC1, LCE5A, KRT24, SPRR2D, LCE3A |
+| Keratinization (R-HSA-6805567) | 217 | 100 | FLG, DSC1, LCE5A, KRT24, SPRR2D, LCE3A |
+
+## STRING 網路中心性(Top 15 hub,degree = 連結數)
+
+| Rank | Gene | Degree |
+|---|---|---|
+| 1 | IL2 | 19 |
+| 2 | IL13 | 16 |
+| 3 | IL7R | 15 |
+| 3 | IL2RA | 15 |
+| 5 | JAK1 | 14 |
+| 6 | IL4R | 13 |
+| 7 | TYK2 | 12 |
+| 7 | IL22 | 12 |
+| 7 | JAK2 | 12 |
+| 10 | IL17A | 11 |
+| 10 | IL3 | 11 |
+| 12 | GATA3 | 10 |
+| 12 | IL6R | 10 |
+| 12 | JAK3 | 10 |
+| 15 | CSF2RB | 8 |
+
+**觀察**:whitespace 象限的 IL7R 是全網路第 3 高 degree(15)——結構重要性高但目前零 AD 藥物,強化其作為白地標的的論證。
+
+## GWAS Catalog(2,201 筆關聯,947 個 mapped genes,370 個落在 AD 靶點清單內)
+
+| Rank | Gene | 關聯次數 |
+|---|---|---|
+| 1 | EMSY | 43 |
+| 2 | OVOL1 | 31 |
+| 3 | HLA-DQA1 | 30 |
+| 4 | CLEC16A | 29 |
+| 5 | IL18R1 | 26 |
+| 5 | IL2RA | 26 |
+| 7 | IL13 | 25 |
+| 7 | RTEL1-TNFRSF6B | 25 |
+| 9 | SMARCE1 | 23 |
+| 10 | IL1RL1 | 22 |
+| 10 | RTEL1 | 22 |
+| 10 | CCR7 | 22 |
+| 13 | FLG | 20 |
+| 13 | ETS1 | 20 |
+| 13 | GLB1 | 20 |
+
+**觀察**:barrier 象限的 OVOL1 是全表第 2 高 GWAS 命中數(31 次)——雖然 Open Targets overallScore 排名僅第 174(見 Batch 1),但遺傳因果證據非常強,是「D1 高、D3 低(不可成藥)」的典型 barrier 標的。whitespace 象限的 IL18R1 同樣有高 GWAS 命中(26 次)。
+
+## 與上一輪(2026-06-30)比對
+
+GWAS associations 總筆數(2,201)與上一輪一致,STRING top hub 清單也一致(IL2/IL13/IL7R 皆在前列)——確認這次即時拉取的證據層資料穩定且真實。
+
+## 下一步
+
+Batch 4 — 用 ChEMBL 抓每個標的的藥物開發階段,並嘗試專利擁擠度資料(The Lens,若 token 卡住退 ChEMBL max_phase 代理)。
+
+---
+
+Files / 檔案: `batch3_evidence.md`, `batch3_evidence.json`
+Next / 下一步: Batch 4 — 競品層
+</pre></main>
+<script>(function(){
+  var b=document.body, r=document.getElementById('t-raw'), d=document.getElementById('t-read');
+  if(!r||!d) return;
+  function set(raw){ b.classList.toggle('raw-mode',raw); r.classList.toggle('on',raw); d.classList.toggle('on',!raw); }
+  r.onclick=function(){set(true)}; d.onclick=function(){set(false)};
+})();</script>
+</body>
+</html>

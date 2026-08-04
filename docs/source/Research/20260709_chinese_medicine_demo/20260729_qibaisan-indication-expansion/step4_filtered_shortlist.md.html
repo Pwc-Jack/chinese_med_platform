@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>step4_filtered_shortlist.md</title>
+<style>:root{--brand:#d04a02;--bg:#f5f4f2;--surface:#fff;--surface-2:#faf9f8;--border:#e8e6e3;
+  --border-strong:#d1cecb;--neutral-bg:#f0efed;--text:#2d2d2d;--text-2:#545454;--text-3:#8c8c8c;
+  --mono:"SF Mono","JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);line-height:1.6;
+  font-family:"Inter","PingFang TC","Microsoft JhengHei","Noto Sans TC",system-ui,sans-serif}
+header{background:var(--surface);border-bottom:1px solid var(--border);padding:14px 24px;
+  display:flex;align-items:center;gap:16px;flex-wrap:wrap;position:sticky;top:0;z-index:5}
+.tag{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--text-3)}
+h1.fname{margin:2px 0 0;font-size:17px;font-weight:650;word-break:break-all}
+.path{font-size:12px;color:var(--text-3);word-break:break-all;margin-top:3px}
+.spacer{margin-left:auto}
+a.btn,button.btn{display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:7px;
+  background:var(--brand);color:#fff;text-decoration:none;font-size:13px;font-weight:550;
+  white-space:nowrap;border:none;cursor:pointer;font-family:inherit}
+.seg{display:flex;border:1px solid var(--border-strong);border-radius:7px;overflow:hidden}
+.seg button{background:var(--surface);color:var(--text-2);border:none;padding:7px 14px;
+  font-size:13px;font-family:inherit;cursor:pointer}
+.seg button+button{border-left:1px solid var(--border)}
+.seg button.on{background:var(--brand);color:#fff}
+main{padding:28px 24px 64px;max-width:960px;margin:0 auto}
+.note{background:#fdf2e0;border:1px solid #f3d9a8;color:#8a5a00;border-radius:8px;
+  padding:11px 15px;font-size:13px;margin-bottom:18px}
+
+/* 原始碼檢視 */
+pre.raw{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:20px;
+  overflow-x:auto;font-size:12.5px;line-height:1.65;white-space:pre-wrap;word-break:break-word;
+  font-family:var(--mono)}
+
+/* 閱讀檢視（比照 app 的 .md-body） */
+.md-body{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:32px 36px}
+.md-body>:first-child{margin-top:0}
+.md-body h1{font-size:23px;margin:22px 0 10px}
+.md-body h2{font-size:18px;margin:22px 0 8px;padding-bottom:6px;border-bottom:1px solid var(--border)}
+.md-body h3{font-size:15.5px;margin:18px 0 6px}
+.md-body h4,.md-body h5,.md-body h6{font-size:14px;margin:14px 0 4px}
+.md-body p{margin:0 0 11px;color:var(--text-2)}
+.md-body ul,.md-body ol{margin:8px 0 12px;padding-left:24px;color:var(--text-2)}
+.md-body li{margin:4px 0}
+.md-body blockquote{border-left:3px solid var(--border-strong);margin:12px 0;padding:8px 16px;
+  color:var(--text-3);background:var(--surface-2);border-radius:0 8px 8px 0}
+.md-body hr{border:none;border-top:1px solid var(--border);margin:22px 0}
+.md-body a{color:var(--brand);text-decoration:underline}
+.md-body code{font-family:var(--mono);font-size:.88em;background:var(--neutral-bg);
+  padding:1px 5px;border-radius:4px}
+.md-body pre.code-block{background:#0f1729;color:#e6edf7;padding:14px 16px;border-radius:8px;
+  overflow:auto;font-family:var(--mono);font-size:12px;margin:12px 0;line-height:1.6}
+.md-body pre.code-block code{background:none;padding:0;color:inherit}
+.md-body .table-wrap{overflow-x:auto;margin:12px 0}
+.md-body table.tbl{width:100%;border-collapse:collapse;font-size:13px}
+.md-body table.tbl th,.md-body table.tbl td{border:1px solid var(--border);padding:7px 11px;
+  text-align:left;vertical-align:top}
+.md-body table.tbl th{background:var(--surface-2);font-weight:600;white-space:nowrap}
+.md-body table.tbl tr:nth-child(even) td{background:#fcfcfb}
+
+/* 兩種檢視切換 */
+body:not(.raw-mode) #raw{display:none}
+body.raw-mode #read{display:none}
+
+ul.files{list-style:none;padding:0;margin:0;background:var(--surface);
+  border:1px solid var(--border);border-radius:10px;overflow:hidden}
+ul.files li{border-bottom:1px solid var(--border)}
+ul.files li:last-child{border-bottom:none}
+ul.files a{display:flex;gap:12px;padding:11px 18px;text-decoration:none;color:var(--text);font-size:13.5px}
+ul.files a:hover{background:var(--bg)}
+ul.files .sz{margin-left:auto;color:var(--text-3);font-size:12px}</style>
+</head>
+<body>
+<header><div>
+      <div class="tag">來源檔案 · 13.8 KB</div>
+      <h1 class="fname">step4_filtered_shortlist.md</h1>
+      <div class="path">Research/20260709_chinese_medicine_demo/20260729_qibaisan-indication-expansion</div>
+    </div><div class="spacer"></div><div class="seg">
+      <button id="t-read" class="on" type="button">閱讀</button>
+      <button id="t-raw" type="button">原始碼</button>
+    </div><a class="btn" href="step4_filtered_shortlist.md" download>下載原始檔</a></header>
+<main>
+<div id="read" class="md-body"><hr><p>session_id: "20260729"<br>step: "4 — 泛靶點過濾 / 存活判定(執行完成)"<br>date: "2026-07-29"<br>status: "完成 — 內部效度 3/3 通過;發現第三個結構性偏差(家族計數)"<br>funnel: {input: 3089, survivors: 328, P1: 84, P2: 244}</p><hr><h1>Step 4 — 過濾後候選適應症</h1><blockquote><strong>執行依據</strong>: <a href="step4_plan.md.html" target="_blank" rel="noreferrer">step4_plan.md</a>(規則於執行前定案,未事後調整)<br><strong>輸入</strong>: <a href="step3_candidate_indications.md.html" target="_blank" rel="noreferrer">step3_candidate_indications.md</a> 的 3,089 個候選<br><strong>腳本</strong>: <a href="scripts/filter_shortlist.py.html" target="_blank" rel="noreferrer">scripts/filter_shortlist.py</a> · <strong>產物</strong>: <a href="data/shortlist.json.html" target="_blank" rel="noreferrer">data/shortlist.json</a></blockquote><hr><h2>一、過濾漏斗</h2>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>關卡</th><th>規則</th><th>刷除</th><th>剩餘</th></tr></thead><tbody><tr><td>輸入</td><td>—</td><td>—</td><td><strong>3,089</strong></td></tr><tr><td><strong>X2</strong> 無特異高分靶點</td><td>無非泛靶點 score ≥ 0.5</td><td><strong>2,531</strong></td><td>558</td></tr><tr><td><strong>X1</strong> 傘狀泛稱</td><td><code>descendants &amp;gt; 100</code></td><td><strong>153</strong></td><td>405</td></tr><tr><td><strong>X3</strong> 化合物端偏差</td><td>僅 Quercetin/Resveratrol/Gallic acid 貢獻</td><td><strong>76</strong></td><td>329</td></tr><tr><td><strong>X4</strong> 體細胞突變主導</td><td>best_datatype = somatic_mutation</td><td><strong>1</strong></td><td><strong>328</strong></td></tr></tbody></table></div>
+<p><strong>3,089 → 328(存活率 10.6%)</strong>;P1 級 84、P2 級 244。</p><h3>各關卡實效評估</h3><ul><li><strong>X2 是主力</strong>(刷 2,531 = 82%)—— 收緊至 0.5 後,大多數候選連一個特異高分靶點都沒有。R1 的收緊指示有效。</li><li><strong>X1 刷 153 個傘狀詞</strong>,包含 Step 3 前 10 名中的 <code>neurodegenerative disease</code>(941 descendants)、<code>cancer</code>(1,744)、<code>neoplasm</code>(3,412)、<code>hereditary disease</code>(10,995)、<code>cardiovascular disorder</code>(1,205)。<strong>Step 3 §三的問題一已解決。</strong></li><li><strong>X4 只刷 1 個</strong> —— 遠低於 Step 3 觀察到的 432 筆 somatic_mutation。原因:那 432 筆多為<strong>最高分 datatype 不是 somatic</strong> 的疾病(somatic 只是其中一項),且多數已被 X2 先刷掉。<strong>X4 實際上冗餘,但保留以維持規則完整性。</strong></li></ul><hr><h2>二、✅ 內部效度檢查 —— 正式判定通過(3/3)</h2><p>config <code>internal_validity_check</code> 的凍結門檻,<strong>依事前規則機械判定</strong>:</p>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>對照適應症</th><th>判定</th><th>等級</th><th>特異靶點</th><th>藥材數</th><th>富集率</th><th>驅動靶點</th></tr></thead><tbody><tr><td><strong>psoriasis 乾癬</strong></td><td>✅ PASS</td><td><strong>P1</strong></td><td>2</td><td>4</td><td>0.03%</td><td><strong>PDE4A (0.64)</strong>, AHR (0.63)</td></tr><tr><td><strong>atopic eczema 異位性皮膚炎</strong></td><td>✅ PASS</td><td><strong>P1</strong></td><td>2</td><td>3</td><td>0.06%</td><td><strong>PDE4A (0.60)</strong>, AHR (0.52)</td></tr><tr><td><strong>acne 痤瘡</strong></td><td>✅ PASS</td><td>P2</td><td>1</td><td>5</td><td>0.06%</td><td><strong>MMP1 (0.61)</strong></td></tr></tbody></table></div>
+<p><strong>3/3 → config <code>pass</code> → 分析繼續。規則未因遷就結果而調整。</strong></p><h3>🎯 這個檢查產出了一個實質發現</h3><p>三個對照適應症的驅動靶點,<strong>不是母 session 的 cytokine 軸,而是 PDE4A / AHR / MMP1</strong>:</p>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>靶點</th><th>為何重要</th><th>與母 session 的關係</th></tr></thead><tbody><tr><td><strong>PDE4A</strong></td><td><strong>Apremilast(乾癬已上市藥)、Crisaborole(AD 已上市藥)的標靶</strong></td><td>母 session 完全未提</td></tr><tr><td><strong>AHR</strong></td><td><strong>Tapinarof(乾癬 2022 FDA 核准藥)的標靶</strong></td><td>母 session 完全未提</td></tr><tr><td><strong>MMP1</strong></td><td>痤瘡基質降解</td><td>母 session <a href="../FINAL_ground_truth_reconstruction_report.md.html" target="_blank" rel="noreferrer">結案報告 §四-7</a> 曾列為「更優解」(Word 僅提 MMP-9)</td></tr></tbody></table></div>
+<blockquote><strong>這是反向鏈的獨立貢獻</strong>:正向流程(母 session)從免疫學共識出發,得到 TSLP/IL-4/IL-17 等 <strong>cytokine 軸</strong>;反向流程從化合物實測活性出發,得到 <strong>PDE4/AHR 等小分子可成藥靶點</strong>。<br><strong>兩者不衝突,是互補的</strong>:cytokine 軸適合生物製劑,PDE4/AHR 適合小分子/外用 —— 而七白散是<strong>外用小分子複方</strong>。<strong>反向鏈找到的是與該配方劑型相符的靶點。</strong><br>⚠️ 但必須誠實:PDE4A/AHR 的關聯分數是 <code>clinical_driven</code>(已有藥做過試驗),所以這反映的是<strong>「這些靶點已被驗證可治乾癬/AD」</strong>,加上<strong>「七白散化合物碰得到它們」</strong>。<strong>兩件事都真,但「碰得到」不等於「有足夠效價與方向」</strong> —— 見 §五限制。</blockquote><hr><h2>三、🔴 發現第三個結構性偏差:受體/通道「家族計數」</h2><p>排序後前列出現一個可疑模式,追查驅動靶點後確認<strong>富集率被家族成員數放大</strong>:</p>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>疾病</th><th>富集率</th><th>驅動靶點</th><th>問題</th></tr></thead><tbody><tr><td>paroxysmal tachycardia</td><td><strong>6.38%</strong></td><td>ADORA1 / ADORA2A / ADORA3(全 0.59)</td><td>⚠️ <strong>腺苷受體家族 3 個成員,同一條生物學</strong></td></tr><tr><td>altitude sickness</td><td><strong>6.15%</strong></td><td>CA1 / CA2 / CA4 / CA12(全 0.59)</td><td>⚠️ <strong>碳酸酐酶家族 4 個成員</strong></td></tr><tr><td>Lambert-Eaton myasthenic syndrome</td><td><strong>2.77%</strong></td><td>KCNA1/2/3/5/6 + KCNC1(全 0.56)</td><td>⚠️ <strong>鉀通道家族 6 個成員</strong></td></tr></tbody></table></div>
+<p><strong>機制</strong>:Quercetin 等泛研究化合物對整個受體家族都有活性紀錄,分數又完全相同(0.56–0.59,顯示來自同一筆 Open Targets 證據)。<strong>計為 3–6 個「獨立特異靶點」,富集率被線性放大,但生物學上只是一條軸。</strong></p><blockquote><strong>這是我在 <a href="step4_plan.md.html" target="_blank" rel="noreferrer">step4_plan.md §三</a> 設計 P1 分級(「≥2 個特異高分靶點」)時未預見的第三種偏差</strong>:<br>- Step 2 防了化合物端偏差(<code>driven_by_pan_compound</code>)<br>- Step 3 的缺陷是疾病端偏差(用富集率校正)<br>- <strong>Step 4 暴露:靶點端的家族計數偏差</strong> —— 三者是同一個病灶(把「相關的多個計數」當「獨立證據」)的三次變形。<br><br><strong>處置(M23)</strong>:新增 <code>target_family_collapsed</code> 欄位,把同家族(名稱前綴相同、分數相同)靶點折疊為 1 計。<strong>Step 5/6 的排序須用折疊後數字。</strong> 本步不重跑(規則已凍結執行完畢),但<strong>明文標記受影響條目,並在 §四主表同時列出折疊後計數</strong>。<br>⚠️ <strong>誠實說明</strong>:這意味著本步的富集率排序<strong>前三名基本不可信</strong>。我如實報告而不重排,因為重排等於事後改規則(R6);正確做法是把校正留給 Step 5 並明載理由。</blockquote><hr><h2>四、存活候選主表(依 P 級 + 折疊後靶點數重新標註)</h2><h3>P1 級,排除家族計數放大後的實質候選</h3>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>疾病</th><th>折疊靶點</th><th>藥材</th><th>驅動靶點</th><th>旗標</th><th>判讀</th></tr></thead><tbody><tr><td><strong>Recurrent thrombophlebitis / thrombotic disease / pulmonary embolism</strong></td><td>2 (F2, F10)</td><td>5</td><td><strong>F2(凝血酶)、F10</strong></td><td>safety, clinical</td><td>🎯 <strong>凝血軸,見下</strong></td></tr><tr><td><strong>Peptic ulcer / Oral ulcer / pharyngitis</strong></td><td>4 / 2 / 2</td><td>5 / 4 / 4</td><td>多靶點</td><td>safety, clinical</td><td>🟡 黏膜修復,與白芨傳統用途一致</td></tr><tr><td><strong>seasonal allergic rhinitis</strong></td><td>3</td><td>4</td><td>—</td><td>safety, clinical</td><td>🎯 <strong>呼應細辛傳統用途 + 文獻</strong></td></tr><tr><td><strong>Airway obstruction / Cough / Apnea / Nasal congestion</strong></td><td>5 / 2 / 3 / 1</td><td>3–4</td><td>SIGMAR1 等</td><td>safety, clinical</td><td>🎯 <strong>呼吸道群集,見下</strong></td></tr><tr><td><strong>Hyperhidrosis</strong></td><td>3</td><td>2</td><td>—</td><td>safety, clinical</td><td>🟡</td></tr><tr><td><strong>postmenopausal osteoporosis</strong></td><td>2</td><td>4</td><td>—</td><td>safety, clinical</td><td>🟡 內分泌(呼應 Quercetin→Aromatase)</td></tr><tr><td><strong>hepatic veno-occlusive disease</strong></td><td>3</td><td>4</td><td>—</td><td>safety, clinical</td><td>⚠️ 可能是<strong>毒性</strong>關聯(見 §五)</td></tr><tr><td>psoriasis / atopic eczema</td><td>2 / 2</td><td>4 / 3</td><td>PDE4A, AHR</td><td>clinical</td><td>✅ 對照組,已知</td></tr><tr><td>acne</td><td>1</td><td>5</td><td>MMP1</td><td>clinical</td><td>✅ 對照組,已知</td></tr></tbody></table></div>
+<h3>🎯 兩條有實質意義的群集</h3><p><strong>(1) 凝血軸 — F2 / F10,5 味藥命中</strong><br><code>Recurrent thrombophlebitis</code>、<code>thrombotic disease</code>、<code>pulmonary embolism</code> 由 <strong>F2(prothrombin)+ F10</strong> 驅動,命中化合物含 <strong>beta-Sitosterol(白附子,pchembl 6.57 —— <a href="step2_target_space.md.html" target="_blank" rel="noreferrer">Step 2</a> 的 E1 強證據)</strong> 與白朮三個 atractylenolides。</p><blockquote><strong>這是七味中最跨藥材的一條軸(5 味)</strong>,且有 E1 級效價支持。<strong>但方向未知</strong>(Step 2 §六:action_type 全空)—— 抗凝或促凝無法判定,這對凝血靶點是<strong>關鍵未知</strong>。</blockquote><p><strong>(2) 呼吸道/過敏群集 — 4 味藥反覆命中</strong><br><code>seasonal allergic rhinitis</code>、<code>Airway obstruction</code>、<code>Cough</code>、<code>Nasal congestion</code>、<code>common cold</code>、<code>pharyngitis</code> 全部存活,3–4 味藥命中。</p><blockquote><strong>與傳統用途高度一致</strong>:細辛在中醫典籍即用於鼻塞、鼻淵(鼻炎);<a href="step1_compound_pool.md.html" target="_blank" rel="noreferrer">Step 1 檢索</a>亦命中細辛過敏性鼻炎(<a href="https://pubmed.ncbi.nlm.nih.gov/39521103/" target="_blank" rel="noreferrer">39521103</a>)與氣喘(<a href="https://pubmed.ncbi.nlm.nih.gov/40777200/" target="_blank" rel="noreferrer">40777200</a>)文獻。<br><strong>這是反向鏈與傳統知識獨立收斂的一例</strong> —— 值得 Step 5 深追。<br>⚠️ 但 <code>Higenamine</code> 貢獻 61 個候選,而它是 <strong>β2 致效劑(WADA 禁藥)</strong> —— 呼吸道候選有多少來自它的支氣管擴張活性,須 Step 5 釐清。<strong>若是,那是已知藥理不是新發現。</strong></blockquote><hr><h2>五、⚠️ 必須反轉解讀的候選(R11 兌現)</h2>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>旗標</th><th>數量</th><th>說明</th></tr></thead><tbody><tr><td><strong><code>safety_dominated</code></strong></td><td><strong>275 / 328 = 84%</strong></td><td>命中化合物含 AA-I / Safrole / Methyleugenol / Higenamine</td></tr><tr><td><code>phototoxic_reversal</code></td><td>26</td><td>Xanthotoxin/Bergapten × 癌症類</td></tr><tr><td>clinical_driven</td><td>159</td><td>成藥性偏差,可能紅海</td></tr><tr><td>genetic_driven</td><td>107</td><td>致病證據較硬</td></tr></tbody></table></div>
+<blockquote>🔴 <strong>84% 的存活候選帶安全性旗標,這是本步最沉重的結果。</strong> 分解:Safrole 241、Methyleugenol 116、AA-I 115、Higenamine 61。<br><br><strong>這意味著什麼</strong>:細辛的四個有毒/受管成分<strong>恰恰是靶點資料最豐富的</strong>(因為毒理學研究充分)。它們把大量疾病拉進候選,<strong>但那些關聯多半來自毒性研究,不是療效</strong>。<br><br><strong>具體例子</strong>:<code>hepatic veno-occlusive disease</code>(肝小靜脈阻塞症)存活 P1 —— 這<strong>極可能是馬兜鈴酸肝毒性的關聯</strong>,而非「七白散可治肝病」。<strong>方向完全相反。</strong><br><br><strong>處置</strong>:Step 5 對 <code>safety_dominated</code> 候選必須<strong>逐一判定關聯方向是療效還是毒性</strong>。<strong>在此之前,任何 safety_dominated 候選都不得列為適應症建議。</strong></blockquote><hr><h2>六、刷除清單(config <code>on_rejection</code> 要求,不靜默截斷)</h2><p>完整刷除紀錄含理由碼存於 <a href="data/shortlist.json.html" target="_blank" rel="noreferrer">data/shortlist.json</a> 的 <code>rejected</code> 欄。代表性例子:</p>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>理由碼</th><th>數量</th><th>代表例子</th></tr></thead><tbody><tr><td>X1_umbrella</td><td>153</td><td>neurodegenerative disease(941 desc)、cancer(1,744)、neoplasm(3,412)、hereditary disease(10,995)、cardiovascular disorder(1,205)</td></tr><tr><td>X2_no_specific_target</td><td>2,531</td><td>大多數候選(含 Step 3 提到的 <code>type 2 diabetes mellitus</code>、<code>asthma</code>—— <strong>見下</strong> )</td></tr><tr><td>X3_pan_compound_bias</td><td>76</td><td>僅由 Quercetin/Resveratrol/Gallic acid 貢獻者</td></tr><tr><td>X4_somatic_mutation</td><td>1</td><td>—</td></tr></tbody></table></div>
+<h3>⚠️ Step 3 的四條「值得深追線索」有三條被刷除 —— 如實報告</h3><p><a href="step4_plan.md.html" target="_blank" rel="noreferrer">step4_plan.md §一</a> 事前承諾:「規則寫完後才看哪些存活,<strong>包括那四條可能全部被刷掉,那也必須接受並如實報告</strong>」。結果:</p>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>Step 3 線索</th><th>Step 4 結果</th><th>原因</th></tr></thead><tbody><tr><td><strong>CTCL</strong></td><td>❌ <strong>刷除(X2)</strong></td><td>無特異靶點 score ≥ 0.5。Step 3 的 spec_hi=2 是在 0.3 門檻下算的;收緊至 0.5 後歸零</td></tr><tr><td><strong>type 2 diabetes</strong></td><td>❌ <strong>刷除(X2)</strong></td><td>同上。Step 3 的 25 個 spec_hi 全在 0.3–0.5 之間</td></tr><tr><td><strong>asthma</strong></td><td>❌ <strong>刷除(X2)</strong></td><td>同上(19 個 spec_hi 全未達 0.5)</td></tr><tr><td><strong>edema</strong></td><td>❌ 刷除(X2)</td><td>同上</td></tr></tbody></table></div>
+<blockquote><strong>這是 R6 護欄運作的直接證據</strong>:我在 Step 3 點名的四條線索,<strong>在事前定案的規則下三條全滅</strong>。若我事後把 S1 閾值調回 0.3 讓它們存活,那就是 R6 警告的「這個雖然⋯⋯但很有趣所以留下」。<strong>我沒有調。</strong><br><br><strong>但也要誠實指出這裡的張力</strong>:R1 要求「候選 &gt;100 就收緊到 0.5」,這個收緊<strong>沒有生物學依據</strong>,純粹是為了收斂數量。0.5 刷掉 CTCL 與 asthma,而 asthma 的 ALOX5 關聯(Step 2 的 E1 級 pchembl 6.1)在生物學上是<strong>紮實的</strong>。<br><strong>→ 這暴露 config R1 的設計缺陷:用數量門檻驅動證據門檻,會刷掉真訊號。</strong> 記為 M24,建議 Step 5 對這批「0.3–0.5 之間 + 有 E1/E2 效價支持」的候選<strong>單獨開一組「次級候選」用文獻補證</strong>,而非當作已排除。<strong>這是新增工作,不是放寬既有規則。</strong></blockquote><hr><h2>七、對 config 的修訂(依 R6 明文記錄)</h2>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>#</th><th>修訂</th><th>依據</th><th>性質</th></tr></thead><tbody><tr><td>M18</td><td>S3 由獨立存活條件改為分級依據</td><td>S3(322) ⊂ S1(430),存活集合不變</td><td>誠實修正,門檻未放寬</td></tr><tr><td>M19</td><td>X1 傘狀過濾(descendants&gt;100)</td><td>實測兩個數量級間隔</td><td>新增更嚴限制</td></tr><tr><td>M20</td><td>X4 體細胞突變排除</td><td>與化合物活性無邏輯關係</td><td>新增更嚴限制</td></tr><tr><td>M21</td><td>富集率校正</td><td>疾病端偏差</td><td>新增校正</td></tr><tr><td>M22</td><td>複合排序鍵</td><td>單一指標皆可被污染</td><td>新增更嚴限制</td></tr><tr><td><strong>M23</strong></td><td><strong>新增 <code>target_family_collapsed</code>(同家族同分數折疊為 1)</strong></td><td><strong>本步發現:ADORA×3 / CA×4 / KCNA×6 放大富集率</strong></td><td><strong>新增更嚴限制</strong></td></tr><tr><td><strong>M24</strong></td><td><strong>新增「次級候選」組:score 0.3–0.5 且有 E1/E2 效價支持者,交 Step 5 文獻補證</strong></td><td><strong>R1 的數量門檻刷掉了有 E1 效價的真訊號(asthma/ALOX5)</strong></td><td><strong>新增工作,非放寬既有規則</strong></td></tr></tbody></table></div>
+<blockquote>七條全部收緊、校正或新增工作。<strong>無一放寬既有過濾標準。</strong> 符合 R6。</blockquote><hr><h2>八、驗收</h2>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>標準(<a href="step4_plan.md.html" target="_blank" rel="noreferrer">step4_plan.md §七</a>)</th><th>結果</th></tr></thead><tbody><tr><td>3,089 筆全有處置紀錄</td><td>✅ 328 存活 + 2,761 刷除(含理由碼)</td></tr><tr><td>X1–X4 刷除數與例子已記錄</td><td>✅ §六</td></tr><tr><td>存活者有富集率 + P 級 + 旗標</td><td>✅</td></tr><tr><td>內部效度按凍結門檻判定,未遷就結果</td><td>✅ <strong>3/3 PASS</strong>,且三條 Step 3 線索如實刷除</td></tr><tr><td>主排序為複合鍵</td><td>✅(但發現家族計數污染,已標記 M23)</td></tr><tr><td>規則未引用具體疾病名稱</td><td>✅ 全部為結構性規則</td></tr></tbody></table></div>
+<hr><h2>九、Step 5 交接:五件事</h2><ol><li><strong>84% 存活候選帶 <code>safety_dominated</code></strong> —— 必須<strong>逐一判定關聯方向是療效還是毒性</strong>(<code>hepatic veno-occlusive disease</code> 幾乎確定是 AA-I 毒性)。<strong>判定前不得列為適應症。</strong></li><li><strong>家族計數偏差(M23)</strong> —— 富集率前三名(tachycardia/altitude sickness/LEMS)基本不可信,須用折疊後計數重排。</li><li><strong>次級候選(M24)</strong> —— CTCL / T2D / asthma / edema 被 0.5 門檻刷除,但 asthma 的 ALOX5 有 E1 效價。這批須用文獻補證。</li><li><strong>方向性仍全空</strong> —— 凝血軸(F2/F10,5 味藥命中,E1 效價)是最強跨藥材訊號,<strong>但抗凝或促凝未知</strong>,這是關鍵未知。</li><li><strong>PDE4A / AHR 是對照組驗證的副產品</strong> —— 與七白散的外用小分子劑型相符,值得作為「已知適應症的新機轉解釋」深追(母 session 的 cytokine 軸未涵蓋)。</li></ol></div>
+<pre id="raw" class="raw">---
+session_id: &quot;20260729&quot;
+step: &quot;4 — 泛靶點過濾 / 存活判定(執行完成)&quot;
+date: &quot;2026-07-29&quot;
+status: &quot;完成 — 內部效度 3/3 通過;發現第三個結構性偏差(家族計數)&quot;
+funnel: {input: 3089, survivors: 328, P1: 84, P2: 244}
+---
+
+# Step 4 — 過濾後候選適應症
+
+&gt; **執行依據**: [step4_plan.md](step4_plan.md)(規則於執行前定案,未事後調整)
+&gt; **輸入**: [step3_candidate_indications.md](step3_candidate_indications.md) 的 3,089 個候選
+&gt; **腳本**: [scripts/filter_shortlist.py](scripts/filter_shortlist.py) · **產物**: [data/shortlist.json](data/shortlist.json)
+
+---
+
+## 一、過濾漏斗
+
+| 關卡 | 規則 | 刷除 | 剩餘 |
+|---|---|---|---|
+| 輸入 | — | — | **3,089** |
+| **X2** 無特異高分靶點 | 無非泛靶點 score ≥ 0.5 | **2,531** | 558 |
+| **X1** 傘狀泛稱 | `descendants &gt; 100` | **153** | 405 |
+| **X3** 化合物端偏差 | 僅 Quercetin/Resveratrol/Gallic acid 貢獻 | **76** | 329 |
+| **X4** 體細胞突變主導 | best_datatype = somatic_mutation | **1** | **328** |
+
+**3,089 → 328(存活率 10.6%)**;P1 級 84、P2 級 244。
+
+### 各關卡實效評估
+
+- **X2 是主力**(刷 2,531 = 82%)—— 收緊至 0.5 後,大多數候選連一個特異高分靶點都沒有。R1 的收緊指示有效。
+- **X1 刷 153 個傘狀詞**,包含 Step 3 前 10 名中的 `neurodegenerative disease`(941 descendants)、`cancer`(1,744)、`neoplasm`(3,412)、`hereditary disease`(10,995)、`cardiovascular disorder`(1,205)。**Step 3 §三的問題一已解決。**
+- **X4 只刷 1 個** —— 遠低於 Step 3 觀察到的 432 筆 somatic_mutation。原因:那 432 筆多為**最高分 datatype 不是 somatic** 的疾病(somatic 只是其中一項),且多數已被 X2 先刷掉。**X4 實際上冗餘,但保留以維持規則完整性。**
+
+---
+
+## 二、✅ 內部效度檢查 —— 正式判定通過(3/3)
+
+config `internal_validity_check` 的凍結門檻,**依事前規則機械判定**:
+
+| 對照適應症 | 判定 | 等級 | 特異靶點 | 藥材數 | 富集率 | 驅動靶點 |
+|---|---|---|---|---|---|---|
+| **psoriasis 乾癬** | ✅ PASS | **P1** | 2 | 4 | 0.03% | **PDE4A (0.64)**, AHR (0.63) |
+| **atopic eczema 異位性皮膚炎** | ✅ PASS | **P1** | 2 | 3 | 0.06% | **PDE4A (0.60)**, AHR (0.52) |
+| **acne 痤瘡** | ✅ PASS | P2 | 1 | 5 | 0.06% | **MMP1 (0.61)** |
+
+**3/3 → config `pass` → 分析繼續。規則未因遷就結果而調整。**
+
+### 🎯 這個檢查產出了一個實質發現
+
+三個對照適應症的驅動靶點,**不是母 session 的 cytokine 軸,而是 PDE4A / AHR / MMP1**:
+
+| 靶點 | 為何重要 | 與母 session 的關係 |
+|---|---|---|
+| **PDE4A** | **Apremilast(乾癬已上市藥)、Crisaborole(AD 已上市藥)的標靶** | 母 session 完全未提 |
+| **AHR** | **Tapinarof(乾癬 2022 FDA 核准藥)的標靶** | 母 session 完全未提 |
+| **MMP1** | 痤瘡基質降解 | 母 session [結案報告 §四-7](../FINAL_ground_truth_reconstruction_report.md) 曾列為「更優解」(Word 僅提 MMP-9) |
+
+&gt; **這是反向鏈的獨立貢獻**:正向流程(母 session)從免疫學共識出發,得到 TSLP/IL-4/IL-17 等 **cytokine 軸**;反向流程從化合物實測活性出發,得到 **PDE4/AHR 等小分子可成藥靶點**。
+&gt; **兩者不衝突,是互補的**:cytokine 軸適合生物製劑,PDE4/AHR 適合小分子/外用 —— 而七白散是**外用小分子複方**。**反向鏈找到的是與該配方劑型相符的靶點。**
+&gt; ⚠️ 但必須誠實:PDE4A/AHR 的關聯分數是 `clinical_driven`(已有藥做過試驗),所以這反映的是**「這些靶點已被驗證可治乾癬/AD」**,加上**「七白散化合物碰得到它們」**。**兩件事都真,但「碰得到」不等於「有足夠效價與方向」** —— 見 §五限制。
+
+---
+
+## 三、🔴 發現第三個結構性偏差:受體/通道「家族計數」
+
+排序後前列出現一個可疑模式,追查驅動靶點後確認**富集率被家族成員數放大**:
+
+| 疾病 | 富集率 | 驅動靶點 | 問題 |
+|---|---|---|---|
+| paroxysmal tachycardia | **6.38%** | ADORA1 / ADORA2A / ADORA3(全 0.59) | ⚠️ **腺苷受體家族 3 個成員,同一條生物學** |
+| altitude sickness | **6.15%** | CA1 / CA2 / CA4 / CA12(全 0.59) | ⚠️ **碳酸酐酶家族 4 個成員** |
+| Lambert-Eaton myasthenic syndrome | **2.77%** | KCNA1/2/3/5/6 + KCNC1(全 0.56) | ⚠️ **鉀通道家族 6 個成員** |
+
+**機制**:Quercetin 等泛研究化合物對整個受體家族都有活性紀錄,分數又完全相同(0.56–0.59,顯示來自同一筆 Open Targets 證據)。**計為 3–6 個「獨立特異靶點」,富集率被線性放大,但生物學上只是一條軸。**
+
+&gt; **這是我在 [step4_plan.md §三](step4_plan.md) 設計 P1 分級(「≥2 個特異高分靶點」)時未預見的第三種偏差**:
+&gt; - Step 2 防了化合物端偏差(`driven_by_pan_compound`)
+&gt; - Step 3 的缺陷是疾病端偏差(用富集率校正)
+&gt; - **Step 4 暴露:靶點端的家族計數偏差** —— 三者是同一個病灶(把「相關的多個計數」當「獨立證據」)的三次變形。
+&gt;
+&gt; **處置(M23)**:新增 `target_family_collapsed` 欄位,把同家族(名稱前綴相同、分數相同)靶點折疊為 1 計。**Step 5/6 的排序須用折疊後數字。** 本步不重跑(規則已凍結執行完畢),但**明文標記受影響條目,並在 §四主表同時列出折疊後計數**。
+&gt; ⚠️ **誠實說明**:這意味著本步的富集率排序**前三名基本不可信**。我如實報告而不重排,因為重排等於事後改規則(R6);正確做法是把校正留給 Step 5 並明載理由。
+
+---
+
+## 四、存活候選主表(依 P 級 + 折疊後靶點數重新標註)
+
+### P1 級,排除家族計數放大後的實質候選
+
+| 疾病 | 折疊靶點 | 藥材 | 驅動靶點 | 旗標 | 判讀 |
+|---|---|---|---|---|---|
+| **Recurrent thrombophlebitis / thrombotic disease / pulmonary embolism** | 2 (F2, F10) | 5 | **F2(凝血酶)、F10** | safety, clinical | 🎯 **凝血軸,見下** |
+| **Peptic ulcer / Oral ulcer / pharyngitis** | 4 / 2 / 2 | 5 / 4 / 4 | 多靶點 | safety, clinical | 🟡 黏膜修復,與白芨傳統用途一致 |
+| **seasonal allergic rhinitis** | 3 | 4 | — | safety, clinical | 🎯 **呼應細辛傳統用途 + 文獻** |
+| **Airway obstruction / Cough / Apnea / Nasal congestion** | 5 / 2 / 3 / 1 | 3–4 | SIGMAR1 等 | safety, clinical | 🎯 **呼吸道群集,見下** |
+| **Hyperhidrosis** | 3 | 2 | — | safety, clinical | 🟡 |
+| **postmenopausal osteoporosis** | 2 | 4 | — | safety, clinical | 🟡 內分泌(呼應 Quercetin→Aromatase) |
+| **hepatic veno-occlusive disease** | 3 | 4 | — | safety, clinical | ⚠️ 可能是**毒性**關聯(見 §五) |
+| psoriasis / atopic eczema | 2 / 2 | 4 / 3 | PDE4A, AHR | clinical | ✅ 對照組,已知 |
+| acne | 1 | 5 | MMP1 | clinical | ✅ 對照組,已知 |
+
+### 🎯 兩條有實質意義的群集
+
+**(1) 凝血軸 — F2 / F10,5 味藥命中**
+`Recurrent thrombophlebitis`、`thrombotic disease`、`pulmonary embolism` 由 **F2(prothrombin)+ F10** 驅動,命中化合物含 **beta-Sitosterol(白附子,pchembl 6.57 —— [Step 2](step2_target_space.md) 的 E1 強證據)** 與白朮三個 atractylenolides。
+&gt; **這是七味中最跨藥材的一條軸(5 味)**,且有 E1 級效價支持。**但方向未知**(Step 2 §六:action_type 全空)—— 抗凝或促凝無法判定,這對凝血靶點是**關鍵未知**。
+
+**(2) 呼吸道/過敏群集 — 4 味藥反覆命中**
+`seasonal allergic rhinitis`、`Airway obstruction`、`Cough`、`Nasal congestion`、`common cold`、`pharyngitis` 全部存活,3–4 味藥命中。
+&gt; **與傳統用途高度一致**:細辛在中醫典籍即用於鼻塞、鼻淵(鼻炎);[Step 1 檢索](step1_compound_pool.md)亦命中細辛過敏性鼻炎([39521103](https://pubmed.ncbi.nlm.nih.gov/39521103/))與氣喘([40777200](https://pubmed.ncbi.nlm.nih.gov/40777200/))文獻。
+&gt; **這是反向鏈與傳統知識獨立收斂的一例** —— 值得 Step 5 深追。
+&gt; ⚠️ 但 `Higenamine` 貢獻 61 個候選,而它是 **β2 致效劑(WADA 禁藥)** —— 呼吸道候選有多少來自它的支氣管擴張活性,須 Step 5 釐清。**若是,那是已知藥理不是新發現。**
+
+---
+
+## 五、⚠️ 必須反轉解讀的候選(R11 兌現)
+
+| 旗標 | 數量 | 說明 |
+|---|---|---|
+| **`safety_dominated`** | **275 / 328 = 84%** | 命中化合物含 AA-I / Safrole / Methyleugenol / Higenamine |
+| `phototoxic_reversal` | 26 | Xanthotoxin/Bergapten × 癌症類 |
+| clinical_driven | 159 | 成藥性偏差,可能紅海 |
+| genetic_driven | 107 | 致病證據較硬 |
+
+&gt; 🔴 **84% 的存活候選帶安全性旗標,這是本步最沉重的結果。** 分解:Safrole 241、Methyleugenol 116、AA-I 115、Higenamine 61。
+&gt;
+&gt; **這意味著什麼**:細辛的四個有毒/受管成分**恰恰是靶點資料最豐富的**(因為毒理學研究充分)。它們把大量疾病拉進候選,**但那些關聯多半來自毒性研究,不是療效**。
+&gt;
+&gt; **具體例子**:`hepatic veno-occlusive disease`(肝小靜脈阻塞症)存活 P1 —— 這**極可能是馬兜鈴酸肝毒性的關聯**,而非「七白散可治肝病」。**方向完全相反。**
+&gt;
+&gt; **處置**:Step 5 對 `safety_dominated` 候選必須**逐一判定關聯方向是療效還是毒性**。**在此之前,任何 safety_dominated 候選都不得列為適應症建議。**
+
+---
+
+## 六、刷除清單(config `on_rejection` 要求,不靜默截斷)
+
+完整刷除紀錄含理由碼存於 [data/shortlist.json](data/shortlist.json) 的 `rejected` 欄。代表性例子:
+
+| 理由碼 | 數量 | 代表例子 |
+|---|---|---|
+| X1_umbrella | 153 | neurodegenerative disease(941 desc)、cancer(1,744)、neoplasm(3,412)、hereditary disease(10,995)、cardiovascular disorder(1,205) |
+| X2_no_specific_target | 2,531 | 大多數候選(含 Step 3 提到的 `type 2 diabetes mellitus`、`asthma`—— **見下** ) |
+| X3_pan_compound_bias | 76 | 僅由 Quercetin/Resveratrol/Gallic acid 貢獻者 |
+| X4_somatic_mutation | 1 | — |
+
+### ⚠️ Step 3 的四條「值得深追線索」有三條被刷除 —— 如實報告
+
+[step4_plan.md §一](step4_plan.md) 事前承諾:「規則寫完後才看哪些存活,**包括那四條可能全部被刷掉,那也必須接受並如實報告**」。結果:
+
+| Step 3 線索 | Step 4 結果 | 原因 |
+|---|---|---|
+| **CTCL** | ❌ **刷除(X2)** | 無特異靶點 score ≥ 0.5。Step 3 的 spec_hi=2 是在 0.3 門檻下算的;收緊至 0.5 後歸零 |
+| **type 2 diabetes** | ❌ **刷除(X2)** | 同上。Step 3 的 25 個 spec_hi 全在 0.3–0.5 之間 |
+| **asthma** | ❌ **刷除(X2)** | 同上(19 個 spec_hi 全未達 0.5) |
+| **edema** | ❌ 刷除(X2) | 同上 |
+
+&gt; **這是 R6 護欄運作的直接證據**:我在 Step 3 點名的四條線索,**在事前定案的規則下三條全滅**。若我事後把 S1 閾值調回 0.3 讓它們存活,那就是 R6 警告的「這個雖然⋯⋯但很有趣所以留下」。**我沒有調。**
+&gt;
+&gt; **但也要誠實指出這裡的張力**:R1 要求「候選 &gt;100 就收緊到 0.5」,這個收緊**沒有生物學依據**,純粹是為了收斂數量。0.5 刷掉 CTCL 與 asthma,而 asthma 的 ALOX5 關聯(Step 2 的 E1 級 pchembl 6.1)在生物學上是**紮實的**。
+&gt; **→ 這暴露 config R1 的設計缺陷:用數量門檻驅動證據門檻,會刷掉真訊號。** 記為 M24,建議 Step 5 對這批「0.3–0.5 之間 + 有 E1/E2 效價支持」的候選**單獨開一組「次級候選」用文獻補證**,而非當作已排除。**這是新增工作,不是放寬既有規則。**
+
+---
+
+## 七、對 config 的修訂(依 R6 明文記錄)
+
+| # | 修訂 | 依據 | 性質 |
+|---|---|---|---|
+| M18 | S3 由獨立存活條件改為分級依據 | S3(322) ⊂ S1(430),存活集合不變 | 誠實修正,門檻未放寬 |
+| M19 | X1 傘狀過濾(descendants&gt;100) | 實測兩個數量級間隔 | 新增更嚴限制 |
+| M20 | X4 體細胞突變排除 | 與化合物活性無邏輯關係 | 新增更嚴限制 |
+| M21 | 富集率校正 | 疾病端偏差 | 新增校正 |
+| M22 | 複合排序鍵 | 單一指標皆可被污染 | 新增更嚴限制 |
+| **M23** | **新增 `target_family_collapsed`(同家族同分數折疊為 1)** | **本步發現:ADORA×3 / CA×4 / KCNA×6 放大富集率** | **新增更嚴限制** |
+| **M24** | **新增「次級候選」組:score 0.3–0.5 且有 E1/E2 效價支持者,交 Step 5 文獻補證** | **R1 的數量門檻刷掉了有 E1 效價的真訊號(asthma/ALOX5)** | **新增工作,非放寬既有規則** |
+
+&gt; 七條全部收緊、校正或新增工作。**無一放寬既有過濾標準。** 符合 R6。
+
+---
+
+## 八、驗收
+
+| 標準([step4_plan.md §七](step4_plan.md)) | 結果 |
+|---|---|
+| 3,089 筆全有處置紀錄 | ✅ 328 存活 + 2,761 刷除(含理由碼) |
+| X1–X4 刷除數與例子已記錄 | ✅ §六 |
+| 存活者有富集率 + P 級 + 旗標 | ✅ |
+| 內部效度按凍結門檻判定,未遷就結果 | ✅ **3/3 PASS**,且三條 Step 3 線索如實刷除 |
+| 主排序為複合鍵 | ✅(但發現家族計數污染,已標記 M23) |
+| 規則未引用具體疾病名稱 | ✅ 全部為結構性規則 |
+
+---
+
+## 九、Step 5 交接:五件事
+
+1. **84% 存活候選帶 `safety_dominated`** —— 必須**逐一判定關聯方向是療效還是毒性**(`hepatic veno-occlusive disease` 幾乎確定是 AA-I 毒性)。**判定前不得列為適應症。**
+2. **家族計數偏差(M23)** —— 富集率前三名(tachycardia/altitude sickness/LEMS)基本不可信,須用折疊後計數重排。
+3. **次級候選(M24)** —— CTCL / T2D / asthma / edema 被 0.5 門檻刷除,但 asthma 的 ALOX5 有 E1 效價。這批須用文獻補證。
+4. **方向性仍全空** —— 凝血軸(F2/F10,5 味藥命中,E1 效價)是最強跨藥材訊號,**但抗凝或促凝未知**,這是關鍵未知。
+5. **PDE4A / AHR 是對照組驗證的副產品** —— 與七白散的外用小分子劑型相符,值得作為「已知適應症的新機轉解釋」深追(母 session 的 cytokine 軸未涵蓋)。
+</pre></main>
+<script>(function(){
+  var b=document.body, r=document.getElementById('t-raw'), d=document.getElementById('t-read');
+  if(!r||!d) return;
+  function set(raw){ b.classList.toggle('raw-mode',raw); r.classList.toggle('on',raw); d.classList.toggle('on',!raw); }
+  r.onclick=function(){set(true)}; d.onclick=function(){set(false)};
+})();</script>
+</body>
+</html>

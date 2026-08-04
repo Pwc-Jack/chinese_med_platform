@@ -92,6 +92,7 @@ const ICONS = {
   edit: '<path d="M4 20h4l10-10-4-4L4 16zM14 6l4 4"/>',
   trash: '<path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/>',
   logout: '<path d="M14 4h5v16h-5M14 12H3M6 9l-3 3 3 3"/>',
+  lock: '<rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 15v2"/>',
 };
 export function icon(name, cls = '') {
   // 預設 18×18；需要不同尺寸的情境由 CSS class（.btn svg、.empty svg…）覆蓋

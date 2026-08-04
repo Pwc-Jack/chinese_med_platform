@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>step0_session_config.json</title>
+<style>:root{--brand:#d04a02;--bg:#f5f4f2;--surface:#fff;--surface-2:#faf9f8;--border:#e8e6e3;
+  --border-strong:#d1cecb;--neutral-bg:#f0efed;--text:#2d2d2d;--text-2:#545454;--text-3:#8c8c8c;
+  --mono:"SF Mono","JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);line-height:1.6;
+  font-family:"Inter","PingFang TC","Microsoft JhengHei","Noto Sans TC",system-ui,sans-serif}
+header{background:var(--surface);border-bottom:1px solid var(--border);padding:14px 24px;
+  display:flex;align-items:center;gap:16px;flex-wrap:wrap;position:sticky;top:0;z-index:5}
+.tag{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--text-3)}
+h1.fname{margin:2px 0 0;font-size:17px;font-weight:650;word-break:break-all}
+.path{font-size:12px;color:var(--text-3);word-break:break-all;margin-top:3px}
+.spacer{margin-left:auto}
+a.btn,button.btn{display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:7px;
+  background:var(--brand);color:#fff;text-decoration:none;font-size:13px;font-weight:550;
+  white-space:nowrap;border:none;cursor:pointer;font-family:inherit}
+.seg{display:flex;border:1px solid var(--border-strong);border-radius:7px;overflow:hidden}
+.seg button{background:var(--surface);color:var(--text-2);border:none;padding:7px 14px;
+  font-size:13px;font-family:inherit;cursor:pointer}
+.seg button+button{border-left:1px solid var(--border)}
+.seg button.on{background:var(--brand);color:#fff}
+main{padding:28px 24px 64px;max-width:960px;margin:0 auto}
+.note{background:#fdf2e0;border:1px solid #f3d9a8;color:#8a5a00;border-radius:8px;
+  padding:11px 15px;font-size:13px;margin-bottom:18px}
+
+/* 原始碼檢視 */
+pre.raw{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:20px;
+  overflow-x:auto;font-size:12.5px;line-height:1.65;white-space:pre-wrap;word-break:break-word;
+  font-family:var(--mono)}
+
+/* 閱讀檢視（比照 app 的 .md-body） */
+.md-body{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:32px 36px}
+.md-body>:first-child{margin-top:0}
+.md-body h1{font-size:23px;margin:22px 0 10px}
+.md-body h2{font-size:18px;margin:22px 0 8px;padding-bottom:6px;border-bottom:1px solid var(--border)}
+.md-body h3{font-size:15.5px;margin:18px 0 6px}
+.md-body h4,.md-body h5,.md-body h6{font-size:14px;margin:14px 0 4px}
+.md-body p{margin:0 0 11px;color:var(--text-2)}
+.md-body ul,.md-body ol{margin:8px 0 12px;padding-left:24px;color:var(--text-2)}
+.md-body li{margin:4px 0}
+.md-body blockquote{border-left:3px solid var(--border-strong);margin:12px 0;padding:8px 16px;
+  color:var(--text-3);background:var(--surface-2);border-radius:0 8px 8px 0}
+.md-body hr{border:none;border-top:1px solid var(--border);margin:22px 0}
+.md-body a{color:var(--brand);text-decoration:underline}
+.md-body code{font-family:var(--mono);font-size:.88em;background:var(--neutral-bg);
+  padding:1px 5px;border-radius:4px}
+.md-body pre.code-block{background:#0f1729;color:#e6edf7;padding:14px 16px;border-radius:8px;
+  overflow:auto;font-family:var(--mono);font-size:12px;margin:12px 0;line-height:1.6}
+.md-body pre.code-block code{background:none;padding:0;color:inherit}
+.md-body .table-wrap{overflow-x:auto;margin:12px 0}
+.md-body table.tbl{width:100%;border-collapse:collapse;font-size:13px}
+.md-body table.tbl th,.md-body table.tbl td{border:1px solid var(--border);padding:7px 11px;
+  text-align:left;vertical-align:top}
+.md-body table.tbl th{background:var(--surface-2);font-weight:600;white-space:nowrap}
+.md-body table.tbl tr:nth-child(even) td{background:#fcfcfb}
+
+/* 兩種檢視切換 */
+body:not(.raw-mode) #raw{display:none}
+body.raw-mode #read{display:none}
+
+ul.files{list-style:none;padding:0;margin:0;background:var(--surface);
+  border:1px solid var(--border);border-radius:10px;overflow:hidden}
+ul.files li{border-bottom:1px solid var(--border)}
+ul.files li:last-child{border-bottom:none}
+ul.files a{display:flex;gap:12px;padding:11px 18px;text-decoration:none;color:var(--text);font-size:13.5px}
+ul.files a:hover{background:var(--bg)}
+ul.files .sz{margin-left:auto;color:var(--text-3);font-size:12px}</style>
+</head>
+<body>
+<header><div>
+      <div class="tag">來源檔案 · 3.0 KB</div>
+      <h1 class="fname">step0_session_config.json</h1>
+      <div class="path">Research/20260709_chinese_medicine_demo/20260708_acne-immunopathology</div>
+    </div><div class="spacer"></div><a class="btn" href="step0_session_config.json" download>下載原始檔</a></header>
+<main><pre class="raw">{
+  &quot;session_id&quot;: &quot;20260708c&quot;,
+  &quot;topic&quot;: &quot;Immunopathology of acne: Th1/Th17 response, C. acnes TLR-2 signaling, sebocyte- and keratinocyte-driven cytokines&quot;,
+  &quot;topic_original&quot;: &quot;免疫機轉重建 — 痤瘡(Task A A-Acne)&quot;,
+  &quot;topic_slug&quot;: &quot;acne-immunopathology&quot;,
+  &quot;timestamp&quot;: &quot;2026-07-08T11:30:00+08:00&quot;,
+  &quot;current_step&quot;: 6,
+  &quot;project_context&quot;: {
+    &quot;role&quot;: &quot;階段二 Task A 第三病(A-Acne);產出痤瘡細胞×cytokine 機轉表列&quot;,
+    &quot;ground_truth&quot;: &quot;Mechanism of chronic inflammatory skin diseases.docx §1 Acne&quot;,
+    &quot;parent_plan&quot;: &quot;10_Research/PLAN_taskAB_execution.md&quot;,
+    &quot;opentargets_disease_id&quot;: &quot;MONDO_0011438&quot;,
+    &quot;opentargets_note&quot;: &quot;Open Targets 痤瘡地圖為荷爾蒙/皮脂導向(AR/RAR/MMP),不供免疫軸;紅海免疫軸由文獻承擔&quot;,
+    &quot;redsea_axes&quot;: [
+      &quot;Th1: IL-12/STAT4/IFN-gamma&quot;,
+      &quot;Th17: IL-6/TGF-beta/IL-1beta&quot;,
+      &quot;innate: C.acnes TLR-2/4 -&gt; IL-8/IL-6/IL-1a/TNF-a/GM-CSF/MMP-9&quot;
+    ],
+    &quot;whitespace_targets&quot;: [
+      &quot;MMP1&quot;,
+      &quot;MMP13&quot;,
+      &quot;FST&quot;,
+      &quot;TGFB2&quot;,
+      &quot;AR&quot;
+    ],
+    &quot;status&quot;: &quot;A-Acne 跑通至 Step6;recall 嚴格75%/寬鬆100%零漏;全文補強待 NCBI 恢復&quot;
+  },
+  &quot;pico&quot;: {
+    &quot;population&quot;: &quot;Pilosebaceous unit cells in acne lesions: sebocytes, keratinocytes, CD4+ Th1/Th17 cells, CD8+ T cells, macrophages, mast cells&quot;,
+    &quot;intervention&quot;: &quot;Cutibacterium acnes-triggered innate (TLR-2/4) and adaptive (Th1/Th17) inflammatory signaling&quot;,
+    &quot;comparison&quot;: &quot;Non-lesional skin / early vs late acne lesions&quot;,
+    &quot;outcome&quot;: &quot;Which cell is induced by whom and secretes which cytokines — cell x inducer x cytokine mapping&quot;,
+    &quot;setting&quot;: &quot;Human acne lesional skin, in-vitro sebocyte/keratinocyte/monocyte studies&quot;,
+    &quot;timeframe&quot;: &quot;2015-2026&quot;
+  },
+  &quot;source_urls&quot;: [],
+  &quot;queries&quot;: [
+    {
+      &quot;id&quot;: &quot;Q1&quot;,
+      &quot;strategy&quot;: &quot;Core: acne immune cells&quot;,
+      &quot;query&quot;: &quot;acne vulgaris Cutibacterium acnes Th1 Th17 sebocyte keratinocyte cytokine&quot;,
+      &quot;rationale&quot;: &quot;Direct hit on acne cellular immune mechanism&quot;
+    },
+    {
+      &quot;id&quot;: &quot;Q2&quot;,
+      &quot;strategy&quot;: &quot;Review&quot;,
+      &quot;query&quot;: &quot;acne immunology skin immune processes review cytokine&quot;,
+      &quot;rationale&quot;: &quot;Reviews structuring acne cell-cytokine landscape (targets Word-cited Jin 2023 review)&quot;
+    },
+    {
+      &quot;id&quot;: &quot;Q3&quot;,
+      &quot;strategy&quot;: &quot;Mechanism: cellular source (扛重)&quot;,
+      &quot;query&quot;: &quot;Cutibacterium acnes TLR-2 monocyte IL-12 STAT4 IFN-gamma Th1 sebocyte IL-6 TGF-beta IL-1beta Th17&quot;,
+      &quot;rationale&quot;: &quot;Carries the 紅海 immune axis that Open Targets does not supply — the exact Word §1 acne mechanism&quot;
+    },
+    {
+      &quot;id&quot;: &quot;Q4&quot;,
+      &quot;strategy&quot;: &quot;Innate keratinocyte&quot;,
+      &quot;query&quot;: &quot;acne keratinocyte TLR-2 TLR-4 IL-8 IL-6 IL-1alpha TNF-alpha GM-CSF MMP-9&quot;,
+      &quot;rationale&quot;: &quot;Innate axis: C. acnes activates keratinocyte inflammatory mediators&quot;
+    },
+    {
+      &quot;id&quot;: &quot;Q5&quot;,
+      &quot;strategy&quot;: &quot;Whitespace: MMP / hormone-inflammation&quot;,
+      &quot;query&quot;: &quot;acne matrix metalloproteinase MMP follistatin androgen sebocyte inflammation&quot;,
+      &quot;rationale&quot;: &quot;掃 Open Targets 白地(MMP/FST/AR)— Word 未強調,找更優解&quot;
+    }
+  ]
+}</pre></main>
+
+</body>
+</html>

@@ -1,0 +1,878 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>batch3_evidence.json</title>
+<style>:root{--brand:#d04a02;--bg:#f5f4f2;--surface:#fff;--surface-2:#faf9f8;--border:#e8e6e3;
+  --border-strong:#d1cecb;--neutral-bg:#f0efed;--text:#2d2d2d;--text-2:#545454;--text-3:#8c8c8c;
+  --mono:"SF Mono","JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);line-height:1.6;
+  font-family:"Inter","PingFang TC","Microsoft JhengHei","Noto Sans TC",system-ui,sans-serif}
+header{background:var(--surface);border-bottom:1px solid var(--border);padding:14px 24px;
+  display:flex;align-items:center;gap:16px;flex-wrap:wrap;position:sticky;top:0;z-index:5}
+.tag{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--text-3)}
+h1.fname{margin:2px 0 0;font-size:17px;font-weight:650;word-break:break-all}
+.path{font-size:12px;color:var(--text-3);word-break:break-all;margin-top:3px}
+.spacer{margin-left:auto}
+a.btn,button.btn{display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:7px;
+  background:var(--brand);color:#fff;text-decoration:none;font-size:13px;font-weight:550;
+  white-space:nowrap;border:none;cursor:pointer;font-family:inherit}
+.seg{display:flex;border:1px solid var(--border-strong);border-radius:7px;overflow:hidden}
+.seg button{background:var(--surface);color:var(--text-2);border:none;padding:7px 14px;
+  font-size:13px;font-family:inherit;cursor:pointer}
+.seg button+button{border-left:1px solid var(--border)}
+.seg button.on{background:var(--brand);color:#fff}
+main{padding:28px 24px 64px;max-width:960px;margin:0 auto}
+.note{background:#fdf2e0;border:1px solid #f3d9a8;color:#8a5a00;border-radius:8px;
+  padding:11px 15px;font-size:13px;margin-bottom:18px}
+
+/* 原始碼檢視 */
+pre.raw{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:20px;
+  overflow-x:auto;font-size:12.5px;line-height:1.65;white-space:pre-wrap;word-break:break-word;
+  font-family:var(--mono)}
+
+/* 閱讀檢視（比照 app 的 .md-body） */
+.md-body{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:32px 36px}
+.md-body>:first-child{margin-top:0}
+.md-body h1{font-size:23px;margin:22px 0 10px}
+.md-body h2{font-size:18px;margin:22px 0 8px;padding-bottom:6px;border-bottom:1px solid var(--border)}
+.md-body h3{font-size:15.5px;margin:18px 0 6px}
+.md-body h4,.md-body h5,.md-body h6{font-size:14px;margin:14px 0 4px}
+.md-body p{margin:0 0 11px;color:var(--text-2)}
+.md-body ul,.md-body ol{margin:8px 0 12px;padding-left:24px;color:var(--text-2)}
+.md-body li{margin:4px 0}
+.md-body blockquote{border-left:3px solid var(--border-strong);margin:12px 0;padding:8px 16px;
+  color:var(--text-3);background:var(--surface-2);border-radius:0 8px 8px 0}
+.md-body hr{border:none;border-top:1px solid var(--border);margin:22px 0}
+.md-body a{color:var(--brand);text-decoration:underline}
+.md-body code{font-family:var(--mono);font-size:.88em;background:var(--neutral-bg);
+  padding:1px 5px;border-radius:4px}
+.md-body pre.code-block{background:#0f1729;color:#e6edf7;padding:14px 16px;border-radius:8px;
+  overflow:auto;font-family:var(--mono);font-size:12px;margin:12px 0;line-height:1.6}
+.md-body pre.code-block code{background:none;padding:0;color:inherit}
+.md-body .table-wrap{overflow-x:auto;margin:12px 0}
+.md-body table.tbl{width:100%;border-collapse:collapse;font-size:13px}
+.md-body table.tbl th,.md-body table.tbl td{border:1px solid var(--border);padding:7px 11px;
+  text-align:left;vertical-align:top}
+.md-body table.tbl th{background:var(--surface-2);font-weight:600;white-space:nowrap}
+.md-body table.tbl tr:nth-child(even) td{background:#fcfcfb}
+
+/* 兩種檢視切換 */
+body:not(.raw-mode) #raw{display:none}
+body.raw-mode #read{display:none}
+
+ul.files{list-style:none;padding:0;margin:0;background:var(--surface);
+  border:1px solid var(--border);border-radius:10px;overflow:hidden}
+ul.files li{border-bottom:1px solid var(--border)}
+ul.files li:last-child{border-bottom:none}
+ul.files a{display:flex;gap:12px;padding:11px 18px;text-decoration:none;color:var(--text);font-size:13.5px}
+ul.files a:hover{background:var(--bg)}
+ul.files .sz{margin-left:auto;color:var(--text-3);font-size:12px}</style>
+</head>
+<body>
+<header><div>
+      <div class="tag">來源檔案 · 16.2 KB</div>
+      <h1 class="fname">batch3_evidence.json</h1>
+      <div class="path">Research/20260709_chinese_medicine_demo/20260714_ad-pathogenesis-batch</div>
+    </div><div class="spacer"></div><a class="btn" href="batch3_evidence.json" download>下載原始檔</a></header>
+<main><pre class="raw">{
+  &quot;batch&quot;: 3,
+  &quot;run&quot;: &quot;A&quot;,
+  &quot;session_id&quot;: &quot;20260714_ad-pathogenesis-batch&quot;,
+  &quot;date&quot;: &quot;2026-07-14&quot;,
+  &quot;sources&quot;: {
+    &quot;reactome_barrier&quot;: {
+      &quot;status&quot;: &quot;success&quot;,
+      &quot;api&quot;: &quot;reactome.org/ContentService&quot;
+    },
+    &quot;string&quot;: {
+      &quot;status&quot;: &quot;success&quot;,
+      &quot;api&quot;: &quot;string-db.org/api&quot;,
+      &quot;params&quot;: &quot;top 120 OT targets, required_score&gt;=700&quot;
+    },
+    &quot;gwas_catalog&quot;: {
+      &quot;status&quot;: &quot;success&quot;,
+      &quot;api&quot;: &quot;ebi.ac.uk/gwas/api/search/downloads&quot;,
+      &quot;n_associations&quot;: 2201
+    }
+  },
+  &quot;reactome_barrier&quot;: {
+    &quot;R-HSA-6809371&quot;: {
+      &quot;name&quot;: &quot;Formation of the cornified envelope&quot;,
+      &quot;total_genes&quot;: 129,
+      &quot;ad_targets&quot;: [
+        {
+          &quot;symbol&quot;: &quot;FLG&quot;,
+          &quot;overall_score&quot;: 0.8149
+        },
+        {
+          &quot;symbol&quot;: &quot;DSC1&quot;,
+          &quot;overall_score&quot;: 0.3673
+        },
+        {
+          &quot;symbol&quot;: &quot;LCE5A&quot;,
+          &quot;overall_score&quot;: 0.2562
+        },
+        {
+          &quot;symbol&quot;: &quot;KRT24&quot;,
+          &quot;overall_score&quot;: 0.161
+        },
+        {
+          &quot;symbol&quot;: &quot;SPRR2D&quot;,
+          &quot;overall_score&quot;: 0.1293
+        },
+        {
+          &quot;symbol&quot;: &quot;LCE3A&quot;,
+          &quot;overall_score&quot;: 0.1045
+        },
+        {
+          &quot;symbol&quot;: &quot;SPRR1B&quot;,
+          &quot;overall_score&quot;: 0.0987
+        },
+        {
+          &quot;symbol&quot;: &quot;DSP&quot;,
+          &quot;overall_score&quot;: 0.0929
+        },
+        {
+          &quot;symbol&quot;: &quot;IVL&quot;,
+          &quot;overall_score&quot;: 0.0861
+        },
+        {
+          &quot;symbol&quot;: &quot;RPTN&quot;,
+          &quot;overall_score&quot;: 0.0837
+        },
+        {
+          &quot;symbol&quot;: &quot;LELP1&quot;,
+          &quot;overall_score&quot;: 0.0803
+        },
+        {
+          &quot;symbol&quot;: &quot;LORICRIN&quot;,
+          &quot;overall_score&quot;: 0.0606
+        },
+        {
+          &quot;symbol&quot;: &quot;DSC3&quot;,
+          &quot;overall_score&quot;: 0.0565
+        },
+        {
+          &quot;symbol&quot;: &quot;KRT2&quot;,
+          &quot;overall_score&quot;: 0.0558
+        },
+        {
+          &quot;symbol&quot;: &quot;DSG4&quot;,
+          &quot;overall_score&quot;: 0.053
+        },
+        {
+          &quot;symbol&quot;: &quot;SPRR2G&quot;,
+          &quot;overall_score&quot;: 0.0501
+        },
+        {
+          &quot;symbol&quot;: &quot;CDSN&quot;,
+          &quot;overall_score&quot;: 0.0497
+        },
+        {
+          &quot;symbol&quot;: &quot;LCE1C&quot;,
+          &quot;overall_score&quot;: 0.0487
+        },
+        {
+          &quot;symbol&quot;: &quot;SPINK5&quot;,
+          &quot;overall_score&quot;: 0.0474
+        },
+        {
+          &quot;symbol&quot;: &quot;DSG3&quot;,
+          &quot;overall_score&quot;: 0.0469
+        },
+        {
+          &quot;symbol&quot;: &quot;PKP3&quot;,
+          &quot;overall_score&quot;: 0.0434
+        },
+        {
+          &quot;symbol&quot;: &quot;KRT14&quot;,
+          &quot;overall_score&quot;: 0.0433
+        },
+        {
+          &quot;symbol&quot;: &quot;KRT4&quot;,
+          &quot;overall_score&quot;: 0.0425
+        },
+        {
+          &quot;symbol&quot;: &quot;DSG1&quot;,
+          &quot;overall_score&quot;: 0.0424
+        },
+        {
+          &quot;symbol&quot;: &quot;SPRR2B&quot;,
+          &quot;overall_score&quot;: 0.0419
+        },
+        {
+          &quot;symbol&quot;: &quot;KRT76&quot;,
+          &quot;overall_score&quot;: 0.0415
+        },
+        {
+          &quot;symbol&quot;: &quot;KRT9&quot;,
+          &quot;overall_score&quot;: 0.041
+        },
+        {
+          &quot;symbol&quot;: &quot;DSC2&quot;,
+          &quot;overall_score&quot;: 0.04
+        },
+        {
+          &quot;symbol&quot;: &quot;LCE3E&quot;,
+          &quot;overall_score&quot;: 0.0381
+        },
+        {
+          &quot;symbol&quot;: &quot;LCE1D&quot;,
+          &quot;overall_score&quot;: 0.0378
+        },
+        {
+          &quot;symbol&quot;: &quot;LCE1A&quot;,
+          &quot;overall_score&quot;: 0.0373
+        },
+        {
+          &quot;symbol&quot;: &quot;KRT10&quot;,
+          &quot;overall_score&quot;: 0.0355
+        },
+        {
+          &quot;symbol&quot;: &quot;LCE1B&quot;,
+          &quot;overall_score&quot;: 0.0326
+        },
+        {
+          &quot;symbol&quot;: &quot;SPRR2A&quot;,
+          &quot;overall_score&quot;: 0.0318
+        },
+        {
+          &quot;symbol&quot;: &quot;LCE3B&quot;,
+          &quot;overall_score&quot;: 0.0275
+        },
+        {
+          &quot;symbol&quot;: &quot;LCE4A&quot;,
+          &quot;overall_score&quot;: 0.0269
+        },
+        {
+          &quot;symbol&quot;: &quot;SPRR3&quot;,
+          &quot;overall_score&quot;: 0.0257
+        },
+        {
+          &quot;symbol&quot;: &quot;LCE1E&quot;,
+          &quot;overall_score&quot;: 0.0255
+        },
+        {
+          &quot;symbol&quot;: &quot;LCE3D&quot;,
+          &quot;overall_score&quot;: 0.0233
+        },
+        {
+          &quot;symbol&quot;: &quot;CSTA&quot;,
+          &quot;overall_score&quot;: 0.0196
+        },
+        {
+          &quot;symbol&quot;: &quot;LCE2B&quot;,
+          &quot;overall_score&quot;: 0.0187
+        },
+        {
+          &quot;symbol&quot;: &quot;KRT16&quot;,
+          &quot;overall_score&quot;: 0.0156
+        },
+        {
+          &quot;symbol&quot;: &quot;PI3&quot;,
+          &quot;overall_score&quot;: 0.0154
+        },
+        {
+          &quot;symbol&quot;: &quot;KLK5&quot;,
+          &quot;overall_score&quot;: 0.0154
+        },
+        {
+          &quot;symbol&quot;: &quot;CASP14&quot;,
+          &quot;overall_score&quot;: 0.0133
+        },
+        {
+          &quot;symbol&quot;: &quot;KRT6A&quot;,
+          &quot;overall_score&quot;: 0.0095
+        },
+        {
+          &quot;symbol&quot;: &quot;KRT1&quot;,
+          &quot;overall_score&quot;: 0.0094
+        },
+        {
+          &quot;symbol&quot;: &quot;KLK12&quot;,
+          &quot;overall_score&quot;: 0.0092
+        },
+        {
+          &quot;symbol&quot;: &quot;KRT17&quot;,
+          &quot;overall_score&quot;: 0.0084
+        },
+        {
+          &quot;symbol&quot;: &quot;TGM1&quot;,
+          &quot;overall_score&quot;: 0.0084
+        },
+        {
+          &quot;symbol&quot;: &quot;PKP2&quot;,
+          &quot;overall_score&quot;: 0.0084
+        },
+        {
+          &quot;symbol&quot;: &quot;LCE3C&quot;,
+          &quot;overall_score&quot;: 0.0074
+        },
+        {
+          &quot;symbol&quot;: &quot;TCHH&quot;,
+          &quot;overall_score&quot;: 0.0074
+        },
+        {
+          &quot;symbol&quot;: &quot;KRT19&quot;,
+          &quot;overall_score&quot;: 0.0074
+        },
+        {
+          &quot;symbol&quot;: &quot;KRT23&quot;,
+          &quot;overall_score&quot;: 0.0067
+        },
+        {
+          &quot;symbol&quot;: &quot;KRT77&quot;,
+          &quot;overall_score&quot;: 0.0064
+        },
+        {
+          &quot;symbol&quot;: &quot;KLK14&quot;,
+          &quot;overall_score&quot;: 0.0052
+        },
+        {
+          &quot;symbol&quot;: &quot;FURIN&quot;,
+          &quot;overall_score&quot;: 0.0046
+        },
+        {
+          &quot;symbol&quot;: &quot;KRT75&quot;,
+          &quot;overall_score&quot;: 0.0044
+        },
+        {
+          &quot;symbol&quot;: &quot;PRSS8&quot;,
+          &quot;overall_score&quot;: 0.0043
+        },
+        {
+          &quot;symbol&quot;: &quot;KRT5&quot;,
+          &quot;overall_score&quot;: 0.0039
+        },
+        {
+          &quot;symbol&quot;: &quot;KRT80&quot;,
+          &quot;overall_score&quot;: 0.0036
+        },
+        {
+          &quot;symbol&quot;: &quot;CAPN1&quot;,
+          &quot;overall_score&quot;: 0.0034
+        },
+        {
+          &quot;symbol&quot;: &quot;EVPL&quot;,
+          &quot;overall_score&quot;: 0.003
+        },
+        {
+          &quot;symbol&quot;: &quot;KRT79&quot;,
+          &quot;overall_score&quot;: 0.0029
+        },
+        {
+          &quot;symbol&quot;: &quot;KLK8&quot;,
+          &quot;overall_score&quot;: 0.0028
+        },
+        {
+          &quot;symbol&quot;: &quot;SPINK6&quot;,
+          &quot;overall_score&quot;: 0.0028
+        },
+        {
+          &quot;symbol&quot;: &quot;KLK13&quot;,
+          &quot;overall_score&quot;: 0.0028
+        },
+        {
+          &quot;symbol&quot;: &quot;KRT15&quot;,
+          &quot;overall_score&quot;: 0.0027
+        },
+        {
+          &quot;symbol&quot;: &quot;KRT33A&quot;,
+          &quot;overall_score&quot;: 0.0025
+        },
+        {
+          &quot;symbol&quot;: &quot;KRT34&quot;,
+          &quot;overall_score&quot;: 0.0023
+        },
+        {
+          &quot;symbol&quot;: &quot;KRT31&quot;,
+          &quot;overall_score&quot;: 0.0023
+        },
+        {
+          &quot;symbol&quot;: &quot;ST14&quot;,
+          &quot;overall_score&quot;: 0.0022
+        },
+        {
+          &quot;symbol&quot;: &quot;PPL&quot;,
+          &quot;overall_score&quot;: 0.0015
+        },
+        {
+          &quot;symbol&quot;: &quot;KRT72&quot;,
+          &quot;overall_score&quot;: 0.0015
+        },
+        {
+          &quot;symbol&quot;: &quot;SPINK9&quot;,
+          &quot;overall_score&quot;: 0.0015
+        },
+        {
+          &quot;symbol&quot;: &quot;KRT86&quot;,
+          &quot;overall_score&quot;: 0.0013
+        },
+        {
+          &quot;symbol&quot;: &quot;KRT33B&quot;,
+          &quot;overall_score&quot;: 0.0011
+        }
+      ]
+    },
+    &quot;R-HSA-6805567&quot;: {
+      &quot;name&quot;: &quot;Keratinization&quot;,
+      &quot;total_genes&quot;: 217,
+      &quot;ad_targets&quot;: [
+        {
+          &quot;symbol&quot;: &quot;FLG&quot;,
+          &quot;overall_score&quot;: 0.8149
+        },
+        {
+          &quot;symbol&quot;: &quot;DSC1&quot;,
+          &quot;overall_score&quot;: 0.3673
+        },
+        {
+          &quot;symbol&quot;: &quot;LCE5A&quot;,
+          &quot;overall_score&quot;: 0.2562
+        },
+        {
+          &quot;symbol&quot;: &quot;KRT24&quot;,
+          &quot;overall_score&quot;: 0.161
+        },
+        {
+          &quot;symbol&quot;: &quot;SPRR2D&quot;,
+          &quot;overall_score&quot;: 0.1293
+        },
+        {
+          &quot;symbol&quot;: &quot;LCE3A&quot;,
+          &quot;overall_score&quot;: 0.1045
+        },
+        {
+          &quot;symbol&quot;: &quot;SPRR1B&quot;,
+          &quot;overall_score&quot;: 0.0987
+        },
+        {
+          &quot;symbol&quot;: &quot;DSP&quot;,
+          &quot;overall_score&quot;: 0.0929
+        },
+        {
+          &quot;symbol&quot;: &quot;IVL&quot;,
+          &quot;overall_score&quot;: 0.0861
+        },
+        {
+          &quot;symbol&quot;: &quot;RPTN&quot;,
+          &quot;overall_score&quot;: 0.0837
+        },
+        {
+          &quot;symbol&quot;: &quot;LELP1&quot;,
+          &quot;overall_score&quot;: 0.0803
+        },
+        {
+          &quot;symbol&quot;: &quot;LORICRIN&quot;,
+          &quot;overall_score&quot;: 0.0606
+        },
+        {
+          &quot;symbol&quot;: &quot;DSC3&quot;,
+          &quot;overall_score&quot;: 0.0565
+        },
+        {
+          &quot;symbol&quot;: &quot;KRT2&quot;,
+          &quot;overall_score&quot;: 0.0558
+        },
+        {
+          &quot;symbol&quot;: &quot;DSG4&quot;,
+          &quot;overall_score&quot;: 0.053
+        },
+        {
+          &quot;symbol&quot;: &quot;SPRR2G&quot;,
+          &quot;overall_score&quot;: 0.0501
+        },
+        {
+          &quot;symbol&quot;: &quot;CDSN&quot;,
+          &quot;overall_score&quot;: 0.0497
+        },
+        {
+          &quot;symbol&quot;: &quot;LCE1C&quot;,
+          &quot;overall_score&quot;: 0.0487
+        },
+        {
+          &quot;symbol&quot;: &quot;SPINK5&quot;,
+          &quot;overall_score&quot;: 0.0474
+        },
+        {
+          &quot;symbol&quot;: &quot;DSG3&quot;,
+          &quot;overall_score&quot;: 0.0469
+        },
+        {
+          &quot;symbol&quot;: &quot;PKP3&quot;,
+          &quot;overall_score&quot;: 0.0434
+        },
+        {
+          &quot;symbol&quot;: &quot;KRT14&quot;,
+          &quot;overall_score&quot;: 0.0433
+        },
+        {
+          &quot;symbol&quot;: &quot;KRT4&quot;,
+          &quot;overall_score&quot;: 0.0425
+        },
+        {
+          &quot;symbol&quot;: &quot;DSG1&quot;,
+          &quot;overall_score&quot;: 0.0424
+        },
+        {
+          &quot;symbol&quot;: &quot;SPRR2B&quot;,
+          &quot;overall_score&quot;: 0.0419
+        },
+        {
+          &quot;symbol&quot;: &quot;KRT76&quot;,
+          &quot;overall_score&quot;: 0.0415
+        },
+        {
+          &quot;symbol&quot;: &quot;KRT9&quot;,
+          &quot;overall_score&quot;: 0.041
+        },
+        {
+          &quot;symbol&quot;: &quot;DSC2&quot;,
+          &quot;overall_score&quot;: 0.04
+        },
+        {
+          &quot;symbol&quot;: &quot;LCE3E&quot;,
+          &quot;overall_score&quot;: 0.0381
+        },
+        {
+          &quot;symbol&quot;: &quot;LCE1D&quot;,
+          &quot;overall_score&quot;: 0.0378
+        },
+        {
+          &quot;symbol&quot;: &quot;LCE1A&quot;,
+          &quot;overall_score&quot;: 0.0373
+        },
+        {
+          &quot;symbol&quot;: &quot;KRT10&quot;,
+          &quot;overall_score&quot;: 0.0355
+        },
+        {
+          &quot;symbol&quot;: &quot;LCE1B&quot;,
+          &quot;overall_score&quot;: 0.0326
+        },
+        {
+          &quot;symbol&quot;: &quot;SPRR2A&quot;,
+          &quot;overall_score&quot;: 0.0318
+        },
+        {
+          &quot;symbol&quot;: &quot;LCE3B&quot;,
+          &quot;overall_score&quot;: 0.0275
+        },
+        {
+          &quot;symbol&quot;: &quot;LCE4A&quot;,
+          &quot;overall_score&quot;: 0.0269
+        },
+        {
+          &quot;symbol&quot;: &quot;SPRR3&quot;,
+          &quot;overall_score&quot;: 0.0257
+        },
+        {
+          &quot;symbol&quot;: &quot;LCE1E&quot;,
+          &quot;overall_score&quot;: 0.0255
+        },
+        {
+          &quot;symbol&quot;: &quot;LCE3D&quot;,
+          &quot;overall_score&quot;: 0.0233
+        },
+        {
+          &quot;symbol&quot;: &quot;CSTA&quot;,
+          &quot;overall_score&quot;: 0.0196
+        },
+        {
+          &quot;symbol&quot;: &quot;LCE2B&quot;,
+          &quot;overall_score&quot;: 0.0187
+        },
+        {
+          &quot;symbol&quot;: &quot;KRT16&quot;,
+          &quot;overall_score&quot;: 0.0156
+        },
+        {
+          &quot;symbol&quot;: &quot;PI3&quot;,
+          &quot;overall_score&quot;: 0.0154
+        },
+        {
+          &quot;symbol&quot;: &quot;KLK5&quot;,
+          &quot;overall_score&quot;: 0.0154
+        },
+        {
+          &quot;symbol&quot;: &quot;CASP14&quot;,
+          &quot;overall_score&quot;: 0.0133
+        },
+        {
+          &quot;symbol&quot;: &quot;KRT6A&quot;,
+          &quot;overall_score&quot;: 0.0095
+        },
+        {
+          &quot;symbol&quot;: &quot;KRT1&quot;,
+          &quot;overall_score&quot;: 0.0094
+        },
+        {
+          &quot;symbol&quot;: &quot;KLK12&quot;,
+          &quot;overall_score&quot;: 0.0092
+        },
+        {
+          &quot;symbol&quot;: &quot;KRT17&quot;,
+          &quot;overall_score&quot;: 0.0084
+        },
+        {
+          &quot;symbol&quot;: &quot;TGM1&quot;,
+          &quot;overall_score&quot;: 0.0084
+        },
+        {
+          &quot;symbol&quot;: &quot;PKP2&quot;,
+          &quot;overall_score&quot;: 0.0084
+        },
+        {
+          &quot;symbol&quot;: &quot;LCE3C&quot;,
+          &quot;overall_score&quot;: 0.0074
+        },
+        {
+          &quot;symbol&quot;: &quot;TCHH&quot;,
+          &quot;overall_score&quot;: 0.0074
+        },
+        {
+          &quot;symbol&quot;: &quot;KRT19&quot;,
+          &quot;overall_score&quot;: 0.0074
+        },
+        {
+          &quot;symbol&quot;: &quot;KRT23&quot;,
+          &quot;overall_score&quot;: 0.0067
+        },
+        {
+          &quot;symbol&quot;: &quot;KRT77&quot;,
+          &quot;overall_score&quot;: 0.0064
+        },
+        {
+          &quot;symbol&quot;: &quot;KLK14&quot;,
+          &quot;overall_score&quot;: 0.0052
+        },
+        {
+          &quot;symbol&quot;: &quot;KRTAP2-2&quot;,
+          &quot;overall_score&quot;: 0.005
+        },
+        {
+          &quot;symbol&quot;: &quot;FURIN&quot;,
+          &quot;overall_score&quot;: 0.0046
+        },
+        {
+          &quot;symbol&quot;: &quot;KRT75&quot;,
+          &quot;overall_score&quot;: 0.0044
+        },
+        {
+          &quot;symbol&quot;: &quot;PRSS8&quot;,
+          &quot;overall_score&quot;: 0.0043
+        },
+        {
+          &quot;symbol&quot;: &quot;KRT5&quot;,
+          &quot;overall_score&quot;: 0.0039
+        },
+        {
+          &quot;symbol&quot;: &quot;KRTAP4-9&quot;,
+          &quot;overall_score&quot;: 0.0037
+        },
+        {
+          &quot;symbol&quot;: &quot;KRTAP3-3&quot;,
+          &quot;overall_score&quot;: 0.0036
+        },
+        {
+          &quot;symbol&quot;: &quot;KRT80&quot;,
+          &quot;overall_score&quot;: 0.0036
+        },
+        {
+          &quot;symbol&quot;: &quot;CAPN1&quot;,
+          &quot;overall_score&quot;: 0.0034
+        },
+        {
+          &quot;symbol&quot;: &quot;KRTAP4-7&quot;,
+          &quot;overall_score&quot;: 0.0034
+        },
+        {
+          &quot;symbol&quot;: &quot;KRTAP4-1&quot;,
+          &quot;overall_score&quot;: 0.0033
+        },
+        {
+          &quot;symbol&quot;: &quot;KRTAP4-3&quot;,
+          &quot;overall_score&quot;: 0.0031
+        },
+        {
+          &quot;symbol&quot;: &quot;EVPL&quot;,
+          &quot;overall_score&quot;: 0.003
+        },
+        {
+          &quot;symbol&quot;: &quot;KRTAP1-1&quot;,
+          &quot;overall_score&quot;: 0.0029
+        },
+        {
+          &quot;symbol&quot;: &quot;KRT79&quot;,
+          &quot;overall_score&quot;: 0.0029
+        },
+        {
+          &quot;symbol&quot;: &quot;KLK8&quot;,
+          &quot;overall_score&quot;: 0.0028
+        },
+        {
+          &quot;symbol&quot;: &quot;SPINK6&quot;,
+          &quot;overall_score&quot;: 0.0028
+        },
+        {
+          &quot;symbol&quot;: &quot;KLK13&quot;,
+          &quot;overall_score&quot;: 0.0028
+        },
+        {
+          &quot;symbol&quot;: &quot;KRTAP2-4&quot;,
+          &quot;overall_score&quot;: 0.0027
+        },
+        {
+          &quot;symbol&quot;: &quot;KRTAP19-1&quot;,
+          &quot;overall_score&quot;: 0.0027
+        },
+        {
+          &quot;symbol&quot;: &quot;KRT15&quot;,
+          &quot;overall_score&quot;: 0.0027
+        },
+        {
+          &quot;symbol&quot;: &quot;KRTAP9-3&quot;,
+          &quot;overall_score&quot;: 0.0026
+        },
+        {
+          &quot;symbol&quot;: &quot;KRT33A&quot;,
+          &quot;overall_score&quot;: 0.0025
+        },
+        {
+          &quot;symbol&quot;: &quot;KRTAP3-1&quot;,
+          &quot;overall_score&quot;: 0.0024
+        },
+        {
+          &quot;symbol&quot;: &quot;KRTAP1-5&quot;,
+          &quot;overall_score&quot;: 0.0024
+        },
+        {
+          &quot;symbol&quot;: &quot;KRT34&quot;,
+          &quot;overall_score&quot;: 0.0023
+        },
+        {
+          &quot;symbol&quot;: &quot;KRT31&quot;,
+          &quot;overall_score&quot;: 0.0023
+        },
+        {
+          &quot;symbol&quot;: &quot;ST14&quot;,
+          &quot;overall_score&quot;: 0.0022
+        },
+        {
+          &quot;symbol&quot;: &quot;KRTAP9-9&quot;,
+          &quot;overall_score&quot;: 0.0021
+        },
+        {
+          &quot;symbol&quot;: &quot;KRTAP4-2&quot;,
+          &quot;overall_score&quot;: 0.0021
+        },
+        {
+          &quot;symbol&quot;: &quot;KRTAP9-4&quot;,
+          &quot;overall_score&quot;: 0.002
+        },
+        {
+          &quot;symbol&quot;: &quot;KRTAP4-4&quot;,
+          &quot;overall_score&quot;: 0.002
+        },
+        {
+          &quot;symbol&quot;: &quot;KRTAP3-2&quot;,
+          &quot;overall_score&quot;: 0.0019
+        },
+        {
+          &quot;symbol&quot;: &quot;KRTAP4-8&quot;,
+          &quot;overall_score&quot;: 0.0017
+        },
+        {
+          &quot;symbol&quot;: &quot;KRTAP4-6&quot;,
+          &quot;overall_score&quot;: 0.0016
+        },
+        {
+          &quot;symbol&quot;: &quot;KRTAP17-1&quot;,
+          &quot;overall_score&quot;: 0.0016
+        },
+        {
+          &quot;symbol&quot;: &quot;PPL&quot;,
+          &quot;overall_score&quot;: 0.0015
+        },
+        {
+          &quot;symbol&quot;: &quot;KRT72&quot;,
+          &quot;overall_score&quot;: 0.0015
+        },
+        {
+          &quot;symbol&quot;: &quot;SPINK9&quot;,
+          &quot;overall_score&quot;: 0.0015
+        },
+        {
+          &quot;symbol&quot;: &quot;KRTAP2-1&quot;,
+          &quot;overall_score&quot;: 0.0014
+        },
+        {
+          &quot;symbol&quot;: &quot;KRTAP19-3&quot;,
+          &quot;overall_score&quot;: 0.0013
+        },
+        {
+          &quot;symbol&quot;: &quot;KRT86&quot;,
+          &quot;overall_score&quot;: 0.0013
+        },
+        {
+          &quot;symbol&quot;: &quot;KRT33B&quot;,
+          &quot;overall_score&quot;: 0.0011
+        }
+      ]
+    }
+  },
+  &quot;string_degree_top20&quot;: {
+    &quot;IL2&quot;: 19,
+    &quot;IL13&quot;: 16,
+    &quot;IL7R&quot;: 15,
+    &quot;IL2RA&quot;: 15,
+    &quot;JAK1&quot;: 14,
+    &quot;IL4R&quot;: 13,
+    &quot;TYK2&quot;: 12,
+    &quot;IL22&quot;: 12,
+    &quot;JAK2&quot;: 12,
+    &quot;IL17A&quot;: 11,
+    &quot;IL3&quot;: 11,
+    &quot;GATA3&quot;: 10,
+    &quot;IL6R&quot;: 10,
+    &quot;JAK3&quot;: 10,
+    &quot;CSF2RB&quot;: 8,
+    &quot;RORC&quot;: 7,
+    &quot;RXRA&quot;: 7,
+    &quot;IRF4&quot;: 6,
+    &quot;RXRG&quot;: 6,
+    &quot;RARA&quot;: 6
+  },
+  &quot;gwas_top20&quot;: {
+    &quot;EMSY&quot;: 43,
+    &quot;OVOL1&quot;: 31,
+    &quot;HLA-DQA1&quot;: 30,
+    &quot;CLEC16A&quot;: 29,
+    &quot;IL18R1&quot;: 26,
+    &quot;IL2RA&quot;: 26,
+    &quot;IL13&quot;: 25,
+    &quot;RTEL1-TNFRSF6B&quot;: 25,
+    &quot;SMARCE1&quot;: 23,
+    &quot;IL1RL1&quot;: 22,
+    &quot;RTEL1&quot;: 22,
+    &quot;CCR7&quot;: 22,
+    &quot;FLG&quot;: 20,
+    &quot;ETS1&quot;: 20,
+    &quot;GLB1&quot;: 20,
+    &quot;PRR5L&quot;: 18,
+    &quot;IL7R&quot;: 18,
+    &quot;BLTP1&quot;: 17,
+    &quot;D2HGDH&quot;: 17,
+    &quot;SMAD3&quot;: 16
+  },
+  &quot;gwas_summary&quot;: {
+    &quot;n_associations&quot;: 2201,
+    &quot;mapped_genes_total&quot;: 370
+  }
+}</pre></main>
+
+</body>
+</html>

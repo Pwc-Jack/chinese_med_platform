@@ -1,0 +1,4844 @@
+{
+ "CHEMBL1075094": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Nuclear factor erythroid 2-related factor 2",
+  "organism": "Homo sapiens",
+  "uniprot": "Q16236"
+ },
+ "CHEMBL1075100": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Sialidase",
+  "organism": "Vibrio cholerae serotype O1 (strain ATCC 39315 / El Tor Inaba N16961)",
+  "uniprot": "P0C6E9"
+ },
+ "CHEMBL1075106": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Toll-like receptor 2",
+  "organism": "Mus musculus",
+  "uniprot": "Q9QUN7"
+ },
+ "CHEMBL1075128": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "N1L",
+  "organism": "Vaccinia virus",
+  "uniprot": "Q49PX0"
+ },
+ "CHEMBL1075138": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Tyrosyl-DNA phosphodiesterase 1",
+  "organism": "Homo sapiens",
+  "uniprot": "Q9NUW8"
+ },
+ "CHEMBL1075148": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Nuclear factor erythroid 2-related factor 2",
+  "organism": "Mus musculus",
+  "uniprot": "Q60795"
+ },
+ "CHEMBL1075214": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "5'-nucleotidase",
+  "organism": "Rattus norvegicus",
+  "uniprot": "P21588"
+ },
+ "CHEMBL1075257": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Large T antigen",
+  "organism": "Simian virus 40",
+  "uniprot": "P03070"
+ },
+ "CHEMBL1075270": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Aldo-keto reductase family 1 member C21",
+  "organism": "Mus musculus",
+  "uniprot": "Q91WR5"
+ },
+ "CHEMBL1075342": {
+  "target_type": "ORGANISM",
+  "pref_name": "Agrostis stolonifera",
+  "organism": "Agrostis stolonifera",
+  "uniprot": null
+ },
+ "CHEMBL1075404": {
+  "target_type": "CELL-LINE",
+  "pref_name": "Ca9-22",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL1075468": {
+  "target_type": "CELL-LINE",
+  "pref_name": "HSC-2",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL1075518": {
+  "target_type": "CELL-LINE",
+  "pref_name": "NCI-H1650",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL1169598": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Polymerase acidic protein",
+  "organism": "Influenza A virus (A/Puerto Rico/8/1934(H1N1))",
+  "uniprot": "P03433"
+ },
+ "CHEMBL1250375": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "NADPH oxidase 4",
+  "organism": "Homo sapiens",
+  "uniprot": "Q9NPH5"
+ },
+ "CHEMBL1255154": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "5'-AMP-activated protein kinase catalytic subunit alpha-2",
+  "organism": "Mus musculus",
+  "uniprot": "Q8BRK8"
+ },
+ "CHEMBL1287617": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "UDP-glucuronosyltransferase 1A1",
+  "organism": "Homo sapiens",
+  "uniprot": "P22309"
+ },
+ "CHEMBL1293224": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Microtubule-associated protein tau",
+  "organism": "Homo sapiens",
+  "uniprot": "P10636"
+ },
+ "CHEMBL1293226": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Lysine-specific demethylase 4E",
+  "organism": "Homo sapiens",
+  "uniprot": "B2RXH2"
+ },
+ "CHEMBL1293227": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Ubiquitin carboxyl-terminal hydrolase 2",
+  "organism": "Homo sapiens",
+  "uniprot": "O75604"
+ },
+ "CHEMBL1293231": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Nuclear receptor ROR-gamma",
+  "organism": "Mus musculus",
+  "uniprot": "P51450"
+ },
+ "CHEMBL1293232": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Survival motor neuron protein",
+  "organism": "Homo sapiens",
+  "uniprot": "Q16637"
+ },
+ "CHEMBL1293234": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Fructose-bisphosphate aldolase",
+  "organism": "Giardia intestinalis",
+  "uniprot": "A8B2U2"
+ },
+ "CHEMBL1293235": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Prelamin-A/C",
+  "organism": "Homo sapiens",
+  "uniprot": "P02545"
+ },
+ "CHEMBL1293236": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "ATP-dependent DNA helicase Q1",
+  "organism": "Homo sapiens",
+  "uniprot": "P46063"
+ },
+ "CHEMBL1293237": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "RecQ-like DNA helicase BLM",
+  "organism": "Homo sapiens",
+  "uniprot": "P54132"
+ },
+ "CHEMBL1293238": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Inositol monophosphatase 1",
+  "organism": "Rattus norvegicus",
+  "uniprot": "P97697"
+ },
+ "CHEMBL1293248": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "4'-phosphopantetheinyl transferase ffp",
+  "organism": "Bacillus subtilis",
+  "uniprot": "Q9F4F7"
+ },
+ "CHEMBL1293255": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "15-hydroxyprostaglandin dehydrogenase [NAD(+)]",
+  "organism": "Homo sapiens",
+  "uniprot": "P15428"
+ },
+ "CHEMBL1293257": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Galactokinase",
+  "organism": "Homo sapiens",
+  "uniprot": "P51570"
+ },
+ "CHEMBL1293258": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Mothers against decapentaplegic homolog 3",
+  "organism": "Homo sapiens",
+  "uniprot": "P84022"
+ },
+ "CHEMBL1293263": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Aspartyl aminopeptidase",
+  "organism": "Plasmodium falciparum 3D7",
+  "uniprot": "Q8I2J3"
+ },
+ "CHEMBL1293275": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Protein phosphatase EYA2",
+  "organism": "Homo sapiens",
+  "uniprot": "O00167"
+ },
+ "CHEMBL1293277": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "NPC intracellular cholesterol transporter 1",
+  "organism": "Homo sapiens",
+  "uniprot": "O15118"
+ },
+ "CHEMBL1293278": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Geminin",
+  "organism": "Homo sapiens",
+  "uniprot": "O75496"
+ },
+ "CHEMBL1293294": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Ras-related protein Rab-9A",
+  "organism": "Homo sapiens",
+  "uniprot": "P51151"
+ },
+ "CHEMBL1293298": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Peripheral myelin protein 22",
+  "organism": "Homo sapiens",
+  "uniprot": "Q01453"
+ },
+ "CHEMBL1293299": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Histone-lysine N-methyltransferase 2A",
+  "organism": "Homo sapiens",
+  "uniprot": "Q03164"
+ },
+ "CHEMBL1293303": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Nonstructural protein 1",
+  "organism": "Influenza A virus",
+  "uniprot": "Q194T2"
+ },
+ "CHEMBL1293304": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "RNA-binding protein pos-1",
+  "organism": "Caenorhabditis elegans",
+  "uniprot": "G5EF15"
+ },
+ "CHEMBL1293317": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Muscleblind-like protein 1",
+  "organism": "Homo sapiens",
+  "uniprot": "Q9NR56"
+ },
+ "CHEMBL1293319": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Zinc finger protein mex-5",
+  "organism": "Caenorhabditis elegans",
+  "uniprot": "Q9XUB2"
+ },
+ "CHEMBL1615322": {
+  "target_type": "NUCLEIC-ACID",
+  "pref_name": "microRNA 21",
+  "organism": "Homo sapiens",
+  "uniprot": "ENSG00000284190"
+ },
+ "CHEMBL1687677": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Pancreatic triacylglycerol lipase",
+  "organism": "Sus scrofa",
+  "uniprot": "P00591"
+ },
+ "CHEMBL1697668": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Solute carrier organic anion transporter family member 1B1",
+  "organism": "Homo sapiens",
+  "uniprot": "Q9Y6L6"
+ },
+ "CHEMBL1697861": {
+  "target_type": "PHENOTYPE",
+  "pref_name": "Hepatotoxicity",
+  "organism": null,
+  "uniprot": null
+ },
+ "CHEMBL1741186": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Nuclear receptor ROR-gamma",
+  "organism": "Homo sapiens",
+  "uniprot": "P51449"
+ },
+ "CHEMBL1741189": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "FAD-linked sulfhydryl oxidase ALR",
+  "organism": "Homo sapiens",
+  "uniprot": "P55789"
+ },
+ "CHEMBL1741193": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Chromobox protein homolog 1",
+  "organism": "Homo sapiens",
+  "uniprot": "P83916"
+ },
+ "CHEMBL1741201": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Hexokinase",
+  "organism": "Trypanosoma brucei",
+  "uniprot": "Q38C41"
+ },
+ "CHEMBL1741209": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "ATPase family AAA domain-containing protein 5",
+  "organism": "Homo sapiens",
+  "uniprot": "Q96QE3"
+ },
+ "CHEMBL1741210": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "M-phase phosphoprotein 8",
+  "organism": "Homo sapiens",
+  "uniprot": "Q99549"
+ },
+ "CHEMBL1741212": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Glucose-6-phosphate dehydrogenase-6-phosphogluconolactonase",
+  "organism": "Plasmodium berghei",
+  "uniprot": "Q9BHT9"
+ },
+ "CHEMBL1741220": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Bromodomain adjacent to zinc finger domain protein 2B",
+  "organism": "Homo sapiens",
+  "uniprot": "Q9UIF8"
+ },
+ "CHEMBL1743121": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Solute carrier organic anion transporter family member 1B3",
+  "organism": "Homo sapiens",
+  "uniprot": "Q9NPD5"
+ },
+ "CHEMBL1743124": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Solute carrier organic anion transporter family member 2B1",
+  "organism": "Homo sapiens",
+  "uniprot": "O94956"
+ },
+ "CHEMBL1743126": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Multidrug and toxin extrusion protein 1",
+  "organism": "Homo sapiens",
+  "uniprot": "Q96FL8"
+ },
+ "CHEMBL1743127": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Multidrug and toxin extrusion protein 2",
+  "organism": "Homo sapiens",
+  "uniprot": "Q86VL8"
+ },
+ "CHEMBL1781": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "DNA topoisomerase 1",
+  "organism": "Homo sapiens",
+  "uniprot": "P11387"
+ },
+ "CHEMBL1781865": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Endoplasmic reticulum chaperone BiP",
+  "organism": "Homo sapiens",
+  "uniprot": "P11021"
+ },
+ "CHEMBL1784": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Glucagon-like peptide 1 receptor",
+  "organism": "Homo sapiens",
+  "uniprot": "P43220"
+ },
+ "CHEMBL1793": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Parathyroid hormone/parathyroid hormone-related peptide receptor",
+  "organism": "Homo sapiens",
+  "uniprot": "Q03431"
+ },
+ "CHEMBL1795085": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Ataxin-2",
+  "organism": "Homo sapiens",
+  "uniprot": "Q99700"
+ },
+ "CHEMBL1795086": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "HSP90",
+  "organism": "Plasmodium falciparum 3D7",
+  "uniprot": "Q8IL32"
+ },
+ "CHEMBL1795087": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Ubiquitin carboxyl-terminal hydrolase 1",
+  "organism": "Homo sapiens",
+  "uniprot": "O94782"
+ },
+ "CHEMBL1795091": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Regulator of G-protein signaling 4",
+  "organism": "Homo sapiens",
+  "uniprot": "P49798"
+ },
+ "CHEMBL1795125": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Carbonic anhydrase",
+  "organism": "Dicentrarchus labrax",
+  "uniprot": "Q2PCB5"
+ },
+ "CHEMBL1795168": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "CDGSH iron-sulfur domain-containing protein 1",
+  "organism": "Homo sapiens",
+  "uniprot": "Q9NZ45"
+ },
+ "CHEMBL1798": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Cysteinyl leukotriene receptor 1",
+  "organism": "Homo sapiens",
+  "uniprot": "Q9Y271"
+ },
+ "CHEMBL1806": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "DNA topoisomerase 2-alpha",
+  "organism": "Homo sapiens",
+  "uniprot": "P11388"
+ },
+ "CHEMBL1808": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Angiotensin-converting enzyme",
+  "organism": "Homo sapiens",
+  "uniprot": "P12821"
+ },
+ "CHEMBL1821": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Muscarinic acetylcholine receptor M4",
+  "organism": "Homo sapiens",
+  "uniprot": "P08173"
+ },
+ "CHEMBL1824": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Receptor tyrosine-protein kinase erbB-2",
+  "organism": "Homo sapiens",
+  "uniprot": "P04626"
+ },
+ "CHEMBL1827": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "cGMP-specific 3',5'-cyclic phosphodiesterase",
+  "organism": "Homo sapiens",
+  "uniprot": "O76074"
+ },
+ "CHEMBL1832": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Calcitonin receptor",
+  "organism": "Homo sapiens",
+  "uniprot": "P30988"
+ },
+ "CHEMBL1833": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "5-hydroxytryptamine receptor 2B",
+  "organism": "Homo sapiens",
+  "uniprot": "P41595"
+ },
+ "CHEMBL1835": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Thromboxane-A synthase",
+  "organism": "Homo sapiens",
+  "uniprot": "P24557"
+ },
+ "CHEMBL1841": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Tyrosine-protein kinase Fyn",
+  "organism": "Homo sapiens",
+  "uniprot": "P06241"
+ },
+ "CHEMBL1857": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Enoyl-[acyl-carrier-protein] reductase [NADH] FabI",
+  "organism": "Escherichia coli K-12",
+  "uniprot": "P0AEK4"
+ },
+ "CHEMBL1865": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Protein deacetylase HDAC6",
+  "organism": "Homo sapiens",
+  "uniprot": "Q9UBN7"
+ },
+ "CHEMBL1867": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Alpha-2A adrenergic receptor",
+  "organism": "Homo sapiens",
+  "uniprot": "P08913"
+ },
+ "CHEMBL1868": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Vascular endothelial growth factor receptor 1",
+  "organism": "Homo sapiens",
+  "uniprot": "P17948"
+ },
+ "CHEMBL1869": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Ornithine decarboxylase",
+  "organism": "Homo sapiens",
+  "uniprot": "P11926"
+ },
+ "CHEMBL1871": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Androgen receptor",
+  "organism": "Homo sapiens",
+  "uniprot": "P10275"
+ },
+ "CHEMBL1889": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Vasopressin V1a receptor",
+  "organism": "Homo sapiens",
+  "uniprot": "P37288"
+ },
+ "CHEMBL1900": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Aldo-keto reductase family 1 member B1",
+  "organism": "Homo sapiens",
+  "uniprot": "P15121"
+ },
+ "CHEMBL1901": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Cholecystokinin receptor type A",
+  "organism": "Homo sapiens",
+  "uniprot": "P32238"
+ },
+ "CHEMBL1907600": {
+  "target_type": "PROTEIN COMPLEX",
+  "pref_name": "Cyclin-dependent kinase 5/CDK5 activator 1",
+  "organism": "Homo sapiens",
+  "uniprot": "Q00535"
+ },
+ "CHEMBL1907601": {
+  "target_type": "PROTEIN COMPLEX",
+  "pref_name": "Cyclin-dependent kinase 4/cyclin D1",
+  "organism": "Homo sapiens",
+  "uniprot": "P11802"
+ },
+ "CHEMBL1907602": {
+  "target_type": "PROTEIN COMPLEX",
+  "pref_name": "Cyclin-dependent kinase 1/cyclin B1",
+  "organism": "Homo sapiens",
+  "uniprot": "P06493"
+ },
+ "CHEMBL1909043": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Leukotriene C4 synthase",
+  "organism": "Cavia porcellus",
+  "uniprot": "A6XA80"
+ },
+ "CHEMBL1909044": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Progesterone receptor",
+  "organism": "Bos taurus",
+  "uniprot": "Q690N0"
+ },
+ "CHEMBL1914": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Cholinesterase",
+  "organism": "Homo sapiens",
+  "uniprot": "P06276"
+ },
+ "CHEMBL1916": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Alpha-2C adrenergic receptor",
+  "organism": "Homo sapiens",
+  "uniprot": "P18825"
+ },
+ "CHEMBL1929": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Xanthine dehydrogenase/oxidase",
+  "organism": "Homo sapiens",
+  "uniprot": "P47989"
+ },
+ "CHEMBL1941": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Histamine H2 receptor",
+  "organism": "Homo sapiens",
+  "uniprot": "P25021"
+ },
+ "CHEMBL1942": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Alpha-2B adrenergic receptor",
+  "organism": "Homo sapiens",
+  "uniprot": "P18089"
+ },
+ "CHEMBL1947": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Thyroid hormone receptor beta",
+  "organism": "Homo sapiens",
+  "uniprot": "P10828"
+ },
+ "CHEMBL1951": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Amine oxidase [flavin-containing] A",
+  "organism": "Homo sapiens",
+  "uniprot": "P21397"
+ },
+ "CHEMBL1963": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Thyrotropin receptor",
+  "organism": "Homo sapiens",
+  "uniprot": "P16473"
+ },
+ "CHEMBL1973": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Tyrosinase",
+  "organism": "Homo sapiens",
+  "uniprot": "P14679"
+ },
+ "CHEMBL1977": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Vitamin D3 receptor",
+  "organism": "Homo sapiens",
+  "uniprot": "P11473"
+ },
+ "CHEMBL1978": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Aromatase",
+  "organism": "Homo sapiens",
+  "uniprot": "P11511"
+ },
+ "CHEMBL2007625": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Isocitrate dehydrogenase [NADP] cytoplasmic",
+  "organism": "Homo sapiens",
+  "uniprot": "O75874"
+ },
+ "CHEMBL2007626": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "DNA dC->dU-editing enzyme APOBEC-3F",
+  "organism": "Homo sapiens",
+  "uniprot": "Q8IUX4"
+ },
+ "CHEMBL2026": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Beta-lactamase",
+  "organism": "Escherichia coli K-12",
+  "uniprot": "P00811"
+ },
+ "CHEMBL2029197": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Rap guanine nucleotide exchange factor 3",
+  "organism": "Homo sapiens",
+  "uniprot": "O95398"
+ },
+ "CHEMBL203": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Epidermal growth factor receptor",
+  "organism": "Homo sapiens",
+  "uniprot": "P00533"
+ },
+ "CHEMBL2034": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Glucocorticoid receptor",
+  "organism": "Homo sapiens",
+  "uniprot": "P04150"
+ },
+ "CHEMBL2035": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Muscarinic acetylcholine receptor M5",
+  "organism": "Homo sapiens",
+  "uniprot": "P08912"
+ },
+ "CHEMBL2039": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Amine oxidase [flavin-containing] B",
+  "organism": "Homo sapiens",
+  "uniprot": "P27338"
+ },
+ "CHEMBL204": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Prothrombin",
+  "organism": "Homo sapiens",
+  "uniprot": "P00734"
+ },
+ "CHEMBL2047": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Bile acid receptor",
+  "organism": "Homo sapiens",
+  "uniprot": "Q96RI1"
+ },
+ "CHEMBL205": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Carbonic anhydrase 2",
+  "organism": "Homo sapiens",
+  "uniprot": "P00918"
+ },
+ "CHEMBL2051": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Neuraminidase",
+  "organism": "Influenza A virus (A/Puerto Rico/8/1934(H1N1))",
+  "uniprot": "P03468"
+ },
+ "CHEMBL2056": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "D(1A) dopamine receptor",
+  "organism": "Homo sapiens",
+  "uniprot": "P21728"
+ },
+ "CHEMBL206": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Estrogen receptor",
+  "organism": "Homo sapiens",
+  "uniprot": "P03372"
+ },
+ "CHEMBL2069": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Thromboxane A2 receptor",
+  "organism": "Homo sapiens",
+  "uniprot": "P21731"
+ },
+ "CHEMBL2073674": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Bile salt export pump",
+  "organism": "Rattus norvegicus",
+  "uniprot": "O70127"
+ },
+ "CHEMBL2073692": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Solute carrier organic anion transporter family member 1A5",
+  "organism": "Rattus norvegicus",
+  "uniprot": "O88397"
+ },
+ "CHEMBL2073705": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Broad substrate specificity ATP-binding cassette transporter ABCG2",
+  "organism": "Mus musculus",
+  "uniprot": "Q7TMS5"
+ },
+ "CHEMBL2074": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Maltase-glucoamylase",
+  "organism": "Homo sapiens",
+  "uniprot": "O43451"
+ },
+ "CHEMBL208": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Progesterone receptor",
+  "organism": "Homo sapiens",
+  "uniprot": "P06401"
+ },
+ "CHEMBL2086": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Potassium voltage-gated channel subfamily A member 2",
+  "organism": "Homo sapiens",
+  "uniprot": "P16389"
+ },
+ "CHEMBL2093861": {
+  "target_type": "PROTEIN-PROTEIN INTERACTION",
+  "pref_name": "Menin/Histone-lysine N-methyltransferase MLL",
+  "organism": "Homo sapiens",
+  "uniprot": "O00255"
+ },
+ "CHEMBL2093862": {
+  "target_type": "PROTEIN-PROTEIN INTERACTION",
+  "pref_name": "Runt-related transcription factor 1/Core-binding factor subunit beta",
+  "organism": "Homo sapiens",
+  "uniprot": "Q01196"
+ },
+ "CHEMBL2094121": {
+  "target_type": "PROTEIN COMPLEX",
+  "pref_name": "GABA-A receptor; alpha-1/beta-3/gamma-2",
+  "organism": "Homo sapiens",
+  "uniprot": "P14867"
+ },
+ "CHEMBL2094127": {
+  "target_type": "PROTEIN COMPLEX GROUP",
+  "pref_name": "Cyclin-dependent kinase 1/cyclin B",
+  "organism": "Homo sapiens",
+  "uniprot": "P06493"
+ },
+ "CHEMBL2094134": {
+  "target_type": "PROTEIN FAMILY",
+  "pref_name": "Tubulin",
+  "organism": "Bos taurus",
+  "uniprot": "Q6B856"
+ },
+ "CHEMBL2094139": {
+  "target_type": "PROTEIN COMPLEX",
+  "pref_name": "DNA gyrase",
+  "organism": "Escherichia coli",
+  "uniprot": "P0AES6"
+ },
+ "CHEMBL2094253": {
+  "target_type": "PROTEIN FAMILY",
+  "pref_name": "Cyclooxygenase",
+  "organism": "Homo sapiens",
+  "uniprot": "P35354"
+ },
+ "CHEMBL2094258": {
+  "target_type": "PROTEIN COMPLEX GROUP",
+  "pref_name": "Nuclear factor NF-kappa-B complex",
+  "organism": "Homo sapiens",
+  "uniprot": "Q00653"
+ },
+ "CHEMBL2094266": {
+  "target_type": "PROTEIN FAMILY",
+  "pref_name": "Protein kinase C (PKC)",
+  "organism": "Rattus norvegicus",
+  "uniprot": "P05696"
+ },
+ "CHEMBL2095157": {
+  "target_type": "PROTEIN FAMILY",
+  "pref_name": "Cyclooxygenase",
+  "organism": "Rattus norvegicus",
+  "uniprot": "P35355"
+ },
+ "CHEMBL2095168": {
+  "target_type": "PROTEIN COMPLEX",
+  "pref_name": "Hemoglobin HbA",
+  "organism": "Homo sapiens",
+  "uniprot": "P69905"
+ },
+ "CHEMBL2095172": {
+  "target_type": "PROTEIN COMPLEX",
+  "pref_name": "GABA-A receptor; alpha-1/beta-2/gamma-2",
+  "organism": "Homo sapiens",
+  "uniprot": "P14867"
+ },
+ "CHEMBL2095188": {
+  "target_type": "PROTEIN FAMILY",
+  "pref_name": "Glycogen synthase kinase-3",
+  "organism": "Homo sapiens",
+  "uniprot": "P49840"
+ },
+ "CHEMBL2095191": {
+  "target_type": "PROTEIN COMPLEX GROUP",
+  "pref_name": "Casein kinase II",
+  "organism": "Homo sapiens",
+  "uniprot": "P67870"
+ },
+ "CHEMBL2095396": {
+  "target_type": "SELECTIVITY GROUP",
+  "pref_name": "Dopamine receptors; D2 & D4",
+  "organism": "Homo sapiens",
+  "uniprot": "P14416"
+ },
+ "CHEMBL2096618": {
+  "target_type": "CHIMERIC PROTEIN",
+  "pref_name": "Bcr/Abl fusion protein",
+  "organism": "Homo sapiens",
+  "uniprot": "P00519"
+ },
+ "CHEMBL2096907": {
+  "target_type": "PROTEIN COMPLEX GROUP",
+  "pref_name": "AMP-activated protein kinase, AMPK",
+  "organism": "Homo sapiens",
+  "uniprot": "P54646"
+ },
+ "CHEMBL210": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Beta-2 adrenergic receptor",
+  "organism": "Homo sapiens",
+  "uniprot": "P07550"
+ },
+ "CHEMBL211": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Muscarinic acetylcholine receptor M2",
+  "organism": "Homo sapiens",
+  "uniprot": "P08172"
+ },
+ "CHEMBL2111322": {
+  "target_type": "PROTEIN FAMILY",
+  "pref_name": "Phosphodiesterase 1",
+  "organism": "Rattus norvegicus",
+  "uniprot": "Q63421"
+ },
+ "CHEMBL2111339": {
+  "target_type": "PROTEIN COMPLEX",
+  "pref_name": "GABA A receptor alpha-3/beta-2/gamma-2",
+  "organism": "Homo sapiens",
+  "uniprot": "P47870"
+ },
+ "CHEMBL2111358": {
+  "target_type": "PROTEIN FAMILY",
+  "pref_name": "Prostaglandin G/H synthase (cyclooxygenase)",
+  "organism": "Ovis aries",
+  "uniprot": "P05979"
+ },
+ "CHEMBL2111413": {
+  "target_type": "PROTEIN COMPLEX",
+  "pref_name": "GABA A receptor alpha-2/beta-2/gamma-2",
+  "organism": "Homo sapiens",
+  "uniprot": "P47870"
+ },
+ "CHEMBL2111421": {
+  "target_type": "PROTEIN COMPLEX",
+  "pref_name": "Transcription factor AP1",
+  "organism": "Homo sapiens",
+  "uniprot": "P05412"
+ },
+ "CHEMBL213": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Beta-1 adrenergic receptor",
+  "organism": "Homo sapiens",
+  "uniprot": "P08588"
+ },
+ "CHEMBL214": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "5-hydroxytryptamine receptor 1A",
+  "organism": "Homo sapiens",
+  "uniprot": "P08908"
+ },
+ "CHEMBL2146302": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Glutaminase kidney isoform, mitochondrial",
+  "organism": "Homo sapiens",
+  "uniprot": "O94925"
+ },
+ "CHEMBL2146310": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Aberrant vpr protein",
+  "organism": "Human immunodeficiency virus 1",
+  "uniprot": "Q77YF9"
+ },
+ "CHEMBL2146316": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Putative uncharacterized protein",
+  "organism": "Trypanosoma brucei",
+  "uniprot": "Q57TT1"
+ },
+ "CHEMBL2147": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Serine/threonine-protein kinase pim-1",
+  "organism": "Homo sapiens",
+  "uniprot": "P11309"
+ },
+ "CHEMBL215": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Polyunsaturated fatty acid 5-lipoxygenase",
+  "organism": "Homo sapiens",
+  "uniprot": "P09917"
+ },
+ "CHEMBL2157": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Interleukin-8",
+  "organism": "Homo sapiens",
+  "uniprot": "P10145"
+ },
+ "CHEMBL216": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Muscarinic acetylcholine receptor M1",
+  "organism": "Homo sapiens",
+  "uniprot": "P11229"
+ },
+ "CHEMBL217": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "D(2) dopamine receptor",
+  "organism": "Homo sapiens",
+  "uniprot": "P14416"
+ },
+ "CHEMBL2179": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Lysosomal acid glucosylceramidase",
+  "organism": "Homo sapiens",
+  "uniprot": "P04062"
+ },
+ "CHEMBL218": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Cannabinoid receptor 1",
+  "organism": "Homo sapiens",
+  "uniprot": "P21554"
+ },
+ "CHEMBL2186": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Carbonic anhydrase 13",
+  "organism": "Mus musculus",
+  "uniprot": "Q9D6N1"
+ },
+ "CHEMBL219": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "D(4) dopamine receptor",
+  "organism": "Homo sapiens",
+  "uniprot": "P21917"
+ },
+ "CHEMBL220": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Acetylcholinesterase",
+  "organism": "Homo sapiens",
+  "uniprot": "P22303"
+ },
+ "CHEMBL2208": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "MAP kinase-activated protein kinase 2",
+  "organism": "Homo sapiens",
+  "uniprot": "P49137"
+ },
+ "CHEMBL221": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Prostaglandin G/H synthase 1",
+  "organism": "Homo sapiens",
+  "uniprot": "P23219"
+ },
+ "CHEMBL2219": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Tyrosine-protein phosphatase non-receptor type 7",
+  "organism": "Homo sapiens",
+  "uniprot": "P35236"
+ },
+ "CHEMBL222": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Sodium-dependent noradrenaline transporter",
+  "organism": "Homo sapiens",
+  "uniprot": "P23975"
+ },
+ "CHEMBL223": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Alpha-1D adrenergic receptor",
+  "organism": "Homo sapiens",
+  "uniprot": "P25100"
+ },
+ "CHEMBL2231": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Cytochrome P450 1A1",
+  "organism": "Homo sapiens",
+  "uniprot": "P04798"
+ },
+ "CHEMBL224": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "5-hydroxytryptamine receptor 2A",
+  "organism": "Homo sapiens",
+  "uniprot": "P28223"
+ },
+ "CHEMBL225": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "5-hydroxytryptamine receptor 2C",
+  "organism": "Homo sapiens",
+  "uniprot": "P28335"
+ },
+ "CHEMBL226": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Adenosine receptor A1",
+  "organism": "Homo sapiens",
+  "uniprot": "P30542"
+ },
+ "CHEMBL2275": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Sorbitol dehydrogenase",
+  "organism": "Homo sapiens",
+  "uniprot": "Q00796"
+ },
+ "CHEMBL2276": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Mitogen-activated protein kinase 8",
+  "organism": "Homo sapiens",
+  "uniprot": "P45983"
+ },
+ "CHEMBL228": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Sodium-dependent serotonin transporter",
+  "organism": "Homo sapiens",
+  "uniprot": "P31645"
+ },
+ "CHEMBL2288": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Peptidyl-prolyl cis-trans isomerase NIMA-interacting 1",
+  "organism": "Homo sapiens",
+  "uniprot": "Q13526"
+ },
+ "CHEMBL229": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Alpha-1A adrenergic receptor",
+  "organism": "Homo sapiens",
+  "uniprot": "P35348"
+ },
+ "CHEMBL2295561": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Lactoperoxidase",
+  "organism": "Bos taurus",
+  "uniprot": "P80025"
+ },
+ "CHEMBL230": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Prostaglandin G/H synthase 2",
+  "organism": "Homo sapiens",
+  "uniprot": "P35354"
+ },
+ "CHEMBL2309": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Potassium voltage-gated channel subfamily A member 1",
+  "organism": "Homo sapiens",
+  "uniprot": "Q09470"
+ },
+ "CHEMBL231": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Histamine H1 receptor",
+  "organism": "Homo sapiens",
+  "uniprot": "P35367"
+ },
+ "CHEMBL2326": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Carbonic anhydrase 7",
+  "organism": "Homo sapiens",
+  "uniprot": "P43166"
+ },
+ "CHEMBL2327": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Substance-K receptor",
+  "organism": "Homo sapiens",
+  "uniprot": "P21452"
+ },
+ "CHEMBL233": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Mu-type opioid receptor",
+  "organism": "Homo sapiens",
+  "uniprot": "P35372"
+ },
+ "CHEMBL234": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "D(3) dopamine receptor",
+  "organism": "Homo sapiens",
+  "uniprot": "P35462"
+ },
+ "CHEMBL2343": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Serine/threonine-protein kinase Sgk1",
+  "organism": "Homo sapiens",
+  "uniprot": "O00141"
+ },
+ "CHEMBL235": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Peroxisome proliferator-activated receptor gamma",
+  "organism": "Homo sapiens",
+  "uniprot": "P37231"
+ },
+ "CHEMBL236": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Delta-type opioid receptor",
+  "organism": "Homo sapiens",
+  "uniprot": "P41143"
+ },
+ "CHEMBL2362975": {
+  "target_type": "NO TARGET",
+  "pref_name": "No relevant target",
+  "organism": null,
+  "uniprot": null
+ },
+ "CHEMBL2362981": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "TAR DNA-binding protein 43",
+  "organism": "Homo sapiens",
+  "uniprot": "Q13148"
+ },
+ "CHEMBL2366291": {
+  "target_type": "CELL-LINE",
+  "pref_name": "HT-144",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL2366635": {
+  "target_type": "ORGANISM",
+  "pref_name": "Heterodera zeae",
+  "organism": "Heterodera zeae",
+  "uniprot": null
+ },
+ "CHEMBL2366702": {
+  "target_type": "ORGANISM",
+  "pref_name": "Alternaria humicola",
+  "organism": "Alternaria humicola",
+  "uniprot": null
+ },
+ "CHEMBL2366750": {
+  "target_type": "ORGANISM",
+  "pref_name": "Diplodia seriata",
+  "organism": "Diplodia seriata",
+  "uniprot": null
+ },
+ "CHEMBL2366770": {
+  "target_type": "ORGANISM",
+  "pref_name": "Dermatophagoides farinae",
+  "organism": "Dermatophagoides farinae",
+  "uniprot": null
+ },
+ "CHEMBL2366838": {
+  "target_type": "ORGANISM",
+  "pref_name": "Diplodia mutila",
+  "organism": "Diplodia mutila",
+  "uniprot": null
+ },
+ "CHEMBL2366839": {
+  "target_type": "ORGANISM",
+  "pref_name": "Neofusicoccum luteum",
+  "organism": "Neofusicoccum luteum",
+  "uniprot": null
+ },
+ "CHEMBL2366863": {
+  "target_type": "ORGANISM",
+  "pref_name": "Bactrocera oleae",
+  "organism": "Bactrocera oleae",
+  "uniprot": null
+ },
+ "CHEMBL2366868": {
+  "target_type": "ORGANISM",
+  "pref_name": "Colletotrichum truncatum",
+  "organism": "Colletotrichum truncatum",
+  "uniprot": null
+ },
+ "CHEMBL2366902": {
+  "target_type": "ORGANISM",
+  "pref_name": "Influenza A virus H3N2",
+  "organism": "Influenza A virus H3N2",
+  "uniprot": null
+ },
+ "CHEMBL2366942": {
+  "target_type": "ORGANISM",
+  "pref_name": "Colletotrichum acutatum",
+  "organism": "Colletotrichum acutatum",
+  "uniprot": null
+ },
+ "CHEMBL2367030": {
+  "target_type": "ORGANISM",
+  "pref_name": "Botryosphaeria dothidea",
+  "organism": "Botryosphaeria dothidea",
+  "uniprot": null
+ },
+ "CHEMBL2367091": {
+  "target_type": "ORGANISM",
+  "pref_name": "Diaporthe ampelina",
+  "organism": "Diaporthe ampelina",
+  "uniprot": null
+ },
+ "CHEMBL2367106": {
+  "target_type": "ORGANISM",
+  "pref_name": "Neofusicoccum parvum",
+  "organism": "Neofusicoccum parvum",
+  "uniprot": null
+ },
+ "CHEMBL2367171": {
+  "target_type": "ORGANISM",
+  "pref_name": "Aspergillus sydowii",
+  "organism": "Aspergillus sydowii",
+  "uniprot": null
+ },
+ "CHEMBL2367187": {
+  "target_type": "ORGANISM",
+  "pref_name": "Alternaria brassicicola",
+  "organism": "Alternaria brassicicola",
+  "uniprot": null
+ },
+ "CHEMBL2367189": {
+  "target_type": "ORGANISM",
+  "pref_name": "Phaeoacremonium minimum",
+  "organism": "Phaeoacremonium minimum",
+  "uniprot": null
+ },
+ "CHEMBL2367277": {
+  "target_type": "ORGANISM",
+  "pref_name": "Phomopsis obscurans",
+  "organism": "Paraphomopsis obscurans",
+  "uniprot": null
+ },
+ "CHEMBL237": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Kappa-type opioid receptor",
+  "organism": "Homo sapiens",
+  "uniprot": "P41145"
+ },
+ "CHEMBL238": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Sodium-dependent dopamine transporter",
+  "organism": "Homo sapiens",
+  "uniprot": "Q01959"
+ },
+ "CHEMBL2386": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Chymotrypsin-C",
+  "organism": "Homo sapiens",
+  "uniprot": "Q99895"
+ },
+ "CHEMBL239": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Peroxisome proliferator-activated receptor alpha",
+  "organism": "Homo sapiens",
+  "uniprot": "Q07869"
+ },
+ "CHEMBL2392": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "DNA polymerase beta",
+  "organism": "Homo sapiens",
+  "uniprot": "P06746"
+ },
+ "CHEMBL2396505": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Genome polyprotein",
+  "organism": "Coxsackievirus B3 (strain Nancy)",
+  "uniprot": "P03313"
+ },
+ "CHEMBL240": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Voltage-gated inwardly rectifying potassium channel KCNH2",
+  "organism": "Homo sapiens",
+  "uniprot": "Q12809"
+ },
+ "CHEMBL241": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "cGMP-inhibited 3',5'-cyclic phosphodiesterase 3A",
+  "organism": "Homo sapiens",
+  "uniprot": "Q14432"
+ },
+ "CHEMBL2414": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "C-C chemokine receptor type 4",
+  "organism": "Homo sapiens",
+  "uniprot": "P51679"
+ },
+ "CHEMBL242": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Estrogen receptor beta",
+  "organism": "Homo sapiens",
+  "uniprot": "Q92731"
+ },
+ "CHEMBL2424": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Lactoylglutathione lyase",
+  "organism": "Homo sapiens",
+  "uniprot": "Q04760"
+ },
+ "CHEMBL243": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Human immunodeficiency virus type 1 protease",
+  "organism": "Human immunodeficiency virus 1",
+  "uniprot": "Q72874"
+ },
+ "CHEMBL2434": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "C-X-C chemokine receptor type 2",
+  "organism": "Homo sapiens",
+  "uniprot": "P25025"
+ },
+ "CHEMBL244": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Coagulation factor X",
+  "organism": "Homo sapiens",
+  "uniprot": "P00742"
+ },
+ "CHEMBL245": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Muscarinic acetylcholine receptor M3",
+  "organism": "Homo sapiens",
+  "uniprot": "P20309"
+ },
+ "CHEMBL2457": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Polyunsaturated fatty acid lipoxygenase ALOX15B",
+  "organism": "Homo sapiens",
+  "uniprot": "O15296"
+ },
+ "CHEMBL2459": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Peroxisome proliferator-activated receptor gamma",
+  "organism": "Mus musculus",
+  "uniprot": "P37238"
+ },
+ "CHEMBL246": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Beta-3 adrenergic receptor",
+  "organism": "Homo sapiens",
+  "uniprot": "P13945"
+ },
+ "CHEMBL247": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Human immunodeficiency virus type 1 reverse transcriptase",
+  "organism": "Human immunodeficiency virus 1",
+  "uniprot": "Q72547"
+ },
+ "CHEMBL2478": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Alpha-amylase 1A",
+  "organism": "Homo sapiens",
+  "uniprot": "P0DUB6"
+ },
+ "CHEMBL248": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Neutrophil elastase",
+  "organism": "Homo sapiens",
+  "uniprot": "P08246"
+ },
+ "CHEMBL2487": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Amyloid-beta precursor protein",
+  "organism": "Homo sapiens",
+  "uniprot": "P05067"
+ },
+ "CHEMBL249": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Substance-P receptor",
+  "organism": "Homo sapiens",
+  "uniprot": "P25103"
+ },
+ "CHEMBL2498": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Phosphatidylinositol 4,5-bisphosphate 3-kinase catalytic subunit alpha isoform",
+  "organism": "Bos taurus",
+  "uniprot": "P32871"
+ },
+ "CHEMBL250": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Platelet-activating factor receptor",
+  "organism": "Homo sapiens",
+  "uniprot": "P25105"
+ },
+ "CHEMBL2506": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Phosphatidylinositol 3-kinase regulatory subunit alpha",
+  "organism": "Homo sapiens",
+  "uniprot": "P27986"
+ },
+ "CHEMBL2508": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Cyclin-dependent kinase 6",
+  "organism": "Homo sapiens",
+  "uniprot": "Q00534"
+ },
+ "CHEMBL251": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Adenosine receptor A2a",
+  "organism": "Homo sapiens",
+  "uniprot": "P29274"
+ },
+ "CHEMBL252": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Endothelin-1 receptor",
+  "organism": "Homo sapiens",
+  "uniprot": "P25101"
+ },
+ "CHEMBL2532": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Multidrug resistance-associated protein 1",
+  "organism": "Mus musculus",
+  "uniprot": "O35379"
+ },
+ "CHEMBL254": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "3',5'-cyclic-AMP phosphodiesterase 4A",
+  "organism": "Homo sapiens",
+  "uniprot": "P27815"
+ },
+ "CHEMBL256": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Adenosine receptor A3",
+  "organism": "Homo sapiens",
+  "uniprot": "P0DMS8"
+ },
+ "CHEMBL258": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Tyrosine-protein kinase Lck",
+  "organism": "Homo sapiens",
+  "uniprot": "P06239"
+ },
+ "CHEMBL2581": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Cathepsin D",
+  "organism": "Homo sapiens",
+  "uniprot": "P07339"
+ },
+ "CHEMBL259": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Melanocortin receptor 4",
+  "organism": "Homo sapiens",
+  "uniprot": "P32245"
+ },
+ "CHEMBL2590": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Aminopeptidase N",
+  "organism": "Sus scrofa",
+  "uniprot": "P15145"
+ },
+ "CHEMBL260": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Mitogen-activated protein kinase 14",
+  "organism": "Homo sapiens",
+  "uniprot": "Q16539"
+ },
+ "CHEMBL2608": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Lysosomal alpha-glucosidase",
+  "organism": "Homo sapiens",
+  "uniprot": "P10253"
+ },
+ "CHEMBL261": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Carbonic anhydrase 1",
+  "organism": "Homo sapiens",
+  "uniprot": "P00915"
+ },
+ "CHEMBL262": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Glycogen synthase kinase-3 beta",
+  "organism": "Homo sapiens",
+  "uniprot": "P49841"
+ },
+ "CHEMBL2622": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Aldo-keto reductase family 1 member B1",
+  "organism": "Rattus norvegicus",
+  "uniprot": "P07943"
+ },
+ "CHEMBL2635": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Dual specificity protein phosphatase 3",
+  "organism": "Homo sapiens",
+  "uniprot": "P51452"
+ },
+ "CHEMBL264": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Histamine H3 receptor",
+  "organism": "Homo sapiens",
+  "uniprot": "Q9Y5N1"
+ },
+ "CHEMBL267": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Proto-oncogene tyrosine-protein kinase Src",
+  "organism": "Homo sapiens",
+  "uniprot": "P12931"
+ },
+ "CHEMBL2697": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Aldo-keto reductase family 7 member A3",
+  "organism": "Rattus norvegicus",
+  "uniprot": "P38918"
+ },
+ "CHEMBL2728": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Beta-glucuronidase",
+  "organism": "Homo sapiens",
+  "uniprot": "P08236"
+ },
+ "CHEMBL273": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "5-hydroxytryptamine receptor 1A",
+  "organism": "Rattus norvegicus",
+  "uniprot": "P19327"
+ },
+ "CHEMBL274": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "C-C chemokine receptor type 5",
+  "organism": "Homo sapiens",
+  "uniprot": "P51681"
+ },
+ "CHEMBL2755": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Glutathione reductase, mitochondrial",
+  "organism": "Homo sapiens",
+  "uniprot": "P00390"
+ },
+ "CHEMBL2756": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Amine oxidase [flavin-containing] B",
+  "organism": "Bos taurus",
+  "uniprot": "P56560"
+ },
+ "CHEMBL276": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Muscarinic acetylcholine receptor M1",
+  "organism": "Rattus norvegicus",
+  "uniprot": "P08482"
+ },
+ "CHEMBL2782": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Sterol O-acyltransferase 1",
+  "organism": "Homo sapiens",
+  "uniprot": "P35610"
+ },
+ "CHEMBL2789": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "17-beta-hydroxysteroid dehydrogenase type 2",
+  "organism": "Homo sapiens",
+  "uniprot": "P37059"
+ },
+ "CHEMBL279": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Vascular endothelial growth factor receptor 2",
+  "organism": "Homo sapiens",
+  "uniprot": "P35968"
+ },
+ "CHEMBL284": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Dipeptidyl peptidase 4",
+  "organism": "Homo sapiens",
+  "uniprot": "P27487"
+ },
+ "CHEMBL2842": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Serine/threonine-protein kinase mTOR",
+  "organism": "Homo sapiens",
+  "uniprot": "P42345"
+ },
+ "CHEMBL287": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Sigma non-opioid intracellular receptor 1",
+  "organism": "Homo sapiens",
+  "uniprot": "Q99720"
+ },
+ "CHEMBL2885": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Carbonic anhydrase 3",
+  "organism": "Homo sapiens",
+  "uniprot": "P07451"
+ },
+ "CHEMBL289": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Cytochrome P450 2D6",
+  "organism": "Homo sapiens",
+  "uniprot": "P10635"
+ },
+ "CHEMBL2903": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Polyunsaturated fatty acid lipoxygenase ALOX15",
+  "organism": "Homo sapiens",
+  "uniprot": "P16050"
+ },
+ "CHEMBL2939": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Mitogen-activated protein kinase 13",
+  "organism": "Homo sapiens",
+  "uniprot": "O15264"
+ },
+ "CHEMBL2949": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Prostaglandin G/H synthase 1",
+  "organism": "Ovis aries",
+  "uniprot": "P05979"
+ },
+ "CHEMBL2968": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Tyrosine-protein kinase JAK1",
+  "organism": "Mus musculus",
+  "uniprot": "P52332"
+ },
+ "CHEMBL299": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Protein kinase C alpha type",
+  "organism": "Homo sapiens",
+  "uniprot": "P17252"
+ },
+ "CHEMBL3004": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Multidrug resistance-associated protein 1",
+  "organism": "Homo sapiens",
+  "uniprot": "P33527"
+ },
+ "CHEMBL301": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Cyclin-dependent kinase 2",
+  "organism": "Homo sapiens",
+  "uniprot": "P24941"
+ },
+ "CHEMBL302": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Adenosine receptor A2a",
+  "organism": "Rattus norvegicus",
+  "uniprot": "P30543"
+ },
+ "CHEMBL3024": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Serine/threonine-protein kinase PLK1",
+  "organism": "Homo sapiens",
+  "uniprot": "P53350"
+ },
+ "CHEMBL3025": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Carbonic anhydrase 6",
+  "organism": "Homo sapiens",
+  "uniprot": "P23280"
+ },
+ "CHEMBL3048": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Nitric oxide synthase 1",
+  "organism": "Rattus norvegicus",
+  "uniprot": "P29476"
+ },
+ "CHEMBL3065": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Estrogen receptor",
+  "organism": "Mus musculus",
+  "uniprot": "P19785"
+ },
+ "CHEMBL3072": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Androgen receptor",
+  "organism": "Rattus norvegicus",
+  "uniprot": "P15207"
+ },
+ "CHEMBL3074": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Proto-oncogene tyrosine-protein kinase Src",
+  "organism": "Mus musculus",
+  "uniprot": "P05480"
+ },
+ "CHEMBL308": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Cyclin-dependent kinase 1",
+  "organism": "Homo sapiens",
+  "uniprot": "P06493"
+ },
+ "CHEMBL3081": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Aldo-keto reductase family 1 member B1",
+  "organism": "Bos taurus",
+  "uniprot": "P16116"
+ },
+ "CHEMBL3094": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "MAP kinase-activated protein kinase 5",
+  "organism": "Homo sapiens",
+  "uniprot": "Q8IW41"
+ },
+ "CHEMBL312": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Polyunsaturated fatty acid 5-lipoxygenase",
+  "organism": "Rattus norvegicus",
+  "uniprot": "P12527"
+ },
+ "CHEMBL3140324": {
+  "target_type": "CELL-LINE",
+  "pref_name": "Hepatocyte",
+  "organism": "Mus musculus",
+  "uniprot": null
+ },
+ "CHEMBL3140325": {
+  "target_type": "NUCLEIC-ACID",
+  "pref_name": "DNA",
+  "organism": "Bos taurus",
+  "uniprot": null
+ },
+ "CHEMBL315": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Alpha-1B adrenergic receptor",
+  "organism": "Rattus norvegicus",
+  "uniprot": "P15823"
+ },
+ "CHEMBL3155": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "5-hydroxytryptamine receptor 7",
+  "organism": "Homo sapiens",
+  "uniprot": "P34969"
+ },
+ "CHEMBL3157": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "B2 bradykinin receptor",
+  "organism": "Homo sapiens",
+  "uniprot": "P30411"
+ },
+ "CHEMBL3161": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "L-selectin",
+  "organism": "Homo sapiens",
+  "uniprot": "P14151"
+ },
+ "CHEMBL318": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Adenosine receptor A1",
+  "organism": "Rattus norvegicus",
+  "uniprot": "P25099"
+ },
+ "CHEMBL3181": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "17-beta-hydroxysteroid dehydrogenase type 1",
+  "organism": "Homo sapiens",
+  "uniprot": "P14061"
+ },
+ "CHEMBL319": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Alpha-1A adrenergic receptor",
+  "organism": "Rattus norvegicus",
+  "uniprot": "P43140"
+ },
+ "CHEMBL3200": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Sialidase-2",
+  "organism": "Homo sapiens",
+  "uniprot": "Q9Y3R4"
+ },
+ "CHEMBL3201": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Aryl hydrocarbon receptor",
+  "organism": "Homo sapiens",
+  "uniprot": "P35869"
+ },
+ "CHEMBL3202": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Prolyl endopeptidase",
+  "organism": "Homo sapiens",
+  "uniprot": "P48147"
+ },
+ "CHEMBL321": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Matrix metalloproteinase-9",
+  "organism": "Homo sapiens",
+  "uniprot": "P14780"
+ },
+ "CHEMBL3232678": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Neuraminidase",
+  "organism": "Influenza A virus",
+  "uniprot": "Q194T1"
+ },
+ "CHEMBL3242": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Carbonic anhydrase 12",
+  "organism": "Homo sapiens",
+  "uniprot": "O43570"
+ },
+ "CHEMBL3243": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Receptor-type tyrosine-protein phosphatase C",
+  "organism": "Homo sapiens",
+  "uniprot": "P08575"
+ },
+ "CHEMBL3251": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Nuclear factor NF-kappa-B p105 subunit",
+  "organism": "Homo sapiens",
+  "uniprot": "P19838"
+ },
+ "CHEMBL3253": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Albumin",
+  "organism": "Homo sapiens",
+  "uniprot": "P02768"
+ },
+ "CHEMBL3254": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Amine oxidase [flavin-containing] A",
+  "organism": "Bos taurus",
+  "uniprot": "P21398"
+ },
+ "CHEMBL326": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Alpha-1D adrenergic receptor",
+  "organism": "Rattus norvegicus",
+  "uniprot": "P23944"
+ },
+ "CHEMBL3260": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Alanine aminotransferase 1",
+  "organism": "Rattus norvegicus",
+  "uniprot": "P25409"
+ },
+ "CHEMBL3286066": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Solute carrier family 2, facilitated glucose transporter member 4",
+  "organism": "Rattus norvegicus",
+  "uniprot": "P19357"
+ },
+ "CHEMBL3301395": {
+  "target_type": "PROTEIN COMPLEX",
+  "pref_name": "c-Myc/Max",
+  "organism": "Homo sapiens",
+  "uniprot": "P01106"
+ },
+ "CHEMBL3318": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Tyrosinase",
+  "organism": "Agaricus bisporus",
+  "uniprot": "O42713"
+ },
+ "CHEMBL332": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Interstitial collagenase",
+  "organism": "Homo sapiens",
+  "uniprot": "P03956"
+ },
+ "CHEMBL335": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Tyrosine-protein phosphatase non-receptor type 1",
+  "organism": "Homo sapiens",
+  "uniprot": "P18031"
+ },
+ "CHEMBL3356": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Cytochrome P450 1A2",
+  "organism": "Homo sapiens",
+  "uniprot": "P05177"
+ },
+ "CHEMBL3369": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Neprilysin",
+  "organism": "Rattus norvegicus",
+  "uniprot": "P07861"
+ },
+ "CHEMBL3371": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "5-hydroxytryptamine receptor 6",
+  "organism": "Homo sapiens",
+  "uniprot": "P50406"
+ },
+ "CHEMBL3385": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Mitogen-activated protein kinase 3",
+  "organism": "Homo sapiens",
+  "uniprot": "P27361"
+ },
+ "CHEMBL3392921": {
+  "target_type": "PROTEIN COMPLEX GROUP",
+  "pref_name": "Glycine receptor",
+  "organism": "Rattus norvegicus",
+  "uniprot": "P22771"
+ },
+ "CHEMBL3396": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "DNA topoisomerase 2-beta",
+  "organism": "Homo sapiens",
+  "uniprot": "Q02880"
+ },
+ "CHEMBL3397": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Cytochrome P450 2C9",
+  "organism": "Homo sapiens",
+  "uniprot": "P11712"
+ },
+ "CHEMBL340": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Cytochrome P450 3A4",
+  "organism": "Homo sapiens",
+  "uniprot": "P08684"
+ },
+ "CHEMBL3402": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Alkaline phosphatase, germ cell type",
+  "organism": "Homo sapiens",
+  "uniprot": "P10696"
+ },
+ "CHEMBL345": {
+  "target_type": "NUCLEIC-ACID",
+  "pref_name": "Nucleic Acid",
+  "organism": null,
+  "uniprot": null
+ },
+ "CHEMBL3459": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "5-hydroxytryptamine receptor 1B",
+  "organism": "Rattus norvegicus",
+  "uniprot": "P28564"
+ },
+ "CHEMBL3464": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Nitric oxide synthase, inducible",
+  "organism": "Mus musculus",
+  "uniprot": "P29477"
+ },
+ "CHEMBL347": {
+  "target_type": "ORGANISM",
+  "pref_name": "Streptococcus pneumoniae",
+  "organism": "Streptococcus pneumoniae",
+  "uniprot": null
+ },
+ "CHEMBL3471": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Human immunodeficiency virus type 1 integrase",
+  "organism": "Human immunodeficiency virus 1",
+  "uniprot": "Q7ZJM1"
+ },
+ "CHEMBL348": {
+  "target_type": "ORGANISM",
+  "pref_name": "Pseudomonas aeruginosa",
+  "organism": "Pseudomonas aeruginosa",
+  "uniprot": null
+ },
+ "CHEMBL349": {
+  "target_type": "ORGANISM",
+  "pref_name": "Enterobacter cloacae",
+  "organism": "Enterobacter cloacae",
+  "uniprot": null
+ },
+ "CHEMBL350": {
+  "target_type": "ORGANISM",
+  "pref_name": "Klebsiella pneumoniae",
+  "organism": "Klebsiella pneumoniae",
+  "uniprot": null
+ },
+ "CHEMBL351": {
+  "target_type": "ORGANISM",
+  "pref_name": "Salmonella typhimurium",
+  "organism": "Salmonella enterica subsp. enterica serovar Typhimurium",
+  "uniprot": null
+ },
+ "CHEMBL3510": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Carbonic anhydrase 14",
+  "organism": "Homo sapiens",
+  "uniprot": "Q9ULX7"
+ },
+ "CHEMBL3514": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Platelet-activating factor acetylhydrolase",
+  "organism": "Homo sapiens",
+  "uniprot": "Q13093"
+ },
+ "CHEMBL352": {
+  "target_type": "ORGANISM",
+  "pref_name": "Staphylococcus aureus",
+  "organism": "Staphylococcus aureus",
+  "uniprot": null
+ },
+ "CHEMBL353": {
+  "target_type": "ORGANISM",
+  "pref_name": "Staphylococcus epidermidis",
+  "organism": "Staphylococcus epidermidis",
+  "uniprot": null
+ },
+ "CHEMBL354": {
+  "target_type": "ORGANISM",
+  "pref_name": "Escherichia coli",
+  "organism": "Escherichia coli",
+  "uniprot": null
+ },
+ "CHEMBL3542436": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Cytochrome P450 2A13",
+  "organism": "Homo sapiens",
+  "uniprot": "Q16696"
+ },
+ "CHEMBL356": {
+  "target_type": "ORGANISM",
+  "pref_name": "Streptococcus pyogenes",
+  "organism": "Streptococcus pyogenes",
+  "uniprot": null
+ },
+ "CHEMBL3563": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Cruzipain",
+  "organism": "Trypanosoma cruzi",
+  "uniprot": "P25779"
+ },
+ "CHEMBL3567": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Aldo-keto reductase family 1 member B1",
+  "organism": "Oryctolagus cuniculus",
+  "uniprot": "P15122"
+ },
+ "CHEMBL3577": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Aldehyde dehydrogenase 1A1",
+  "organism": "Homo sapiens",
+  "uniprot": "P00352"
+ },
+ "CHEMBL358": {
+  "target_type": "ORGANISM",
+  "pref_name": "Aspergillus niger",
+  "organism": "Aspergillus niger",
+  "uniprot": null
+ },
+ "CHEMBL359": {
+  "target_type": "ORGANISM",
+  "pref_name": "Bacillus subtilis",
+  "organism": "Bacillus subtilis",
+  "uniprot": null
+ },
+ "CHEMBL3594": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Carbonic anhydrase 9",
+  "organism": "Homo sapiens",
+  "uniprot": "Q16790"
+ },
+ "CHEMBL3596077": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Alpha-(1,3)-fucosyltransferase 7",
+  "organism": "Homo sapiens",
+  "uniprot": "Q11130"
+ },
+ "CHEMBL3596081": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Fluoroquinolone resistance protein",
+  "organism": "Staphylococcus aureus",
+  "uniprot": "A0A0C5K5S3"
+ },
+ "CHEMBL360": {
+  "target_type": "ORGANISM",
+  "pref_name": "Mycobacterium tuberculosis",
+  "organism": "Mycobacterium tuberculosis",
+  "uniprot": null
+ },
+ "CHEMBL3608": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Epidermal growth factor receptor",
+  "organism": "Mus musculus",
+  "uniprot": "Q01279"
+ },
+ "CHEMBL361": {
+  "target_type": "ORGANISM",
+  "pref_name": "Saccharomyces cerevisiae",
+  "organism": "Saccharomyces cerevisiae",
+  "uniprot": null
+ },
+ "CHEMBL362": {
+  "target_type": "ORGANISM",
+  "pref_name": "Enterococcus faecalis",
+  "organism": "Enterococcus faecalis",
+  "uniprot": null
+ },
+ "CHEMBL3622": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Cytochrome P450 2C19",
+  "organism": "Homo sapiens",
+  "uniprot": "P33261"
+ },
+ "CHEMBL3629": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Casein kinase II subunit alpha",
+  "organism": "Homo sapiens",
+  "uniprot": "P68400"
+ },
+ "CHEMBL363": {
+  "target_type": "ORGANISM",
+  "pref_name": "Aspergillus fumigatus",
+  "organism": "Aspergillus fumigatus",
+  "uniprot": null
+ },
+ "CHEMBL364": {
+  "target_type": "ORGANISM",
+  "pref_name": "Plasmodium falciparum",
+  "organism": "Plasmodium falciparum",
+  "uniprot": null
+ },
+ "CHEMBL3649": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Xanthine dehydrogenase/oxidase",
+  "organism": "Bos taurus",
+  "uniprot": "P80457"
+ },
+ "CHEMBL365": {
+  "target_type": "ORGANISM",
+  "pref_name": "Cryptococcus neoformans",
+  "organism": "Cryptococcus neoformans",
+  "uniprot": null
+ },
+ "CHEMBL366": {
+  "target_type": "ORGANISM",
+  "pref_name": "Candida albicans",
+  "organism": "Candida albicans",
+  "uniprot": null
+ },
+ "CHEMBL367": {
+  "target_type": "ORGANISM",
+  "pref_name": "Leishmania donovani",
+  "organism": "Leishmania donovani",
+  "uniprot": null
+ },
+ "CHEMBL368": {
+  "target_type": "ORGANISM",
+  "pref_name": "Trypanosoma cruzi",
+  "organism": "Trypanosoma cruzi",
+  "uniprot": null
+ },
+ "CHEMBL3687": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Polyunsaturated fatty acid lipoxygenase ALOX12",
+  "organism": "Homo sapiens",
+  "uniprot": "P18054"
+ },
+ "CHEMBL369": {
+  "target_type": "ORGANISM",
+  "pref_name": "Cavia porcellus",
+  "organism": "Cavia porcellus",
+  "uniprot": null
+ },
+ "CHEMBL3706": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Disintegrin and metalloproteinase domain-containing protein 17",
+  "organism": "Homo sapiens",
+  "uniprot": "P78536"
+ },
+ "CHEMBL3706568": {
+  "target_type": "CELL-LINE",
+  "pref_name": "HEK-293T",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL3713355": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Polypeptide N-acetylgalactosaminyltransferase 2",
+  "organism": "Homo sapiens",
+  "uniprot": "Q10471"
+ },
+ "CHEMBL3717": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Hepatocyte growth factor receptor",
+  "organism": "Homo sapiens",
+  "uniprot": "P08581"
+ },
+ "CHEMBL372": {
+  "target_type": "ORGANISM",
+  "pref_name": "Homo sapiens",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL3721": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Cytochrome P450 2C8",
+  "organism": "Homo sapiens",
+  "uniprot": "P10632"
+ },
+ "CHEMBL3729": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Carbonic anhydrase 4",
+  "organism": "Homo sapiens",
+  "uniprot": "P22748"
+ },
+ "CHEMBL3746": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "11-beta-hydroxysteroid dehydrogenase type 2",
+  "organism": "Homo sapiens",
+  "uniprot": "P80365"
+ },
+ "CHEMBL375": {
+  "target_type": "ORGANISM",
+  "pref_name": "Mus musculus",
+  "organism": "Mus musculus",
+  "uniprot": null
+ },
+ "CHEMBL3754": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Beta-2 adrenergic receptor",
+  "organism": "Rattus norvegicus",
+  "uniprot": "P10608"
+ },
+ "CHEMBL376": {
+  "target_type": "ORGANISM",
+  "pref_name": "Rattus norvegicus",
+  "organism": "Rattus norvegicus",
+  "uniprot": null
+ },
+ "CHEMBL3769": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Serine protease 1",
+  "organism": "Bos taurus",
+  "uniprot": "P00760"
+ },
+ "CHEMBL377": {
+  "target_type": "ORGANISM",
+  "pref_name": "Human alphaherpesvirus 1",
+  "organism": "Human alphaherpesvirus 1",
+  "uniprot": null
+ },
+ "CHEMBL378": {
+  "target_type": "ORGANISM",
+  "pref_name": "Human immunodeficiency virus 1",
+  "organism": "Human immunodeficiency virus 1",
+  "uniprot": null
+ },
+ "CHEMBL380": {
+  "target_type": "ORGANISM",
+  "pref_name": "Human immunodeficiency virus 2",
+  "organism": "Human immunodeficiency virus 2",
+  "uniprot": null
+ },
+ "CHEMBL381": {
+  "target_type": "CELL-LINE",
+  "pref_name": "B16",
+  "organism": "Mus musculus",
+  "uniprot": null
+ },
+ "CHEMBL382": {
+  "target_type": "CELL-LINE",
+  "pref_name": "CCRF-CEM",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL383": {
+  "target_type": "CELL-LINE",
+  "pref_name": "HL-60",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL3837": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Procathepsin L",
+  "organism": "Homo sapiens",
+  "uniprot": "P07711"
+ },
+ "CHEMBL384": {
+  "target_type": "CELL-LINE",
+  "pref_name": "HT-29",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL385": {
+  "target_type": "CELL-LINE",
+  "pref_name": "K562",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL386": {
+  "target_type": "CELL-LINE",
+  "pref_name": "L1210",
+  "organism": "Mus musculus",
+  "uniprot": null
+ },
+ "CHEMBL387": {
+  "target_type": "CELL-LINE",
+  "pref_name": "MCF7",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL3871": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Aldo-keto reductase family 1 member A1",
+  "organism": "Rattus norvegicus",
+  "uniprot": "P51635"
+ },
+ "CHEMBL3879801": {
+  "target_type": "NON-MOLECULAR",
+  "pref_name": "NON-PROTEIN TARGET",
+  "organism": null,
+  "uniprot": null
+ },
+ "CHEMBL3880": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Heat shock protein HSP 90-alpha",
+  "organism": "Homo sapiens",
+  "uniprot": "P07900"
+ },
+ "CHEMBL3885529": {
+  "target_type": "PROTEIN COMPLEX",
+  "pref_name": "Bile acid receptor/Retinoic acid receptor RXR-alpha",
+  "organism": "Mus musculus",
+  "uniprot": "P28700"
+ },
+ "CHEMBL3885594": {
+  "target_type": "PROTEIN-PROTEIN INTERACTION",
+  "pref_name": "Importin subunit beta-1/Snurportin-1",
+  "organism": "Homo sapiens",
+  "uniprot": "Q14974"
+ },
+ "CHEMBL3885619": {
+  "target_type": "PROTEIN-PROTEIN INTERACTION",
+  "pref_name": "Plasminogen/Urokinase plasminogen activator surface receptor/Urokinase-type plasminogen activator",
+  "organism": "Mus musculus",
+  "uniprot": "P06869"
+ },
+ "CHEMBL389": {
+  "target_type": "CELL-LINE",
+  "pref_name": "P388",
+  "organism": "Mus musculus",
+  "uniprot": null
+ },
+ "CHEMBL3890": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "E-selectin",
+  "organism": "Homo sapiens",
+  "uniprot": "P16581"
+ },
+ "CHEMBL3897": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "DNA polymerase III PolC-type",
+  "organism": "Bacillus subtilis (strain 168)",
+  "uniprot": "P13267"
+ },
+ "CHEMBL390": {
+  "target_type": "CELL-LINE",
+  "pref_name": "PC-3",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL391": {
+  "target_type": "CELL-LINE",
+  "pref_name": "Vero",
+  "organism": "Chlorocebus sabaeus",
+  "uniprot": null
+ },
+ "CHEMBL3912": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Carbonic anhydrase 13",
+  "organism": "Homo sapiens",
+  "uniprot": "Q8N1Q1"
+ },
+ "CHEMBL392": {
+  "target_type": "CELL-LINE",
+  "pref_name": "A549",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL394": {
+  "target_type": "CELL-LINE",
+  "pref_name": "HCT-116",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL395": {
+  "target_type": "CELL-LINE",
+  "pref_name": "HepG2",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL3959": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Ribosyldihydronicotinamide dehydrogenase [quinone]",
+  "organism": "Homo sapiens",
+  "uniprot": "P16083"
+ },
+ "CHEMBL396": {
+  "target_type": "CELL-LINE",
+  "pref_name": "NCI-H460",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL3961": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Mitogen-activated protein kinase 11",
+  "organism": "Homo sapiens",
+  "uniprot": "Q15759"
+ },
+ "CHEMBL3969": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Carbonic anhydrase 5B, mitochondrial",
+  "organism": "Homo sapiens",
+  "uniprot": "Q9Y2D0"
+ },
+ "CHEMBL397": {
+  "target_type": "CELL-LINE",
+  "pref_name": "Jurkat",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL3979": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Peroxisome proliferator-activated receptor delta",
+  "organism": "Homo sapiens",
+  "uniprot": "Q03181"
+ },
+ "CHEMBL398": {
+  "target_type": "CELL-LINE",
+  "pref_name": "KB",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL3986": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "GABA receptor subunit",
+  "organism": "Musca domestica",
+  "uniprot": "Q75NA5"
+ },
+ "CHEMBL399": {
+  "target_type": "CELL-LINE",
+  "pref_name": "HeLa",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL400": {
+  "target_type": "CELL-LINE",
+  "pref_name": "MDA-MB-231",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL4015": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "C-C chemokine receptor type 2",
+  "organism": "Homo sapiens",
+  "uniprot": "P41597"
+ },
+ "CHEMBL4018": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Neuropeptide Y receptor type 2",
+  "organism": "Homo sapiens",
+  "uniprot": "P49146"
+ },
+ "CHEMBL402": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "3-hydroxy-3-methylglutaryl-coenzyme A reductase",
+  "organism": "Homo sapiens",
+  "uniprot": "P04035"
+ },
+ "CHEMBL4029": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "C-X-C chemokine receptor type 1",
+  "organism": "Homo sapiens",
+  "uniprot": "P25024"
+ },
+ "CHEMBL4040": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Mitogen-activated protein kinase 1",
+  "organism": "Homo sapiens",
+  "uniprot": "P28482"
+ },
+ "CHEMBL4049": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Aldo-keto reductase family 1 member A1",
+  "organism": "Sus scrofa",
+  "uniprot": "P50578"
+ },
+ "CHEMBL4071": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Cathepsin G",
+  "organism": "Homo sapiens",
+  "uniprot": "P08311"
+ },
+ "CHEMBL4074": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Angiotensin-converting enzyme",
+  "organism": "Oryctolagus cuniculus",
+  "uniprot": "P12822"
+ },
+ "CHEMBL4078": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Acetylcholinesterase",
+  "organism": "Electrophorus electricus",
+  "uniprot": "O42275"
+ },
+ "CHEMBL4096": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Cellular tumor antigen p53",
+  "organism": "Homo sapiens",
+  "uniprot": "P04637"
+ },
+ "CHEMBL4102": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Prostaglandin G/H synthase 2",
+  "organism": "Ovis aries",
+  "uniprot": "P79208"
+ },
+ "CHEMBL4119": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Glutathione reductase",
+  "organism": "Saccharomyces cerevisiae S288c",
+  "uniprot": "P41921"
+ },
+ "CHEMBL4150": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Enoyl-acyl-carrier protein reductase",
+  "organism": "Plasmodium falciparum",
+  "uniprot": "Q965D5"
+ },
+ "CHEMBL4159": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "3-hydroxyacyl-CoA dehydrogenase type-2",
+  "organism": "Homo sapiens",
+  "uniprot": "Q99714"
+ },
+ "CHEMBL4215": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Alpha-amylase",
+  "organism": "Bacillus licheniformis",
+  "uniprot": "P06278"
+ },
+ "CHEMBL4235": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "11-beta-hydroxysteroid dehydrogenase 1",
+  "organism": "Homo sapiens",
+  "uniprot": "P28845"
+ },
+ "CHEMBL4237": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Ribosomal protein S6 kinase alpha-5",
+  "organism": "Homo sapiens",
+  "uniprot": "O75582"
+ },
+ "CHEMBL4241": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Squalene monooxygenase",
+  "organism": "Rattus norvegicus",
+  "uniprot": "P52020"
+ },
+ "CHEMBL4255": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Malate dehydrogenase",
+  "organism": "Thermus thermophilus",
+  "uniprot": "P10584"
+ },
+ "CHEMBL4261": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Hypoxia-inducible factor 1-alpha",
+  "organism": "Homo sapiens",
+  "uniprot": "Q16665"
+ },
+ "CHEMBL4282": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "RAC-alpha serine/threonine-protein kinase",
+  "organism": "Homo sapiens",
+  "uniprot": "P31749"
+ },
+ "CHEMBL4296326": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Anthrax toxin receptor 2",
+  "organism": "Homo sapiens",
+  "uniprot": "P58335"
+ },
+ "CHEMBL4296432": {
+  "target_type": "CELL-LINE",
+  "pref_name": "HMC1",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL4296457": {
+  "target_type": "CELL-LINE",
+  "pref_name": "L02",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL4296463": {
+  "target_type": "CELL-LINE",
+  "pref_name": "MC3T3-E1",
+  "organism": "Mus musculus",
+  "uniprot": null
+ },
+ "CHEMBL4296474": {
+  "target_type": "CELL-LINE",
+  "pref_name": "Melan-a",
+  "organism": "Mus musculus",
+  "uniprot": null
+ },
+ "CHEMBL4296516": {
+  "target_type": "CELL-LINE",
+  "pref_name": "Calvarial osteoblast",
+  "organism": null,
+  "uniprot": null
+ },
+ "CHEMBL4296518": {
+  "target_type": "CELL-LINE",
+  "pref_name": "Erythrocyte",
+  "organism": null,
+  "uniprot": null
+ },
+ "CHEMBL4296529": {
+  "target_type": "TISSUE",
+  "pref_name": "Blood",
+  "organism": "Capra hircus",
+  "uniprot": null
+ },
+ "CHEMBL4296563": {
+  "target_type": "ORGANISM",
+  "pref_name": "Chikungunya virus",
+  "organism": "Chikungunya virus",
+  "uniprot": null
+ },
+ "CHEMBL4302": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "ATP-dependent translocase ABCB1",
+  "organism": "Homo sapiens",
+  "uniprot": "P08183"
+ },
+ "CHEMBL4303": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Heat shock protein HSP 90-beta",
+  "organism": "Homo sapiens",
+  "uniprot": "P08238"
+ },
+ "CHEMBL4303835": {
+  "target_type": "ORGANISM",
+  "pref_name": "SARS-CoV-2",
+  "organism": "Severe acute respiratory syndrome coronavirus 2",
+  "uniprot": null
+ },
+ "CHEMBL4306": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Potassium voltage-gated channel subfamily A member 5",
+  "organism": "Homo sapiens",
+  "uniprot": "P22460"
+ },
+ "CHEMBL4357": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Alpha-glucosidase MAL62",
+  "organism": "Saccharomyces cerevisiae",
+  "uniprot": "P07265"
+ },
+ "CHEMBL4358": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Polyunsaturated fatty acid lipoxygenase ALOX15",
+  "organism": "Oryctolagus cuniculus",
+  "uniprot": "P12530"
+ },
+ "CHEMBL4371": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Beta-amylase",
+  "organism": "Hordeum vulgare",
+  "uniprot": "P16098"
+ },
+ "CHEMBL4372": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Lethal factor",
+  "organism": "Bacillus anthracis",
+  "uniprot": "P15917"
+ },
+ "CHEMBL4377": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Guanine nucleotide-binding protein G(s) subunit alpha isoforms short",
+  "organism": "Homo sapiens",
+  "uniprot": "P63092"
+ },
+ "CHEMBL4426": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Phospholipase A2",
+  "organism": "Homo sapiens",
+  "uniprot": "P04054"
+ },
+ "CHEMBL4445": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Protein phosphatase 3 catalytic subunit alpha",
+  "organism": "Homo sapiens",
+  "uniprot": "Q08209"
+ },
+ "CHEMBL4461": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "NAD-dependent protein deacetylase sirtuin-3, mitochondrial",
+  "organism": "Homo sapiens",
+  "uniprot": "Q9NTG7"
+ },
+ "CHEMBL4462": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "NAD-dependent protein deacetylase sirtuin-2",
+  "organism": "Homo sapiens",
+  "uniprot": "Q8IXJ6"
+ },
+ "CHEMBL4465": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Sterol O-acyltransferase 2",
+  "organism": "Homo sapiens",
+  "uniprot": "O75908"
+ },
+ "CHEMBL4501": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Ribosomal protein S6 kinase beta-1",
+  "organism": "Homo sapiens",
+  "uniprot": "P23443"
+ },
+ "CHEMBL4506": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "NAD-dependent protein deacetylase sirtuin-1",
+  "organism": "Homo sapiens",
+  "uniprot": "Q96EB6"
+ },
+ "CHEMBL4512": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Fatty acid synthase",
+  "organism": "Plasmodium falciparum",
+  "uniprot": "Q965D7"
+ },
+ "CHEMBL4513": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "3-oxoacyl-acyl-carrier protein reductase",
+  "organism": "Plasmodium falciparum",
+  "uniprot": "Q965D6"
+ },
+ "CHEMBL4523249": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Taste receptor type 2 member 39",
+  "organism": "Homo sapiens",
+  "uniprot": "P59534"
+ },
+ "CHEMBL4523507": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Deoxynucleoside triphosphate triphosphohydrolase SAMHD1",
+  "organism": "Homo sapiens",
+  "uniprot": "Q9Y3Z3"
+ },
+ "CHEMBL4523582": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Replicase polyprotein 1ab",
+  "organism": "Severe acute respiratory syndrome coronavirus 2",
+  "uniprot": "P0DTD1"
+ },
+ "CHEMBL4524000": {
+  "target_type": "PROTEIN COMPLEX",
+  "pref_name": "I-kappa-B kinase",
+  "organism": "Mus musculus",
+  "uniprot": "Q60680"
+ },
+ "CHEMBL4559": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Aldo-keto reductase family 1 member B1",
+  "organism": "Sus scrofa",
+  "uniprot": "P80276"
+ },
+ "CHEMBL4607": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Type-2 angiotensin II receptor",
+  "organism": "Homo sapiens",
+  "uniprot": "P50052"
+ },
+ "CHEMBL4608": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Melanocortin receptor 5",
+  "organism": "Homo sapiens",
+  "uniprot": "P33032"
+ },
+ "CHEMBL4618": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Leukotriene A-4 hydrolase",
+  "organism": "Homo sapiens",
+  "uniprot": "P09960"
+ },
+ "CHEMBL4625": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Bcl-2-like protein 1",
+  "organism": "Homo sapiens",
+  "uniprot": "Q07817"
+ },
+ "CHEMBL4630": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Serine/threonine-protein kinase Chk1",
+  "organism": "Homo sapiens",
+  "uniprot": "O14757"
+ },
+ "CHEMBL4630672": {
+  "target_type": "ORGANISM",
+  "pref_name": "Lytechinus variegatus",
+  "organism": "Lytechinus variegatus",
+  "uniprot": null
+ },
+ "CHEMBL4633": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Potassium voltage-gated channel subfamily A member 3",
+  "organism": "Homo sapiens",
+  "uniprot": "P22001"
+ },
+ "CHEMBL4644": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Melanocortin receptor 3",
+  "organism": "Homo sapiens",
+  "uniprot": "P41968"
+ },
+ "CHEMBL4650": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "cGMP-dependent 3',5'-cyclic phosphodiesterase",
+  "organism": "Rattus norvegicus",
+  "uniprot": "Q01062"
+ },
+ "CHEMBL4660": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "ADP-ribosyl cyclase/cyclic ADP-ribose hydrolase 1",
+  "organism": "Homo sapiens",
+  "uniprot": "P28907"
+ },
+ "CHEMBL4662": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Proteasome Macropain subunit MB1",
+  "organism": "Homo sapiens",
+  "uniprot": "P28074"
+ },
+ "CHEMBL4674": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Mitogen-activated protein kinase 12",
+  "organism": "Homo sapiens",
+  "uniprot": "P53778"
+ },
+ "CHEMBL4695": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Fructose-bisphosphate aldolase A",
+  "organism": "Oryctolagus cuniculus",
+  "uniprot": "P00883"
+ },
+ "CHEMBL4725": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Aryl hydrocarbon receptor",
+  "organism": "Oryctolagus cuniculus",
+  "uniprot": "O02747"
+ },
+ "CHEMBL4729": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Cytochrome P450 2B6",
+  "organism": "Homo sapiens",
+  "uniprot": "P20813"
+ },
+ "CHEMBL4766": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "[Pyruvate dehydrogenase (acetyl-transferring)] kinase isozyme 1, mitochondrial",
+  "organism": "Homo sapiens",
+  "uniprot": "Q15118"
+ },
+ "CHEMBL4777": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Neuropeptide Y receptor type 1",
+  "organism": "Homo sapiens",
+  "uniprot": "P25929"
+ },
+ "CHEMBL4789": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Carbonic anhydrase 5A, mitochondrial",
+  "organism": "Homo sapiens",
+  "uniprot": "P35218"
+ },
+ "CHEMBL4796": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Chymotrypsinogen B",
+  "organism": "Homo sapiens",
+  "uniprot": "P17538"
+ },
+ "CHEMBL4801": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Caspase-1",
+  "organism": "Homo sapiens",
+  "uniprot": "P29466"
+ },
+ "CHEMBL4818": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Potassium voltage-gated channel subfamily A member 3",
+  "organism": "Mus musculus",
+  "uniprot": "P16390"
+ },
+ "CHEMBL4822": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Beta-secretase 1",
+  "organism": "Homo sapiens",
+  "uniprot": "P56817"
+ },
+ "CHEMBL4878": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Cytochrome P450 1B1",
+  "organism": "Homo sapiens",
+  "uniprot": "Q16678"
+ },
+ "CHEMBL4883": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Urokinase plasminogen activator surface receptor",
+  "organism": "Homo sapiens",
+  "uniprot": "Q03405"
+ },
+ "CHEMBL4888469": {
+  "target_type": "ORGANISM",
+  "pref_name": "Corynebacterium ulcerans",
+  "organism": "Corynebacterium ulcerans",
+  "uniprot": null
+ },
+ "CHEMBL4977": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Transcription factor Jun",
+  "organism": "Homo sapiens",
+  "uniprot": "P05412"
+ },
+ "CHEMBL4996": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Alpha-(1,3)-fucosyltransferase 4",
+  "organism": "Homo sapiens",
+  "uniprot": "P22083"
+ },
+ "CHEMBL5017": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "5-hydroxytryptamine receptor 4",
+  "organism": "Cavia porcellus",
+  "uniprot": "O70528"
+ },
+ "CHEMBL5058627": {
+  "target_type": "CELL-LINE",
+  "pref_name": "Mesenchymal stem cells",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL5114": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Quinolone resistance protein NorA",
+  "organism": "Staphylococcus aureus",
+  "uniprot": "P0A0J7"
+ },
+ "CHEMBL5118": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Replicase polyprotein 1ab",
+  "organism": "Severe acute respiratory syndrome-related coronavirus",
+  "uniprot": "P0C6X7"
+ },
+ "CHEMBL5144": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Vasoactive intestinal polypeptide receptor 1",
+  "organism": "Homo sapiens",
+  "uniprot": "P32241"
+ },
+ "CHEMBL5149": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Pyruvate kinase",
+  "organism": "Leishmania mexicana",
+  "uniprot": "Q27686"
+ },
+ "CHEMBL5162": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Neuropeptide S receptor",
+  "organism": "Homo sapiens",
+  "uniprot": "Q6W5P4"
+ },
+ "CHEMBL5189": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Sialidase",
+  "organism": "Clostridium perfringens",
+  "uniprot": "P10481"
+ },
+ "CHEMBL5214": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Solute carrier family 2, facilitated glucose transporter member 1",
+  "organism": "Rattus norvegicus",
+  "uniprot": "P11167"
+ },
+ "CHEMBL5215": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Solute carrier family 2, facilitated glucose transporter member 3",
+  "organism": "Homo sapiens",
+  "uniprot": "P11169"
+ },
+ "CHEMBL5224": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Prenyltransferase homolog",
+  "organism": "Streptomyces coelicolor A3",
+  "uniprot": "Q9FBZ2"
+ },
+ "CHEMBL5279": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Potassium voltage-gated channel subfamily A member 6",
+  "organism": "Homo sapiens",
+  "uniprot": "P17658"
+ },
+ "CHEMBL5281": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Cytochrome P450 2E1",
+  "organism": "Homo sapiens",
+  "uniprot": "P05181"
+ },
+ "CHEMBL5282": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Cytochrome P450 2A6",
+  "organism": "Homo sapiens",
+  "uniprot": "P11509"
+ },
+ "CHEMBL5303741": {
+  "target_type": "PROTEIN COMPLEX",
+  "pref_name": "Gamma-aminobutyric acid receptor subunit alpha-1/alpha-2/beta-2/gamma-2",
+  "organism": "Homo sapiens",
+  "uniprot": "P14867"
+ },
+ "CHEMBL5314326": {
+  "target_type": "CELL-LINE",
+  "pref_name": "Neutrophil",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL5314330": {
+  "target_type": "CELL-LINE",
+  "pref_name": "Peritoneal macrophage",
+  "organism": "Mus musculus",
+  "uniprot": null
+ },
+ "CHEMBL5346": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Tyrosinase",
+  "organism": "Mus musculus",
+  "uniprot": "P11344"
+ },
+ "CHEMBL5347": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Glucose-6-phosphate 1-dehydrogenase",
+  "organism": "Homo sapiens",
+  "uniprot": "P11413"
+ },
+ "CHEMBL5362": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Sortase A",
+  "organism": "Staphylococcus aureus",
+  "uniprot": "Q9S446"
+ },
+ "CHEMBL5365": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "DNA polymerase kappa",
+  "organism": "Homo sapiens",
+  "uniprot": "Q9UBT6"
+ },
+ "CHEMBL5378": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "P-selectin",
+  "organism": "Homo sapiens",
+  "uniprot": "P16109"
+ },
+ "CHEMBL5391": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "DNA polymerase iota",
+  "organism": "Homo sapiens",
+  "uniprot": "Q9UNA4"
+ },
+ "CHEMBL5393": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Broad substrate specificity ATP-binding cassette transporter ABCG2",
+  "organism": "Homo sapiens",
+  "uniprot": "Q9UNQ0"
+ },
+ "CHEMBL5401": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Signal transducer and activator of transcription 6",
+  "organism": "Homo sapiens",
+  "uniprot": "P42226"
+ },
+ "CHEMBL5402": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Signal transducer and activator of transcription 3",
+  "organism": "Mus musculus",
+  "uniprot": "P42227"
+ },
+ "CHEMBL5486": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Insulin receptor",
+  "organism": "Rattus norvegicus",
+  "uniprot": "P15127"
+ },
+ "CHEMBL5490": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Rho-associated protein kinase 2",
+  "organism": "Rattus norvegicus",
+  "uniprot": "Q62868"
+ },
+ "CHEMBL5501": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Histone acetyltransferase KAT2A",
+  "organism": "Homo sapiens",
+  "uniprot": "Q92830"
+ },
+ "CHEMBL5508": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Dual specificity tyrosine-phosphorylation-regulated kinase 1A",
+  "organism": "Rattus norvegicus",
+  "uniprot": "Q63470"
+ },
+ "CHEMBL5514": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Huntingtin",
+  "organism": "Homo sapiens",
+  "uniprot": "P42858"
+ },
+ "CHEMBL5529": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Voltage-gated potassium channel KCNC1",
+  "organism": "Homo sapiens",
+  "uniprot": "P48547"
+ },
+ "CHEMBL5542": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "DNA polymerase eta",
+  "organism": "Homo sapiens",
+  "uniprot": "Q9Y253"
+ },
+ "CHEMBL5567": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Luciferin 4-monooxygenase",
+  "organism": "Photinus pyralis",
+  "uniprot": "P08659"
+ },
+ "CHEMBL5584": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Acidic phospholipase A2 2",
+  "organism": "Naja naja",
+  "uniprot": "P15445"
+ },
+ "CHEMBL5586": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Carbonyl reductase [NADPH] 1",
+  "organism": "Homo sapiens",
+  "uniprot": "P16152"
+ },
+ "CHEMBL5611": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "NAD(P)H dehydrogenase [quinone] 1",
+  "organism": "Mus musculus",
+  "uniprot": "Q64669"
+ },
+ "CHEMBL5619": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "DNA repair nuclease/redox regulator APEX1",
+  "organism": "Homo sapiens",
+  "uniprot": "P27695"
+ },
+ "CHEMBL5624": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Cytosol aminopeptidase",
+  "organism": "Sus scrofa",
+  "uniprot": "P28839"
+ },
+ "CHEMBL5686": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "ATP-dependent 6-phosphofructokinase",
+  "organism": "Trypanosoma brucei",
+  "uniprot": "O15648"
+ },
+ "CHEMBL5748": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "ATP-binding cassette sub-family C member 2",
+  "organism": "Homo sapiens",
+  "uniprot": "Q92887"
+ },
+ "CHEMBL5763": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Cholinesterase",
+  "organism": "Equus caballus",
+  "uniprot": "P81908"
+ },
+ "CHEMBL5778": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Forkhead box protein O3",
+  "organism": "Homo sapiens",
+  "uniprot": "O43524"
+ },
+ "CHEMBL5796": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Alkaline phosphatase",
+  "organism": "Rattus norvegicus",
+  "uniprot": "Q9JKS8"
+ },
+ "CHEMBL5869": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Heat shock factor protein 1",
+  "organism": "Homo sapiens",
+  "uniprot": "Q00613"
+ },
+ "CHEMBL5896": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Lysine-specific demethylase 4A",
+  "organism": "Homo sapiens",
+  "uniprot": "O75164"
+ },
+ "CHEMBL5901": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Cyclin-dependent kinase 5",
+  "organism": "Rattus norvegicus",
+  "uniprot": "Q03114"
+ },
+ "CHEMBL5902": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Transcription factor p65",
+  "organism": "Mus musculus",
+  "uniprot": "Q04207"
+ },
+ "CHEMBL5909": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Hypoxia-inducible factor 1-alpha inhibitor",
+  "organism": "Homo sapiens",
+  "uniprot": "Q9NWT6"
+ },
+ "CHEMBL5926": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Glyceraldehyde-3-phosphate dehydrogenase, glycosomal",
+  "organism": "Trypanosoma cruzi",
+  "uniprot": "P22513"
+ },
+ "CHEMBL5973": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Carbonic anhydrase 15",
+  "organism": "Mus musculus",
+  "uniprot": "Q99N23"
+ },
+ "CHEMBL5976": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Heat shock protein beta-1",
+  "organism": "Homo sapiens",
+  "uniprot": "P04792"
+ },
+ "CHEMBL5980": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Genome polyprotein",
+  "organism": "dengue virus type 2",
+  "uniprot": "P29990"
+ },
+ "CHEMBL6007": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Transient receptor potential cation channel subfamily A member 1",
+  "organism": "Homo sapiens",
+  "uniprot": "O75762"
+ },
+ "CHEMBL6008": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Carbonyl reductase [NADPH] 3",
+  "organism": "Homo sapiens",
+  "uniprot": "O75828"
+ },
+ "CHEMBL6020": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Bile salt export pump",
+  "organism": "Homo sapiens",
+  "uniprot": "O95342"
+ },
+ "CHEMBL6032": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Histone-lysine N-methyltransferase EHMT2",
+  "organism": "Homo sapiens",
+  "uniprot": "Q96KQ7"
+ },
+ "CHEMBL6035": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Thioredoxin reductase 1, cytoplasmic",
+  "organism": "Rattus norvegicus",
+  "uniprot": "O89049"
+ },
+ "CHEMBL6066154": {
+  "target_type": "PROTEIN FAMILY",
+  "pref_name": "Mushroom tyrosinase",
+  "organism": "Agaricus bisporus",
+  "uniprot": "O42713"
+ },
+ "CHEMBL6092": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Calmodulin",
+  "organism": "Bos taurus",
+  "uniprot": "P62157"
+ },
+ "CHEMBL6093": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Calmodulin-1",
+  "organism": "Homo sapiens",
+  "uniprot": "P0DP23"
+ },
+ "CHEMBL6100": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Autoinducer 2-binding periplasmic protein LuxP",
+  "organism": "Vibrio harveyi",
+  "uniprot": "P54300"
+ },
+ "CHEMBL6103": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Transcription factor Sp1",
+  "organism": "Homo sapiens",
+  "uniprot": "P08047"
+ },
+ "CHEMBL612262": {
+  "target_type": "CELL-LINE",
+  "pref_name": "SW-620",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL612263": {
+  "target_type": "CELL-LINE",
+  "pref_name": "HCT-15",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL612267": {
+  "target_type": "CELL-LINE",
+  "pref_name": "L929",
+  "organism": "Mus musculus",
+  "uniprot": null
+ },
+ "CHEMBL612304": {
+  "target_type": "ORGANISM",
+  "pref_name": "Nannizzia gypsea",
+  "organism": "Nannizzia gypsea",
+  "uniprot": null
+ },
+ "CHEMBL612309": {
+  "target_type": "ORGANISM",
+  "pref_name": "Cyberlindnera jadinii",
+  "organism": "Cyberlindnera jadinii",
+  "uniprot": null
+ },
+ "CHEMBL612314": {
+  "target_type": "ORGANISM",
+  "pref_name": "Streptococcus sanguinis",
+  "organism": "Streptococcus sanguinis",
+  "uniprot": null
+ },
+ "CHEMBL612318": {
+  "target_type": "ORGANISM",
+  "pref_name": "Enterococcus",
+  "organism": "Enterococcus",
+  "uniprot": null
+ },
+ "CHEMBL612320": {
+  "target_type": "ORGANISM",
+  "pref_name": "Coxsackievirus B4",
+  "organism": "Coxsackievirus B4",
+  "uniprot": null
+ },
+ "CHEMBL612335": {
+  "target_type": "ORGANISM",
+  "pref_name": "Microsporum canis",
+  "organism": "Microsporum canis",
+  "uniprot": null
+ },
+ "CHEMBL612341": {
+  "target_type": "ORGANISM",
+  "pref_name": "Artemia salina",
+  "organism": "Artemia salina",
+  "uniprot": null
+ },
+ "CHEMBL612366": {
+  "target_type": "ORGANISM",
+  "pref_name": "Stenotrophomonas maltophilia",
+  "organism": "Stenotrophomonas maltophilia",
+  "uniprot": null
+ },
+ "CHEMBL612386": {
+  "target_type": "ORGANISM",
+  "pref_name": "Epidermophyton floccosum",
+  "organism": "Epidermophyton floccosum",
+  "uniprot": null
+ },
+ "CHEMBL612399": {
+  "target_type": "ORGANISM",
+  "pref_name": "Botrytis cinerea",
+  "organism": "Botrytis cinerea",
+  "uniprot": null
+ },
+ "CHEMBL612407": {
+  "target_type": "CELL-LINE",
+  "pref_name": "FG2",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL612426": {
+  "target_type": "ORGANISM",
+  "pref_name": "Streptococcus mutans",
+  "organism": "Streptococcus mutans",
+  "uniprot": null
+ },
+ "CHEMBL612499": {
+  "target_type": "ORGANISM",
+  "pref_name": "Burkholderia cepacia",
+  "organism": "Burkholderia cepacia",
+  "uniprot": null
+ },
+ "CHEMBL612500": {
+  "target_type": "ORGANISM",
+  "pref_name": "Pseudomonas fluorescens",
+  "organism": "Pseudomonas fluorescens",
+  "uniprot": null
+ },
+ "CHEMBL612504": {
+  "target_type": "ORGANISM",
+  "pref_name": "Agrobacterium tumefaciens",
+  "organism": "Agrobacterium tumefaciens",
+  "uniprot": null
+ },
+ "CHEMBL612506": {
+  "target_type": "ORGANISM",
+  "pref_name": "Fusarium solani",
+  "organism": "Fusarium solani",
+  "uniprot": null
+ },
+ "CHEMBL612508": {
+  "target_type": "ORGANISM",
+  "pref_name": "Klebsiella aerogenes",
+  "organism": "Klebsiella aerogenes",
+  "uniprot": null
+ },
+ "CHEMBL612510": {
+  "target_type": "ORGANISM",
+  "pref_name": "Kocuria rosea",
+  "organism": "Kocuria rosea",
+  "uniprot": null
+ },
+ "CHEMBL612513": {
+  "target_type": "ORGANISM",
+  "pref_name": "Heliothis virescens",
+  "organism": "Heliothis virescens",
+  "uniprot": null
+ },
+ "CHEMBL612518": {
+  "target_type": "CELL-LINE",
+  "pref_name": "LNCaP",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL612544": {
+  "target_type": "CELL-LINE",
+  "pref_name": "SW480",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL612545": {
+  "target_type": "UNCHECKED",
+  "pref_name": "Unchecked",
+  "organism": null,
+  "uniprot": null
+ },
+ "CHEMBL612546": {
+  "target_type": "UNKNOWN",
+  "pref_name": "Molecular identity unknown",
+  "organism": null,
+  "uniprot": null
+ },
+ "CHEMBL612548": {
+  "target_type": "CELL-LINE",
+  "pref_name": "Osteoclast",
+  "organism": null,
+  "uniprot": null
+ },
+ "CHEMBL612555": {
+  "target_type": "CELL-LINE",
+  "pref_name": "OVCAR-8",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL612556": {
+  "target_type": "CELL-LINE",
+  "pref_name": "PC-12",
+  "organism": "Rattus norvegicus",
+  "uniprot": null
+ },
+ "CHEMBL612557": {
+  "target_type": "CELL-LINE",
+  "pref_name": "RAW264.7",
+  "organism": "Mus musculus",
+  "uniprot": null
+ },
+ "CHEMBL612558": {
+  "target_type": "ADMET",
+  "pref_name": "ADMET",
+  "organism": null,
+  "uniprot": null
+ },
+ "CHEMBL612563": {
+  "target_type": "ORGANISM",
+  "pref_name": "Syrian golden hamster",
+  "organism": "Mesocricetus auratus",
+  "uniprot": null
+ },
+ "CHEMBL612570": {
+  "target_type": "CELL-LINE",
+  "pref_name": "SW1573",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL612578": {
+  "target_type": "CELL-LINE",
+  "pref_name": "Macrophage",
+  "organism": null,
+  "uniprot": null
+ },
+ "CHEMBL612582": {
+  "target_type": "CELL-LINE",
+  "pref_name": "Osteoblast",
+  "organism": null,
+  "uniprot": null
+ },
+ "CHEMBL612600": {
+  "target_type": "ORGANISM",
+  "pref_name": "Helicobacter pylori",
+  "organism": "Helicobacter pylori",
+  "uniprot": null
+ },
+ "CHEMBL612602": {
+  "target_type": "ORGANISM",
+  "pref_name": "Ralstonia solanacearum",
+  "organism": "Ralstonia solanacearum",
+  "uniprot": null
+ },
+ "CHEMBL612619": {
+  "target_type": "ORGANISM",
+  "pref_name": "Shigella dysenteriae",
+  "organism": "Shigella dysenteriae",
+  "uniprot": null
+ },
+ "CHEMBL612624": {
+  "target_type": "ORGANISM",
+  "pref_name": "Staphylococcus",
+  "organism": "Staphylococcus",
+  "uniprot": null
+ },
+ "CHEMBL612639": {
+  "target_type": "ORGANISM",
+  "pref_name": "Cutibacterium acnes",
+  "organism": "Cutibacterium acnes",
+  "uniprot": null
+ },
+ "CHEMBL612647": {
+  "target_type": "ORGANISM",
+  "pref_name": "Nakaseomyces glabratus",
+  "organism": "Nakaseomyces glabratus",
+  "uniprot": null
+ },
+ "CHEMBL612648": {
+  "target_type": "ORGANISM",
+  "pref_name": "Fusarium oxysporum",
+  "organism": "Fusarium oxysporum",
+  "uniprot": null
+ },
+ "CHEMBL612649": {
+  "target_type": "ORGANISM",
+  "pref_name": "Trichophyton rubrum",
+  "organism": "Trichophyton rubrum",
+  "uniprot": null
+ },
+ "CHEMBL612655": {
+  "target_type": "CELL-LINE",
+  "pref_name": "C2C12",
+  "organism": "Mus musculus",
+  "uniprot": null
+ },
+ "CHEMBL612656": {
+  "target_type": "CELL-LINE",
+  "pref_name": "B16-F10",
+  "organism": "Mus musculus",
+  "uniprot": null
+ },
+ "CHEMBL612679": {
+  "target_type": "ORGANISM",
+  "pref_name": "Respiratory syncytial virus",
+  "organism": "Respiratory syncytial virus",
+  "uniprot": null
+ },
+ "CHEMBL612693": {
+  "target_type": "ORGANISM",
+  "pref_name": "Paraphyton cookei",
+  "organism": "Paraphyton cookei",
+  "uniprot": null
+ },
+ "CHEMBL6127": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Alkaline phosphatase",
+  "organism": "Mus musculus",
+  "uniprot": "Q9EQ79"
+ },
+ "CHEMBL612732": {
+  "target_type": "ORGANISM",
+  "pref_name": "Enterobacter cloacae subsp. dissolvens",
+  "organism": "Enterobacter cloacae subsp. dissolvens",
+  "uniprot": null
+ },
+ "CHEMBL612743": {
+  "target_type": "ORGANISM",
+  "pref_name": "Felid alphaherpesvirus 1",
+  "organism": "Felid alphaherpesvirus 1",
+  "uniprot": null
+ },
+ "CHEMBL612744": {
+  "target_type": "ORGANISM",
+  "pref_name": "Feline coronavirus",
+  "organism": "Feline coronavirus",
+  "uniprot": null
+ },
+ "CHEMBL612756": {
+  "target_type": "ORGANISM",
+  "pref_name": "Fusarium sp.",
+  "organism": "Fusarium sp.",
+  "uniprot": null
+ },
+ "CHEMBL612788": {
+  "target_type": "ORGANISM",
+  "pref_name": "Lasiodiplodia theobromae",
+  "organism": "Lasiodiplodia theobromae",
+  "uniprot": null
+ },
+ "CHEMBL612794": {
+  "target_type": "CELL-LINE",
+  "pref_name": "U-937",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL612796": {
+  "target_type": "CELL-LINE",
+  "pref_name": "UACC-257",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL612811": {
+  "target_type": "CELL-LINE",
+  "pref_name": "WISH",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL612841": {
+  "target_type": "ORGANISM",
+  "pref_name": "Pichia kudriavzevii",
+  "organism": "Pichia kudriavzevii",
+  "uniprot": null
+ },
+ "CHEMBL612847": {
+  "target_type": "ORGANISM",
+  "pref_name": "Penicillium chrysogenum",
+  "organism": "Penicillium chrysogenum",
+  "uniprot": null
+ },
+ "CHEMBL612851": {
+  "target_type": "ORGANISM",
+  "pref_name": "Trypanosoma brucei brucei",
+  "organism": "Trypanosoma brucei brucei",
+  "uniprot": null
+ },
+ "CHEMBL612853": {
+  "target_type": "ORGANISM",
+  "pref_name": "Entamoeba histolytica",
+  "organism": "Entamoeba histolytica",
+  "uniprot": null
+ },
+ "CHEMBL612858": {
+  "target_type": "ORGANISM",
+  "pref_name": "Tetrahymena thermophila",
+  "organism": "Tetrahymena thermophila",
+  "uniprot": null
+ },
+ "CHEMBL612861": {
+  "target_type": "ORGANISM",
+  "pref_name": "Dermatophagoides pteronyssinus",
+  "organism": "Dermatophagoides pteronyssinus",
+  "uniprot": null
+ },
+ "CHEMBL612867": {
+  "target_type": "ORGANISM",
+  "pref_name": "Candida",
+  "organism": "Candida",
+  "uniprot": null
+ },
+ "CHEMBL612870": {
+  "target_type": "ORGANISM",
+  "pref_name": "Candida tropicalis",
+  "organism": "Candida tropicalis",
+  "uniprot": null
+ },
+ "CHEMBL612871": {
+  "target_type": "ORGANISM",
+  "pref_name": "Rhodotorula mucilaginosa",
+  "organism": "Rhodotorula mucilaginosa",
+  "uniprot": null
+ },
+ "CHEMBL612877": {
+  "target_type": "ORGANISM",
+  "pref_name": "Leishmania amazonensis",
+  "organism": "Leishmania amazonensis",
+  "uniprot": null
+ },
+ "CHEMBL612878": {
+  "target_type": "ORGANISM",
+  "pref_name": "Leishmania braziliensis",
+  "organism": "Leishmania braziliensis",
+  "uniprot": null
+ },
+ "CHEMBL612879": {
+  "target_type": "ORGANISM",
+  "pref_name": "Leishmania major",
+  "organism": "Leishmania major",
+  "uniprot": null
+ },
+ "CHEMBL612899": {
+  "target_type": "ORGANISM",
+  "pref_name": "Drosophila melanogaster",
+  "organism": "Drosophila melanogaster",
+  "uniprot": null
+ },
+ "CHEMBL612926": {
+  "target_type": "ORGANISM",
+  "pref_name": "Malassezia furfur",
+  "organism": "Malassezia furfur",
+  "uniprot": null
+ },
+ "CHEMBL612942": {
+  "target_type": "ORGANISM",
+  "pref_name": "Microcystis aeruginosa",
+  "organism": "Microcystis aeruginosa",
+  "uniprot": null
+ },
+ "CHEMBL612990": {
+  "target_type": "ORGANISM",
+  "pref_name": "Pectobacterium carotovorum",
+  "organism": "Pectobacterium carotovorum",
+  "uniprot": null
+ },
+ "CHEMBL613017": {
+  "target_type": "ORGANISM",
+  "pref_name": "Potato virus X",
+  "organism": "Potato virus X",
+  "uniprot": null
+ },
+ "CHEMBL613070": {
+  "target_type": "ORGANISM",
+  "pref_name": "Bacillus cereus",
+  "organism": "Bacillus cereus",
+  "uniprot": null
+ },
+ "CHEMBL613078": {
+  "target_type": "ORGANISM",
+  "pref_name": "Actinomyces viscosus",
+  "organism": "Actinomyces viscosus",
+  "uniprot": null
+ },
+ "CHEMBL613079": {
+  "target_type": "ORGANISM",
+  "pref_name": "Corynebacterium ammoniagenes",
+  "organism": "Corynebacterium ammoniagenes",
+  "uniprot": null
+ },
+ "CHEMBL613080": {
+  "target_type": "ORGANISM",
+  "pref_name": "Corynebacterium",
+  "organism": "Corynebacterium",
+  "uniprot": null
+ },
+ "CHEMBL613102": {
+  "target_type": "CELL-LINE",
+  "pref_name": "786-0",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL613124": {
+  "target_type": "ORGANISM",
+  "pref_name": "Human gammaherpesvirus 4",
+  "organism": "human gammaherpesvirus 4",
+  "uniprot": null
+ },
+ "CHEMBL613126": {
+  "target_type": "ORGANISM",
+  "pref_name": "Human respirovirus 3",
+  "organism": "Human respirovirus 3",
+  "uniprot": null
+ },
+ "CHEMBL613135": {
+  "target_type": "ORGANISM",
+  "pref_name": "Caenorhabditis elegans",
+  "organism": "Caenorhabditis elegans",
+  "uniprot": null
+ },
+ "CHEMBL613147": {
+  "target_type": "ORGANISM",
+  "pref_name": "Sporobolomyces",
+  "organism": "Sporobolomyces",
+  "uniprot": null
+ },
+ "CHEMBL613162": {
+  "target_type": "ORGANISM",
+  "pref_name": "Trichophyton mentagrophytes",
+  "organism": "Trichophyton mentagrophytes",
+  "uniprot": null
+ },
+ "CHEMBL613174": {
+  "target_type": "ORGANISM",
+  "pref_name": "Vibrio harveyi",
+  "organism": "Vibrio harveyi",
+  "uniprot": null
+ },
+ "CHEMBL613215": {
+  "target_type": "ORGANISM",
+  "pref_name": "Leishmania peruviana",
+  "organism": "Leishmania peruviana",
+  "uniprot": null
+ },
+ "CHEMBL613250": {
+  "target_type": "ORGANISM",
+  "pref_name": "Phytophthora cactorum",
+  "organism": "Phytophthora cactorum",
+  "uniprot": null
+ },
+ "CHEMBL613261": {
+  "target_type": "ORGANISM",
+  "pref_name": "Prevotella intermedia",
+  "organism": "Prevotella intermedia",
+  "uniprot": null
+ },
+ "CHEMBL613272": {
+  "target_type": "ORGANISM",
+  "pref_name": "Rhizoctonia solani",
+  "organism": "Rhizoctonia solani",
+  "uniprot": null
+ },
+ "CHEMBL613290": {
+  "target_type": "CELL-LINE",
+  "pref_name": "Lu1",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL613302": {
+  "target_type": "CELL-LINE",
+  "pref_name": "Thymocyte",
+  "organism": null,
+  "uniprot": null
+ },
+ "CHEMBL613310": {
+  "target_type": "ORGANISM",
+  "pref_name": "Torula",
+  "organism": "Torula",
+  "uniprot": null
+ },
+ "CHEMBL613348": {
+  "target_type": "ORGANISM",
+  "pref_name": "Colletotrichum gloeosporioides",
+  "organism": "Colletotrichum gloeosporioides",
+  "uniprot": null
+ },
+ "CHEMBL613362": {
+  "target_type": "CELL-LINE",
+  "pref_name": "Hepatocyte",
+  "organism": "Rattus norvegicus",
+  "uniprot": null
+ },
+ "CHEMBL613416": {
+  "target_type": "TISSUE",
+  "pref_name": "Blood",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL613419": {
+  "target_type": "TISSUE",
+  "pref_name": "Liver",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL613424": {
+  "target_type": "TISSUE",
+  "pref_name": "Plasma",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL613453": {
+  "target_type": "ORGANISM",
+  "pref_name": "Meloidogyne incognita",
+  "organism": "Meloidogyne incognita",
+  "uniprot": null
+ },
+ "CHEMBL613459": {
+  "target_type": "ORGANISM",
+  "pref_name": "Artemia",
+  "organism": "Artemia",
+  "uniprot": null
+ },
+ "CHEMBL613466": {
+  "target_type": "ORGANISM",
+  "pref_name": "Trichoplusia ni",
+  "organism": "Trichoplusia ni",
+  "uniprot": null
+ },
+ "CHEMBL613468": {
+  "target_type": "ORGANISM",
+  "pref_name": "Aedes aegypti",
+  "organism": "Aedes aegypti",
+  "uniprot": null
+ },
+ "CHEMBL613469": {
+  "target_type": "ORGANISM",
+  "pref_name": "Musca domestica",
+  "organism": "Musca domestica",
+  "uniprot": null
+ },
+ "CHEMBL613489": {
+  "target_type": "ORGANISM",
+  "pref_name": "Bos taurus",
+  "organism": "Bos taurus",
+  "uniprot": null
+ },
+ "CHEMBL613493": {
+  "target_type": "ORGANISM",
+  "pref_name": "Vaccinia virus",
+  "organism": "Orthopoxvirus vaccinia",
+  "uniprot": null
+ },
+ "CHEMBL613497": {
+  "target_type": "ORGANISM",
+  "pref_name": "Hepatitis B virus",
+  "organism": "Hepatitis B virus",
+  "uniprot": null
+ },
+ "CHEMBL6135": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Neuraminidase",
+  "organism": "Influenza A virus",
+  "uniprot": "B4URF0"
+ },
+ "CHEMBL613508": {
+  "target_type": "CELL-LINE",
+  "pref_name": "DU-145",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL613510": {
+  "target_type": "CELL-LINE",
+  "pref_name": "HCT-8",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL613590": {
+  "target_type": "TISSUE",
+  "pref_name": "Serum",
+  "organism": "Mus musculus",
+  "uniprot": null
+ },
+ "CHEMBL613593": {
+  "target_type": "TISSUE",
+  "pref_name": "Stomach",
+  "organism": "Mus musculus",
+  "uniprot": null
+ },
+ "CHEMBL6136": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Lysine-specific histone demethylase 1A",
+  "organism": "Homo sapiens",
+  "uniprot": "O60341"
+ },
+ "CHEMBL613606": {
+  "target_type": "TISSUE",
+  "pref_name": "Aorta",
+  "organism": "Rattus norvegicus",
+  "uniprot": null
+ },
+ "CHEMBL613617": {
+  "target_type": "TISSUE",
+  "pref_name": "Brain",
+  "organism": "Rattus norvegicus",
+  "uniprot": null
+ },
+ "CHEMBL613638": {
+  "target_type": "TISSUE",
+  "pref_name": "Kidney",
+  "organism": "Rattus norvegicus",
+  "uniprot": null
+ },
+ "CHEMBL613642": {
+  "target_type": "TISSUE",
+  "pref_name": "Liver",
+  "organism": "Rattus norvegicus",
+  "uniprot": null
+ },
+ "CHEMBL613652": {
+  "target_type": "TISSUE",
+  "pref_name": "Plasma",
+  "organism": "Rattus norvegicus",
+  "uniprot": null
+ },
+ "CHEMBL613672": {
+  "target_type": "TISSUE",
+  "pref_name": "Aorta",
+  "organism": "Cavia porcellus",
+  "uniprot": null
+ },
+ "CHEMBL613680": {
+  "target_type": "TISSUE",
+  "pref_name": "Ileum",
+  "organism": "Cavia porcellus",
+  "uniprot": null
+ },
+ "CHEMBL613684": {
+  "target_type": "TISSUE",
+  "pref_name": "Zone of skin",
+  "organism": "Cavia porcellus",
+  "uniprot": null
+ },
+ "CHEMBL613694": {
+  "target_type": "SUBCELLULAR",
+  "pref_name": "Liver microsomes",
+  "organism": "Rattus norvegicus",
+  "uniprot": null
+ },
+ "CHEMBL613705": {
+  "target_type": "CELL-LINE",
+  "pref_name": "Neuron",
+  "organism": null,
+  "uniprot": null
+ },
+ "CHEMBL613710": {
+  "target_type": "CELL-LINE",
+  "pref_name": "Neutrophil",
+  "organism": null,
+  "uniprot": null
+ },
+ "CHEMBL613712": {
+  "target_type": "UNKNOWN",
+  "pref_name": "Radical scavenging activity",
+  "organism": null,
+  "uniprot": null
+ },
+ "CHEMBL613721": {
+  "target_type": "ORGANISM",
+  "pref_name": "Reovirus sp.",
+  "organism": "Reovirus sp.",
+  "uniprot": null
+ },
+ "CHEMBL613725": {
+  "target_type": "ORGANISM",
+  "pref_name": "Sindbis virus",
+  "organism": "Sindbis virus",
+  "uniprot": null
+ },
+ "CHEMBL613739": {
+  "target_type": "ORGANISM",
+  "pref_name": "Vesicular stomatitis virus",
+  "organism": "Vesicular stomatitis virus",
+  "uniprot": null
+ },
+ "CHEMBL613740": {
+  "target_type": "ORGANISM",
+  "pref_name": "Influenza A virus",
+  "organism": "Influenza A virus",
+  "uniprot": null
+ },
+ "CHEMBL613741": {
+  "target_type": "ORGANISM",
+  "pref_name": "Punta Toro virus",
+  "organism": "Punta Toro virus",
+  "uniprot": null
+ },
+ "CHEMBL613758": {
+  "target_type": "ORGANISM",
+  "pref_name": "Human immunodeficiency virus",
+  "organism": "Human immunodeficiency virus",
+  "uniprot": null
+ },
+ "CHEMBL613790": {
+  "target_type": "ORGANISM",
+  "pref_name": "Allium cepa",
+  "organism": "Allium cepa",
+  "uniprot": null
+ },
+ "CHEMBL613795": {
+  "target_type": "ORGANISM",
+  "pref_name": "Alternaria citri",
+  "organism": "Alternaria citri",
+  "uniprot": null
+ },
+ "CHEMBL613814": {
+  "target_type": "ORGANISM",
+  "pref_name": "Aspergillus parasiticus",
+  "organism": "Aspergillus parasiticus",
+  "uniprot": null
+ },
+ "CHEMBL613829": {
+  "target_type": "CELL-LINE",
+  "pref_name": "NCI/ADR-RES",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL613831": {
+  "target_type": "CELL-LINE",
+  "pref_name": "SMMC-7721",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL613834": {
+  "target_type": "CELL-LINE",
+  "pref_name": "SK-BR-3",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL613838": {
+  "target_type": "CELL-LINE",
+  "pref_name": "Fibroblast",
+  "organism": null,
+  "uniprot": null
+ },
+ "CHEMBL613853": {
+  "target_type": "CELL-LINE",
+  "pref_name": "CHO",
+  "organism": "Cricetulus griseus",
+  "uniprot": null
+ },
+ "CHEMBL613855": {
+  "target_type": "CELL-LINE",
+  "pref_name": "HCC 2998",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL613860": {
+  "target_type": "CELL-LINE",
+  "pref_name": "AGS",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL613863": {
+  "target_type": "ORGANISM",
+  "pref_name": "Lysinibacillus sphaericus",
+  "organism": "Lysinibacillus sphaericus",
+  "uniprot": null
+ },
+ "CHEMBL613874": {
+  "target_type": "ORGANISM",
+  "pref_name": "Lactuca sativa",
+  "organism": "Lactuca sativa",
+  "uniprot": null
+ },
+ "CHEMBL613876": {
+  "target_type": "CELL-LINE",
+  "pref_name": "BALB/3T3",
+  "organism": "Mus musculus",
+  "uniprot": null
+ },
+ "CHEMBL613889": {
+  "target_type": "CELL-LINE",
+  "pref_name": "HOP-92",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL613903": {
+  "target_type": "ORGANISM",
+  "pref_name": "Babesia gibsoni",
+  "organism": "Babesia gibsoni",
+  "uniprot": null
+ },
+ "CHEMBL613944": {
+  "target_type": "ORGANISM",
+  "pref_name": "Cladosporium cucumerinum",
+  "organism": "Cladosporium cucumerinum",
+  "uniprot": null
+ },
+ "CHEMBL613949": {
+  "target_type": "ORGANISM",
+  "pref_name": "Colletotrichum fragariae",
+  "organism": "Colletotrichum fragariae",
+  "uniprot": null
+ },
+ "CHEMBL613977": {
+  "target_type": "CELL-LINE",
+  "pref_name": "SF-268",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL613979": {
+  "target_type": "CELL-LINE",
+  "pref_name": "HUVEC",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL613984": {
+  "target_type": "CELL-LINE",
+  "pref_name": "IGROV-1",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL614004": {
+  "target_type": "CELL-LINE",
+  "pref_name": "A2780",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL614021": {
+  "target_type": "CELL-LINE",
+  "pref_name": "Malme-3M",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL614031": {
+  "target_type": "CELL-LINE",
+  "pref_name": "CHO-K1",
+  "organism": "Cricetulus griseus",
+  "uniprot": null
+ },
+ "CHEMBL614035": {
+  "target_type": "CELL-LINE",
+  "pref_name": "ECV-304",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL614039": {
+  "target_type": "CELL-LINE",
+  "pref_name": "Huh-7",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL614051": {
+  "target_type": "CELL-LINE",
+  "pref_name": "OVCAR-4",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL614054": {
+  "target_type": "CELL-LINE",
+  "pref_name": "SN12C",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL614056": {
+  "target_type": "CELL-LINE",
+  "pref_name": "TK-10",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL614058": {
+  "target_type": "CELL-LINE",
+  "pref_name": "Caco-2",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL614067": {
+  "target_type": "CELL-LINE",
+  "pref_name": "CAKI-1",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL614068": {
+  "target_type": "CELL-LINE",
+  "pref_name": "MDCK",
+  "organism": "Canis lupus familiaris",
+  "uniprot": null
+ },
+ "CHEMBL614069": {
+  "target_type": "CELL-LINE",
+  "pref_name": "A-431",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL614071": {
+  "target_type": "CELL-LINE",
+  "pref_name": "HFF",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL614072": {
+  "target_type": "CELL-LINE",
+  "pref_name": "BT-549",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL614075": {
+  "target_type": "CELL-LINE",
+  "pref_name": "1A9",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL614076": {
+  "target_type": "CELL-LINE",
+  "pref_name": "Monocyte",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL614078": {
+  "target_type": "CELL-LINE",
+  "pref_name": "MDA-N",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL614083": {
+  "target_type": "CELL-LINE",
+  "pref_name": "Panel leukemia (Carcinoma cell lines)",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL614096": {
+  "target_type": "CELL-LINE",
+  "pref_name": "LOX IMVI",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL614102": {
+  "target_type": "CELL-LINE",
+  "pref_name": "PC-9",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL614123": {
+  "target_type": "CELL-LINE",
+  "pref_name": "J774",
+  "organism": "Mus musculus",
+  "uniprot": null
+ },
+ "CHEMBL614139": {
+  "target_type": "CELL-LINE",
+  "pref_name": "PANC-1",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL614164": {
+  "target_type": "CELL-LINE",
+  "pref_name": "SNB-19",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL614165": {
+  "target_type": "CELL-LINE",
+  "pref_name": "SNU-354",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL614176": {
+  "target_type": "CELL-LINE",
+  "pref_name": "MOLT-3",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL614177": {
+  "target_type": "CELL-LINE",
+  "pref_name": "MOLT-4",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL614194": {
+  "target_type": "CELL-LINE",
+  "pref_name": "Panel NCI-60 (60 carcinoma cell lines)",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL614201": {
+  "target_type": "CELL-LINE",
+  "pref_name": "NHIK3025",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL614213": {
+  "target_type": "CELL-LINE",
+  "pref_name": "OVCAR-3",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL614214": {
+  "target_type": "CELL-LINE",
+  "pref_name": "OVCAR-5",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL614231": {
+  "target_type": "CELL-LINE",
+  "pref_name": "PAM212",
+  "organism": "Mus musculus",
+  "uniprot": null
+ },
+ "CHEMBL614233": {
+  "target_type": "CELL-LINE",
+  "pref_name": "PBL",
+  "organism": null,
+  "uniprot": null
+ },
+ "CHEMBL614241": {
+  "target_type": "CELL-LINE",
+  "pref_name": "PSN1",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL614245": {
+  "target_type": "CELL-LINE",
+  "pref_name": "THP-1",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL614279": {
+  "target_type": "CELL-LINE",
+  "pref_name": "Bel-7402",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL614285": {
+  "target_type": "CELL-LINE",
+  "pref_name": "DLD-1",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL614300": {
+  "target_type": "CELL-LINE",
+  "pref_name": "SR",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL614316": {
+  "target_type": "CELL-LINE",
+  "pref_name": "HT-22",
+  "organism": "Mus musculus",
+  "uniprot": null
+ },
+ "CHEMBL614317": {
+  "target_type": "CELL-LINE",
+  "pref_name": "M14",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL614347": {
+  "target_type": "CELL-LINE",
+  "pref_name": "MG-63",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL614348": {
+  "target_type": "CELL-LINE",
+  "pref_name": "NCI-H1975",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL614361": {
+  "target_type": "CELL-LINE",
+  "pref_name": "T47D",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL614387": {
+  "target_type": "CELL-LINE",
+  "pref_name": "NCI-H522",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL614388": {
+  "target_type": "CELL-LINE",
+  "pref_name": "UO-31",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL614414": {
+  "target_type": "ORGANISM",
+  "pref_name": "Porphyromonas gingivalis",
+  "organism": "Porphyromonas gingivalis",
+  "uniprot": null
+ },
+ "CHEMBL614421": {
+  "target_type": "ORGANISM",
+  "pref_name": "Micrococcus luteus",
+  "organism": "Micrococcus luteus",
+  "uniprot": null
+ },
+ "CHEMBL614425": {
+  "target_type": "ORGANISM",
+  "pref_name": "Acinetobacter baumannii",
+  "organism": "Acinetobacter baumannii",
+  "uniprot": null
+ },
+ "CHEMBL614430": {
+  "target_type": "ORGANISM",
+  "pref_name": "Neisseria gonorrhoeae",
+  "organism": "Neisseria gonorrhoeae",
+  "uniprot": null
+ },
+ "CHEMBL614444": {
+  "target_type": "ORGANISM",
+  "pref_name": "Proteus mirabilis",
+  "organism": "Proteus mirabilis",
+  "uniprot": null
+ },
+ "CHEMBL614448": {
+  "target_type": "ORGANISM",
+  "pref_name": "Salmonella typhi",
+  "organism": "Salmonella enterica subsp. enterica serovar Typhi",
+  "uniprot": null
+ },
+ "CHEMBL614450": {
+  "target_type": "ORGANISM",
+  "pref_name": "Proteus vulgaris",
+  "organism": "Proteus vulgaris",
+  "uniprot": null
+ },
+ "CHEMBL614451": {
+  "target_type": "CELL-LINE",
+  "pref_name": "SNB-75",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL614484": {
+  "target_type": "CELL-LINE",
+  "pref_name": "J774.2",
+  "organism": "Mus musculus",
+  "uniprot": null
+ },
+ "CHEMBL614487": {
+  "target_type": "CELL-LINE",
+  "pref_name": "EKVX",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL614509": {
+  "target_type": "CELL-LINE",
+  "pref_name": "1A9/ptx-10",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL614510": {
+  "target_type": "CELL-LINE",
+  "pref_name": "3T3-L1",
+  "organism": "Mus musculus",
+  "uniprot": null
+ },
+ "CHEMBL614516": {
+  "target_type": "CELL-LINE",
+  "pref_name": "A498",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL614519": {
+  "target_type": "CELL-LINE",
+  "pref_name": "ACHN",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL614520": {
+  "target_type": "CELL-LINE",
+  "pref_name": "ANN-1",
+  "organism": "Mus musculus",
+  "uniprot": null
+ },
+ "CHEMBL614526": {
+  "target_type": "CELL-LINE",
+  "pref_name": "BGC-823",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL614530": {
+  "target_type": "CELL-LINE",
+  "pref_name": "BXPC-3",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL614535": {
+  "target_type": "CELL-LINE",
+  "pref_name": "Calu-6",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL614561": {
+  "target_type": "CELL-LINE",
+  "pref_name": "COLO 205",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL614577": {
+  "target_type": "CELL-LINE",
+  "pref_name": "LLC-PK1",
+  "organism": "Sus scrofa",
+  "uniprot": null
+ },
+ "CHEMBL614580": {
+  "target_type": "CELL-LINE",
+  "pref_name": "HT-1080",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL614610": {
+  "target_type": "CELL-LINE",
+  "pref_name": "UACC-62",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL614614": {
+  "target_type": "ORGANISM",
+  "pref_name": "Dolichospermum flos-aquae",
+  "organism": "Dolichospermum flos-aquae",
+  "uniprot": null
+ },
+ "CHEMBL614624": {
+  "target_type": "ORGANISM",
+  "pref_name": "Brevibacillus brevis",
+  "organism": "Brevibacillus brevis",
+  "uniprot": null
+ },
+ "CHEMBL614628": {
+  "target_type": "CELL-LINE",
+  "pref_name": "Raji",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL614631": {
+  "target_type": "CELL-LINE",
+  "pref_name": "RAW",
+  "organism": "Mus musculus",
+  "uniprot": null
+ },
+ "CHEMBL614632": {
+  "target_type": "CELL-LINE",
+  "pref_name": "RBL-2H3",
+  "organism": "Rattus norvegicus",
+  "uniprot": null
+ },
+ "CHEMBL614641": {
+  "target_type": "CELL-LINE",
+  "pref_name": "Ehrlich",
+  "organism": "Mus musculus",
+  "uniprot": null
+ },
+ "CHEMBL614643": {
+  "target_type": "CELL-LINE",
+  "pref_name": "HOP-62",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL614645": {
+  "target_type": "CELL-LINE",
+  "pref_name": "Hs-578T",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL614647": {
+  "target_type": "CELL-LINE",
+  "pref_name": "WiDr",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL614649": {
+  "target_type": "CELL-LINE",
+  "pref_name": "Ishikawa",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL614657": {
+  "target_type": "CELL-LINE",
+  "pref_name": "C6",
+  "organism": "Rattus norvegicus",
+  "uniprot": null
+ },
+ "CHEMBL614696": {
+  "target_type": "CELL-LINE",
+  "pref_name": "Lymphoblastoid cell",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL614697": {
+  "target_type": "CELL-LINE",
+  "pref_name": "MDA-MB-435",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL614709": {
+  "target_type": "CELL-LINE",
+  "pref_name": "KM12",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL614721": {
+  "target_type": "CELL-LINE",
+  "pref_name": "LoVo",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL614725": {
+  "target_type": "CELL-LINE",
+  "pref_name": "MIA PaCa-2",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL614735": {
+  "target_type": "CELL-LINE",
+  "pref_name": "HEp-2",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL614740": {
+  "target_type": "CELL-LINE",
+  "pref_name": "NCI-H226",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL614781": {
+  "target_type": "CELL-LINE",
+  "pref_name": "BV-2",
+  "organism": "Mus musculus",
+  "uniprot": null
+ },
+ "CHEMBL614791": {
+  "target_type": "CELL-LINE",
+  "pref_name": "KM-20L2",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL614803": {
+  "target_type": "CELL-LINE",
+  "pref_name": "NCI-H322M",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL614806": {
+  "target_type": "CELL-LINE",
+  "pref_name": "H9",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL614818": {
+  "target_type": "CELL-LINE",
+  "pref_name": "HEK293",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL614822": {
+  "target_type": "CELL-LINE",
+  "pref_name": "NIH3T3",
+  "organism": "Mus musculus",
+  "uniprot": null
+ },
+ "CHEMBL614860": {
+  "target_type": "CELL-LINE",
+  "pref_name": "SF-539",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL614882": {
+  "target_type": "CELL-LINE",
+  "pref_name": "RPMI-8226",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL614886": {
+  "target_type": "CELL-LINE",
+  "pref_name": "RXF 393",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL614908": {
+  "target_type": "CELL-LINE",
+  "pref_name": "SF-295",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL614910": {
+  "target_type": "CELL-LINE",
+  "pref_name": "SH-SY5Y",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL614914": {
+  "target_type": "CELL-LINE",
+  "pref_name": "SK-MEL",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL614916": {
+  "target_type": "CELL-LINE",
+  "pref_name": "SK-MEL-1",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL614917": {
+  "target_type": "CELL-LINE",
+  "pref_name": "SK-MEL-2",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL614919": {
+  "target_type": "CELL-LINE",
+  "pref_name": "SK-MEL-28",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL614922": {
+  "target_type": "CELL-LINE",
+  "pref_name": "SK-MEL-5",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL614924": {
+  "target_type": "CELL-LINE",
+  "pref_name": "SK-N-SH",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL614925": {
+  "target_type": "CELL-LINE",
+  "pref_name": "SK-OV-3",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL614931": {
+  "target_type": "CELL-LINE",
+  "pref_name": "SNU1",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL614944": {
+  "target_type": "CELL-LINE",
+  "pref_name": "SW1353",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL614955": {
+  "target_type": "ORGANISM",
+  "pref_name": "Aspergillus flavus",
+  "organism": "Aspergillus flavus",
+  "uniprot": null
+ },
+ "CHEMBL614997": {
+  "target_type": "CELL-LINE",
+  "pref_name": "NCI-H23",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL615022": {
+  "target_type": "CELL-LINE",
+  "pref_name": "U-251",
+  "organism": "Homo sapiens",
+  "uniprot": null
+ },
+ "CHEMBL615029": {
+  "target_type": "ORGANISM",
+  "pref_name": "Corynebacterium accolens",
+  "organism": "Corynebacterium accolens",
+  "uniprot": null
+ },
+ "CHEMBL6152": {
+  "target_type": "SINGLE PROTEIN",
+  "pref_name": "Alpha-synuclein",
+  "organism": "Homo sapiens",
+  "uniprot": "P37840"
+ }
+}

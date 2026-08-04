@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>XEtAl2014.md</title>
+<style>:root{--brand:#d04a02;--bg:#f5f4f2;--surface:#fff;--surface-2:#faf9f8;--border:#e8e6e3;
+  --border-strong:#d1cecb;--neutral-bg:#f0efed;--text:#2d2d2d;--text-2:#545454;--text-3:#8c8c8c;
+  --mono:"SF Mono","JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);line-height:1.6;
+  font-family:"Inter","PingFang TC","Microsoft JhengHei","Noto Sans TC",system-ui,sans-serif}
+header{background:var(--surface);border-bottom:1px solid var(--border);padding:14px 24px;
+  display:flex;align-items:center;gap:16px;flex-wrap:wrap;position:sticky;top:0;z-index:5}
+.tag{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--text-3)}
+h1.fname{margin:2px 0 0;font-size:17px;font-weight:650;word-break:break-all}
+.path{font-size:12px;color:var(--text-3);word-break:break-all;margin-top:3px}
+.spacer{margin-left:auto}
+a.btn,button.btn{display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:7px;
+  background:var(--brand);color:#fff;text-decoration:none;font-size:13px;font-weight:550;
+  white-space:nowrap;border:none;cursor:pointer;font-family:inherit}
+.seg{display:flex;border:1px solid var(--border-strong);border-radius:7px;overflow:hidden}
+.seg button{background:var(--surface);color:var(--text-2);border:none;padding:7px 14px;
+  font-size:13px;font-family:inherit;cursor:pointer}
+.seg button+button{border-left:1px solid var(--border)}
+.seg button.on{background:var(--brand);color:#fff}
+main{padding:28px 24px 64px;max-width:960px;margin:0 auto}
+.note{background:#fdf2e0;border:1px solid #f3d9a8;color:#8a5a00;border-radius:8px;
+  padding:11px 15px;font-size:13px;margin-bottom:18px}
+
+/* 原始碼檢視 */
+pre.raw{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:20px;
+  overflow-x:auto;font-size:12.5px;line-height:1.65;white-space:pre-wrap;word-break:break-word;
+  font-family:var(--mono)}
+
+/* 閱讀檢視（比照 app 的 .md-body） */
+.md-body{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:32px 36px}
+.md-body>:first-child{margin-top:0}
+.md-body h1{font-size:23px;margin:22px 0 10px}
+.md-body h2{font-size:18px;margin:22px 0 8px;padding-bottom:6px;border-bottom:1px solid var(--border)}
+.md-body h3{font-size:15.5px;margin:18px 0 6px}
+.md-body h4,.md-body h5,.md-body h6{font-size:14px;margin:14px 0 4px}
+.md-body p{margin:0 0 11px;color:var(--text-2)}
+.md-body ul,.md-body ol{margin:8px 0 12px;padding-left:24px;color:var(--text-2)}
+.md-body li{margin:4px 0}
+.md-body blockquote{border-left:3px solid var(--border-strong);margin:12px 0;padding:8px 16px;
+  color:var(--text-3);background:var(--surface-2);border-radius:0 8px 8px 0}
+.md-body hr{border:none;border-top:1px solid var(--border);margin:22px 0}
+.md-body a{color:var(--brand);text-decoration:underline}
+.md-body code{font-family:var(--mono);font-size:.88em;background:var(--neutral-bg);
+  padding:1px 5px;border-radius:4px}
+.md-body pre.code-block{background:#0f1729;color:#e6edf7;padding:14px 16px;border-radius:8px;
+  overflow:auto;font-family:var(--mono);font-size:12px;margin:12px 0;line-height:1.6}
+.md-body pre.code-block code{background:none;padding:0;color:inherit}
+.md-body .table-wrap{overflow-x:auto;margin:12px 0}
+.md-body table.tbl{width:100%;border-collapse:collapse;font-size:13px}
+.md-body table.tbl th,.md-body table.tbl td{border:1px solid var(--border);padding:7px 11px;
+  text-align:left;vertical-align:top}
+.md-body table.tbl th{background:var(--surface-2);font-weight:600;white-space:nowrap}
+.md-body table.tbl tr:nth-child(even) td{background:#fcfcfb}
+
+/* 兩種檢視切換 */
+body:not(.raw-mode) #raw{display:none}
+body.raw-mode #read{display:none}
+
+ul.files{list-style:none;padding:0;margin:0;background:var(--surface);
+  border:1px solid var(--border);border-radius:10px;overflow:hidden}
+ul.files li{border-bottom:1px solid var(--border)}
+ul.files li:last-child{border-bottom:none}
+ul.files a{display:flex;gap:12px;padding:11px 18px;text-decoration:none;color:var(--text);font-size:13.5px}
+ul.files a:hover{background:var(--bg)}
+ul.files .sz{margin-left:auto;color:var(--text-3);font-size:12px}</style>
+</head>
+<body>
+<header><div>
+      <div class="tag">來源檔案 · 9.8 KB</div>
+      <h1 class="fname">XEtAl2014.md</h1>
+      <div class="path">Research/20260709_chinese_medicine_demo/20260714_chinese_medicine_moa/batch5_full_text</div>
+    </div><div class="spacer"></div><div class="seg">
+      <button id="t-read" class="on" type="button">閱讀</button>
+      <button id="t-raw" type="button">原始碼</button>
+    </div><a class="btn" href="XEtAl2014.md" download>下載原始檔</a></header>
+<main>
+<div id="read" class="md-body"><hr><p>citation_key: "XEtAl2014"<br>title: "A RG-II Type Polysaccharide Purified from Aconitum coreanum Alleviates Lipopolysaccharide-Induced Inflammation by Inhibiting the NF-κB Signal Pathway"<br>authors: "Li X, Jiang J, Shi S, Bligh SW, Li Y, Jiang Y, Huang D, Ke Y, Wang S"<br>year: 2014<br>doi: "10.1371/journal.pone.0099697"<br>source: "PMC (PMC4057409) via Europe PMC full-text XML API — PLOS ONE, open access CC-BY 4.0"<br>access_level: "full-text-html"<br>retrieved_date: "2026-07-14"</p><hr><h1>A RG-II Type Polysaccharide Purified from Aconitum coreanum Alleviates Lipopolysaccharide-Induced Inflammation by Inhibiting the NF-κB Signal Pathway</h1><p><strong>Journal:</strong> PLOS ONE, 2014;9(6):e99697.<br><strong>PMID:</strong> 24927178 | <strong>PMCID:</strong> PMC4057409<br><strong>Correspondence:</strong> Yan Ke (keyantcm@163.com), Shunchun Wang (shunchunwang@126.com)<br><strong>Received:</strong> 2014-01-20; <strong>Accepted:</strong> 2014-05-17</p><h2>Abstract</h2><blockquote>Korean mondshood root polysaccharides (KMPS) isolated from the root of <em>Aconitum coreanum</em> (Lévl.) Rapaics have shown anti-inflammatory activity, which is strongly influenced by their chemical structures and chain conformations. However, the mechanisms of the anti-inflammatory effect by these polysaccharides have yet to be elucidated. A RG-II polysaccharide (KMPS-2E, Mw 84.8 kDa) was isolated from KMPS and its chemical structure was characterized by FT-IR and NMR spectroscopy, gas chromatography–mass spectrometry and high-performance liquid chromatography. The backbone of KMPS-2E consisted of units of [→6)-β-D-Galp-(1→3)-β-L-Rhap-(1→4)-β-D-GalpA-(1→3)-β-D-Galp-(1→] with the side chain →5)-β-D-Arap-(1→3,5)-β-D-Arap-(1→ attached to the backbone through O-4 of (1→3,4)-L-Rhap. T-β-D-Galp is attached to the backbone through O-6 of (1→3,6)-β-D-Galp residues and T-β-D-Ara is connected to the end group of each chain. The anti-inflammatory effects of KMPS-2E and the underlying mechanisms using lipopolysaccharide (LPS)-stimulated RAW 264.7 macrophages and carrageenan-induced hind paw edema were investigated. KMPS-2E (50, 100 and 200 µg/mL) inhibits iNOS, TLR4, phospho-NF-κB–p65 expression, phospho-IKK, phospho-IκB-α expression as well as the degradation of IκB-α and the gene expression of inflammatory cytokines (TNF-α, IL-1β, iNOS and IL-6) mediated by the NF-κB signal pathways in macrophages. KMPS-2E also inhibited LPS-induced activation of NF-κB as assayed by electrophoretic mobility shift assay (EMSA) in a dose-dependent manner and it reduced NF-κB DNA binding affinity by 62.1% at 200 µg/mL. In rats, KMPS-2E (200 mg/kg) can significantly inhibit carrageenan-induced paw edema as ibuprofen (200 mg/kg) within 3 h after a single oral dose. The results indicate that KMPS-2E is a promising herb-derived drug against acute inflammation.</blockquote><h2>Introduction (summary)</h2><p>Inflammation is protective against injury/infection but uncontrolled inflammatory reactions predispose to disease including cancer; macrophage-derived cytokines (IL-1β, TNF-α, IL-6, NO) act via NF-κB activation, a major route to which is toll-like receptor (TLR) triggering. Korean mondshood root ("Guanbaifu," 关白附) — the crushed root of <em>Aconitum coreanum</em> — has a long traditional-use history for cardialgia, facial distortion, epilepsy, migraine, vertigo, tetanus, infantile seizures, and rheumatoid arthritis, with pharmacological data supporting antiarrhythmic, analgesic, and anti-inflammatory effects. Prior phytochemistry focused on low-molecular-weight alkaloids, sitosterol, and organic acids; high-molecular-weight polysaccharide constituents were largely unexplored, though a prior study showed <em>A. coreanum</em> stem polysaccharides inhibit tumor growth in mice. This study isolates and structurally characterizes a homogeneous polysaccharide from <em>A. coreanum</em> roots and tests its anti-inflammatory activity and NF-κB-pathway mechanism in LPS-stimulated RAW 264.7 macrophages and carrageenan-induced rat paw edema.</p><h2>Materials and Methods (summary)</h2><ul><li><strong>Extraction/purification:</strong> Crude KMPS obtained by hot-water extraction (after petroleum-ether defatting) and ethanol precipitation from <em>A. coreanum</em> root pieces; fractionated on DEAE-cellulose (water/0.2M/0.4M NaCl steps); the 0.2 M NaCl fraction further purified by Superdex-200 gel filtration to yield homogeneous KMPS-2E.</li><li><strong>Structural characterization:</strong> Molecular weight via HPGPC calibrated against dextran standards (~84.8 kDa); monosaccharide composition via GC-MS after TFA hydrolysis and alditol-acetate derivatization; uronic-acid reduction (carbodiimide/NaBH4); absolute configuration via chiral derivatization/GC-MS; methylation analysis (modified Hakomori method); two-step partial acid hydrolysis to isolate backbone vs. branch fragments; structure elucidation via FT-IR, 1D/2D NMR (HSQC, COSY, HMBC), and ESI-MS/MALDI-TOF of oligosaccharide fragments.</li><li><strong>Bioassays:</strong> MTT proliferation/cytotoxicity assay; Griess-reagent nitrite (NO) assay; Western blot (iNOS, phospho-NF-κB-p65, phospho-IκBα, IκBα, phospho-IKK, TLR4, GAPDH); qRT-PCR (iNOS, IL-1β, IL-6, TNF-α vs. β-actin) in LPS (1 µg/mL)-stimulated RAW 264.7 cells pretreated with KMPS-2E (50/100/200 µg/mL); EMSA for NF-κB DNA-binding activity; in vivo carrageenan-induced hind paw edema in Wistar rats (KMPS-2E 200/400/800 mg/kg p.o. vs. ibuprofen 200 mg/kg vs. saline control), paw volume measured at 1–5 h post-carrageenan.</li></ul><h2>Results (summary)</h2><ul><li><strong>Structure of KMPS-2E:</strong> A homogeneous rhamnogalacturonan-II (RG-II)-type pectic polysaccharide, Mw ≈ 84,802 Da, backbone [→6)-β-D-Galp-(1→3)-β-L-Rhap-(1→4)-β-D-GalpA-(1→3)-β-D-Galp-(1→] with an arabinan side chain [→5)-β-D-Arap-(1→3,5)-β-D-Arap-(1→] attached at O-4 of 1,3,4-linked Rha; terminal Gal attached at O-6 of 1,3,6-linked Gal; terminal Ara caps each branch chain. Monosaccharide composition (molar ratio, post-reduction): L-rhamnose : D-arabinose : D-galactose ≈ 7.42 : 64.46 : 28.12, with galactose/galacturonic acid split ≈ 22.29 : 5.83. Confirmed protein-free (Coomassie assay) and endotoxin-free (implied by MTT proliferative rather than cytotoxic profile).</li><li><strong>Cell viability:</strong> KMPS-2E (50–200 µg/mL) was non-cytotoxic and in fact proliferative in RAW 264.7 cells (128–143% viability vs. control), consistent with a lack of contaminating endotoxin and with known immune-enhancing effects of medicinal-herb polysaccharides.</li><li><strong>NO/iNOS inhibition:</strong> KMPS-2E dose-dependently inhibited LPS-induced NO production and iNOS protein/gene expression.</li><li><strong>Cytokine gene expression:</strong> KMPS-2E dose-dependently reduced LPS-induced gene expression of iNOS, TNF-α, IL-1β, and IL-6 (all p&lt;0.05 vs. LPS-only model group).</li><li><strong>NF-κB pathway inhibition:</strong> KMPS-2E inhibited LPS-induced phosphorylation of IKKα/β and IκBα and prevented IκBα degradation; it dose-dependently reduced phospho-NF-κB-p65 and TLR4 protein expression; EMSA confirmed dose-dependent inhibition of NF-κB-DNA binding, with a 62.1% reduction in binding affinity at 200 µg/mL.</li><li><strong>In vivo anti-inflammatory activity:</strong> KMPS-2E (200, 400, 800 mg/kg p.o.) dose-dependently inhibited carrageenan-induced rat paw edema; at 200 mg/kg it matched ibuprofen (200 mg/kg) within the first 3 h, and the 800 mg/kg dose showed the strongest effect (p&lt;0.01) at 4 h post-carrageenan, exceeding the ibuprofen comparator.</li></ul><h2>Discussion (summary)</h2><p>The authors situate KMPS-2E's anti-inflammatory activity alongside the earlier finding that <em>A. coreanum</em> stem polysaccharides inhibit tumor growth, noting inflammation's established role in tumorigenesis (proliferation, DNA damage, angiogenesis, tissue remodeling) as a plausible mechanistic bridge between the two activities. Mechanistically, they position KMPS-2E as acting upstream in the LPS→TLR4→IKK→IκBα degradation→NF-κB-p65 nuclear translocation cascade, with consistent inhibition demonstrated at the gene-expression (qRT-PCR), protein (Western blot), and DNA-binding (EMSA) levels — i.e., converging multi-level evidence for NF-κB pathway suppression as the operative mechanism, rather than a single downstream readout.</p><h2>Conclusion</h2><p>KMPS-2E is a structurally defined RG-II-type polysaccharide from <em>Aconitum coreanum</em> root with significant, non-cytotoxic anti-inflammatory activity in vitro and in vivo, acting via inhibition of the TLR4/NF-κB signaling pathway (blocking IKK/IκBα phosphorylation, IκBα degradation, p65 nuclear translocation, and NF-κB-DNA binding), thereby suppressing iNOS/NO and pro-inflammatory cytokine (TNF-α, IL-1β, IL-6) production — supporting its potential as a novel natural anti-inflammatory agent.</p><h2>Relevance note (for 白附子 Baifuzi / Aconitum coreanum MoA synthesis)</h2><p>This paper provides the polysaccharide-level anti-inflammatory mechanism (NF-κB/TLR4 pathway inhibition) for the <em>Aconitum coreanum</em> ("Guanbaifu," 关白附) lineage of Baifuzi, structurally complementing the alkaloid-focused pharmacology summarized in TEtAl2022's review (same species). Together they indicate <em>A. coreanum</em>'s anti-inflammatory activity is not confined to its well-known diterpenoid alkaloids (e.g., Guan-fu base A, primarily studied for antiarrhythmic effects) but also arises from a distinct, structurally characterized RG-II pectic polysaccharide (KMPS-2E) acting through classical macrophage TLR4/NF-κB suppression — directly analogous in pathway (NF-κB) though opposite in direction to the pro-inflammatory NF-κB activation reported for <em>Typhonium giganteum</em> lectin in WEtAl2017 (a different "Baifuzi" species/lineage), a useful contrast point for a herb-level MoA card.</p><h2>Funding</h2><p>Supported by the Traditional Chinese Medicine Scientific Research Foundation of Shanghai Health Bureau (No. 2012J008A), the National Natural Science Foundation of China (No. 81373951), and the Key New Drug Creation and Manufacturing Program in China (No. 2012ZX09301001-003). Funders had no role in study design, data collection/analysis, or manuscript preparation.</p><h2>Competing Interests</h2><p>The authors declared that no competing interests exist.</p></div>
+<pre id="raw" class="raw">---
+citation_key: &quot;XEtAl2014&quot;
+title: &quot;A RG-II Type Polysaccharide Purified from Aconitum coreanum Alleviates Lipopolysaccharide-Induced Inflammation by Inhibiting the NF-κB Signal Pathway&quot;
+authors: &quot;Li X, Jiang J, Shi S, Bligh SW, Li Y, Jiang Y, Huang D, Ke Y, Wang S&quot;
+year: 2014
+doi: &quot;10.1371/journal.pone.0099697&quot;
+source: &quot;PMC (PMC4057409) via Europe PMC full-text XML API — PLOS ONE, open access CC-BY 4.0&quot;
+access_level: &quot;full-text-html&quot;
+retrieved_date: &quot;2026-07-14&quot;
+---
+
+# A RG-II Type Polysaccharide Purified from Aconitum coreanum Alleviates Lipopolysaccharide-Induced Inflammation by Inhibiting the NF-κB Signal Pathway
+
+**Journal:** PLOS ONE, 2014;9(6):e99697.
+**PMID:** 24927178 | **PMCID:** PMC4057409
+**Correspondence:** Yan Ke (keyantcm@163.com), Shunchun Wang (shunchunwang@126.com)
+**Received:** 2014-01-20; **Accepted:** 2014-05-17
+
+## Abstract
+
+&gt; Korean mondshood root polysaccharides (KMPS) isolated from the root of *Aconitum coreanum* (Lévl.) Rapaics have shown anti-inflammatory activity, which is strongly influenced by their chemical structures and chain conformations. However, the mechanisms of the anti-inflammatory effect by these polysaccharides have yet to be elucidated. A RG-II polysaccharide (KMPS-2E, Mw 84.8 kDa) was isolated from KMPS and its chemical structure was characterized by FT-IR and NMR spectroscopy, gas chromatography–mass spectrometry and high-performance liquid chromatography. The backbone of KMPS-2E consisted of units of [→6)-β-D-Galp-(1→3)-β-L-Rhap-(1→4)-β-D-GalpA-(1→3)-β-D-Galp-(1→] with the side chain →5)-β-D-Arap-(1→3,5)-β-D-Arap-(1→ attached to the backbone through O-4 of (1→3,4)-L-Rhap. T-β-D-Galp is attached to the backbone through O-6 of (1→3,6)-β-D-Galp residues and T-β-D-Ara is connected to the end group of each chain. The anti-inflammatory effects of KMPS-2E and the underlying mechanisms using lipopolysaccharide (LPS)-stimulated RAW 264.7 macrophages and carrageenan-induced hind paw edema were investigated. KMPS-2E (50, 100 and 200 µg/mL) inhibits iNOS, TLR4, phospho-NF-κB–p65 expression, phospho-IKK, phospho-IκB-α expression as well as the degradation of IκB-α and the gene expression of inflammatory cytokines (TNF-α, IL-1β, iNOS and IL-6) mediated by the NF-κB signal pathways in macrophages. KMPS-2E also inhibited LPS-induced activation of NF-κB as assayed by electrophoretic mobility shift assay (EMSA) in a dose-dependent manner and it reduced NF-κB DNA binding affinity by 62.1% at 200 µg/mL. In rats, KMPS-2E (200 mg/kg) can significantly inhibit carrageenan-induced paw edema as ibuprofen (200 mg/kg) within 3 h after a single oral dose. The results indicate that KMPS-2E is a promising herb-derived drug against acute inflammation.
+
+## Introduction (summary)
+
+Inflammation is protective against injury/infection but uncontrolled inflammatory reactions predispose to disease including cancer; macrophage-derived cytokines (IL-1β, TNF-α, IL-6, NO) act via NF-κB activation, a major route to which is toll-like receptor (TLR) triggering. Korean mondshood root (&quot;Guanbaifu,&quot; 关白附) — the crushed root of *Aconitum coreanum* — has a long traditional-use history for cardialgia, facial distortion, epilepsy, migraine, vertigo, tetanus, infantile seizures, and rheumatoid arthritis, with pharmacological data supporting antiarrhythmic, analgesic, and anti-inflammatory effects. Prior phytochemistry focused on low-molecular-weight alkaloids, sitosterol, and organic acids; high-molecular-weight polysaccharide constituents were largely unexplored, though a prior study showed *A. coreanum* stem polysaccharides inhibit tumor growth in mice. This study isolates and structurally characterizes a homogeneous polysaccharide from *A. coreanum* roots and tests its anti-inflammatory activity and NF-κB-pathway mechanism in LPS-stimulated RAW 264.7 macrophages and carrageenan-induced rat paw edema.
+
+## Materials and Methods (summary)
+
+- **Extraction/purification:** Crude KMPS obtained by hot-water extraction (after petroleum-ether defatting) and ethanol precipitation from *A. coreanum* root pieces; fractionated on DEAE-cellulose (water/0.2M/0.4M NaCl steps); the 0.2 M NaCl fraction further purified by Superdex-200 gel filtration to yield homogeneous KMPS-2E.
+- **Structural characterization:** Molecular weight via HPGPC calibrated against dextran standards (~84.8 kDa); monosaccharide composition via GC-MS after TFA hydrolysis and alditol-acetate derivatization; uronic-acid reduction (carbodiimide/NaBH4); absolute configuration via chiral derivatization/GC-MS; methylation analysis (modified Hakomori method); two-step partial acid hydrolysis to isolate backbone vs. branch fragments; structure elucidation via FT-IR, 1D/2D NMR (HSQC, COSY, HMBC), and ESI-MS/MALDI-TOF of oligosaccharide fragments.
+- **Bioassays:** MTT proliferation/cytotoxicity assay; Griess-reagent nitrite (NO) assay; Western blot (iNOS, phospho-NF-κB-p65, phospho-IκBα, IκBα, phospho-IKK, TLR4, GAPDH); qRT-PCR (iNOS, IL-1β, IL-6, TNF-α vs. β-actin) in LPS (1 µg/mL)-stimulated RAW 264.7 cells pretreated with KMPS-2E (50/100/200 µg/mL); EMSA for NF-κB DNA-binding activity; in vivo carrageenan-induced hind paw edema in Wistar rats (KMPS-2E 200/400/800 mg/kg p.o. vs. ibuprofen 200 mg/kg vs. saline control), paw volume measured at 1–5 h post-carrageenan.
+
+## Results (summary)
+
+- **Structure of KMPS-2E:** A homogeneous rhamnogalacturonan-II (RG-II)-type pectic polysaccharide, Mw ≈ 84,802 Da, backbone [→6)-β-D-Galp-(1→3)-β-L-Rhap-(1→4)-β-D-GalpA-(1→3)-β-D-Galp-(1→] with an arabinan side chain [→5)-β-D-Arap-(1→3,5)-β-D-Arap-(1→] attached at O-4 of 1,3,4-linked Rha; terminal Gal attached at O-6 of 1,3,6-linked Gal; terminal Ara caps each branch chain. Monosaccharide composition (molar ratio, post-reduction): L-rhamnose : D-arabinose : D-galactose ≈ 7.42 : 64.46 : 28.12, with galactose/galacturonic acid split ≈ 22.29 : 5.83. Confirmed protein-free (Coomassie assay) and endotoxin-free (implied by MTT proliferative rather than cytotoxic profile).
+- **Cell viability:** KMPS-2E (50–200 µg/mL) was non-cytotoxic and in fact proliferative in RAW 264.7 cells (128–143% viability vs. control), consistent with a lack of contaminating endotoxin and with known immune-enhancing effects of medicinal-herb polysaccharides.
+- **NO/iNOS inhibition:** KMPS-2E dose-dependently inhibited LPS-induced NO production and iNOS protein/gene expression.
+- **Cytokine gene expression:** KMPS-2E dose-dependently reduced LPS-induced gene expression of iNOS, TNF-α, IL-1β, and IL-6 (all p&lt;0.05 vs. LPS-only model group).
+- **NF-κB pathway inhibition:** KMPS-2E inhibited LPS-induced phosphorylation of IKKα/β and IκBα and prevented IκBα degradation; it dose-dependently reduced phospho-NF-κB-p65 and TLR4 protein expression; EMSA confirmed dose-dependent inhibition of NF-κB-DNA binding, with a 62.1% reduction in binding affinity at 200 µg/mL.
+- **In vivo anti-inflammatory activity:** KMPS-2E (200, 400, 800 mg/kg p.o.) dose-dependently inhibited carrageenan-induced rat paw edema; at 200 mg/kg it matched ibuprofen (200 mg/kg) within the first 3 h, and the 800 mg/kg dose showed the strongest effect (p&lt;0.01) at 4 h post-carrageenan, exceeding the ibuprofen comparator.
+
+## Discussion (summary)
+
+The authors situate KMPS-2E's anti-inflammatory activity alongside the earlier finding that *A. coreanum* stem polysaccharides inhibit tumor growth, noting inflammation's established role in tumorigenesis (proliferation, DNA damage, angiogenesis, tissue remodeling) as a plausible mechanistic bridge between the two activities. Mechanistically, they position KMPS-2E as acting upstream in the LPS→TLR4→IKK→IκBα degradation→NF-κB-p65 nuclear translocation cascade, with consistent inhibition demonstrated at the gene-expression (qRT-PCR), protein (Western blot), and DNA-binding (EMSA) levels — i.e., converging multi-level evidence for NF-κB pathway suppression as the operative mechanism, rather than a single downstream readout.
+
+## Conclusion
+
+KMPS-2E is a structurally defined RG-II-type polysaccharide from *Aconitum coreanum* root with significant, non-cytotoxic anti-inflammatory activity in vitro and in vivo, acting via inhibition of the TLR4/NF-κB signaling pathway (blocking IKK/IκBα phosphorylation, IκBα degradation, p65 nuclear translocation, and NF-κB-DNA binding), thereby suppressing iNOS/NO and pro-inflammatory cytokine (TNF-α, IL-1β, IL-6) production — supporting its potential as a novel natural anti-inflammatory agent.
+
+## Relevance note (for 白附子 Baifuzi / Aconitum coreanum MoA synthesis)
+
+This paper provides the polysaccharide-level anti-inflammatory mechanism (NF-κB/TLR4 pathway inhibition) for the *Aconitum coreanum* (&quot;Guanbaifu,&quot; 关白附) lineage of Baifuzi, structurally complementing the alkaloid-focused pharmacology summarized in TEtAl2022's review (same species). Together they indicate *A. coreanum*'s anti-inflammatory activity is not confined to its well-known diterpenoid alkaloids (e.g., Guan-fu base A, primarily studied for antiarrhythmic effects) but also arises from a distinct, structurally characterized RG-II pectic polysaccharide (KMPS-2E) acting through classical macrophage TLR4/NF-κB suppression — directly analogous in pathway (NF-κB) though opposite in direction to the pro-inflammatory NF-κB activation reported for *Typhonium giganteum* lectin in WEtAl2017 (a different &quot;Baifuzi&quot; species/lineage), a useful contrast point for a herb-level MoA card.
+
+## Funding
+
+Supported by the Traditional Chinese Medicine Scientific Research Foundation of Shanghai Health Bureau (No. 2012J008A), the National Natural Science Foundation of China (No. 81373951), and the Key New Drug Creation and Manufacturing Program in China (No. 2012ZX09301001-003). Funders had no role in study design, data collection/analysis, or manuscript preparation.
+
+## Competing Interests
+
+The authors declared that no competing interests exist.
+</pre></main>
+<script>(function(){
+  var b=document.body, r=document.getElementById('t-raw'), d=document.getElementById('t-read');
+  if(!r||!d) return;
+  function set(raw){ b.classList.toggle('raw-mode',raw); r.classList.toggle('on',raw); d.classList.toggle('on',!raw); }
+  r.onclick=function(){set(true)}; d.onclick=function(){set(false)};
+})();</script>
+</body>
+</html>

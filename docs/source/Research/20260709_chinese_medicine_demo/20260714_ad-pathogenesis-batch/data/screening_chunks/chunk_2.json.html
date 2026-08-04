@@ -1,0 +1,780 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>chunk_2.json</title>
+<style>:root{--brand:#d04a02;--bg:#f5f4f2;--surface:#fff;--surface-2:#faf9f8;--border:#e8e6e3;
+  --border-strong:#d1cecb;--neutral-bg:#f0efed;--text:#2d2d2d;--text-2:#545454;--text-3:#8c8c8c;
+  --mono:"SF Mono","JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);line-height:1.6;
+  font-family:"Inter","PingFang TC","Microsoft JhengHei","Noto Sans TC",system-ui,sans-serif}
+header{background:var(--surface);border-bottom:1px solid var(--border);padding:14px 24px;
+  display:flex;align-items:center;gap:16px;flex-wrap:wrap;position:sticky;top:0;z-index:5}
+.tag{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--text-3)}
+h1.fname{margin:2px 0 0;font-size:17px;font-weight:650;word-break:break-all}
+.path{font-size:12px;color:var(--text-3);word-break:break-all;margin-top:3px}
+.spacer{margin-left:auto}
+a.btn,button.btn{display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:7px;
+  background:var(--brand);color:#fff;text-decoration:none;font-size:13px;font-weight:550;
+  white-space:nowrap;border:none;cursor:pointer;font-family:inherit}
+.seg{display:flex;border:1px solid var(--border-strong);border-radius:7px;overflow:hidden}
+.seg button{background:var(--surface);color:var(--text-2);border:none;padding:7px 14px;
+  font-size:13px;font-family:inherit;cursor:pointer}
+.seg button+button{border-left:1px solid var(--border)}
+.seg button.on{background:var(--brand);color:#fff}
+main{padding:28px 24px 64px;max-width:960px;margin:0 auto}
+.note{background:#fdf2e0;border:1px solid #f3d9a8;color:#8a5a00;border-radius:8px;
+  padding:11px 15px;font-size:13px;margin-bottom:18px}
+
+/* 原始碼檢視 */
+pre.raw{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:20px;
+  overflow-x:auto;font-size:12.5px;line-height:1.65;white-space:pre-wrap;word-break:break-word;
+  font-family:var(--mono)}
+
+/* 閱讀檢視（比照 app 的 .md-body） */
+.md-body{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:32px 36px}
+.md-body>:first-child{margin-top:0}
+.md-body h1{font-size:23px;margin:22px 0 10px}
+.md-body h2{font-size:18px;margin:22px 0 8px;padding-bottom:6px;border-bottom:1px solid var(--border)}
+.md-body h3{font-size:15.5px;margin:18px 0 6px}
+.md-body h4,.md-body h5,.md-body h6{font-size:14px;margin:14px 0 4px}
+.md-body p{margin:0 0 11px;color:var(--text-2)}
+.md-body ul,.md-body ol{margin:8px 0 12px;padding-left:24px;color:var(--text-2)}
+.md-body li{margin:4px 0}
+.md-body blockquote{border-left:3px solid var(--border-strong);margin:12px 0;padding:8px 16px;
+  color:var(--text-3);background:var(--surface-2);border-radius:0 8px 8px 0}
+.md-body hr{border:none;border-top:1px solid var(--border);margin:22px 0}
+.md-body a{color:var(--brand);text-decoration:underline}
+.md-body code{font-family:var(--mono);font-size:.88em;background:var(--neutral-bg);
+  padding:1px 5px;border-radius:4px}
+.md-body pre.code-block{background:#0f1729;color:#e6edf7;padding:14px 16px;border-radius:8px;
+  overflow:auto;font-family:var(--mono);font-size:12px;margin:12px 0;line-height:1.6}
+.md-body pre.code-block code{background:none;padding:0;color:inherit}
+.md-body .table-wrap{overflow-x:auto;margin:12px 0}
+.md-body table.tbl{width:100%;border-collapse:collapse;font-size:13px}
+.md-body table.tbl th,.md-body table.tbl td{border:1px solid var(--border);padding:7px 11px;
+  text-align:left;vertical-align:top}
+.md-body table.tbl th{background:var(--surface-2);font-weight:600;white-space:nowrap}
+.md-body table.tbl tr:nth-child(even) td{background:#fcfcfb}
+
+/* 兩種檢視切換 */
+body:not(.raw-mode) #raw{display:none}
+body.raw-mode #read{display:none}
+
+ul.files{list-style:none;padding:0;margin:0;background:var(--surface);
+  border:1px solid var(--border);border-radius:10px;overflow:hidden}
+ul.files li{border-bottom:1px solid var(--border)}
+ul.files li:last-child{border-bottom:none}
+ul.files a{display:flex;gap:12px;padding:11px 18px;text-decoration:none;color:var(--text);font-size:13.5px}
+ul.files a:hover{background:var(--bg)}
+ul.files .sz{margin-left:auto;color:var(--text-3);font-size:12px}</style>
+</head>
+<body>
+<header><div>
+      <div class="tag">來源檔案 · 31.1 KB</div>
+      <h1 class="fname">chunk_2.json</h1>
+      <div class="path">Research/20260709_chinese_medicine_demo/20260714_ad-pathogenesis-batch/data/screening_chunks</div>
+    </div><div class="spacer"></div><a class="btn" href="chunk_2.json" download>下載原始檔</a></header>
+<main><pre class="raw">[
+  {
+    &quot;paper_id&quot;: &quot;paper_059&quot;,
+    &quot;title&quot;: &quot;IL-37 Ameliorating Allergic Inflammation in Atopic Dermatiti&quot;,
+    &quot;relevance&quot;: 4,
+    &quot;quality&quot;: 4,
+    &quot;recency_impact&quot;: 4,
+    &quot;composite&quot;: 4.0,
+    &quot;classification&quot;: &quot;included&quot;,
+    &quot;rationale&quot;: &quot;In vitro eosinophil-fibroblast co-culture plus MC903 murine model and CRISPR IL-37b knock-in mice directly test an AD-relevant cytokine (IL-37, which signals through IL-18R1/SIGIRR) against AD inducers IL-31/IL-33; mechanism is specific (autophagy/AMPK-mTOR, Treg induction) though the gut-microbiota angle is a side finding rather than core PICO focus.&quot;,
+    &quot;is_hub&quot;: false,
+    &quot;zone_relevant&quot;: &quot;whitespace&quot;
+  },
+  {
+    &quot;paper_id&quot;: &quot;paper_060&quot;,
+    &quot;title&quot;: &quot;&amp;lt;p&amp;gt;Targeting IL-4 for the Treatment of Atopic Dermatit&quot;,
+    &quot;relevance&quot;: 5,
+    &quot;quality&quot;: 3,
+    &quot;recency_impact&quot;: 4,
+    &quot;composite&quot;: 4.2,
+    &quot;classification&quot;: &quot;included&quot;,
+    &quot;rationale&quot;: &quot;Directly reviews IL-4's pathogenic role in AD and the clinical development of selective IL-4 blockers versus IL-4/IL-13 dual inhibition, squarely on the red_sea IL4R axis; narrative (not systematic) review format caps quality.&quot;,
+    &quot;is_hub&quot;: false,
+    &quot;zone_relevant&quot;: &quot;red_sea&quot;
+  },
+  {
+    &quot;paper_id&quot;: &quot;paper_061&quot;,
+    &quot;title&quot;: &quot;Biomarkers in atopic dermatitis&quot;,
+    &quot;relevance&quot;: 4,
+    &quot;quality&quot;: 4,
+    &quot;recency_impact&quot;: 5,
+    &quot;composite&quot;: 4.2,
+    &quot;classification&quot;: &quot;included&quot;,
+    &quot;rationale&quot;: &quot;Comprehensive JACI review of immunologic biomarkers and endotyping for AD, covering Th2/Th17/Th22 profiling and predictive biomarkers for targeted therapy; addresses AD immunopathology broadly rather than the specific four target-zone genes.&quot;,
+    &quot;is_hub&quot;: false,
+    &quot;zone_relevant&quot;: &quot;none&quot;
+  },
+  {
+    &quot;paper_id&quot;: &quot;paper_062&quot;,
+    &quot;title&quot;: &quot;The Role of Janus Kinase Signaling in the Pathology of Atopi&quot;,
+    &quot;relevance&quot;: 5,
+    &quot;quality&quot;: 5,
+    &quot;recency_impact&quot;: 5,
+    &quot;composite&quot;: 5.0,
+    &quot;classification&quot;: &quot;included&quot;,
+    &quot;rationale&quot;: &quot;Authored by leading AD researchers (Guttman-Yassky, Irvine, Kim, Boguniewicz), this review explicitly maps JAK1/JAK2/TYK2 signaling of IL-4, IL-13, IL-22, IL-31 and TSLP to AD pathology — a near-perfect match to the red_sea zone and PICO cytokine/inducer framework.&quot;,
+    &quot;is_hub&quot;: false,
+    &quot;zone_relevant&quot;: &quot;red_sea&quot;
+  },
+  {
+    &quot;paper_id&quot;: &quot;paper_063&quot;,
+    &quot;title&quot;: &quot;Bioinformatics and system biology approach to identify the i&quot;,
+    &quot;relevance&quot;: 1,
+    &quot;quality&quot;: 3,
+    &quot;recency_impact&quot;: 4,
+    &quot;composite&quot;: 2.2,
+    &quot;classification&quot;: &quot;excluded&quot;,
+    &quot;rationale&quot;: &quot;Bioinformatic DEG/PPI network study links SARS-CoV-2 to idiopathic pulmonary fibrosis and COPD; methodologically competent network-pharmacology approach but addresses an entirely different disease and organ system with no AD or skin content.&quot;,
+    &quot;is_hub&quot;: false,
+    &quot;zone_relevant&quot;: &quot;none&quot;
+  },
+  {
+    &quot;paper_id&quot;: &quot;paper_064&quot;,
+    &quot;title&quot;: &quot;The Role of the Environment and Exposome in Atopic Dermatiti&quot;,
+    &quot;relevance&quot;: 3,
+    &quot;quality&quot;: 4,
+    &quot;recency_impact&quot;: 4,
+    &quot;composite&quot;: 3.5,
+    &quot;classification&quot;: &quot;included&quot;,
+    &quot;rationale&quot;: &quot;Reviews population-, community-, and individual-level environmental exposures (pollution, climate, microbiome, diet) shaping AD pathogenesis and links them to skin barrier and immune pathways, but focuses on exposure epidemiology rather than specific cell x cytokine x inducer mechanism detail.&quot;,
+    &quot;is_hub&quot;: false,
+    &quot;zone_relevant&quot;: &quot;barrier&quot;
+  },
+  {
+    &quot;paper_id&quot;: &quot;paper_065&quot;,
+    &quot;title&quot;: &quot;Keratinocytes: An Enigmatic Factor in Atopic Dermatitis&quot;,
+    &quot;relevance&quot;: 5,
+    &quot;quality&quot;: 4,
+    &quot;recency_impact&quot;: 4,
+    &quot;composite&quot;: 4.5,
+    &quot;classification&quot;: &quot;included&quot;,
+    &quot;rationale&quot;: &quot;Reviews keratinocytes as initiators of AD inflammation — barrier disruption, allergen/irritant/microbe/UV inducers triggering pro-inflammatory cytokine/chemokine release, plus barrier gene mutations/SNPs — directly matching the PICO's keratinocyte population and barrier-defect mechanism.&quot;,
+    &quot;is_hub&quot;: false,
+    &quot;zone_relevant&quot;: &quot;barrier&quot;
+  },
+  {
+    &quot;paper_id&quot;: &quot;paper_066&quot;,
+    &quot;title&quot;: &quot;Current and Emerging Strategies to Inhibit Type 2 Inflammati&quot;,
+    &quot;relevance&quot;: 5,
+    &quot;quality&quot;: 4,
+    &quot;recency_impact&quot;: 4,
+    &quot;composite&quot;: 4.5,
+    &quot;classification&quot;: &quot;included&quot;,
+    &quot;rationale&quot;: &quot;Reviews type 2 inflammation drivers IL-4, IL-5, IL-13, IL-31, IL-25, IL-33 and TSLP in AD, including biologics and JAK inhibitors targeting these pathways — comprehensively covers the red_sea IL13/IL4R/IL31RA/JAK axis with an AD-specific therapeutic lens.&quot;,
+    &quot;is_hub&quot;: false,
+    &quot;zone_relevant&quot;: &quot;red_sea&quot;
+  },
+  {
+    &quot;paper_id&quot;: &quot;paper_067&quot;,
+    &quot;title&quot;: &quot;Review—Current Concepts in Inflammatory Skin Diseases Evolve&quot;,
+    &quot;relevance&quot;: 3,
+    &quot;quality&quot;: 4,
+    &quot;recency_impact&quot;: 3,
+    &quot;composite&quot;: 3.3,
+    &quot;classification&quot;: &quot;borderline&quot;,
+    &quot;rationale&quot;: &quot;Reviews transcriptomic/bioinformatic profiling methodology for classifying inflammatory skin diseases including AD and psoriasis; useful analytic overview but centered on technique and pitfalls rather than specific AD cell-cytokine-inducer mechanism.&quot;,
+    &quot;is_hub&quot;: false,
+    &quot;zone_relevant&quot;: &quot;none&quot;
+  },
+  {
+    &quot;paper_id&quot;: &quot;paper_068&quot;,
+    &quot;title&quot;: &quot;OX40 in the Pathogenesis of Atopic Dermatitis—A New Therapeu&quot;,
+    &quot;relevance&quot;: 5,
+    &quot;quality&quot;: 4,
+    &quot;recency_impact&quot;: 5,
+    &quot;composite&quot;: 4.7,
+    &quot;classification&quot;: &quot;included&quot;,
+    &quot;rationale&quot;: &quot;Directly reviews OX40 (TNFRSF4) and its ligand OX40L/TNFSF4 — an emerging-zone target — in AD T-cell-dependent inflammation, covering clinical-stage antibodies rocatinlimab, telazorlimab and amlitelimab; very recent (2024) with strong citation uptake.&quot;,
+    &quot;is_hub&quot;: false,
+    &quot;zone_relevant&quot;: &quot;emerging&quot;
+  },
+  {
+    &quot;paper_id&quot;: &quot;paper_069&quot;,
+    &quot;title&quot;: &quot;Itch in Atopic Dermatitis – What Is New?&quot;,
+    &quot;relevance&quot;: 3,
+    &quot;quality&quot;: 3,
+    &quot;recency_impact&quot;: 4,
+    &quot;composite&quot;: 3.2,
+    &quot;classification&quot;: &quot;borderline&quot;,
+    &quot;rationale&quot;: &quot;General review of AD pruritus and evolving treatments; touches on cytokine/receptor-targeted therapies driving anti-pruritic effects but the abstract stays at a high level without specifying cell type or cytokine/inducer mechanism detail.&quot;,
+    &quot;is_hub&quot;: false,
+    &quot;zone_relevant&quot;: &quot;none&quot;
+  },
+  {
+    &quot;paper_id&quot;: &quot;paper_070&quot;,
+    &quot;title&quot;: &quot;Immune digital twins for complex human pathologies: applicat&quot;,
+    &quot;relevance&quot;: 1,
+    &quot;quality&quot;: 4,
+    &quot;recency_impact&quot;: 5,
+    &quot;composite&quot;: 2.7,
+    &quot;classification&quot;: &quot;excluded&quot;,
+    &quot;rationale&quot;: &quot;Broad review of immune digital-twin modeling methodology across many disease areas; does not address AD, skin cells, or the target-zone cytokines despite being a rigorous, highly-cited 2024 methods paper.&quot;,
+    &quot;is_hub&quot;: false,
+    &quot;zone_relevant&quot;: &quot;none&quot;
+  },
+  {
+    &quot;paper_id&quot;: &quot;paper_071&quot;,
+    &quot;title&quot;: &quot;The immunological and structural epidermal barrier dysfuncti&quot;,
+    &quot;relevance&quot;: 5,
+    &quot;quality&quot;: 4,
+    &quot;recency_impact&quot;: 4,
+    &quot;composite&quot;: 4.5,
+    &quot;classification&quot;: &quot;included&quot;,
+    &quot;rationale&quot;: &quot;Updates the immunological/structural epidermal barrier dysfunction and skin microbiome model of AD, explicitly covering filaggrin, IL-4/IL-5/IL-13, S. aureus dysbiosis, and JAK inhibitors — strong overlap with both barrier and red_sea zones.&quot;,
+    &quot;is_hub&quot;: false,
+    &quot;zone_relevant&quot;: &quot;barrier&quot;
+  },
+  {
+    &quot;paper_id&quot;: &quot;paper_072&quot;,
+    &quot;title&quot;: &quot;Targeting Skin Barrier Function in Atopic Dermatitis&quot;,
+    &quot;relevance&quot;: 4,
+    &quot;quality&quot;: 3,
+    &quot;recency_impact&quot;: 4,
+    &quot;composite&quot;: 3.7,
+    &quot;classification&quot;: &quot;included&quot;,
+    &quot;rationale&quot;: &quot;Titled squarely on skin barrier function in AD with authors among the field's leading barrier researchers (Elias, Leung, Cork); missing abstract limits verification of exact cell/cytokine/inducer content, so quality confidence is moderate.&quot;,
+    &quot;is_hub&quot;: false,
+    &quot;zone_relevant&quot;: &quot;barrier&quot;
+  },
+  {
+    &quot;paper_id&quot;: &quot;paper_073&quot;,
+    &quot;title&quot;: &quot;TYK2 inhibition reduces type 3 immunity and modifies disease&quot;,
+    &quot;relevance&quot;: 3,
+    &quot;quality&quot;: 5,
+    &quot;recency_impact&quot;: 4,
+    &quot;composite&quot;: 3.8,
+    &quot;classification&quot;: &quot;included&quot;,
+    &quot;rationale&quot;: &quot;Rigorous JCI mechanistic study (small-molecule TYK2 inhibitor, TYK2-inactive mice, human SNP correlation) directly probing the red_sea gene TYK2 and downstream IL-23/IL-17A/IL-22 signaling, but the disease model is murine spondyloarthritis, not AD — shares intervention/target biology, not population.&quot;,
+    &quot;is_hub&quot;: false,
+    &quot;zone_relevant&quot;: &quot;red_sea&quot;
+  },
+  {
+    &quot;paper_id&quot;: &quot;paper_074&quot;,
+    &quot;title&quot;: &quot;Skin Barrier in Atopic Dermatitis&quot;,
+    &quot;relevance&quot;: 5,
+    &quot;quality&quot;: 3,
+    &quot;recency_impact&quot;: 5,
+    &quot;composite&quot;: 4.4,
+    &quot;classification&quot;: &quot;included&quot;,
+    &quot;rationale&quot;: &quot;Title and author list (including barrier expert Peter Elias) place this squarely on AD skin barrier pathogenesis in a top dermatology journal; no abstract available to verify methodological depth, so quality is scored conservatively.&quot;,
+    &quot;is_hub&quot;: false,
+    &quot;zone_relevant&quot;: &quot;barrier&quot;
+  },
+  {
+    &quot;paper_id&quot;: &quot;paper_075&quot;,
+    &quot;title&quot;: &quot;Viola yedoensis Makino formula alleviates DNCB-induced atopi&quot;,
+    &quot;relevance&quot;: 4,
+    &quot;quality&quot;: 3,
+    &quot;recency_impact&quot;: 4,
+    &quot;composite&quot;: 3.7,
+    &quot;classification&quot;: &quot;included&quot;,
+    &quot;rationale&quot;: &quot;DNCB-induced murine AD model shows a Chinese herbal formula acting through JAK2/STAT3 (red_sea) signaling and M2 macrophage polarization to reduce IL-6/TNF-α and other AD-relevant cytokines; solid mechanistic pathway work though animal-only and moderate dosing-arm rigor.&quot;,
+    &quot;is_hub&quot;: false,
+    &quot;zone_relevant&quot;: &quot;red_sea&quot;
+  },
+  {
+    &quot;paper_id&quot;: &quot;paper_076&quot;,
+    &quot;title&quot;: &quot;Challenges and Future Trends in Atopic Dermatitis&quot;,
+    &quot;relevance&quot;: 4,
+    &quot;quality&quot;: 3,
+    &quot;recency_impact&quot;: 4,
+    &quot;composite&quot;: 3.7,
+    &quot;classification&quot;: &quot;included&quot;,
+    &quot;rationale&quot;: &quot;Reviews AD's complex molecular pathogenesis (genotype, environment, microbiome, immune response) alongside emerging pharmacological agents targeting these pathways; broad coverage of AD mechanism though not zone-gene-specific.&quot;,
+    &quot;is_hub&quot;: false,
+    &quot;zone_relevant&quot;: &quot;none&quot;
+  },
+  {
+    &quot;paper_id&quot;: &quot;paper_077&quot;,
+    &quot;title&quot;: &quot;Overview of Atopic Dermatitis in Different Ethnic Groups&quot;,
+    &quot;relevance&quot;: 4,
+    &quot;quality&quot;: 4,
+    &quot;recency_impact&quot;: 4,
+    &quot;composite&quot;: 4.0,
+    &quot;classification&quot;: &quot;included&quot;,
+    &quot;rationale&quot;: &quot;Reviews ethnic heterogeneity in AD pathophysiology, highlighting filaggrin (FLG, barrier zone) mutation prevalence differences and distinct Th2/Th17/Th22 skewing by ethnic group, with direct therapeutic-selection implications.&quot;,
+    &quot;is_hub&quot;: false,
+    &quot;zone_relevant&quot;: &quot;barrier&quot;
+  },
+  {
+    &quot;paper_id&quot;: &quot;paper_078&quot;,
+    &quot;title&quot;: &quot;JAK-STAT Inhibitors in Atopic Dermatitis from Pathogenesis t&quot;,
+    &quot;relevance&quot;: 5,
+    &quot;quality&quot;: 4,
+    &quot;recency_impact&quot;: 4,
+    &quot;composite&quot;: 4.5,
+    &quot;classification&quot;: &quot;included&quot;,
+    &quot;rationale&quot;: &quot;Reviews JAK-STAT inhibitors in AD from pathogenesis through clinical trial results, directly addressing the red_sea JAK1/JAK2/TYK2 axis and its downstream cytokines (IL-4, IL-13, IL-31, TSLP).&quot;,
+    &quot;is_hub&quot;: false,
+    &quot;zone_relevant&quot;: &quot;red_sea&quot;
+  },
+  {
+    &quot;paper_id&quot;: &quot;paper_079&quot;,
+    &quot;title&quot;: &quot;Air Pollution and Atopic Dermatitis, from Molecular Mechanis&quot;,
+    &quot;relevance&quot;: 4,
+    &quot;quality&quot;: 4,
+    &quot;recency_impact&quot;: 4,
+    &quot;composite&quot;: 4.0,
+    &quot;classification&quot;: &quot;included&quot;,
+    &quot;rationale&quot;: &quot;Comprehensive multidisciplinary review linking air pollution exposure (an AD inducer) to AhR pathway activation, oxidative stress, and skin barrier disruption in AD, spanning molecular to population-level epidemiologic evidence.&quot;,
+    &quot;is_hub&quot;: false,
+    &quot;zone_relevant&quot;: &quot;barrier&quot;
+  },
+  {
+    &quot;paper_id&quot;: &quot;paper_080&quot;,
+    &quot;title&quot;: &quot;The Therapeutic Prospects of Targeting IL-1R1 for the Modula&quot;,
+    &quot;relevance&quot;: 1,
+    &quot;quality&quot;: 4,
+    &quot;recency_impact&quot;: 4,
+    &quot;composite&quot;: 2.5,
+    &quot;classification&quot;: &quot;excluded&quot;,
+    &quot;rationale&quot;: &quot;Reviews IL-1R1 signaling in CNS neuroinflammatory disease (Alzheimer's, Parkinson's, ALS, MS); IL-1R1 is a different receptor from the whitespace-zone IL18R1 and the paper addresses neurodegeneration, not atopic dermatitis or skin.&quot;,
+    &quot;is_hub&quot;: false,
+    &quot;zone_relevant&quot;: &quot;none&quot;
+  },
+  {
+    &quot;paper_id&quot;: &quot;paper_081&quot;,
+    &quot;title&quot;: &quot;The JAK/STAT Pathway and Its Selective Inhibition in the Tre&quot;,
+    &quot;relevance&quot;: 5,
+    &quot;quality&quot;: 5,
+    &quot;recency_impact&quot;: 4,
+    &quot;composite&quot;: 4.8,
+    &quot;classification&quot;: &quot;included&quot;,
+    &quot;rationale&quot;: &quot;Explicit systematic review of the JAK/STAT pathway's role in AD immunopathogenesis (Th2 IL-4/IL-5/IL-13/IL-31 and Th22 IL-22 signaling through JAK/STAT) plus clinical efficacy/safety data for JAK inhibitors — strong PICO and methodological match.&quot;,
+    &quot;is_hub&quot;: false,
+    &quot;zone_relevant&quot;: &quot;red_sea&quot;
+  },
+  {
+    &quot;paper_id&quot;: &quot;paper_082&quot;,
+    &quot;title&quot;: &quot;Oral Janus kinase inhibitors for atopic dermatitis&quot;,
+    &quot;relevance&quot;: 4,
+    &quot;quality&quot;: 3,
+    &quot;recency_impact&quot;: 4,
+    &quot;composite&quot;: 3.7,
+    &quot;classification&quot;: &quot;included&quot;,
+    &quot;rationale&quot;: &quot;Title targets oral JAK inhibitors for AD (red_sea axis) by a leading AD immunology group (Guttman-Yassky lab); abstract unavailable so mechanistic depth cannot be fully verified.&quot;,
+    &quot;is_hub&quot;: false,
+    &quot;zone_relevant&quot;: &quot;red_sea&quot;
+  },
+  {
+    &quot;paper_id&quot;: &quot;paper_083&quot;,
+    &quot;title&quot;: &quot;Material matters: exploring the interplay between natural bi&quot;,
+    &quot;relevance&quot;: 1,
+    &quot;quality&quot;: 3,
+    &quot;recency_impact&quot;: 4,
+    &quot;composite&quot;: 2.2,
+    &quot;classification&quot;: &quot;excluded&quot;,
+    &quot;rationale&quot;: &quot;General review of natural biomaterial-immune system interactions (implants, tissue engineering, drug delivery); addresses innate immune activation broadly with no AD, skin, or target-zone cytokine content.&quot;,
+    &quot;is_hub&quot;: false,
+    &quot;zone_relevant&quot;: &quot;none&quot;
+  },
+  {
+    &quot;paper_id&quot;: &quot;paper_084&quot;,
+    &quot;title&quot;: &quot;OX40L–OX40 Signaling in Atopic Dermatitis&quot;,
+    &quot;relevance&quot;: 5,
+    &quot;quality&quot;: 3,
+    &quot;recency_impact&quot;: 4,
+    &quot;composite&quot;: 4.2,
+    &quot;classification&quot;: &quot;included&quot;,
+    &quot;rationale&quot;: &quot;Focused review of the OX40L-OX40 axis (TNFSF4, emerging zone) driving Th1/Th2 effector T-cell expansion in AD and its clinical trial validation as a therapeutic target.&quot;,
+    &quot;is_hub&quot;: false,
+    &quot;zone_relevant&quot;: &quot;emerging&quot;
+  },
+  {
+    &quot;paper_id&quot;: &quot;paper_085&quot;,
+    &quot;title&quot;: &quot;Natural product-based pharmacological studies for neurologic&quot;,
+    &quot;relevance&quot;: 1,
+    &quot;quality&quot;: 3,
+    &quot;recency_impact&quot;: 3,
+    &quot;composite&quot;: 2.0,
+    &quot;classification&quot;: &quot;excluded&quot;,
+    &quot;rationale&quot;: &quot;Reviews natural/herbal products for CNS neurological disorders (anxiety, depression, Parkinson's, Alzheimer's); no AD or skin content — different disease and organ system entirely.&quot;,
+    &quot;is_hub&quot;: false,
+    &quot;zone_relevant&quot;: &quot;none&quot;
+  },
+  {
+    &quot;paper_id&quot;: &quot;paper_086&quot;,
+    &quot;title&quot;: &quot;Multimodal analyses of vitiligo skin idenitfy tissue charact&quot;,
+    &quot;relevance&quot;: 2,
+    &quot;quality&quot;: 5,
+    &quot;recency_impact&quot;: 3,
+    &quot;composite&quot;: 3.1,
+    &quot;classification&quot;: &quot;borderline&quot;,
+    &quot;rationale&quot;: &quot;Rigorous multiphoton-imaging plus scRNA-seq study of keratinocyte subpopulations and cell-cell communication (CXCL9/CXCL10) in vitiligo skin; methodologically strong and touches keratinocyte biology, but vitiligo is a CD8+ T-cell-driven melanocyte disease distinct from AD's Th2-driven pathology.&quot;,
+    &quot;is_hub&quot;: false,
+    &quot;zone_relevant&quot;: &quot;none&quot;
+  },
+  {
+    &quot;paper_id&quot;: &quot;paper_087&quot;,
+    &quot;title&quot;: &quot;Mentha arvensis Essential Oil Exerts Anti-Inflammatory in LP&quot;,
+    &quot;relevance&quot;: 3,
+    &quot;quality&quot;: 4,
+    &quot;recency_impact&quot;: 3,
+    &quot;composite&quot;: 3.3,
+    &quot;classification&quot;: &quot;borderline&quot;,
+    &quot;rationale&quot;: &quot;DNCB-induced AD mouse model plus LPS-stimulated HaCaT keratinocytes and macrophages shows anti-inflammatory effects via ERK/NF-κB inhibition, reducing IL-1β/IL-6/NO; addresses AD population and keratinocytes but the signaling pathway and cytokines measured fall outside the four listed target zones.&quot;,
+    &quot;is_hub&quot;: false,
+    &quot;zone_relevant&quot;: &quot;none&quot;
+  },
+  {
+    &quot;paper_id&quot;: &quot;paper_088&quot;,
+    &quot;title&quot;: &quot;Malignant T cells induce skin barrier defects through cytoki&quot;,
+    &quot;relevance&quot;: 3,
+    &quot;quality&quot;: 5,
+    &quot;recency_impact&quot;: 4,
+    &quot;composite&quot;: 3.8,
+    &quot;classification&quot;: &quot;included&quot;,
+    &quot;rationale&quot;: &quot;Rigorous Blood-journal study (patient skin samples, siRNA knockdown, clinical JAK inhibitor validation) shows malignant T cells drive filaggrin loss via IL-13/IL-22/JAK1-STAT3 signaling — mechanistically near-identical to AD's barrier-cytokine axis, but the population is cutaneous T-cell lymphoma, not AD.&quot;,
+    &quot;is_hub&quot;: false,
+    &quot;zone_relevant&quot;: &quot;red_sea&quot;
+  },
+  {
+    &quot;paper_id&quot;: &quot;paper_089&quot;,
+    &quot;title&quot;: &quot;Biological Therapies for Atopic Dermatitis: A Systematic Rev&quot;,
+    &quot;relevance&quot;: 5,
+    &quot;quality&quot;: 5,
+    &quot;recency_impact&quot;: 3,
+    &quot;composite&quot;: 4.6,
+    &quot;classification&quot;: &quot;included&quot;,
+    &quot;rationale&quot;: &quot;Systematic review (PubMed/EMBASE/ClinicalTrials.gov search, 28 RCTs) of AD biologics spanning IL-4/IL-13 inhibitors, JAK inhibitors, anti-IL-22, anti-IL-33, TSLP inhibitor, and OX40 antibodies — broad, rigorous coverage of red_sea and emerging zone targets.&quot;,
+    &quot;is_hub&quot;: false,
+    &quot;zone_relevant&quot;: &quot;red_sea&quot;
+  },
+  {
+    &quot;paper_id&quot;: &quot;paper_090&quot;,
+    &quot;title&quot;: &quot;Network Pharmacology-Based Strategy to Investigate the Pharm&quot;,
+    &quot;relevance&quot;: 1,
+    &quot;quality&quot;: 4,
+    &quot;recency_impact&quot;: 3,
+    &quot;composite&quot;: 2.3,
+    &quot;classification&quot;: &quot;excluded&quot;,
+    &quot;rationale&quot;: &quot;Network-pharmacology study (TCMSP, STRING, Cytoscape, molecular docking) on Coptidis Rhizoma — rigorous methodology but targets Alzheimer's disease (a different \&quot;AD\&quot;), not atopic dermatitis; no skin or dermatologic content.&quot;,
+    &quot;is_hub&quot;: false,
+    &quot;zone_relevant&quot;: &quot;none&quot;
+  },
+  {
+    &quot;paper_id&quot;: &quot;paper_091&quot;,
+    &quot;title&quot;: &quot;Pharmacological Therapy in Inflammatory Bowel Diseases: A Na&quot;,
+    &quot;relevance&quot;: 1,
+    &quot;quality&quot;: 3,
+    &quot;recency_impact&quot;: 3,
+    &quot;composite&quot;: 2.0,
+    &quot;classification&quot;: &quot;excluded&quot;,
+    &quot;rationale&quot;: &quot;Narrative review of 90 years of inflammatory bowel disease pharmacotherapy (salicylates, anti-TNF, anti-integrin, JAK inhibitors, S1P modulators); shares some drug classes conceptually but addresses a wholly different disease and organ (gut, not skin).&quot;,
+    &quot;is_hub&quot;: false,
+    &quot;zone_relevant&quot;: &quot;none&quot;
+  },
+  {
+    &quot;paper_id&quot;: &quot;paper_092&quot;,
+    &quot;title&quot;: &quot;Update on the pathogenesis of atopic dermatitis&quot;,
+    &quot;relevance&quot;: 5,
+    &quot;quality&quot;: 3,
+    &quot;recency_impact&quot;: 4,
+    &quot;composite&quot;: 4.2,
+    &quot;classification&quot;: &quot;included&quot;,
+    &quot;rationale&quot;: &quot;Narrative review titled directly on AD pathogenesis, integrating skin barrier deficit, immune dysregulation, neurological aspects, and environmental antigen reactivity across disease phenotypes and life stages, tied to therapeutic target identification.&quot;,
+    &quot;is_hub&quot;: false,
+    &quot;zone_relevant&quot;: &quot;barrier&quot;
+  },
+  {
+    &quot;paper_id&quot;: &quot;paper_093&quot;,
+    &quot;title&quot;: &quot;Blockage of the IL-31 Pathway as a Potential Target Therapy &quot;,
+    &quot;relevance&quot;: 5,
+    &quot;quality&quot;: 4,
+    &quot;recency_impact&quot;: 4,
+    &quot;composite&quot;: 4.5,
+    &quot;classification&quot;: &quot;included&quot;,
+    &quot;rationale&quot;: &quot;Focused review of the IL-31/IL-31RA pathway (red_sea zone) in AD pruritus, covering keratinocyte/nerve/immune cell expression of IL-31RA and nemolizumab's phase 2/3 clinical trial results.&quot;,
+    &quot;is_hub&quot;: false,
+    &quot;zone_relevant&quot;: &quot;red_sea&quot;
+  },
+  {
+    &quot;paper_id&quot;: &quot;paper_094&quot;,
+    &quot;title&quot;: &quot;Selective IL-13 inhibitors for the treatment of atopic derma&quot;,
+    &quot;relevance&quot;: 5,
+    &quot;quality&quot;: 3,
+    &quot;recency_impact&quot;: 3,
+    &quot;composite&quot;: 4.0,
+    &quot;classification&quot;: &quot;included&quot;,
+    &quot;rationale&quot;: &quot;Narrative review (PubMed search through Dec 2020) of IL-13 (red_sea) as a central AD pathophysiology driver and the clinical development of selective IL-13 inhibitors lebrikizumab and tralokinumab.&quot;,
+    &quot;is_hub&quot;: false,
+    &quot;zone_relevant&quot;: &quot;red_sea&quot;
+  },
+  {
+    &quot;paper_id&quot;: &quot;paper_095&quot;,
+    &quot;title&quot;: &quot;The hidden sentinel of the skin: An overview on the role of &quot;,
+    &quot;relevance&quot;: 5,
+    &quot;quality&quot;: 3,
+    &quot;recency_impact&quot;: 4,
+    &quot;composite&quot;: 4.2,
+    &quot;classification&quot;: &quot;included&quot;,
+    &quot;rationale&quot;: &quot;Reviews IL-13 (red_sea) as a central driver of type-2 inflammation in AD — receptor activation, inflammatory cell recruitment, microbiome modification, barrier protein reduction, and itch — plus emerging IL-13-targeted therapeutics.&quot;,
+    &quot;is_hub&quot;: false,
+    &quot;zone_relevant&quot;: &quot;red_sea&quot;
+  },
+  {
+    &quot;paper_id&quot;: &quot;paper_096&quot;,
+    &quot;title&quot;: &quot;The Dual Role of the Innate Immune System in the Effectivene&quot;,
+    &quot;relevance&quot;: 1,
+    &quot;quality&quot;: 4,
+    &quot;recency_impact&quot;: 4,
+    &quot;composite&quot;: 2.5,
+    &quot;classification&quot;: &quot;excluded&quot;,
+    &quot;rationale&quot;: &quot;Reviews innate immune activation by mRNA therapeutics (vaccines, gene therapy) broadly across disease applications; no AD, skin, or target-zone cytokine content despite touching general cytokine/innate-immunity biology.&quot;,
+    &quot;is_hub&quot;: false,
+    &quot;zone_relevant&quot;: &quot;none&quot;
+  },
+  {
+    &quot;paper_id&quot;: &quot;paper_097&quot;,
+    &quot;title&quot;: &quot;The IL-4/-13 Axis and Its Blocking in the Treatment of Atopi&quot;,
+    &quot;relevance&quot;: 5,
+    &quot;quality&quot;: 2,
+    &quot;recency_impact&quot;: 3,
+    &quot;composite&quot;: 3.7,
+    &quot;classification&quot;: &quot;included&quot;,
+    &quot;rationale&quot;: &quot;Short review restating the IL-4/IL-13 axis (red_sea) role in AD type-2 inflammation and blocking therapies; abstract is brief and generic with limited mechanistic or methodological depth beyond a high-level overview.&quot;,
+    &quot;is_hub&quot;: false,
+    &quot;zone_relevant&quot;: &quot;red_sea&quot;
+  },
+  {
+    &quot;paper_id&quot;: &quot;paper_098&quot;,
+    &quot;title&quot;: &quot;Potential Natural Biomolecules Targeting JAK/STAT/SOCS Signa&quot;,
+    &quot;relevance&quot;: 5,
+    &quot;quality&quot;: 4,
+    &quot;recency_impact&quot;: 3,
+    &quot;composite&quot;: 4.3,
+    &quot;classification&quot;: &quot;included&quot;,
+    &quot;rationale&quot;: &quot;Reviews JAK/STAT/SOCS signaling in AD, detailing how JAK-STAT-mediated IL-4/IL-13/IL-31/TSLP production (red_sea axis) is negatively regulated by SOCS1/3/5, plus natural-product modulators of this pathway.&quot;,
+    &quot;is_hub&quot;: false,
+    &quot;zone_relevant&quot;: &quot;red_sea&quot;
+  },
+  {
+    &quot;paper_id&quot;: &quot;paper_099&quot;,
+    &quot;title&quot;: &quot;IL-22 in Atopic Dermatitis&quot;,
+    &quot;relevance&quot;: 5,
+    &quot;quality&quot;: 4,
+    &quot;recency_impact&quot;: 4,
+    &quot;composite&quot;: 4.5,
+    &quot;classification&quot;: &quot;included&quot;,
+    &quot;rationale&quot;: &quot;Focused, current review of IL-22 (emerging zone) in AD — correlating circulating IL-22 with disease severity, keratinocyte proliferation, microbiota shifts, and epidermal barrier impairment.&quot;,
+    &quot;is_hub&quot;: false,
+    &quot;zone_relevant&quot;: &quot;emerging&quot;
+  },
+  {
+    &quot;paper_id&quot;: &quot;paper_100&quot;,
+    &quot;title&quot;: &quot;A network pharmacology perspective for deciphering potential&quot;,
+    &quot;relevance&quot;: 1,
+    &quot;quality&quot;: 4,
+    &quot;recency_impact&quot;: 3,
+    &quot;composite&quot;: 2.3,
+    &quot;classification&quot;: &quot;excluded&quot;,
+    &quot;rationale&quot;: &quot;Network pharmacology study (TCMSP, STRING, GO/KEGG) on Solanum nigrum for bladder cancer; methodologically comparable to other TCM network-pharmacology papers in this collection but targets an unrelated cancer, not AD.&quot;,
+    &quot;is_hub&quot;: false,
+    &quot;zone_relevant&quot;: &quot;none&quot;
+  },
+  {
+    &quot;paper_id&quot;: &quot;paper_101&quot;,
+    &quot;title&quot;: &quot;IL-24 Negatively Regulates Keratinocyte Differentiation Indu&quot;,
+    &quot;relevance&quot;: 5,
+    &quot;quality&quot;: 4,
+    &quot;recency_impact&quot;: 3,
+    &quot;composite&quot;: 4.3,
+    &quot;classification&quot;: &quot;included&quot;,
+    &quot;rationale&quot;: &quot;Mechanistic in vitro study (with siRNA knockdown validation) in normal human keratinocytes showing the AhR modulator tapinarof upregulates barrier proteins filaggrin/loricrin while inducing IL-24, which signals through JAK-STAT3 to counteract that benefit — precise cell type, cytokine, and inducer specified.&quot;,
+    &quot;is_hub&quot;: false,
+    &quot;zone_relevant&quot;: &quot;barrier&quot;
+  },
+  {
+    &quot;paper_id&quot;: &quot;paper_102&quot;,
+    &quot;title&quot;: &quot;Current Knowledge on Interactions of Plant Materials Traditi&quot;,
+    &quot;relevance&quot;: 2,
+    &quot;quality&quot;: 3,
+    &quot;recency_impact&quot;: 2,
+    &quot;composite&quot;: 2.3,
+    &quot;classification&quot;: &quot;excluded&quot;,
+    &quot;rationale&quot;: &quot;Broad ethnobotanical review of plant-based topical treatments for various skin disorders (dermatitis, AD, psoriasis, eczema) and their interaction with skin microbiota; AD is mentioned only as one of several diseases with no cytokine or cell-type mechanism detail.&quot;,
+    &quot;is_hub&quot;: false,
+    &quot;zone_relevant&quot;: &quot;none&quot;
+  },
+  {
+    &quot;paper_id&quot;: &quot;paper_103&quot;,
+    &quot;title&quot;: &quot;Chijabyukpi-Tang Inhibits Pro-Inflammatory Cytokines and Che&quot;,
+    &quot;relevance&quot;: 4,
+    &quot;quality&quot;: 4,
+    &quot;recency_impact&quot;: 2,
+    &quot;composite&quot;: 3.6,
+    &quot;classification&quot;: &quot;included&quot;,
+    &quot;rationale&quot;: &quot;DNCB-induced AD mouse model plus TNF-α/IFN-γ-stimulated HaCaT keratinocytes shows an herbal formula reducing pro-inflammatory cytokines/chemokines via Nrf2/HO-1; specific AD cell type and model but the pathway lies outside the four listed target zones and citation impact is modest for its age.&quot;,
+    &quot;is_hub&quot;: false,
+    &quot;zone_relevant&quot;: &quot;none&quot;
+  },
+  {
+    &quot;paper_id&quot;: &quot;paper_104&quot;,
+    &quot;title&quot;: &quot;Mesenchymal Stem Cells and Extracellular Vesicles Derived fr&quot;,
+    &quot;relevance&quot;: 4,
+    &quot;quality&quot;: 4,
+    &quot;recency_impact&quot;: 2,
+    &quot;composite&quot;: 3.6,
+    &quot;classification&quot;: &quot;included&quot;,
+    &quot;rationale&quot;: &quot;Shows canine and DNCB-mouse AD models improve via mesenchymal stem cell/extracellular-vesicle reduction of JAK/STAT signaling (red_sea) and IL-4/IL-13/IL-31-mediated pruritus/barrier dysfunction; translational but non-human primary population diverges from the PICO's human/in-vitro focus.&quot;,
+    &quot;is_hub&quot;: false,
+    &quot;zone_relevant&quot;: &quot;red_sea&quot;
+  },
+  {
+    &quot;paper_id&quot;: &quot;paper_105&quot;,
+    &quot;title&quot;: &quot;A systematic review and meta‐analysis of nutritional and die&quot;,
+    &quot;relevance&quot;: 2,
+    &quot;quality&quot;: 5,
+    &quot;recency_impact&quot;: 3,
+    &quot;composite&quot;: 3.1,
+    &quot;classification&quot;: &quot;borderline&quot;,
+    &quot;rationale&quot;: &quot;Rigorous EAACI-task-force systematic review and meta-analysis (27 RCTs, PRISMA 2020) of dietary/nutritional interventions for pediatric AD skin symptoms; addresses the AD population but the intervention is dietary, not cytokine/cell-signaling mechanism per the PICO.&quot;,
+    &quot;is_hub&quot;: false,
+    &quot;zone_relevant&quot;: &quot;none&quot;
+  },
+  {
+    &quot;paper_id&quot;: &quot;paper_106&quot;,
+    &quot;title&quot;: &quot;An OX-Tra’Ordinary Tale: The Role of OX40 and OX40L in Atopi&quot;,
+    &quot;relevance&quot;: 5,
+    &quot;quality&quot;: 4,
+    &quot;recency_impact&quot;: 4,
+    &quot;composite&quot;: 4.5,
+    &quot;classification&quot;: &quot;included&quot;,
+    &quot;rationale&quot;: &quot;Comprehensive review of OX40/OX40L (TNFSF4, emerging zone) signaling driving Th2/Th1/Th22/Th17 T-cell activation in AD pathogenesis, plus clinical-stage OX40-pathway therapies.&quot;,
+    &quot;is_hub&quot;: false,
+    &quot;zone_relevant&quot;: &quot;emerging&quot;
+  },
+  {
+    &quot;paper_id&quot;: &quot;paper_107&quot;,
+    &quot;title&quot;: &quot;Blocking the IL-4/IL-13 Axis versus the JAK/STAT Pathway in &quot;,
+    &quot;relevance&quot;: 5,
+    &quot;quality&quot;: 3,
+    &quot;recency_impact&quot;: 4,
+    &quot;composite&quot;: 4.2,
+    &quot;classification&quot;: &quot;included&quot;,
+    &quot;rationale&quot;: &quot;Reviews the clinical decision framework for choosing between IL-4/IL-13 blockade and JAK/STAT inhibition (both red_sea) in AD, tied to AD phenotype heterogeneity and patient-specific factors; clinically oriented with less mechanistic depth than a pure pathogenesis review.&quot;,
+    &quot;is_hub&quot;: false,
+    &quot;zone_relevant&quot;: &quot;red_sea&quot;
+  },
+  {
+    &quot;paper_id&quot;: &quot;paper_108&quot;,
+    &quot;title&quot;: &quot;Angelica Yinzi alleviates 1-chloro-2,4-dinitrobenzene-induce&quot;,
+    &quot;relevance&quot;: 3,
+    &quot;quality&quot;: 3,
+    &quot;recency_impact&quot;: 2,
+    &quot;composite&quot;: 2.8,
+    &quot;classification&quot;: &quot;excluded&quot;,
+    &quot;rationale&quot;: &quot;DNCB-induced AD mouse model shows a TCM formula suppressing NLRP3 inflammasome and MAPK/NF-κB signaling with reduced IL-1β/TNF-α and mast cell infiltration; addresses AD model and cytokines but pathway is outside the four target zones and citation impact is low for its age.&quot;,
+    &quot;is_hub&quot;: false,
+    &quot;zone_relevant&quot;: &quot;none&quot;
+  },
+  {
+    &quot;paper_id&quot;: &quot;paper_109&quot;,
+    &quot;title&quot;: &quot;Diversity of Atopic Dermatitis and Selection of Immune Targe&quot;,
+    &quot;relevance&quot;: 5,
+    &quot;quality&quot;: 4,
+    &quot;recency_impact&quot;: 3,
+    &quot;composite&quot;: 4.3,
+    &quot;classification&quot;: &quot;included&quot;,
+    &quot;rationale&quot;: &quot;Guttman-Yassky-group review of AD immune heterogeneity across Th1/Th2/Th17/Th22 axes, filaggrin status, ethnicity, and IgE levels, framed around personalized immune-target selection — strong PICO match on population heterogeneity and target zones.&quot;,
+    &quot;is_hub&quot;: false,
+    &quot;zone_relevant&quot;: &quot;red_sea&quot;
+  },
+  {
+    &quot;paper_id&quot;: &quot;paper_110&quot;,
+    &quot;title&quot;: &quot;Interventions for anxiety and depression in patients with at&quot;,
+    &quot;relevance&quot;: 2,
+    &quot;quality&quot;: 5,
+    &quot;recency_impact&quot;: 4,
+    &quot;composite&quot;: 3.3,
+    &quot;classification&quot;: &quot;borderline&quot;,
+    &quot;rationale&quot;: &quot;Rigorous PRISMA-guided systematic review/meta-analysis of anxiety/depression interventions in AD patients; addresses the AD population but the outcome is psychiatric comorbidity, not cytokine/cell pathogenesis mechanism.&quot;,
+    &quot;is_hub&quot;: false,
+    &quot;zone_relevant&quot;: &quot;none&quot;
+  },
+  {
+    &quot;paper_id&quot;: &quot;paper_111&quot;,
+    &quot;title&quot;: &quot;Anti-inflammatory and antioxidant properties of Camellia sin&quot;,
+    &quot;relevance&quot;: 3,
+    &quot;quality&quot;: 3,
+    &quot;recency_impact&quot;: 3,
+    &quot;composite&quot;: 3.0,
+    &quot;classification&quot;: &quot;borderline&quot;,
+    &quot;rationale&quot;: &quot;In vitro-only study (HaCaT keratinocytes, no animal model) shows Camellia sinensis extract reduces IL-2/IL-6 and MAPK/NF-κB/STAT-1 signaling in TNF-α/IFN-γ-stimulated cells; touches AD-relevant keratinocyte cytokine biology but stays outside the four listed target-zone genes and lacks in vivo validation.&quot;,
+    &quot;is_hub&quot;: false,
+    &quot;zone_relevant&quot;: &quot;none&quot;
+  },
+  {
+    &quot;paper_id&quot;: &quot;paper_112&quot;,
+    &quot;title&quot;: &quot;Myricetin alleviates DNCB-induced atopic dermatitis by modul&quot;,
+    &quot;relevance&quot;: 4,
+    &quot;quality&quot;: 4,
+    &quot;recency_impact&quot;: 3,
+    &quot;composite&quot;: 3.8,
+    &quot;classification&quot;: &quot;included&quot;,
+    &quot;rationale&quot;: &quot;DNCB-induced AD mouse model plus RAW264.7 macrophage polarization assays directly measure JAK1/JAK2/STAT1/STAT6 (red_sea) phosphorylation changes driving M1/M2 macrophage balance and AD-relevant cytokines.&quot;,
+    &quot;is_hub&quot;: false,
+    &quot;zone_relevant&quot;: &quot;red_sea&quot;
+  },
+  {
+    &quot;paper_id&quot;: &quot;paper_113&quot;,
+    &quot;title&quot;: &quot;Off-label use of Baricitinib improves moderate and severe at&quot;,
+    &quot;relevance&quot;: 5,
+    &quot;quality&quot;: 4,
+    &quot;recency_impact&quot;: 3,
+    &quot;composite&quot;: 4.3,
+    &quot;classification&quot;: &quot;included&quot;,
+    &quot;rationale&quot;: &quot;Human AD patient study showing JAK1/JAK2 (red_sea) upregulation on lymphocytes correlates with disease severity, and that baricitinib improves symptoms by inhibiting JAK-STAT signaling of CD4+ Th2 cell subsets — direct human translational evidence for the red_sea axis.&quot;,
+    &quot;is_hub&quot;: false,
+    &quot;zone_relevant&quot;: &quot;red_sea&quot;
+  },
+  {
+    &quot;paper_id&quot;: &quot;paper_114&quot;,
+    &quot;title&quot;: &quot;Toll-like receptors in atopic dermatitis: pathogenesis and t&quot;,
+    &quot;relevance&quot;: 4,
+    &quot;quality&quot;: 4,
+    &quot;recency_impact&quot;: 4,
+    &quot;composite&quot;: 4.0,
+    &quot;classification&quot;: &quot;included&quot;,
+    &quot;rationale&quot;: &quot;Comprehensive review of Toll-like receptor involvement in AD pathogenesis — barrier repair delay, Th2-to-Th1 phase shift, itch-scratch cycle, UV effects — addressing AD immunopathology broadly though TLRs are not among the four listed target-zone genes.&quot;,
+    &quot;is_hub&quot;: false,
+    &quot;zone_relevant&quot;: &quot;none&quot;
+  },
+  {
+    &quot;paper_id&quot;: &quot;paper_115&quot;,
+    &quot;title&quot;: &quot;Short-term efficacy and safety of biologics and Janus kinase&quot;,
+    &quot;relevance&quot;: 5,
+    &quot;quality&quot;: 5,
+    &quot;recency_impact&quot;: 3,
+    &quot;composite&quot;: 4.6,
+    &quot;classification&quot;: &quot;included&quot;,
+    &quot;rationale&quot;: &quot;Rigorous systematic review/meta-analysis (37 studies, 43 cohorts, 18,172 participants) comparing biologics and JAK inhibitors (dupilumab, tralokinumab, upadacitinib, baricitinib, ruxolitinib) for AD — directly covers red_sea IL-4/IL-13/JAK targets with strong methodological rigor.&quot;,
+    &quot;is_hub&quot;: false,
+    &quot;zone_relevant&quot;: &quot;red_sea&quot;
+  },
+  {
+    &quot;paper_id&quot;: &quot;paper_116&quot;,
+    &quot;title&quot;: &quot;AdipoRon’s Impact on Alzheimer’s Disease—A Systematic Review&quot;,
+    &quot;relevance&quot;: 1,
+    &quot;quality&quot;: 3,
+    &quot;recency_impact&quot;: 3,
+    &quot;composite&quot;: 2.0,
+    &quot;classification&quot;: &quot;excluded&quot;,
+    &quot;rationale&quot;: &quot;Systematic review/meta-analysis of AdipoRon (adiponectin receptor agonist) for Alzheimer's disease neuroprotection; wrong disease entirely — Alzheimer's, not atopic dermatitis — despite sharing the \&quot;AD\&quot; abbreviation.&quot;,
+    &quot;is_hub&quot;: false,
+    &quot;zone_relevant&quot;: &quot;none&quot;
+  }
+]</pre></main>
+
+</body>
+</html>

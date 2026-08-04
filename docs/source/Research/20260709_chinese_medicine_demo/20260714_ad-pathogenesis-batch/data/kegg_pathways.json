@@ -1,0 +1,5590 @@
+{
+  "source": "KEGG",
+  "disease": "H01358 atopic dermatitis",
+  "pathways": {
+    "hsa04621": {
+      "id": "hsa04621",
+      "name": "NOD-like receptor signaling pathway",
+      "total_genes": 187,
+      "ad_target_count": 90,
+      "ad_target_coverage": 0.481,
+      "ad_targets": [
+        {
+          "symbol": "JAK1",
+          "overall_score": 0.5985
+        },
+        {
+          "symbol": "TYK2",
+          "overall_score": 0.5813
+        },
+        {
+          "symbol": "TRAF3",
+          "overall_score": 0.4416
+        },
+        {
+          "symbol": "MFN2",
+          "overall_score": 0.3026
+        },
+        {
+          "symbol": "IL6",
+          "overall_score": 0.2566
+        },
+        {
+          "symbol": "TNFAIP3",
+          "overall_score": 0.186
+        },
+        {
+          "symbol": "NFKBIA",
+          "overall_score": 0.1703
+        },
+        {
+          "symbol": "NLRC4",
+          "overall_score": 0.1192
+        },
+        {
+          "symbol": "IL18",
+          "overall_score": 0.1126
+        },
+        {
+          "symbol": "IL1B",
+          "overall_score": 0.0968
+        },
+        {
+          "symbol": "TRAF6",
+          "overall_score": 0.0629
+        },
+        {
+          "symbol": "IKBKG",
+          "overall_score": 0.0527
+        },
+        {
+          "symbol": "CHUK",
+          "overall_score": 0.045
+        },
+        {
+          "symbol": "ITPR3",
+          "overall_score": 0.0407
+        },
+        {
+          "symbol": "CXCL8",
+          "overall_score": 0.0405
+        },
+        {
+          "symbol": "DNM1L",
+          "overall_score": 0.0398
+        },
+        {
+          "symbol": "SHARPIN",
+          "overall_score": 0.039
+        },
+        {
+          "symbol": "IRGM",
+          "overall_score": 0.0378
+        },
+        {
+          "symbol": "TNF",
+          "overall_score": 0.0351
+        },
+        {
+          "symbol": "NAMPT",
+          "overall_score": 0.0338
+        },
+        {
+          "symbol": "CCL5",
+          "overall_score": 0.0327
+        },
+        {
+          "symbol": "HSP90AA1",
+          "overall_score": 0.0302
+        },
+        {
+          "symbol": "STAT2",
+          "overall_score": 0.0266
+        },
+        {
+          "symbol": "TLR4",
+          "overall_score": 0.0265
+        },
+        {
+          "symbol": "NFKB1",
+          "overall_score": 0.0247
+        },
+        {
+          "symbol": "NLRP3",
+          "overall_score": 0.0236
+        },
+        {
+          "symbol": "JUN",
+          "overall_score": 0.022
+        },
+        {
+          "symbol": "CAMP",
+          "overall_score": 0.0204
+        },
+        {
+          "symbol": "CCL2",
+          "overall_score": 0.0202
+        },
+        {
+          "symbol": "CASP1",
+          "overall_score": 0.018
+        },
+        {
+          "symbol": "GSDMD",
+          "overall_score": 0.0179
+        },
+        {
+          "symbol": "HSP90AB1",
+          "overall_score": 0.0173
+        },
+        {
+          "symbol": "NOD1",
+          "overall_score": 0.0167
+        },
+        {
+          "symbol": "IFNA1",
+          "overall_score": 0.0166
+        },
+        {
+          "symbol": "TXN",
+          "overall_score": 0.0163
+        },
+        {
+          "symbol": "NOD2",
+          "overall_score": 0.0159
+        },
+        {
+          "symbol": "STAT1",
+          "overall_score": 0.0155
+        },
+        {
+          "symbol": "MAPK8",
+          "overall_score": 0.0132
+        },
+        {
+          "symbol": "CASP8",
+          "overall_score": 0.0124
+        },
+        {
+          "symbol": "IRAK4",
+          "overall_score": 0.0123
+        },
+        {
+          "symbol": "CTSB",
+          "overall_score": 0.0121
+        },
+        {
+          "symbol": "MYD88",
+          "overall_score": 0.0116
+        },
+        {
+          "symbol": "BCL2",
+          "overall_score": 0.0109
+        },
+        {
+          "symbol": "NLRP1",
+          "overall_score": 0.0107
+        },
+        {
+          "symbol": "MAPK3",
+          "overall_score": 0.0105
+        },
+        {
+          "symbol": "NLRX1",
+          "overall_score": 0.0105
+        },
+        {
+          "symbol": "CXCL1",
+          "overall_score": 0.0104
+        },
+        {
+          "symbol": "RELA",
+          "overall_score": 0.0104
+        },
+        {
+          "symbol": "IKBKB",
+          "overall_score": 0.0103
+        },
+        {
+          "symbol": "RHOA",
+          "overall_score": 0.0102
+        },
+        {
+          "symbol": "STING1",
+          "overall_score": 0.0094
+        },
+        {
+          "symbol": "IRF7",
+          "overall_score": 0.0092
+        },
+        {
+          "symbol": "TRAF2",
+          "overall_score": 0.0092
+        },
+        {
+          "symbol": "IFNA2",
+          "overall_score": 0.009
+        },
+        {
+          "symbol": "DEFA5",
+          "overall_score": 0.0089
+        },
+        {
+          "symbol": "IFNAR1",
+          "overall_score": 0.0083
+        },
+        {
+          "symbol": "TRPM2",
+          "overall_score": 0.0083
+        },
+        {
+          "symbol": "RIPK1",
+          "overall_score": 0.0078
+        },
+        {
+          "symbol": "CARD18",
+          "overall_score": 0.0074
+        },
+        {
+          "symbol": "MAPK1",
+          "overall_score": 0.0072
+        },
+        {
+          "symbol": "NLRP12",
+          "overall_score": 0.006
+        },
+        {
+          "symbol": "OAS2",
+          "overall_score": 0.0056
+        },
+        {
+          "symbol": "IRF3",
+          "overall_score": 0.0053
+        },
+        {
+          "symbol": "YWHAE",
+          "overall_score": 0.0051
+        },
+        {
+          "symbol": "CXCL2",
+          "overall_score": 0.005
+        },
+        {
+          "symbol": "OAS3",
+          "overall_score": 0.0046
+        },
+        {
+          "symbol": "BCL2L1",
+          "overall_score": 0.0044
+        },
+        {
+          "symbol": "MAPK9",
+          "overall_score": 0.0044
+        },
+        {
+          "symbol": "CASR",
+          "overall_score": 0.0041
+        },
+        {
+          "symbol": "P2RX7",
+          "overall_score": 0.004
+        },
+        {
+          "symbol": "MEFV",
+          "overall_score": 0.0037
+        },
+        {
+          "symbol": "AIM2",
+          "overall_score": 0.0035
+        },
+        {
+          "symbol": "DEFB4A",
+          "overall_score": 0.0035
+        },
+        {
+          "symbol": "OAS1",
+          "overall_score": 0.0035
+        },
+        {
+          "symbol": "MAP1LC3B",
+          "overall_score": 0.0031
+        },
+        {
+          "symbol": "GBP2",
+          "overall_score": 0.003
+        },
+        {
+          "symbol": "MAPK14",
+          "overall_score": 0.0026
+        },
+        {
+          "symbol": "GBP1",
+          "overall_score": 0.0025
+        },
+        {
+          "symbol": "CYBA",
+          "overall_score": 0.0023
+        },
+        {
+          "symbol": "MAP1LC3A",
+          "overall_score": 0.0022
+        },
+        {
+          "symbol": "PKN1",
+          "overall_score": 0.0022
+        },
+        {
+          "symbol": "CYBB",
+          "overall_score": 0.0018
+        },
+        {
+          "symbol": "PLCB3",
+          "overall_score": 0.0018
+        },
+        {
+          "symbol": "TBK1",
+          "overall_score": 0.0018
+        },
+        {
+          "symbol": "BIRC3",
+          "overall_score": 0.0015
+        },
+        {
+          "symbol": "DEFB4B",
+          "overall_score": 0.0015
+        },
+        {
+          "symbol": "RBCK1",
+          "overall_score": 0.0015
+        },
+        {
+          "symbol": "RNF31",
+          "overall_score": 0.0015
+        },
+        {
+          "symbol": "TXNIP",
+          "overall_score": 0.0015
+        },
+        {
+          "symbol": "XIAP",
+          "overall_score": 0.0015
+        }
+      ]
+    },
+    "hsa04620": {
+      "id": "hsa04620",
+      "name": "Toll-like receptor signaling pathway",
+      "total_genes": 109,
+      "ad_target_count": 68,
+      "ad_target_coverage": 0.624,
+      "ad_targets": [
+        {
+          "symbol": "JAK1",
+          "overall_score": 0.5985
+        },
+        {
+          "symbol": "TYK2",
+          "overall_score": 0.5813
+        },
+        {
+          "symbol": "TRAF3",
+          "overall_score": 0.4416
+        },
+        {
+          "symbol": "TLR1",
+          "overall_score": 0.32
+        },
+        {
+          "symbol": "IL6",
+          "overall_score": 0.2566
+        },
+        {
+          "symbol": "NFKBIA",
+          "overall_score": 0.1703
+        },
+        {
+          "symbol": "IL12B",
+          "overall_score": 0.105
+        },
+        {
+          "symbol": "IL1B",
+          "overall_score": 0.0968
+        },
+        {
+          "symbol": "IL12A",
+          "overall_score": 0.0953
+        },
+        {
+          "symbol": "TRAF6",
+          "overall_score": 0.0629
+        },
+        {
+          "symbol": "IKBKG",
+          "overall_score": 0.0527
+        },
+        {
+          "symbol": "TLR2",
+          "overall_score": 0.0465
+        },
+        {
+          "symbol": "CHUK",
+          "overall_score": 0.045
+        },
+        {
+          "symbol": "CXCL10",
+          "overall_score": 0.0405
+        },
+        {
+          "symbol": "CXCL8",
+          "overall_score": 0.0405
+        },
+        {
+          "symbol": "CD86",
+          "overall_score": 0.0395
+        },
+        {
+          "symbol": "CD40",
+          "overall_score": 0.0369
+        },
+        {
+          "symbol": "TNF",
+          "overall_score": 0.0351
+        },
+        {
+          "symbol": "CCL5",
+          "overall_score": 0.0327
+        },
+        {
+          "symbol": "SPP1",
+          "overall_score": 0.0325
+        },
+        {
+          "symbol": "STAT2",
+          "overall_score": 0.0266
+        },
+        {
+          "symbol": "TLR4",
+          "overall_score": 0.0265
+        },
+        {
+          "symbol": "NFKB1",
+          "overall_score": 0.0247
+        },
+        {
+          "symbol": "JUN",
+          "overall_score": 0.022
+        },
+        {
+          "symbol": "AKT1",
+          "overall_score": 0.0205
+        },
+        {
+          "symbol": "FOS",
+          "overall_score": 0.0178
+        },
+        {
+          "symbol": "CXCL9",
+          "overall_score": 0.0177
+        },
+        {
+          "symbol": "IFNA1",
+          "overall_score": 0.0166
+        },
+        {
+          "symbol": "STAT1",
+          "overall_score": 0.0155
+        },
+        {
+          "symbol": "PIK3CA",
+          "overall_score": 0.0148
+        },
+        {
+          "symbol": "CD14",
+          "overall_score": 0.0145
+        },
+        {
+          "symbol": "TLR5",
+          "overall_score": 0.0133
+        },
+        {
+          "symbol": "MAPK8",
+          "overall_score": 0.0132
+        },
+        {
+          "symbol": "TLR9",
+          "overall_score": 0.0129
+        },
+        {
+          "symbol": "CD80",
+          "overall_score": 0.0127
+        },
+        {
+          "symbol": "TLR6",
+          "overall_score": 0.0126
+        },
+        {
+          "symbol": "CASP8",
+          "overall_score": 0.0124
+        },
+        {
+          "symbol": "IRAK4",
+          "overall_score": 0.0123
+        },
+        {
+          "symbol": "MYD88",
+          "overall_score": 0.0116
+        },
+        {
+          "symbol": "TLR8",
+          "overall_score": 0.0116
+        },
+        {
+          "symbol": "TOLLIP",
+          "overall_score": 0.0106
+        },
+        {
+          "symbol": "MAPK3",
+          "overall_score": 0.0105
+        },
+        {
+          "symbol": "RELA",
+          "overall_score": 0.0104
+        },
+        {
+          "symbol": "TLR3",
+          "overall_score": 0.0104
+        },
+        {
+          "symbol": "IKBKB",
+          "overall_score": 0.0103
+        },
+        {
+          "symbol": "MAP2K3",
+          "overall_score": 0.0093
+        },
+        {
+          "symbol": "IRF7",
+          "overall_score": 0.0092
+        },
+        {
+          "symbol": "CCL3",
+          "overall_score": 0.0091
+        },
+        {
+          "symbol": "IFNA2",
+          "overall_score": 0.009
+        },
+        {
+          "symbol": "IFNAR1",
+          "overall_score": 0.0083
+        },
+        {
+          "symbol": "MAP2K1",
+          "overall_score": 0.008
+        },
+        {
+          "symbol": "RIPK1",
+          "overall_score": 0.0078
+        },
+        {
+          "symbol": "CCL4L2",
+          "overall_score": 0.0074
+        },
+        {
+          "symbol": "MAP2K2",
+          "overall_score": 0.0074
+        },
+        {
+          "symbol": "MAP2K4",
+          "overall_score": 0.0074
+        },
+        {
+          "symbol": "MAPK1",
+          "overall_score": 0.0072
+        },
+        {
+          "symbol": "TLR7",
+          "overall_score": 0.006
+        },
+        {
+          "symbol": "IRF3",
+          "overall_score": 0.0053
+        },
+        {
+          "symbol": "CXCL11",
+          "overall_score": 0.0052
+        },
+        {
+          "symbol": "MAP3K8",
+          "overall_score": 0.0052
+        },
+        {
+          "symbol": "CTSK",
+          "overall_score": 0.0047
+        },
+        {
+          "symbol": "MAPK9",
+          "overall_score": 0.0044
+        },
+        {
+          "symbol": "PIK3CD",
+          "overall_score": 0.0033
+        },
+        {
+          "symbol": "PIK3R1",
+          "overall_score": 0.0033
+        },
+        {
+          "symbol": "CCL4",
+          "overall_score": 0.0029
+        },
+        {
+          "symbol": "MAPK14",
+          "overall_score": 0.0026
+        },
+        {
+          "symbol": "TBK1",
+          "overall_score": 0.0018
+        },
+        {
+          "symbol": "CCL3L3",
+          "overall_score": 0.0015
+        }
+      ]
+    },
+    "hsa04151": {
+      "id": "hsa04151",
+      "name": "PI3K-Akt signaling pathway",
+      "total_genes": 361,
+      "ad_target_count": 158,
+      "ad_target_coverage": 0.438,
+      "ad_targets": [
+        {
+          "symbol": "IL4R",
+          "overall_score": 0.6101
+        },
+        {
+          "symbol": "JAK1",
+          "overall_score": 0.5985
+        },
+        {
+          "symbol": "JAK2",
+          "overall_score": 0.5845
+        },
+        {
+          "symbol": "JAK3",
+          "overall_score": 0.5782
+        },
+        {
+          "symbol": "IL6R",
+          "overall_score": 0.5537
+        },
+        {
+          "symbol": "IL7R",
+          "overall_score": 0.5526
+        },
+        {
+          "symbol": "CREB5",
+          "overall_score": 0.4604
+        },
+        {
+          "symbol": "IL2RA",
+          "overall_score": 0.4121
+        },
+        {
+          "symbol": "RXRA",
+          "overall_score": 0.387
+        },
+        {
+          "symbol": "IL2",
+          "overall_score": 0.3503
+        },
+        {
+          "symbol": "FGF2",
+          "overall_score": 0.3422
+        },
+        {
+          "symbol": "IL3",
+          "overall_score": 0.3376
+        },
+        {
+          "symbol": "PPP2R3C",
+          "overall_score": 0.295
+        },
+        {
+          "symbol": "FASLG",
+          "overall_score": 0.292
+        },
+        {
+          "symbol": "IL4",
+          "overall_score": 0.2718
+        },
+        {
+          "symbol": "IRS1",
+          "overall_score": 0.2587
+        },
+        {
+          "symbol": "IL6",
+          "overall_score": 0.2566
+        },
+        {
+          "symbol": "ERBB3",
+          "overall_score": 0.1677
+        },
+        {
+          "symbol": "BCL2L11",
+          "overall_score": 0.1132
+        },
+        {
+          "symbol": "SYK",
+          "overall_score": 0.111
+        },
+        {
+          "symbol": "NTRK1",
+          "overall_score": 0.0995
+        },
+        {
+          "symbol": "ITGA9",
+          "overall_score": 0.0967
+        },
+        {
+          "symbol": "ITGA10",
+          "overall_score": 0.0766
+        },
+        {
+          "symbol": "TGFA",
+          "overall_score": 0.0648
+        },
+        {
+          "symbol": "EGFR",
+          "overall_score": 0.0626
+        },
+        {
+          "symbol": "NGF",
+          "overall_score": 0.0592
+        },
+        {
+          "symbol": "IKBKG",
+          "overall_score": 0.0527
+        },
+        {
+          "symbol": "TLR2",
+          "overall_score": 0.0465
+        },
+        {
+          "symbol": "BDNF",
+          "overall_score": 0.0462
+        },
+        {
+          "symbol": "CHUK",
+          "overall_score": 0.045
+        },
+        {
+          "symbol": "COL4A1",
+          "overall_score": 0.0448
+        },
+        {
+          "symbol": "FGF9",
+          "overall_score": 0.0429
+        },
+        {
+          "symbol": "PRL",
+          "overall_score": 0.0426
+        },
+        {
+          "symbol": "THBS1",
+          "overall_score": 0.0423
+        },
+        {
+          "symbol": "CREB3L2",
+          "overall_score": 0.0422
+        },
+        {
+          "symbol": "ITGB4",
+          "overall_score": 0.0404
+        },
+        {
+          "symbol": "OSMR",
+          "overall_score": 0.0395
+        },
+        {
+          "symbol": "NRTN",
+          "overall_score": 0.039
+        },
+        {
+          "symbol": "NTF3",
+          "overall_score": 0.039
+        },
+        {
+          "symbol": "LAMA4",
+          "overall_score": 0.0372
+        },
+        {
+          "symbol": "THBS2",
+          "overall_score": 0.0371
+        },
+        {
+          "symbol": "TP53",
+          "overall_score": 0.0346
+        },
+        {
+          "symbol": "SPP1",
+          "overall_score": 0.0325
+        },
+        {
+          "symbol": "FGF10",
+          "overall_score": 0.0312
+        },
+        {
+          "symbol": "GNG12",
+          "overall_score": 0.0308
+        },
+        {
+          "symbol": "HSP90AA1",
+          "overall_score": 0.0302
+        },
+        {
+          "symbol": "MYB",
+          "overall_score": 0.0267
+        },
+        {
+          "symbol": "TLR4",
+          "overall_score": 0.0265
+        },
+        {
+          "symbol": "ARTN",
+          "overall_score": 0.0261
+        },
+        {
+          "symbol": "MCL1",
+          "overall_score": 0.0259
+        },
+        {
+          "symbol": "THEM4",
+          "overall_score": 0.0256
+        },
+        {
+          "symbol": "EGF",
+          "overall_score": 0.0251
+        },
+        {
+          "symbol": "CD19",
+          "overall_score": 0.0248
+        },
+        {
+          "symbol": "INS",
+          "overall_score": 0.0247
+        },
+        {
+          "symbol": "NFKB1",
+          "overall_score": 0.0247
+        },
+        {
+          "symbol": "NR4A1",
+          "overall_score": 0.0243
+        },
+        {
+          "symbol": "VEGFA",
+          "overall_score": 0.0242
+        },
+        {
+          "symbol": "GH1",
+          "overall_score": 0.0219
+        },
+        {
+          "symbol": "AKT1",
+          "overall_score": 0.0205
+        },
+        {
+          "symbol": "SGK1",
+          "overall_score": 0.0188
+        },
+        {
+          "symbol": "COL6A6",
+          "overall_score": 0.0176
+        },
+        {
+          "symbol": "HSP90AB1",
+          "overall_score": 0.0173
+        },
+        {
+          "symbol": "MTOR",
+          "overall_score": 0.017
+        },
+        {
+          "symbol": "IFNA1",
+          "overall_score": 0.0166
+        },
+        {
+          "symbol": "NTF4",
+          "overall_score": 0.016
+        },
+        {
+          "symbol": "ITGB1",
+          "overall_score": 0.0157
+        },
+        {
+          "symbol": "NOS3",
+          "overall_score": 0.0154
+        },
+        {
+          "symbol": "PIK3CG",
+          "overall_score": 0.0153
+        },
+        {
+          "symbol": "PIK3CA",
+          "overall_score": 0.0148
+        },
+        {
+          "symbol": "TNC",
+          "overall_score": 0.0144
+        },
+        {
+          "symbol": "IL7",
+          "overall_score": 0.0136
+        },
+        {
+          "symbol": "NGFR",
+          "overall_score": 0.0133
+        },
+        {
+          "symbol": "FN1",
+          "overall_score": 0.0127
+        },
+        {
+          "symbol": "OSM",
+          "overall_score": 0.0126
+        },
+        {
+          "symbol": "ANGPT2",
+          "overall_score": 0.0122
+        },
+        {
+          "symbol": "IGF1",
+          "overall_score": 0.0112
+        },
+        {
+          "symbol": "COL6A5",
+          "overall_score": 0.011
+        },
+        {
+          "symbol": "BCL2",
+          "overall_score": 0.0109
+        },
+        {
+          "symbol": "EPO",
+          "overall_score": 0.0105
+        },
+        {
+          "symbol": "MAPK3",
+          "overall_score": 0.0105
+        },
+        {
+          "symbol": "RELA",
+          "overall_score": 0.0104
+        },
+        {
+          "symbol": "IKBKB",
+          "overall_score": 0.0103
+        },
+        {
+          "symbol": "DDIT4",
+          "overall_score": 0.0102
+        },
+        {
+          "symbol": "KITLG",
+          "overall_score": 0.0101
+        },
+        {
+          "symbol": "KDR",
+          "overall_score": 0.01
+        },
+        {
+          "symbol": "FLT4",
+          "overall_score": 0.0096
+        },
+        {
+          "symbol": "ITGA6",
+          "overall_score": 0.0096
+        },
+        {
+          "symbol": "KIT",
+          "overall_score": 0.0091
+        },
+        {
+          "symbol": "ERBB2",
+          "overall_score": 0.009
+        },
+        {
+          "symbol": "IFNA2",
+          "overall_score": 0.009
+        },
+        {
+          "symbol": "AREG",
+          "overall_score": 0.0084
+        },
+        {
+          "symbol": "IFNAR1",
+          "overall_score": 0.0083
+        },
+        {
+          "symbol": "GDNF",
+          "overall_score": 0.0081
+        },
+        {
+          "symbol": "MAP2K1",
+          "overall_score": 0.008
+        },
+        {
+          "symbol": "FGF21",
+          "overall_score": 0.0079
+        },
+        {
+          "symbol": "VEGFC",
+          "overall_score": 0.0078
+        },
+        {
+          "symbol": "HRAS",
+          "overall_score": 0.0076
+        },
+        {
+          "symbol": "FLT1",
+          "overall_score": 0.0074
+        },
+        {
+          "symbol": "LAMA3",
+          "overall_score": 0.0074
+        },
+        {
+          "symbol": "MAP2K2",
+          "overall_score": 0.0074
+        },
+        {
+          "symbol": "PDGFRB",
+          "overall_score": 0.0074
+        },
+        {
+          "symbol": "PRKAA1",
+          "overall_score": 0.0074
+        },
+        {
+          "symbol": "PTK2",
+          "overall_score": 0.0074
+        },
+        {
+          "symbol": "RPS6",
+          "overall_score": 0.0074
+        },
+        {
+          "symbol": "FGFR2",
+          "overall_score": 0.0072
+        },
+        {
+          "symbol": "MAPK1",
+          "overall_score": 0.0072
+        },
+        {
+          "symbol": "RAF1",
+          "overall_score": 0.0068
+        },
+        {
+          "symbol": "CDKN1A",
+          "overall_score": 0.0058
+        },
+        {
+          "symbol": "CCND1",
+          "overall_score": 0.0054
+        },
+        {
+          "symbol": "IL2RG",
+          "overall_score": 0.0052
+        },
+        {
+          "symbol": "YWHAE",
+          "overall_score": 0.0051
+        },
+        {
+          "symbol": "COL4A4",
+          "overall_score": 0.005
+        },
+        {
+          "symbol": "PDGFD",
+          "overall_score": 0.0047
+        },
+        {
+          "symbol": "INSR",
+          "overall_score": 0.0046
+        },
+        {
+          "symbol": "BCL2L1",
+          "overall_score": 0.0044
+        },
+        {
+          "symbol": "FGFR1",
+          "overall_score": 0.0044
+        },
+        {
+          "symbol": "ITGA1",
+          "overall_score": 0.0044
+        },
+        {
+          "symbol": "PRKCA",
+          "overall_score": 0.0044
+        },
+        {
+          "symbol": "TEK",
+          "overall_score": 0.0044
+        },
+        {
+          "symbol": "COL6A3",
+          "overall_score": 0.0043
+        },
+        {
+          "symbol": "ITGA4",
+          "overall_score": 0.0043
+        },
+        {
+          "symbol": "CCND2",
+          "overall_score": 0.0041
+        },
+        {
+          "symbol": "EREG",
+          "overall_score": 0.004
+        },
+        {
+          "symbol": "ATF6B",
+          "overall_score": 0.0037
+        },
+        {
+          "symbol": "EIF4EBP1",
+          "overall_score": 0.0037
+        },
+        {
+          "symbol": "TNXB",
+          "overall_score": 0.0037
+        },
+        {
+          "symbol": "PCK1",
+          "overall_score": 0.0036
+        },
+        {
+          "symbol": "ITGA5",
+          "overall_score": 0.0035
+        },
+        {
+          "symbol": "MAGI2",
+          "overall_score": 0.0035
+        },
+        {
+          "symbol": "PPP2R3B",
+          "overall_score": 0.0035
+        },
+        {
+          "symbol": "PIK3CD",
+          "overall_score": 0.0033
+        },
+        {
+          "symbol": "PIK3R1",
+          "overall_score": 0.0033
+        },
+        {
+          "symbol": "PDGFRA",
+          "overall_score": 0.0032
+        },
+        {
+          "symbol": "EPHA2",
+          "overall_score": 0.0031
+        },
+        {
+          "symbol": "CCNE2",
+          "overall_score": 0.0028
+        },
+        {
+          "symbol": "FLT3LG",
+          "overall_score": 0.0028
+        },
+        {
+          "symbol": "LPAR1",
+          "overall_score": 0.0028
+        },
+        {
+          "symbol": "GHR",
+          "overall_score": 0.0027
+        },
+        {
+          "symbol": "MDM2",
+          "overall_score": 0.0026
+        },
+        {
+          "symbol": "COL6A1",
+          "overall_score": 0.0022
+        },
+        {
+          "symbol": "COL6A2",
+          "overall_score": 0.0022
+        },
+        {
+          "symbol": "CSF3",
+          "overall_score": 0.0022
+        },
+        {
+          "symbol": "EPOR",
+          "overall_score": 0.0022
+        },
+        {
+          "symbol": "HGF",
+          "overall_score": 0.0022
+        },
+        {
+          "symbol": "LAMA2",
+          "overall_score": 0.0022
+        },
+        {
+          "symbol": "PGF",
+          "overall_score": 0.0022
+        },
+        {
+          "symbol": "PKN1",
+          "overall_score": 0.0022
+        },
+        {
+          "symbol": "THBS3",
+          "overall_score": 0.0022
+        },
+        {
+          "symbol": "COMP",
+          "overall_score": 0.0021
+        },
+        {
+          "symbol": "CREB1",
+          "overall_score": 0.0018
+        },
+        {
+          "symbol": "ATF2",
+          "overall_score": 0.0015
+        },
+        {
+          "symbol": "ATF4",
+          "overall_score": 0.0015
+        },
+        {
+          "symbol": "CSF1",
+          "overall_score": 0.0015
+        },
+        {
+          "symbol": "ITGA2B",
+          "overall_score": 0.0015
+        },
+        {
+          "symbol": "NTRK2",
+          "overall_score": 0.0015
+        },
+        {
+          "symbol": "PDGFC",
+          "overall_score": 0.0015
+        },
+        {
+          "symbol": "RPTOR",
+          "overall_score": 0.0015
+        },
+        {
+          "symbol": "ERBB4",
+          "overall_score": 0.0011
+        }
+      ]
+    },
+    "hsa04630": {
+      "id": "hsa04630",
+      "name": "JAK-STAT signaling pathway",
+      "total_genes": 168,
+      "ad_target_count": 105,
+      "ad_target_coverage": 0.625,
+      "ad_targets": [
+        {
+          "symbol": "IL13",
+          "overall_score": 0.728
+        },
+        {
+          "symbol": "IL4R",
+          "overall_score": 0.6101
+        },
+        {
+          "symbol": "JAK1",
+          "overall_score": 0.5985
+        },
+        {
+          "symbol": "JAK2",
+          "overall_score": 0.5845
+        },
+        {
+          "symbol": "TYK2",
+          "overall_score": 0.5813
+        },
+        {
+          "symbol": "JAK3",
+          "overall_score": 0.5782
+        },
+        {
+          "symbol": "IL6R",
+          "overall_score": 0.5537
+        },
+        {
+          "symbol": "IL7R",
+          "overall_score": 0.5526
+        },
+        {
+          "symbol": "IL31RA",
+          "overall_score": 0.5361
+        },
+        {
+          "symbol": "IL22",
+          "overall_score": 0.5303
+        },
+        {
+          "symbol": "IL2RA",
+          "overall_score": 0.4121
+        },
+        {
+          "symbol": "CSF2RB",
+          "overall_score": 0.411
+        },
+        {
+          "symbol": "IL2",
+          "overall_score": 0.3503
+        },
+        {
+          "symbol": "IL22RA2",
+          "overall_score": 0.3427
+        },
+        {
+          "symbol": "IL3",
+          "overall_score": 0.3376
+        },
+        {
+          "symbol": "IL4",
+          "overall_score": 0.2718
+        },
+        {
+          "symbol": "IL6",
+          "overall_score": 0.2566
+        },
+        {
+          "symbol": "CSF2",
+          "overall_score": 0.2485
+        },
+        {
+          "symbol": "IL15",
+          "overall_score": 0.2317
+        },
+        {
+          "symbol": "STAT6",
+          "overall_score": 0.2029
+        },
+        {
+          "symbol": "IL31",
+          "overall_score": 0.1791
+        },
+        {
+          "symbol": "IL5",
+          "overall_score": 0.1556
+        },
+        {
+          "symbol": "STAT3",
+          "overall_score": 0.1168
+        },
+        {
+          "symbol": "IL12B",
+          "overall_score": 0.105
+        },
+        {
+          "symbol": "SOCS1",
+          "overall_score": 0.1049
+        },
+        {
+          "symbol": "IL23A",
+          "overall_score": 0.103
+        },
+        {
+          "symbol": "TSLP",
+          "overall_score": 0.1029
+        },
+        {
+          "symbol": "PTPN2",
+          "overall_score": 0.1005
+        },
+        {
+          "symbol": "IL12A",
+          "overall_score": 0.0953
+        },
+        {
+          "symbol": "IL5RA",
+          "overall_score": 0.0861
+        },
+        {
+          "symbol": "IL15RA",
+          "overall_score": 0.0752
+        },
+        {
+          "symbol": "EGFR",
+          "overall_score": 0.0626
+        },
+        {
+          "symbol": "IL6ST",
+          "overall_score": 0.0594
+        },
+        {
+          "symbol": "IL10",
+          "overall_score": 0.0587
+        },
+        {
+          "symbol": "IFNG",
+          "overall_score": 0.058
+        },
+        {
+          "symbol": "IL21",
+          "overall_score": 0.048
+        },
+        {
+          "symbol": "IFNGR1",
+          "overall_score": 0.0461
+        },
+        {
+          "symbol": "PRL",
+          "overall_score": 0.0426
+        },
+        {
+          "symbol": "IL26",
+          "overall_score": 0.042
+        },
+        {
+          "symbol": "OSMR",
+          "overall_score": 0.0395
+        },
+        {
+          "symbol": "IL19",
+          "overall_score": 0.0388
+        },
+        {
+          "symbol": "IL20RA",
+          "overall_score": 0.0369
+        },
+        {
+          "symbol": "PTPN6",
+          "overall_score": 0.0359
+        },
+        {
+          "symbol": "LEP",
+          "overall_score": 0.0317
+        },
+        {
+          "symbol": "IL9",
+          "overall_score": 0.0271
+        },
+        {
+          "symbol": "STAT2",
+          "overall_score": 0.0266
+        },
+        {
+          "symbol": "MCL1",
+          "overall_score": 0.0259
+        },
+        {
+          "symbol": "EGF",
+          "overall_score": 0.0251
+        },
+        {
+          "symbol": "SOCS3",
+          "overall_score": 0.0235
+        },
+        {
+          "symbol": "GH1",
+          "overall_score": 0.0219
+        },
+        {
+          "symbol": "CISH",
+          "overall_score": 0.0208
+        },
+        {
+          "symbol": "AKT1",
+          "overall_score": 0.0205
+        },
+        {
+          "symbol": "IL10RA",
+          "overall_score": 0.0177
+        },
+        {
+          "symbol": "MTOR",
+          "overall_score": 0.017
+        },
+        {
+          "symbol": "IFNA1",
+          "overall_score": 0.0166
+        },
+        {
+          "symbol": "IL9R",
+          "overall_score": 0.0162
+        },
+        {
+          "symbol": "STAT1",
+          "overall_score": 0.0155
+        },
+        {
+          "symbol": "PIK3CA",
+          "overall_score": 0.0148
+        },
+        {
+          "symbol": "IL22RA1",
+          "overall_score": 0.0142
+        },
+        {
+          "symbol": "IL7",
+          "overall_score": 0.0136
+        },
+        {
+          "symbol": "OSM",
+          "overall_score": 0.0126
+        },
+        {
+          "symbol": "IL24",
+          "overall_score": 0.0115
+        },
+        {
+          "symbol": "IL13RA1",
+          "overall_score": 0.011
+        },
+        {
+          "symbol": "BCL2",
+          "overall_score": 0.0109
+        },
+        {
+          "symbol": "IFNK",
+          "overall_score": 0.0106
+        },
+        {
+          "symbol": "EPO",
+          "overall_score": 0.0105
+        },
+        {
+          "symbol": "IL27",
+          "overall_score": 0.0098
+        },
+        {
+          "symbol": "LIF",
+          "overall_score": 0.0097
+        },
+        {
+          "symbol": "STAT5A",
+          "overall_score": 0.0095
+        },
+        {
+          "symbol": "IL20",
+          "overall_score": 0.0092
+        },
+        {
+          "symbol": "IFNA2",
+          "overall_score": 0.009
+        },
+        {
+          "symbol": "IFNAR1",
+          "overall_score": 0.0083
+        },
+        {
+          "symbol": "LEPR",
+          "overall_score": 0.0081
+        },
+        {
+          "symbol": "IL21R",
+          "overall_score": 0.0079
+        },
+        {
+          "symbol": "IL12RB1",
+          "overall_score": 0.0078
+        },
+        {
+          "symbol": "HRAS",
+          "overall_score": 0.0076
+        },
+        {
+          "symbol": "PDGFRB",
+          "overall_score": 0.0074
+        },
+        {
+          "symbol": "SOCS6",
+          "overall_score": 0.0074
+        },
+        {
+          "symbol": "RAF1",
+          "overall_score": 0.0068
+        },
+        {
+          "symbol": "STAT5B",
+          "overall_score": 0.0065
+        },
+        {
+          "symbol": "SOCS2",
+          "overall_score": 0.0063
+        },
+        {
+          "symbol": "CDKN1A",
+          "overall_score": 0.0058
+        },
+        {
+          "symbol": "IFNL1",
+          "overall_score": 0.0055
+        },
+        {
+          "symbol": "CCND1",
+          "overall_score": 0.0054
+        },
+        {
+          "symbol": "AOX1",
+          "overall_score": 0.0053
+        },
+        {
+          "symbol": "IL2RG",
+          "overall_score": 0.0052
+        },
+        {
+          "symbol": "IL12RB2",
+          "overall_score": 0.0048
+        },
+        {
+          "symbol": "BCL2L1",
+          "overall_score": 0.0044
+        },
+        {
+          "symbol": "FHL1",
+          "overall_score": 0.0042
+        },
+        {
+          "symbol": "CCND2",
+          "overall_score": 0.0041
+        },
+        {
+          "symbol": "IL11",
+          "overall_score": 0.0038
+        },
+        {
+          "symbol": "IL13RA2",
+          "overall_score": 0.0033
+        },
+        {
+          "symbol": "PIK3CD",
+          "overall_score": 0.0033
+        },
+        {
+          "symbol": "PIK3R1",
+          "overall_score": 0.0033
+        },
+        {
+          "symbol": "IL27RA",
+          "overall_score": 0.0032
+        },
+        {
+          "symbol": "PDGFRA",
+          "overall_score": 0.0032
+        },
+        {
+          "symbol": "CRLF2",
+          "overall_score": 0.0028
+        },
+        {
+          "symbol": "SOCS5",
+          "overall_score": 0.0028
+        },
+        {
+          "symbol": "GHR",
+          "overall_score": 0.0027
+        },
+        {
+          "symbol": "CSF3",
+          "overall_score": 0.0022
+        },
+        {
+          "symbol": "EPOR",
+          "overall_score": 0.0022
+        },
+        {
+          "symbol": "IL20RB",
+          "overall_score": 0.0022
+        },
+        {
+          "symbol": "STAT4",
+          "overall_score": 0.0022
+        },
+        {
+          "symbol": "GFAP",
+          "overall_score": 0.0018
+        },
+        {
+          "symbol": "IL10RB",
+          "overall_score": 0.0015
+        }
+      ]
+    },
+    "hsa04060": {
+      "id": "hsa04060",
+      "name": "Cytokine-cytokine receptor interaction",
+      "total_genes": 298,
+      "ad_target_count": 198,
+      "ad_target_coverage": 0.664,
+      "ad_targets": [
+        {
+          "symbol": "IL13",
+          "overall_score": 0.728
+        },
+        {
+          "symbol": "IL4R",
+          "overall_score": 0.6101
+        },
+        {
+          "symbol": "IL6R",
+          "overall_score": 0.5537
+        },
+        {
+          "symbol": "IL7R",
+          "overall_score": 0.5526
+        },
+        {
+          "symbol": "IL31RA",
+          "overall_score": 0.5361
+        },
+        {
+          "symbol": "IL22",
+          "overall_score": 0.5303
+        },
+        {
+          "symbol": "TNFSF4",
+          "overall_score": 0.5238
+        },
+        {
+          "symbol": "IL18RAP",
+          "overall_score": 0.4328
+        },
+        {
+          "symbol": "IL1RL1",
+          "overall_score": 0.4272
+        },
+        {
+          "symbol": "IL18R1",
+          "overall_score": 0.425
+        },
+        {
+          "symbol": "IL2RA",
+          "overall_score": 0.4121
+        },
+        {
+          "symbol": "CSF2RB",
+          "overall_score": 0.411
+        },
+        {
+          "symbol": "TNFRSF4",
+          "overall_score": 0.4082
+        },
+        {
+          "symbol": "TNFSF18",
+          "overall_score": 0.4073
+        },
+        {
+          "symbol": "TNFRSF6B",
+          "overall_score": 0.3938
+        },
+        {
+          "symbol": "TNFRSF11A",
+          "overall_score": 0.3666
+        },
+        {
+          "symbol": "IL2",
+          "overall_score": 0.3503
+        },
+        {
+          "symbol": "IL3",
+          "overall_score": 0.3376
+        },
+        {
+          "symbol": "IL1RL2",
+          "overall_score": 0.3285
+        },
+        {
+          "symbol": "IL17A",
+          "overall_score": 0.3002
+        },
+        {
+          "symbol": "FASLG",
+          "overall_score": 0.292
+        },
+        {
+          "symbol": "IL1R1",
+          "overall_score": 0.2756
+        },
+        {
+          "symbol": "IL4",
+          "overall_score": 0.2718
+        },
+        {
+          "symbol": "IL6",
+          "overall_score": 0.2566
+        },
+        {
+          "symbol": "CSF2",
+          "overall_score": 0.2485
+        },
+        {
+          "symbol": "IL15",
+          "overall_score": 0.2317
+        },
+        {
+          "symbol": "IL33",
+          "overall_score": 0.1991
+        },
+        {
+          "symbol": "CCR7",
+          "overall_score": 0.1886
+        },
+        {
+          "symbol": "IL31",
+          "overall_score": 0.1791
+        },
+        {
+          "symbol": "IL5",
+          "overall_score": 0.1556
+        },
+        {
+          "symbol": "CCR4",
+          "overall_score": 0.1364
+        },
+        {
+          "symbol": "IL1A",
+          "overall_score": 0.1138
+        },
+        {
+          "symbol": "IL18",
+          "overall_score": 0.1126
+        },
+        {
+          "symbol": "IL12B",
+          "overall_score": 0.105
+        },
+        {
+          "symbol": "IL23A",
+          "overall_score": 0.103
+        },
+        {
+          "symbol": "TSLP",
+          "overall_score": 0.1029
+        },
+        {
+          "symbol": "IL1RAP",
+          "overall_score": 0.1006
+        },
+        {
+          "symbol": "IL1B",
+          "overall_score": 0.0968
+        },
+        {
+          "symbol": "IL12A",
+          "overall_score": 0.0953
+        },
+        {
+          "symbol": "IL5RA",
+          "overall_score": 0.0861
+        },
+        {
+          "symbol": "IL15RA",
+          "overall_score": 0.0752
+        },
+        {
+          "symbol": "IL36G",
+          "overall_score": 0.0726
+        },
+        {
+          "symbol": "CCL26",
+          "overall_score": 0.0705
+        },
+        {
+          "symbol": "IL1RN",
+          "overall_score": 0.0595
+        },
+        {
+          "symbol": "IL6ST",
+          "overall_score": 0.0594
+        },
+        {
+          "symbol": "NGF",
+          "overall_score": 0.0592
+        },
+        {
+          "symbol": "IL36RN",
+          "overall_score": 0.0591
+        },
+        {
+          "symbol": "IL10",
+          "overall_score": 0.0587
+        },
+        {
+          "symbol": "IFNG",
+          "overall_score": 0.058
+        },
+        {
+          "symbol": "TGFB2",
+          "overall_score": 0.0578
+        },
+        {
+          "symbol": "IL17C",
+          "overall_score": 0.0557
+        },
+        {
+          "symbol": "EDA",
+          "overall_score": 0.052
+        },
+        {
+          "symbol": "TNFRSF8",
+          "overall_score": 0.0499
+        },
+        {
+          "symbol": "IL21",
+          "overall_score": 0.048
+        },
+        {
+          "symbol": "IL17RA",
+          "overall_score": 0.0478
+        },
+        {
+          "symbol": "IFNGR1",
+          "overall_score": 0.0461
+        },
+        {
+          "symbol": "CXCR4",
+          "overall_score": 0.0458
+        },
+        {
+          "symbol": "CCL17",
+          "overall_score": 0.0449
+        },
+        {
+          "symbol": "CD4",
+          "overall_score": 0.0431
+        },
+        {
+          "symbol": "PRL",
+          "overall_score": 0.0426
+        },
+        {
+          "symbol": "IL26",
+          "overall_score": 0.042
+        },
+        {
+          "symbol": "TGFB1",
+          "overall_score": 0.0414
+        },
+        {
+          "symbol": "BMP4",
+          "overall_score": 0.0413
+        },
+        {
+          "symbol": "EDAR",
+          "overall_score": 0.0412
+        },
+        {
+          "symbol": "CXCL10",
+          "overall_score": 0.0405
+        },
+        {
+          "symbol": "CXCL8",
+          "overall_score": 0.0405
+        },
+        {
+          "symbol": "CCL22",
+          "overall_score": 0.0396
+        },
+        {
+          "symbol": "OSMR",
+          "overall_score": 0.0395
+        },
+        {
+          "symbol": "IL17RE",
+          "overall_score": 0.0389
+        },
+        {
+          "symbol": "IL19",
+          "overall_score": 0.0388
+        },
+        {
+          "symbol": "IL36A",
+          "overall_score": 0.0372
+        },
+        {
+          "symbol": "INHBB",
+          "overall_score": 0.0372
+        },
+        {
+          "symbol": "CD40",
+          "overall_score": 0.0369
+        },
+        {
+          "symbol": "IL20RA",
+          "overall_score": 0.0369
+        },
+        {
+          "symbol": "CCL24",
+          "overall_score": 0.0357
+        },
+        {
+          "symbol": "CCL27",
+          "overall_score": 0.0356
+        },
+        {
+          "symbol": "CXCR5",
+          "overall_score": 0.0356
+        },
+        {
+          "symbol": "IL16",
+          "overall_score": 0.0356
+        },
+        {
+          "symbol": "IL37",
+          "overall_score": 0.0356
+        },
+        {
+          "symbol": "TNF",
+          "overall_score": 0.0351
+        },
+        {
+          "symbol": "CCL20",
+          "overall_score": 0.0347
+        },
+        {
+          "symbol": "TGFBR1",
+          "overall_score": 0.0342
+        },
+        {
+          "symbol": "CCL5",
+          "overall_score": 0.0327
+        },
+        {
+          "symbol": "LEP",
+          "overall_score": 0.0317
+        },
+        {
+          "symbol": "CCL11",
+          "overall_score": 0.0276
+        },
+        {
+          "symbol": "CCL18",
+          "overall_score": 0.0271
+        },
+        {
+          "symbol": "CCL28",
+          "overall_score": 0.0271
+        },
+        {
+          "symbol": "IL9",
+          "overall_score": 0.0271
+        },
+        {
+          "symbol": "IL25",
+          "overall_score": 0.0263
+        },
+        {
+          "symbol": "CXCL12",
+          "overall_score": 0.0249
+        },
+        {
+          "symbol": "TNFSF13B",
+          "overall_score": 0.0237
+        },
+        {
+          "symbol": "CXCR3",
+          "overall_score": 0.0235
+        },
+        {
+          "symbol": "ACVR1C",
+          "overall_score": 0.0233
+        },
+        {
+          "symbol": "PF4",
+          "overall_score": 0.0229
+        },
+        {
+          "symbol": "GH1",
+          "overall_score": 0.0219
+        },
+        {
+          "symbol": "TNFRSF12A",
+          "overall_score": 0.0219
+        },
+        {
+          "symbol": "CCR2",
+          "overall_score": 0.0214
+        },
+        {
+          "symbol": "CX3CL1",
+          "overall_score": 0.0214
+        },
+        {
+          "symbol": "CD40LG",
+          "overall_score": 0.0207
+        },
+        {
+          "symbol": "CCL2",
+          "overall_score": 0.0202
+        },
+        {
+          "symbol": "CCR3",
+          "overall_score": 0.0189
+        },
+        {
+          "symbol": "IL34",
+          "overall_score": 0.0183
+        },
+        {
+          "symbol": "TNFSF14",
+          "overall_score": 0.0182
+        },
+        {
+          "symbol": "CXCL9",
+          "overall_score": 0.0177
+        },
+        {
+          "symbol": "IL10RA",
+          "overall_score": 0.0177
+        },
+        {
+          "symbol": "CXCL13",
+          "overall_score": 0.0175
+        },
+        {
+          "symbol": "CX3CR1",
+          "overall_score": 0.0174
+        },
+        {
+          "symbol": "IL32",
+          "overall_score": 0.017
+        },
+        {
+          "symbol": "TNFRSF18",
+          "overall_score": 0.017
+        },
+        {
+          "symbol": "IFNA1",
+          "overall_score": 0.0166
+        },
+        {
+          "symbol": "TNFSF8",
+          "overall_score": 0.0165
+        },
+        {
+          "symbol": "IL9R",
+          "overall_score": 0.0162
+        },
+        {
+          "symbol": "CCL21",
+          "overall_score": 0.0161
+        },
+        {
+          "symbol": "IL17F",
+          "overall_score": 0.0151
+        },
+        {
+          "symbol": "IL1F10",
+          "overall_score": 0.015
+        },
+        {
+          "symbol": "TNFSF12",
+          "overall_score": 0.0148
+        },
+        {
+          "symbol": "IL22RA1",
+          "overall_score": 0.0142
+        },
+        {
+          "symbol": "IL7",
+          "overall_score": 0.0136
+        },
+        {
+          "symbol": "FAS",
+          "overall_score": 0.0134
+        },
+        {
+          "symbol": "NGFR",
+          "overall_score": 0.0133
+        },
+        {
+          "symbol": "CCR5",
+          "overall_score": 0.0129
+        },
+        {
+          "symbol": "TNFSF13",
+          "overall_score": 0.0128
+        },
+        {
+          "symbol": "CCR8",
+          "overall_score": 0.0126
+        },
+        {
+          "symbol": "OSM",
+          "overall_score": 0.0126
+        },
+        {
+          "symbol": "TNFSF10",
+          "overall_score": 0.0124
+        },
+        {
+          "symbol": "CCL1",
+          "overall_score": 0.0121
+        },
+        {
+          "symbol": "TNFRSF9",
+          "overall_score": 0.0118
+        },
+        {
+          "symbol": "IL24",
+          "overall_score": 0.0115
+        },
+        {
+          "symbol": "IL13RA1",
+          "overall_score": 0.011
+        },
+        {
+          "symbol": "TNFRSF1A",
+          "overall_score": 0.011
+        },
+        {
+          "symbol": "IFNK",
+          "overall_score": 0.0106
+        },
+        {
+          "symbol": "EPO",
+          "overall_score": 0.0105
+        },
+        {
+          "symbol": "CXCL1",
+          "overall_score": 0.0104
+        },
+        {
+          "symbol": "CCL13",
+          "overall_score": 0.0103
+        },
+        {
+          "symbol": "CCR10",
+          "overall_score": 0.0103
+        },
+        {
+          "symbol": "TNFRSF14",
+          "overall_score": 0.01
+        },
+        {
+          "symbol": "IL27",
+          "overall_score": 0.0098
+        },
+        {
+          "symbol": "LIF",
+          "overall_score": 0.0097
+        },
+        {
+          "symbol": "CCL8",
+          "overall_score": 0.0096
+        },
+        {
+          "symbol": "LTA",
+          "overall_score": 0.0096
+        },
+        {
+          "symbol": "PPBP",
+          "overall_score": 0.0096
+        },
+        {
+          "symbol": "IL20",
+          "overall_score": 0.0092
+        },
+        {
+          "symbol": "CCL3",
+          "overall_score": 0.0091
+        },
+        {
+          "symbol": "IFNA2",
+          "overall_score": 0.009
+        },
+        {
+          "symbol": "CXCR2",
+          "overall_score": 0.0084
+        },
+        {
+          "symbol": "CCR1",
+          "overall_score": 0.0083
+        },
+        {
+          "symbol": "IFNAR1",
+          "overall_score": 0.0083
+        },
+        {
+          "symbol": "CXCR1",
+          "overall_score": 0.0082
+        },
+        {
+          "symbol": "CXCL14",
+          "overall_score": 0.0081
+        },
+        {
+          "symbol": "LEPR",
+          "overall_score": 0.0081
+        },
+        {
+          "symbol": "IL21R",
+          "overall_score": 0.0079
+        },
+        {
+          "symbol": "IL12RB1",
+          "overall_score": 0.0078
+        },
+        {
+          "symbol": "CCL25",
+          "overall_score": 0.0074
+        },
+        {
+          "symbol": "CCL4L2",
+          "overall_score": 0.0074
+        },
+        {
+          "symbol": "LTBR",
+          "overall_score": 0.0074
+        },
+        {
+          "symbol": "TNFSF11",
+          "overall_score": 0.0074
+        },
+        {
+          "symbol": "TNFRSF1B",
+          "overall_score": 0.0073
+        },
+        {
+          "symbol": "CCL23",
+          "overall_score": 0.007
+        },
+        {
+          "symbol": "IL17D",
+          "overall_score": 0.0062
+        },
+        {
+          "symbol": "IFNL1",
+          "overall_score": 0.0055
+        },
+        {
+          "symbol": "CCL7",
+          "overall_score": 0.0052
+        },
+        {
+          "symbol": "CXCL11",
+          "overall_score": 0.0052
+        },
+        {
+          "symbol": "IL2RG",
+          "overall_score": 0.0052
+        },
+        {
+          "symbol": "CD27",
+          "overall_score": 0.0051
+        },
+        {
+          "symbol": "CCL19",
+          "overall_score": 0.005
+        },
+        {
+          "symbol": "CXCL2",
+          "overall_score": 0.005
+        },
+        {
+          "symbol": "CXCL5",
+          "overall_score": 0.0049
+        },
+        {
+          "symbol": "IL12RB2",
+          "overall_score": 0.0048
+        },
+        {
+          "symbol": "CCR6",
+          "overall_score": 0.0047
+        },
+        {
+          "symbol": "CXCL16",
+          "overall_score": 0.0044
+        },
+        {
+          "symbol": "ACKR3",
+          "overall_score": 0.0043
+        },
+        {
+          "symbol": "BMP2",
+          "overall_score": 0.0043
+        },
+        {
+          "symbol": "IL11",
+          "overall_score": 0.0038
+        },
+        {
+          "symbol": "LTB",
+          "overall_score": 0.0037
+        },
+        {
+          "symbol": "TGFB3",
+          "overall_score": 0.0037
+        },
+        {
+          "symbol": "TNFRSF13B",
+          "overall_score": 0.0037
+        },
+        {
+          "symbol": "TNFSF15",
+          "overall_score": 0.0035
+        },
+        {
+          "symbol": "IL13RA2",
+          "overall_score": 0.0033
+        },
+        {
+          "symbol": "INHBE",
+          "overall_score": 0.0033
+        },
+        {
+          "symbol": "IL27RA",
+          "overall_score": 0.0032
+        },
+        {
+          "symbol": "TNFRSF25",
+          "overall_score": 0.003
+        },
+        {
+          "symbol": "CCL4",
+          "overall_score": 0.0029
+        },
+        {
+          "symbol": "CRLF2",
+          "overall_score": 0.0028
+        },
+        {
+          "symbol": "CXCR6",
+          "overall_score": 0.0028
+        },
+        {
+          "symbol": "GHR",
+          "overall_score": 0.0027
+        },
+        {
+          "symbol": "CD70",
+          "overall_score": 0.0026
+        },
+        {
+          "symbol": "CSF3",
+          "overall_score": 0.0022
+        },
+        {
+          "symbol": "CXCL17",
+          "overall_score": 0.0022
+        },
+        {
+          "symbol": "EPOR",
+          "overall_score": 0.0022
+        },
+        {
+          "symbol": "GDF10",
+          "overall_score": 0.0022
+        },
+        {
+          "symbol": "IL20RB",
+          "overall_score": 0.0022
+        },
+        {
+          "symbol": "TNFRSF10C",
+          "overall_score": 0.0022
+        },
+        {
+          "symbol": "CXCL6",
+          "overall_score": 0.002
+        },
+        {
+          "symbol": "CCL3L3",
+          "overall_score": 0.0015
+        },
+        {
+          "symbol": "CSF1",
+          "overall_score": 0.0015
+        },
+        {
+          "symbol": "IL10RB",
+          "overall_score": 0.0015
+        },
+        {
+          "symbol": "IL17RB",
+          "overall_score": 0.0015
+        },
+        {
+          "symbol": "BMP7",
+          "overall_score": 0.0013
+        }
+      ]
+    },
+    "hsa04658": {
+      "id": "hsa04658",
+      "name": "Th1 and Th2 cell differentiation",
+      "total_genes": 93,
+      "ad_target_count": 62,
+      "ad_target_coverage": 0.667,
+      "ad_targets": [
+        {
+          "symbol": "IL13",
+          "overall_score": 0.728
+        },
+        {
+          "symbol": "IL4R",
+          "overall_score": 0.6101
+        },
+        {
+          "symbol": "JAK1",
+          "overall_score": 0.5985
+        },
+        {
+          "symbol": "JAK2",
+          "overall_score": 0.5845
+        },
+        {
+          "symbol": "TYK2",
+          "overall_score": 0.5813
+        },
+        {
+          "symbol": "JAK3",
+          "overall_score": 0.5782
+        },
+        {
+          "symbol": "PRKCQ",
+          "overall_score": 0.49
+        },
+        {
+          "symbol": "IL2RA",
+          "overall_score": 0.4121
+        },
+        {
+          "symbol": "RUNX3",
+          "overall_score": 0.3826
+        },
+        {
+          "symbol": "IL2",
+          "overall_score": 0.3503
+        },
+        {
+          "symbol": "GATA3",
+          "overall_score": 0.3415
+        },
+        {
+          "symbol": "CD247",
+          "overall_score": 0.2809
+        },
+        {
+          "symbol": "TBX21",
+          "overall_score": 0.2804
+        },
+        {
+          "symbol": "IL4",
+          "overall_score": 0.2718
+        },
+        {
+          "symbol": "NOTCH2",
+          "overall_score": 0.2072
+        },
+        {
+          "symbol": "STAT6",
+          "overall_score": 0.2029
+        },
+        {
+          "symbol": "NFKBIA",
+          "overall_score": 0.1703
+        },
+        {
+          "symbol": "IL5",
+          "overall_score": 0.1556
+        },
+        {
+          "symbol": "HLA-DRB5",
+          "overall_score": 0.1431
+        },
+        {
+          "symbol": "IL12B",
+          "overall_score": 0.105
+        },
+        {
+          "symbol": "IL12A",
+          "overall_score": 0.0953
+        },
+        {
+          "symbol": "IFNG",
+          "overall_score": 0.058
+        },
+        {
+          "symbol": "IKBKG",
+          "overall_score": 0.0527
+        },
+        {
+          "symbol": "IFNGR1",
+          "overall_score": 0.0461
+        },
+        {
+          "symbol": "CHUK",
+          "overall_score": 0.045
+        },
+        {
+          "symbol": "CD4",
+          "overall_score": 0.0431
+        },
+        {
+          "symbol": "NFKB1",
+          "overall_score": 0.0247
+        },
+        {
+          "symbol": "JUN",
+          "overall_score": 0.022
+        },
+        {
+          "symbol": "FOS",
+          "overall_score": 0.0178
+        },
+        {
+          "symbol": "STAT1",
+          "overall_score": 0.0155
+        },
+        {
+          "symbol": "HLA-DPA1",
+          "overall_score": 0.0148
+        },
+        {
+          "symbol": "NFATC1",
+          "overall_score": 0.0142
+        },
+        {
+          "symbol": "MAPK8",
+          "overall_score": 0.0132
+        },
+        {
+          "symbol": "HLA-DRB1",
+          "overall_score": 0.0127
+        },
+        {
+          "symbol": "LCK",
+          "overall_score": 0.0108
+        },
+        {
+          "symbol": "MAPK3",
+          "overall_score": 0.0105
+        },
+        {
+          "symbol": "RELA",
+          "overall_score": 0.0104
+        },
+        {
+          "symbol": "IKBKB",
+          "overall_score": 0.0103
+        },
+        {
+          "symbol": "STAT5A",
+          "overall_score": 0.0095
+        },
+        {
+          "symbol": "IL12RB1",
+          "overall_score": 0.0078
+        },
+        {
+          "symbol": "HLA-DPB1",
+          "overall_score": 0.0074
+        },
+        {
+          "symbol": "NFATC2",
+          "overall_score": 0.0074
+        },
+        {
+          "symbol": "PLCG1",
+          "overall_score": 0.0074
+        },
+        {
+          "symbol": "MAPK1",
+          "overall_score": 0.0072
+        },
+        {
+          "symbol": "HLA-DMA",
+          "overall_score": 0.0067
+        },
+        {
+          "symbol": "STAT5B",
+          "overall_score": 0.0065
+        },
+        {
+          "symbol": "HLA-DRA",
+          "overall_score": 0.0056
+        },
+        {
+          "symbol": "IL2RG",
+          "overall_score": 0.0052
+        },
+        {
+          "symbol": "IL12RB2",
+          "overall_score": 0.0048
+        },
+        {
+          "symbol": "MAPK9",
+          "overall_score": 0.0044
+        },
+        {
+          "symbol": "HLA-DQB2",
+          "overall_score": 0.004
+        },
+        {
+          "symbol": "CD3G",
+          "overall_score": 0.0037
+        },
+        {
+          "symbol": "HLA-DQA1",
+          "overall_score": 0.0037
+        },
+        {
+          "symbol": "JAG1",
+          "overall_score": 0.0037
+        },
+        {
+          "symbol": "HLA-DOA",
+          "overall_score": 0.0028
+        },
+        {
+          "symbol": "ZAP70",
+          "overall_score": 0.0028
+        },
+        {
+          "symbol": "MAPK14",
+          "overall_score": 0.0026
+        },
+        {
+          "symbol": "CD3E",
+          "overall_score": 0.0022
+        },
+        {
+          "symbol": "NOTCH1",
+          "overall_score": 0.0022
+        },
+        {
+          "symbol": "RBPJ",
+          "overall_score": 0.0022
+        },
+        {
+          "symbol": "STAT4",
+          "overall_score": 0.0022
+        },
+        {
+          "symbol": "PPP3CA",
+          "overall_score": 0.0015
+        }
+      ]
+    },
+    "hsa04659": {
+      "id": "hsa04659",
+      "name": "Th17 cell differentiation",
+      "total_genes": 109,
+      "ad_target_count": 83,
+      "ad_target_coverage": 0.761,
+      "ad_targets": [
+        {
+          "symbol": "IL4R",
+          "overall_score": 0.6101
+        },
+        {
+          "symbol": "JAK1",
+          "overall_score": 0.5985
+        },
+        {
+          "symbol": "JAK2",
+          "overall_score": 0.5845
+        },
+        {
+          "symbol": "TYK2",
+          "overall_score": 0.5813
+        },
+        {
+          "symbol": "JAK3",
+          "overall_score": 0.5782
+        },
+        {
+          "symbol": "IL6R",
+          "overall_score": 0.5537
+        },
+        {
+          "symbol": "IL22",
+          "overall_score": 0.5303
+        },
+        {
+          "symbol": "AHR",
+          "overall_score": 0.5157
+        },
+        {
+          "symbol": "PRKCQ",
+          "overall_score": 0.49
+        },
+        {
+          "symbol": "IL2RA",
+          "overall_score": 0.4121
+        },
+        {
+          "symbol": "RXRA",
+          "overall_score": 0.387
+        },
+        {
+          "symbol": "RXRB",
+          "overall_score": 0.3762
+        },
+        {
+          "symbol": "RARA",
+          "overall_score": 0.3757
+        },
+        {
+          "symbol": "RXRG",
+          "overall_score": 0.3757
+        },
+        {
+          "symbol": "IL2",
+          "overall_score": 0.3503
+        },
+        {
+          "symbol": "IRF4",
+          "overall_score": 0.3445
+        },
+        {
+          "symbol": "GATA3",
+          "overall_score": 0.3415
+        },
+        {
+          "symbol": "RORC",
+          "overall_score": 0.3288
+        },
+        {
+          "symbol": "IL17A",
+          "overall_score": 0.3002
+        },
+        {
+          "symbol": "CD247",
+          "overall_score": 0.2809
+        },
+        {
+          "symbol": "TBX21",
+          "overall_score": 0.2804
+        },
+        {
+          "symbol": "IL1R1",
+          "overall_score": 0.2756
+        },
+        {
+          "symbol": "SMAD3",
+          "overall_score": 0.2747
+        },
+        {
+          "symbol": "IL4",
+          "overall_score": 0.2718
+        },
+        {
+          "symbol": "IL6",
+          "overall_score": 0.2566
+        },
+        {
+          "symbol": "RORA",
+          "overall_score": 0.2044
+        },
+        {
+          "symbol": "STAT6",
+          "overall_score": 0.2029
+        },
+        {
+          "symbol": "NFKBIA",
+          "overall_score": 0.1703
+        },
+        {
+          "symbol": "HLA-DRB5",
+          "overall_score": 0.1431
+        },
+        {
+          "symbol": "STAT3",
+          "overall_score": 0.1168
+        },
+        {
+          "symbol": "IL23A",
+          "overall_score": 0.103
+        },
+        {
+          "symbol": "IL1RAP",
+          "overall_score": 0.1006
+        },
+        {
+          "symbol": "IL1B",
+          "overall_score": 0.0968
+        },
+        {
+          "symbol": "IL6ST",
+          "overall_score": 0.0594
+        },
+        {
+          "symbol": "IFNG",
+          "overall_score": 0.058
+        },
+        {
+          "symbol": "FOXP3",
+          "overall_score": 0.0557
+        },
+        {
+          "symbol": "IKBKG",
+          "overall_score": 0.0527
+        },
+        {
+          "symbol": "IL21",
+          "overall_score": 0.048
+        },
+        {
+          "symbol": "IFNGR1",
+          "overall_score": 0.0461
+        },
+        {
+          "symbol": "CHUK",
+          "overall_score": 0.045
+        },
+        {
+          "symbol": "CD4",
+          "overall_score": 0.0431
+        },
+        {
+          "symbol": "TGFB1",
+          "overall_score": 0.0414
+        },
+        {
+          "symbol": "TGFBR1",
+          "overall_score": 0.0342
+        },
+        {
+          "symbol": "HSP90AA1",
+          "overall_score": 0.0302
+        },
+        {
+          "symbol": "NFKB1",
+          "overall_score": 0.0247
+        },
+        {
+          "symbol": "JUN",
+          "overall_score": 0.022
+        },
+        {
+          "symbol": "HIF1A",
+          "overall_score": 0.0183
+        },
+        {
+          "symbol": "FOS",
+          "overall_score": 0.0178
+        },
+        {
+          "symbol": "HSP90AB1",
+          "overall_score": 0.0173
+        },
+        {
+          "symbol": "MTOR",
+          "overall_score": 0.017
+        },
+        {
+          "symbol": "STAT1",
+          "overall_score": 0.0155
+        },
+        {
+          "symbol": "IL17F",
+          "overall_score": 0.0151
+        },
+        {
+          "symbol": "HLA-DPA1",
+          "overall_score": 0.0148
+        },
+        {
+          "symbol": "NFATC1",
+          "overall_score": 0.0142
+        },
+        {
+          "symbol": "MAPK8",
+          "overall_score": 0.0132
+        },
+        {
+          "symbol": "HLA-DRB1",
+          "overall_score": 0.0127
+        },
+        {
+          "symbol": "LCK",
+          "overall_score": 0.0108
+        },
+        {
+          "symbol": "MAPK3",
+          "overall_score": 0.0105
+        },
+        {
+          "symbol": "RELA",
+          "overall_score": 0.0104
+        },
+        {
+          "symbol": "IKBKB",
+          "overall_score": 0.0103
+        },
+        {
+          "symbol": "IL27",
+          "overall_score": 0.0098
+        },
+        {
+          "symbol": "STAT5A",
+          "overall_score": 0.0095
+        },
+        {
+          "symbol": "SMAD2",
+          "overall_score": 0.0087
+        },
+        {
+          "symbol": "IL21R",
+          "overall_score": 0.0079
+        },
+        {
+          "symbol": "IL12RB1",
+          "overall_score": 0.0078
+        },
+        {
+          "symbol": "HLA-DPB1",
+          "overall_score": 0.0074
+        },
+        {
+          "symbol": "NFATC2",
+          "overall_score": 0.0074
+        },
+        {
+          "symbol": "PLCG1",
+          "overall_score": 0.0074
+        },
+        {
+          "symbol": "MAPK1",
+          "overall_score": 0.0072
+        },
+        {
+          "symbol": "HLA-DMA",
+          "overall_score": 0.0067
+        },
+        {
+          "symbol": "STAT5B",
+          "overall_score": 0.0065
+        },
+        {
+          "symbol": "HLA-DRA",
+          "overall_score": 0.0056
+        },
+        {
+          "symbol": "IL2RG",
+          "overall_score": 0.0052
+        },
+        {
+          "symbol": "MAPK9",
+          "overall_score": 0.0044
+        },
+        {
+          "symbol": "HLA-DQB2",
+          "overall_score": 0.004
+        },
+        {
+          "symbol": "CD3G",
+          "overall_score": 0.0037
+        },
+        {
+          "symbol": "HLA-DQA1",
+          "overall_score": 0.0037
+        },
+        {
+          "symbol": "IL27RA",
+          "overall_score": 0.0032
+        },
+        {
+          "symbol": "HLA-DOA",
+          "overall_score": 0.0028
+        },
+        {
+          "symbol": "ZAP70",
+          "overall_score": 0.0028
+        },
+        {
+          "symbol": "MAPK14",
+          "overall_score": 0.0026
+        },
+        {
+          "symbol": "CD3E",
+          "overall_score": 0.0022
+        },
+        {
+          "symbol": "PPP3CA",
+          "overall_score": 0.0015
+        }
+      ]
+    },
+    "hsa04657": {
+      "id": "hsa04657",
+      "name": "IL-17 signaling pathway",
+      "total_genes": 94,
+      "ad_target_count": 69,
+      "ad_target_coverage": 0.734,
+      "ad_targets": [
+        {
+          "symbol": "IL13",
+          "overall_score": 0.728
+        },
+        {
+          "symbol": "TRAF3",
+          "overall_score": 0.4416
+        },
+        {
+          "symbol": "IL17A",
+          "overall_score": 0.3002
+        },
+        {
+          "symbol": "IL4",
+          "overall_score": 0.2718
+        },
+        {
+          "symbol": "IL6",
+          "overall_score": 0.2566
+        },
+        {
+          "symbol": "CSF2",
+          "overall_score": 0.2485
+        },
+        {
+          "symbol": "TNFAIP3",
+          "overall_score": 0.186
+        },
+        {
+          "symbol": "NFKBIA",
+          "overall_score": 0.1703
+        },
+        {
+          "symbol": "IL5",
+          "overall_score": 0.1556
+        },
+        {
+          "symbol": "MMP3",
+          "overall_score": 0.1521
+        },
+        {
+          "symbol": "IL1B",
+          "overall_score": 0.0968
+        },
+        {
+          "symbol": "MMP1",
+          "overall_score": 0.0962
+        },
+        {
+          "symbol": "MMP13",
+          "overall_score": 0.0924
+        },
+        {
+          "symbol": "S100A7",
+          "overall_score": 0.0847
+        },
+        {
+          "symbol": "TRAF6",
+          "overall_score": 0.0629
+        },
+        {
+          "symbol": "IFNG",
+          "overall_score": 0.058
+        },
+        {
+          "symbol": "IL17C",
+          "overall_score": 0.0557
+        },
+        {
+          "symbol": "IKBKG",
+          "overall_score": 0.0527
+        },
+        {
+          "symbol": "IL17RA",
+          "overall_score": 0.0478
+        },
+        {
+          "symbol": "CHUK",
+          "overall_score": 0.045
+        },
+        {
+          "symbol": "CCL17",
+          "overall_score": 0.0449
+        },
+        {
+          "symbol": "S100A7A",
+          "overall_score": 0.0414
+        },
+        {
+          "symbol": "CXCL10",
+          "overall_score": 0.0405
+        },
+        {
+          "symbol": "CXCL8",
+          "overall_score": 0.0405
+        },
+        {
+          "symbol": "IL17RE",
+          "overall_score": 0.0389
+        },
+        {
+          "symbol": "TRAF3IP2",
+          "overall_score": 0.0389
+        },
+        {
+          "symbol": "S100A8",
+          "overall_score": 0.0364
+        },
+        {
+          "symbol": "MUC5AC",
+          "overall_score": 0.0356
+        },
+        {
+          "symbol": "TNF",
+          "overall_score": 0.0351
+        },
+        {
+          "symbol": "CCL20",
+          "overall_score": 0.0347
+        },
+        {
+          "symbol": "CASP3",
+          "overall_score": 0.032
+        },
+        {
+          "symbol": "HSP90AA1",
+          "overall_score": 0.0302
+        },
+        {
+          "symbol": "CCL11",
+          "overall_score": 0.0276
+        },
+        {
+          "symbol": "IL25",
+          "overall_score": 0.0263
+        },
+        {
+          "symbol": "NFKB1",
+          "overall_score": 0.0247
+        },
+        {
+          "symbol": "JUN",
+          "overall_score": 0.022
+        },
+        {
+          "symbol": "S100A9",
+          "overall_score": 0.0219
+        },
+        {
+          "symbol": "PTGS2",
+          "overall_score": 0.0212
+        },
+        {
+          "symbol": "CCL2",
+          "overall_score": 0.0202
+        },
+        {
+          "symbol": "FOS",
+          "overall_score": 0.0178
+        },
+        {
+          "symbol": "HSP90AB1",
+          "overall_score": 0.0173
+        },
+        {
+          "symbol": "IL17F",
+          "overall_score": 0.0151
+        },
+        {
+          "symbol": "MMP9",
+          "overall_score": 0.0151
+        },
+        {
+          "symbol": "MAPK8",
+          "overall_score": 0.0132
+        },
+        {
+          "symbol": "CASP8",
+          "overall_score": 0.0124
+        },
+        {
+          "symbol": "MAPK3",
+          "overall_score": 0.0105
+        },
+        {
+          "symbol": "CXCL1",
+          "overall_score": 0.0104
+        },
+        {
+          "symbol": "RELA",
+          "overall_score": 0.0104
+        },
+        {
+          "symbol": "IKBKB",
+          "overall_score": 0.0103
+        },
+        {
+          "symbol": "TRADD",
+          "overall_score": 0.0092
+        },
+        {
+          "symbol": "TRAF2",
+          "overall_score": 0.0092
+        },
+        {
+          "symbol": "CEBPB",
+          "overall_score": 0.0079
+        },
+        {
+          "symbol": "JUND",
+          "overall_score": 0.0074
+        },
+        {
+          "symbol": "MAPK1",
+          "overall_score": 0.0072
+        },
+        {
+          "symbol": "IL17D",
+          "overall_score": 0.0062
+        },
+        {
+          "symbol": "CCL7",
+          "overall_score": 0.0052
+        },
+        {
+          "symbol": "LCN2",
+          "overall_score": 0.0052
+        },
+        {
+          "symbol": "CXCL2",
+          "overall_score": 0.005
+        },
+        {
+          "symbol": "CXCL5",
+          "overall_score": 0.0049
+        },
+        {
+          "symbol": "MAPK9",
+          "overall_score": 0.0044
+        },
+        {
+          "symbol": "FOSL1",
+          "overall_score": 0.0043
+        },
+        {
+          "symbol": "DEFB4A",
+          "overall_score": 0.0035
+        },
+        {
+          "symbol": "MAPK14",
+          "overall_score": 0.0026
+        },
+        {
+          "symbol": "CSF3",
+          "overall_score": 0.0022
+        },
+        {
+          "symbol": "CXCL6",
+          "overall_score": 0.002
+        },
+        {
+          "symbol": "TBK1",
+          "overall_score": 0.0018
+        },
+        {
+          "symbol": "DEFB4B",
+          "overall_score": 0.0015
+        },
+        {
+          "symbol": "FOSB",
+          "overall_score": 0.0015
+        },
+        {
+          "symbol": "IL17RB",
+          "overall_score": 0.0015
+        }
+      ]
+    },
+    "hsa04640": {
+      "id": "hsa04640",
+      "name": "Hematopoietic cell lineage",
+      "total_genes": 99,
+      "ad_target_count": 69,
+      "ad_target_coverage": 0.697,
+      "ad_targets": [
+        {
+          "symbol": "IL4R",
+          "overall_score": 0.6101
+        },
+        {
+          "symbol": "IL6R",
+          "overall_score": 0.5537
+        },
+        {
+          "symbol": "IL7R",
+          "overall_score": 0.5526
+        },
+        {
+          "symbol": "IL2RA",
+          "overall_score": 0.4121
+        },
+        {
+          "symbol": "IL3",
+          "overall_score": 0.3376
+        },
+        {
+          "symbol": "IL1R1",
+          "overall_score": 0.2756
+        },
+        {
+          "symbol": "IL4",
+          "overall_score": 0.2718
+        },
+        {
+          "symbol": "IL6",
+          "overall_score": 0.2566
+        },
+        {
+          "symbol": "CSF2",
+          "overall_score": 0.2485
+        },
+        {
+          "symbol": "IL5",
+          "overall_score": 0.1556
+        },
+        {
+          "symbol": "HLA-DRB5",
+          "overall_score": 0.1431
+        },
+        {
+          "symbol": "IL1A",
+          "overall_score": 0.1138
+        },
+        {
+          "symbol": "IL1B",
+          "overall_score": 0.0968
+        },
+        {
+          "symbol": "IL5RA",
+          "overall_score": 0.0861
+        },
+        {
+          "symbol": "FCER2",
+          "overall_score": 0.0638
+        },
+        {
+          "symbol": "CD4",
+          "overall_score": 0.0431
+        },
+        {
+          "symbol": "CD1A",
+          "overall_score": 0.0354
+        },
+        {
+          "symbol": "TNF",
+          "overall_score": 0.0351
+        },
+        {
+          "symbol": "CD8A",
+          "overall_score": 0.0348
+        },
+        {
+          "symbol": "CD5",
+          "overall_score": 0.0279
+        },
+        {
+          "symbol": "CD19",
+          "overall_score": 0.0248
+        },
+        {
+          "symbol": "CD44",
+          "overall_score": 0.0185
+        },
+        {
+          "symbol": "CD55",
+          "overall_score": 0.0178
+        },
+        {
+          "symbol": "CD2",
+          "overall_score": 0.0177
+        },
+        {
+          "symbol": "ITGAM",
+          "overall_score": 0.0177
+        },
+        {
+          "symbol": "IL9R",
+          "overall_score": 0.0162
+        },
+        {
+          "symbol": "CD38",
+          "overall_score": 0.0154
+        },
+        {
+          "symbol": "HLA-DPA1",
+          "overall_score": 0.0148
+        },
+        {
+          "symbol": "CD14",
+          "overall_score": 0.0145
+        },
+        {
+          "symbol": "CD24",
+          "overall_score": 0.014
+        },
+        {
+          "symbol": "MME",
+          "overall_score": 0.0137
+        },
+        {
+          "symbol": "IL7",
+          "overall_score": 0.0136
+        },
+        {
+          "symbol": "HLA-DRB1",
+          "overall_score": 0.0127
+        },
+        {
+          "symbol": "CR1",
+          "overall_score": 0.0119
+        },
+        {
+          "symbol": "CD34",
+          "overall_score": 0.0117
+        },
+        {
+          "symbol": "CD36",
+          "overall_score": 0.0106
+        },
+        {
+          "symbol": "EPO",
+          "overall_score": 0.0105
+        },
+        {
+          "symbol": "KITLG",
+          "overall_score": 0.0101
+        },
+        {
+          "symbol": "CD1C",
+          "overall_score": 0.0099
+        },
+        {
+          "symbol": "ITGA6",
+          "overall_score": 0.0096
+        },
+        {
+          "symbol": "KIT",
+          "overall_score": 0.0091
+        },
+        {
+          "symbol": "CD1B",
+          "overall_score": 0.0086
+        },
+        {
+          "symbol": "CD1D",
+          "overall_score": 0.0082
+        },
+        {
+          "symbol": "CD9",
+          "overall_score": 0.0081
+        },
+        {
+          "symbol": "CD59",
+          "overall_score": 0.0074
+        },
+        {
+          "symbol": "HLA-DPB1",
+          "overall_score": 0.0074
+        },
+        {
+          "symbol": "HLA-DMA",
+          "overall_score": 0.0067
+        },
+        {
+          "symbol": "HLA-DRA",
+          "overall_score": 0.0056
+        },
+        {
+          "symbol": "ANPEP",
+          "overall_score": 0.0055
+        },
+        {
+          "symbol": "CD7",
+          "overall_score": 0.005
+        },
+        {
+          "symbol": "FCGR1A",
+          "overall_score": 0.0044
+        },
+        {
+          "symbol": "ITGA1",
+          "overall_score": 0.0044
+        },
+        {
+          "symbol": "TFRC",
+          "overall_score": 0.0044
+        },
+        {
+          "symbol": "ITGA4",
+          "overall_score": 0.0043
+        },
+        {
+          "symbol": "HLA-DQB2",
+          "overall_score": 0.004
+        },
+        {
+          "symbol": "IL11",
+          "overall_score": 0.0038
+        },
+        {
+          "symbol": "CD3G",
+          "overall_score": 0.0037
+        },
+        {
+          "symbol": "HLA-DQA1",
+          "overall_score": 0.0037
+        },
+        {
+          "symbol": "MS4A1",
+          "overall_score": 0.0037
+        },
+        {
+          "symbol": "ITGA5",
+          "overall_score": 0.0035
+        },
+        {
+          "symbol": "DNTT",
+          "overall_score": 0.0028
+        },
+        {
+          "symbol": "FLT3LG",
+          "overall_score": 0.0028
+        },
+        {
+          "symbol": "HLA-DOA",
+          "overall_score": 0.0028
+        },
+        {
+          "symbol": "CD37",
+          "overall_score": 0.0026
+        },
+        {
+          "symbol": "CD3E",
+          "overall_score": 0.0022
+        },
+        {
+          "symbol": "CSF3",
+          "overall_score": 0.0022
+        },
+        {
+          "symbol": "EPOR",
+          "overall_score": 0.0022
+        },
+        {
+          "symbol": "CSF1",
+          "overall_score": 0.0015
+        },
+        {
+          "symbol": "ITGA2B",
+          "overall_score": 0.0015
+        }
+      ]
+    },
+    "hsa04664": {
+      "id": "hsa04664",
+      "name": "Fc epsilon RI signaling pathway",
+      "total_genes": 68,
+      "ad_target_count": 35,
+      "ad_target_coverage": 0.515,
+      "ad_targets": [
+        {
+          "symbol": "IL13",
+          "overall_score": 0.728
+        },
+        {
+          "symbol": "INPP5D",
+          "overall_score": 0.4189
+        },
+        {
+          "symbol": "IL3",
+          "overall_score": 0.3376
+        },
+        {
+          "symbol": "IL4",
+          "overall_score": 0.2718
+        },
+        {
+          "symbol": "CSF2",
+          "overall_score": 0.2485
+        },
+        {
+          "symbol": "IL5",
+          "overall_score": 0.1556
+        },
+        {
+          "symbol": "SYK",
+          "overall_score": 0.111
+        },
+        {
+          "symbol": "BTK",
+          "overall_score": 0.0933
+        },
+        {
+          "symbol": "TNF",
+          "overall_score": 0.0351
+        },
+        {
+          "symbol": "AKT1",
+          "overall_score": 0.0205
+        },
+        {
+          "symbol": "FCER1A",
+          "overall_score": 0.017
+        },
+        {
+          "symbol": "PIK3CA",
+          "overall_score": 0.0148
+        },
+        {
+          "symbol": "MAPK8",
+          "overall_score": 0.0132
+        },
+        {
+          "symbol": "MS4A2",
+          "overall_score": 0.0123
+        },
+        {
+          "symbol": "MAPK3",
+          "overall_score": 0.0105
+        },
+        {
+          "symbol": "FYN",
+          "overall_score": 0.0101
+        },
+        {
+          "symbol": "ALOX5",
+          "overall_score": 0.0094
+        },
+        {
+          "symbol": "MAP2K3",
+          "overall_score": 0.0093
+        },
+        {
+          "symbol": "MAP2K1",
+          "overall_score": 0.008
+        },
+        {
+          "symbol": "LYN",
+          "overall_score": 0.0079
+        },
+        {
+          "symbol": "FCER1G",
+          "overall_score": 0.0076
+        },
+        {
+          "symbol": "HRAS",
+          "overall_score": 0.0076
+        },
+        {
+          "symbol": "MAP2K2",
+          "overall_score": 0.0074
+        },
+        {
+          "symbol": "MAP2K4",
+          "overall_score": 0.0074
+        },
+        {
+          "symbol": "PLCG1",
+          "overall_score": 0.0074
+        },
+        {
+          "symbol": "MAPK1",
+          "overall_score": 0.0072
+        },
+        {
+          "symbol": "RAF1",
+          "overall_score": 0.0068
+        },
+        {
+          "symbol": "PLA2G4A",
+          "overall_score": 0.0055
+        },
+        {
+          "symbol": "PLA2G4B",
+          "overall_score": 0.0052
+        },
+        {
+          "symbol": "MAPK9",
+          "overall_score": 0.0044
+        },
+        {
+          "symbol": "PRKCA",
+          "overall_score": 0.0044
+        },
+        {
+          "symbol": "PIK3CD",
+          "overall_score": 0.0033
+        },
+        {
+          "symbol": "PIK3R1",
+          "overall_score": 0.0033
+        },
+        {
+          "symbol": "MAPK14",
+          "overall_score": 0.0026
+        },
+        {
+          "symbol": "PLA2G4D",
+          "overall_score": 0.0022
+        }
+      ]
+    },
+    "hsa04062": {
+      "id": "hsa04062",
+      "name": "Chemokine signaling pathway",
+      "total_genes": 193,
+      "ad_target_count": 94,
+      "ad_target_coverage": 0.487,
+      "ad_targets": [
+        {
+          "symbol": "JAK2",
+          "overall_score": 0.5845
+        },
+        {
+          "symbol": "JAK3",
+          "overall_score": 0.5782
+        },
+        {
+          "symbol": "CCR7",
+          "overall_score": 0.1886
+        },
+        {
+          "symbol": "NFKBIA",
+          "overall_score": 0.1703
+        },
+        {
+          "symbol": "CCR4",
+          "overall_score": 0.1364
+        },
+        {
+          "symbol": "STAT3",
+          "overall_score": 0.1168
+        },
+        {
+          "symbol": "CCL26",
+          "overall_score": 0.0705
+        },
+        {
+          "symbol": "IKBKG",
+          "overall_score": 0.0527
+        },
+        {
+          "symbol": "CXCR4",
+          "overall_score": 0.0458
+        },
+        {
+          "symbol": "CHUK",
+          "overall_score": 0.045
+        },
+        {
+          "symbol": "CCL17",
+          "overall_score": 0.0449
+        },
+        {
+          "symbol": "ROCK1",
+          "overall_score": 0.0445
+        },
+        {
+          "symbol": "CXCL10",
+          "overall_score": 0.0405
+        },
+        {
+          "symbol": "CXCL8",
+          "overall_score": 0.0405
+        },
+        {
+          "symbol": "NCF1",
+          "overall_score": 0.0397
+        },
+        {
+          "symbol": "CCL22",
+          "overall_score": 0.0396
+        },
+        {
+          "symbol": "CCL24",
+          "overall_score": 0.0357
+        },
+        {
+          "symbol": "CCL27",
+          "overall_score": 0.0356
+        },
+        {
+          "symbol": "CXCR5",
+          "overall_score": 0.0356
+        },
+        {
+          "symbol": "CCL20",
+          "overall_score": 0.0347
+        },
+        {
+          "symbol": "CCL5",
+          "overall_score": 0.0327
+        },
+        {
+          "symbol": "GNG12",
+          "overall_score": 0.0308
+        },
+        {
+          "symbol": "CCL11",
+          "overall_score": 0.0276
+        },
+        {
+          "symbol": "CCL18",
+          "overall_score": 0.0271
+        },
+        {
+          "symbol": "CCL28",
+          "overall_score": 0.0271
+        },
+        {
+          "symbol": "STAT2",
+          "overall_score": 0.0266
+        },
+        {
+          "symbol": "CDC42",
+          "overall_score": 0.0251
+        },
+        {
+          "symbol": "CXCL12",
+          "overall_score": 0.0249
+        },
+        {
+          "symbol": "NFKB1",
+          "overall_score": 0.0247
+        },
+        {
+          "symbol": "CXCR3",
+          "overall_score": 0.0235
+        },
+        {
+          "symbol": "PF4",
+          "overall_score": 0.0229
+        },
+        {
+          "symbol": "CCR2",
+          "overall_score": 0.0214
+        },
+        {
+          "symbol": "CX3CL1",
+          "overall_score": 0.0214
+        },
+        {
+          "symbol": "AKT1",
+          "overall_score": 0.0205
+        },
+        {
+          "symbol": "CCL2",
+          "overall_score": 0.0202
+        },
+        {
+          "symbol": "CCR3",
+          "overall_score": 0.0189
+        },
+        {
+          "symbol": "CXCL9",
+          "overall_score": 0.0177
+        },
+        {
+          "symbol": "CXCL13",
+          "overall_score": 0.0175
+        },
+        {
+          "symbol": "CX3CR1",
+          "overall_score": 0.0174
+        },
+        {
+          "symbol": "CCL21",
+          "overall_score": 0.0161
+        },
+        {
+          "symbol": "STAT1",
+          "overall_score": 0.0155
+        },
+        {
+          "symbol": "PIK3CG",
+          "overall_score": 0.0153
+        },
+        {
+          "symbol": "PIK3CA",
+          "overall_score": 0.0148
+        },
+        {
+          "symbol": "ADCY1",
+          "overall_score": 0.0134
+        },
+        {
+          "symbol": "CCR5",
+          "overall_score": 0.0129
+        },
+        {
+          "symbol": "CCR8",
+          "overall_score": 0.0126
+        },
+        {
+          "symbol": "ITK",
+          "overall_score": 0.0126
+        },
+        {
+          "symbol": "CCL1",
+          "overall_score": 0.0121
+        },
+        {
+          "symbol": "SRC",
+          "overall_score": 0.0115
+        },
+        {
+          "symbol": "MAPK3",
+          "overall_score": 0.0105
+        },
+        {
+          "symbol": "CXCL1",
+          "overall_score": 0.0104
+        },
+        {
+          "symbol": "RELA",
+          "overall_score": 0.0104
+        },
+        {
+          "symbol": "CCL13",
+          "overall_score": 0.0103
+        },
+        {
+          "symbol": "CCR10",
+          "overall_score": 0.0103
+        },
+        {
+          "symbol": "IKBKB",
+          "overall_score": 0.0103
+        },
+        {
+          "symbol": "RHOA",
+          "overall_score": 0.0102
+        },
+        {
+          "symbol": "CCL8",
+          "overall_score": 0.0096
+        },
+        {
+          "symbol": "PPBP",
+          "overall_score": 0.0096
+        },
+        {
+          "symbol": "ROCK2",
+          "overall_score": 0.0092
+        },
+        {
+          "symbol": "CCL3",
+          "overall_score": 0.0091
+        },
+        {
+          "symbol": "WAS",
+          "overall_score": 0.0087
+        },
+        {
+          "symbol": "CXCR2",
+          "overall_score": 0.0084
+        },
+        {
+          "symbol": "CCR1",
+          "overall_score": 0.0083
+        },
+        {
+          "symbol": "CXCR1",
+          "overall_score": 0.0082
+        },
+        {
+          "symbol": "CXCL14",
+          "overall_score": 0.0081
+        },
+        {
+          "symbol": "MAP2K1",
+          "overall_score": 0.008
+        },
+        {
+          "symbol": "LYN",
+          "overall_score": 0.0079
+        },
+        {
+          "symbol": "HRAS",
+          "overall_score": 0.0076
+        },
+        {
+          "symbol": "CCL25",
+          "overall_score": 0.0074
+        },
+        {
+          "symbol": "CCL4L2",
+          "overall_score": 0.0074
+        },
+        {
+          "symbol": "PLCG1",
+          "overall_score": 0.0074
+        },
+        {
+          "symbol": "PTK2",
+          "overall_score": 0.0074
+        },
+        {
+          "symbol": "MAPK1",
+          "overall_score": 0.0072
+        },
+        {
+          "symbol": "CCL23",
+          "overall_score": 0.007
+        },
+        {
+          "symbol": "RAF1",
+          "overall_score": 0.0068
+        },
+        {
+          "symbol": "STAT5B",
+          "overall_score": 0.0065
+        },
+        {
+          "symbol": "BRAF",
+          "overall_score": 0.0058
+        },
+        {
+          "symbol": "CCL7",
+          "overall_score": 0.0052
+        },
+        {
+          "symbol": "CXCL11",
+          "overall_score": 0.0052
+        },
+        {
+          "symbol": "CCL19",
+          "overall_score": 0.005
+        },
+        {
+          "symbol": "CXCL2",
+          "overall_score": 0.005
+        },
+        {
+          "symbol": "CXCL5",
+          "overall_score": 0.0049
+        },
+        {
+          "symbol": "CCR6",
+          "overall_score": 0.0047
+        },
+        {
+          "symbol": "CXCL16",
+          "overall_score": 0.0044
+        },
+        {
+          "symbol": "PIK3CD",
+          "overall_score": 0.0033
+        },
+        {
+          "symbol": "PIK3R1",
+          "overall_score": 0.0033
+        },
+        {
+          "symbol": "GNAI1",
+          "overall_score": 0.003
+        },
+        {
+          "symbol": "RAP1B",
+          "overall_score": 0.003
+        },
+        {
+          "symbol": "CCL4",
+          "overall_score": 0.0029
+        },
+        {
+          "symbol": "CXCR6",
+          "overall_score": 0.0028
+        },
+        {
+          "symbol": "CXCL6",
+          "overall_score": 0.002
+        },
+        {
+          "symbol": "GRK2",
+          "overall_score": 0.0018
+        },
+        {
+          "symbol": "PLCB3",
+          "overall_score": 0.0018
+        },
+        {
+          "symbol": "CCL3L3",
+          "overall_score": 0.0015
+        }
+      ]
+    },
+    "hsa04915": {
+      "id": "hsa04915",
+      "name": "Estrogen signaling pathway",
+      "total_genes": 138,
+      "ad_target_count": 57,
+      "ad_target_coverage": 0.413,
+      "ad_targets": [
+        {
+          "symbol": "CREB5",
+          "overall_score": 0.4604
+        },
+        {
+          "symbol": "RARA",
+          "overall_score": 0.3757
+        },
+        {
+          "symbol": "KRT24",
+          "overall_score": 0.161
+        },
+        {
+          "symbol": "OPRM1",
+          "overall_score": 0.1014
+        },
+        {
+          "symbol": "TGFA",
+          "overall_score": 0.0648
+        },
+        {
+          "symbol": "EGFR",
+          "overall_score": 0.0626
+        },
+        {
+          "symbol": "KRT14",
+          "overall_score": 0.0433
+        },
+        {
+          "symbol": "MMP2",
+          "overall_score": 0.0433
+        },
+        {
+          "symbol": "CREB3L2",
+          "overall_score": 0.0422
+        },
+        {
+          "symbol": "KRT9",
+          "overall_score": 0.041
+        },
+        {
+          "symbol": "ITPR3",
+          "overall_score": 0.0407
+        },
+        {
+          "symbol": "KRT10",
+          "overall_score": 0.0355
+        },
+        {
+          "symbol": "HSP90AA1",
+          "overall_score": 0.0302
+        },
+        {
+          "symbol": "POMC",
+          "overall_score": 0.0227
+        },
+        {
+          "symbol": "JUN",
+          "overall_score": 0.022
+        },
+        {
+          "symbol": "AKT1",
+          "overall_score": 0.0205
+        },
+        {
+          "symbol": "ESR1",
+          "overall_score": 0.0185
+        },
+        {
+          "symbol": "FOS",
+          "overall_score": 0.0178
+        },
+        {
+          "symbol": "HSP90AB1",
+          "overall_score": 0.0173
+        },
+        {
+          "symbol": "KRT16",
+          "overall_score": 0.0156
+        },
+        {
+          "symbol": "NOS3",
+          "overall_score": 0.0154
+        },
+        {
+          "symbol": "MMP9",
+          "overall_score": 0.0151
+        },
+        {
+          "symbol": "PIK3CA",
+          "overall_score": 0.0148
+        },
+        {
+          "symbol": "ADCY1",
+          "overall_score": 0.0134
+        },
+        {
+          "symbol": "SRC",
+          "overall_score": 0.0115
+        },
+        {
+          "symbol": "SP1",
+          "overall_score": 0.0111
+        },
+        {
+          "symbol": "BCL2",
+          "overall_score": 0.0109
+        },
+        {
+          "symbol": "MAPK3",
+          "overall_score": 0.0105
+        },
+        {
+          "symbol": "KRT17",
+          "overall_score": 0.0084
+        },
+        {
+          "symbol": "CALML5",
+          "overall_score": 0.0082
+        },
+        {
+          "symbol": "MAP2K1",
+          "overall_score": 0.008
+        },
+        {
+          "symbol": "HRAS",
+          "overall_score": 0.0076
+        },
+        {
+          "symbol": "KRT19",
+          "overall_score": 0.0074
+        },
+        {
+          "symbol": "MAP2K2",
+          "overall_score": 0.0074
+        },
+        {
+          "symbol": "MAPK1",
+          "overall_score": 0.0072
+        },
+        {
+          "symbol": "RAF1",
+          "overall_score": 0.0068
+        },
+        {
+          "symbol": "KRT23",
+          "overall_score": 0.0067
+        },
+        {
+          "symbol": "HSPA1A",
+          "overall_score": 0.0062
+        },
+        {
+          "symbol": "CTSD",
+          "overall_score": 0.0043
+        },
+        {
+          "symbol": "ATF6B",
+          "overall_score": 0.0037
+        },
+        {
+          "symbol": "HSPA1L",
+          "overall_score": 0.0037
+        },
+        {
+          "symbol": "PIK3CD",
+          "overall_score": 0.0033
+        },
+        {
+          "symbol": "PIK3R1",
+          "overall_score": 0.0033
+        },
+        {
+          "symbol": "GNAI1",
+          "overall_score": 0.003
+        },
+        {
+          "symbol": "KRT15",
+          "overall_score": 0.0027
+        },
+        {
+          "symbol": "KRT33A",
+          "overall_score": 0.0025
+        },
+        {
+          "symbol": "KRT31",
+          "overall_score": 0.0023
+        },
+        {
+          "symbol": "KRT34",
+          "overall_score": 0.0023
+        },
+        {
+          "symbol": "ESR2",
+          "overall_score": 0.0022
+        },
+        {
+          "symbol": "GPER1",
+          "overall_score": 0.0022
+        },
+        {
+          "symbol": "HBEGF",
+          "overall_score": 0.002
+        },
+        {
+          "symbol": "CREB1",
+          "overall_score": 0.0018
+        },
+        {
+          "symbol": "PLCB3",
+          "overall_score": 0.0018
+        },
+        {
+          "symbol": "ATF2",
+          "overall_score": 0.0015
+        },
+        {
+          "symbol": "ATF4",
+          "overall_score": 0.0015
+        },
+        {
+          "symbol": "HSPA6",
+          "overall_score": 0.0015
+        },
+        {
+          "symbol": "KRT33B",
+          "overall_score": 0.0011
+        }
+      ]
+    },
+    "hsa04976": {
+      "id": "hsa04976",
+      "name": "Bile secretion",
+      "total_genes": 90,
+      "ad_target_count": 18,
+      "ad_target_coverage": 0.2,
+      "ad_targets": [
+        {
+          "symbol": "RXRA",
+          "overall_score": 0.387
+        },
+        {
+          "symbol": "ATP1B1",
+          "overall_score": 0.0424
+        },
+        {
+          "symbol": "SLC10A1",
+          "overall_score": 0.036
+        },
+        {
+          "symbol": "CA2",
+          "overall_score": 0.0212
+        },
+        {
+          "symbol": "ADCY1",
+          "overall_score": 0.0134
+        },
+        {
+          "symbol": "AQP9",
+          "overall_score": 0.0121
+        },
+        {
+          "symbol": "SLC2A1",
+          "overall_score": 0.01
+        },
+        {
+          "symbol": "CFTR",
+          "overall_score": 0.0087
+        },
+        {
+          "symbol": "UGT1A9",
+          "overall_score": 0.0081
+        },
+        {
+          "symbol": "ABCB1",
+          "overall_score": 0.0077
+        },
+        {
+          "symbol": "NR1H4",
+          "overall_score": 0.0048
+        },
+        {
+          "symbol": "CYP3A4",
+          "overall_score": 0.0039
+        },
+        {
+          "symbol": "ATP1A2",
+          "overall_score": 0.0038
+        },
+        {
+          "symbol": "HMGCR",
+          "overall_score": 0.003
+        },
+        {
+          "symbol": "ABCG2",
+          "overall_score": 0.0022
+        },
+        {
+          "symbol": "AQP4",
+          "overall_score": 0.0022
+        },
+        {
+          "symbol": "AQP8",
+          "overall_score": 0.0022
+        },
+        {
+          "symbol": "SLC22A8",
+          "overall_score": 0.0022
+        }
+      ]
+    },
+    "hsa04080": {
+      "id": "hsa04080",
+      "name": "Neuroactive ligand-receptor interaction",
+      "total_genes": 371,
+      "ad_target_count": 139,
+      "ad_target_coverage": 0.375,
+      "ad_targets": [
+        {
+          "symbol": "NR3C1",
+          "overall_score": 0.6104
+        },
+        {
+          "symbol": "HRH1",
+          "overall_score": 0.5882
+        },
+        {
+          "symbol": "CHRM3",
+          "overall_score": 0.3696
+        },
+        {
+          "symbol": "TACR1",
+          "overall_score": 0.3605
+        },
+        {
+          "symbol": "TRPV1",
+          "overall_score": 0.2994
+        },
+        {
+          "symbol": "CNR1",
+          "overall_score": 0.293
+        },
+        {
+          "symbol": "HRH2",
+          "overall_score": 0.2621
+        },
+        {
+          "symbol": "GRIK4",
+          "overall_score": 0.1853
+        },
+        {
+          "symbol": "OPRK1",
+          "overall_score": 0.165
+        },
+        {
+          "symbol": "S1PR1",
+          "overall_score": 0.1178
+        },
+        {
+          "symbol": "S1PR4",
+          "overall_score": 0.1109
+        },
+        {
+          "symbol": "S1PR5",
+          "overall_score": 0.1109
+        },
+        {
+          "symbol": "HRH4",
+          "overall_score": 0.1053
+        },
+        {
+          "symbol": "OPRM1",
+          "overall_score": 0.1014
+        },
+        {
+          "symbol": "CNR2",
+          "overall_score": 0.1012
+        },
+        {
+          "symbol": "KISS1R",
+          "overall_score": 0.1003
+        },
+        {
+          "symbol": "OPRD1",
+          "overall_score": 0.0965
+        },
+        {
+          "symbol": "P2RX3",
+          "overall_score": 0.0758
+        },
+        {
+          "symbol": "TAAR8",
+          "overall_score": 0.0527
+        },
+        {
+          "symbol": "F2RL1",
+          "overall_score": 0.0511
+        },
+        {
+          "symbol": "PLG",
+          "overall_score": 0.0434
+        },
+        {
+          "symbol": "PRL",
+          "overall_score": 0.0426
+        },
+        {
+          "symbol": "OPRL1",
+          "overall_score": 0.0386
+        },
+        {
+          "symbol": "ADRB1",
+          "overall_score": 0.0381
+        },
+        {
+          "symbol": "ADORA2A",
+          "overall_score": 0.0376
+        },
+        {
+          "symbol": "ADORA1",
+          "overall_score": 0.037
+        },
+        {
+          "symbol": "ADORA2B",
+          "overall_score": 0.037
+        },
+        {
+          "symbol": "ADORA3",
+          "overall_score": 0.037
+        },
+        {
+          "symbol": "ADRA2A",
+          "overall_score": 0.037
+        },
+        {
+          "symbol": "ADRA2B",
+          "overall_score": 0.037
+        },
+        {
+          "symbol": "ADRA2C",
+          "overall_score": 0.037
+        },
+        {
+          "symbol": "GABRA1",
+          "overall_score": 0.037
+        },
+        {
+          "symbol": "GABRA2",
+          "overall_score": 0.037
+        },
+        {
+          "symbol": "GABRA3",
+          "overall_score": 0.037
+        },
+        {
+          "symbol": "GABRA4",
+          "overall_score": 0.037
+        },
+        {
+          "symbol": "GABRA5",
+          "overall_score": 0.037
+        },
+        {
+          "symbol": "GABRA6",
+          "overall_score": 0.037
+        },
+        {
+          "symbol": "GABRB1",
+          "overall_score": 0.037
+        },
+        {
+          "symbol": "GABRB2",
+          "overall_score": 0.037
+        },
+        {
+          "symbol": "GABRB3",
+          "overall_score": 0.037
+        },
+        {
+          "symbol": "GABRD",
+          "overall_score": 0.037
+        },
+        {
+          "symbol": "GABRE",
+          "overall_score": 0.037
+        },
+        {
+          "symbol": "GABRG1",
+          "overall_score": 0.037
+        },
+        {
+          "symbol": "GABRG2",
+          "overall_score": 0.037
+        },
+        {
+          "symbol": "GABRG3",
+          "overall_score": 0.037
+        },
+        {
+          "symbol": "GABRP",
+          "overall_score": 0.037
+        },
+        {
+          "symbol": "GABRQ",
+          "overall_score": 0.037
+        },
+        {
+          "symbol": "VIP",
+          "overall_score": 0.0366
+        },
+        {
+          "symbol": "GRM6",
+          "overall_score": 0.0321
+        },
+        {
+          "symbol": "LEP",
+          "overall_score": 0.0317
+        },
+        {
+          "symbol": "GRIK3",
+          "overall_score": 0.0315
+        },
+        {
+          "symbol": "EDN1",
+          "overall_score": 0.0245
+        },
+        {
+          "symbol": "POMC",
+          "overall_score": 0.0227
+        },
+        {
+          "symbol": "ADM",
+          "overall_score": 0.022
+        },
+        {
+          "symbol": "GH1",
+          "overall_score": 0.0219
+        },
+        {
+          "symbol": "MC1R",
+          "overall_score": 0.0188
+        },
+        {
+          "symbol": "MTNR1A",
+          "overall_score": 0.0185
+        },
+        {
+          "symbol": "MTNR1B",
+          "overall_score": 0.0185
+        },
+        {
+          "symbol": "CRH",
+          "overall_score": 0.0183
+        },
+        {
+          "symbol": "TAC1",
+          "overall_score": 0.0182
+        },
+        {
+          "symbol": "GLP1R",
+          "overall_score": 0.0174
+        },
+        {
+          "symbol": "AVP",
+          "overall_score": 0.0172
+        },
+        {
+          "symbol": "TSPO",
+          "overall_score": 0.017
+        },
+        {
+          "symbol": "LTB4R",
+          "overall_score": 0.0168
+        },
+        {
+          "symbol": "S1PR2",
+          "overall_score": 0.0167
+        },
+        {
+          "symbol": "CYSLTR1",
+          "overall_score": 0.0136
+        },
+        {
+          "symbol": "NMB",
+          "overall_score": 0.0131
+        },
+        {
+          "symbol": "APLN",
+          "overall_score": 0.0129
+        },
+        {
+          "symbol": "AGTR1",
+          "overall_score": 0.0114
+        },
+        {
+          "symbol": "GHRL",
+          "overall_score": 0.011
+        },
+        {
+          "symbol": "GRPR",
+          "overall_score": 0.0109
+        },
+        {
+          "symbol": "ADRB2",
+          "overall_score": 0.0108
+        },
+        {
+          "symbol": "ADCYAP1",
+          "overall_score": 0.0107
+        },
+        {
+          "symbol": "FPR2",
+          "overall_score": 0.0107
+        },
+        {
+          "symbol": "KNG1",
+          "overall_score": 0.0104
+        },
+        {
+          "symbol": "NPS",
+          "overall_score": 0.0102
+        },
+        {
+          "symbol": "NPSR1",
+          "overall_score": 0.01
+        },
+        {
+          "symbol": "PRSS3",
+          "overall_score": 0.01
+        },
+        {
+          "symbol": "OXT",
+          "overall_score": 0.0096
+        },
+        {
+          "symbol": "PDYN",
+          "overall_score": 0.0093
+        },
+        {
+          "symbol": "C3",
+          "overall_score": 0.0092
+        },
+        {
+          "symbol": "BDKRB1",
+          "overall_score": 0.0089
+        },
+        {
+          "symbol": "GAL",
+          "overall_score": 0.0087
+        },
+        {
+          "symbol": "SLURP1",
+          "overall_score": 0.0084
+        },
+        {
+          "symbol": "C3AR1",
+          "overall_score": 0.0083
+        },
+        {
+          "symbol": "DRD2",
+          "overall_score": 0.0083
+        },
+        {
+          "symbol": "FPR1",
+          "overall_score": 0.0083
+        },
+        {
+          "symbol": "GCG",
+          "overall_score": 0.0083
+        },
+        {
+          "symbol": "NPY",
+          "overall_score": 0.0083
+        },
+        {
+          "symbol": "PTGDR",
+          "overall_score": 0.0082
+        },
+        {
+          "symbol": "LEPR",
+          "overall_score": 0.0081
+        },
+        {
+          "symbol": "CTSG",
+          "overall_score": 0.008
+        },
+        {
+          "symbol": "SST",
+          "overall_score": 0.0078
+        },
+        {
+          "symbol": "CALCRL",
+          "overall_score": 0.0076
+        },
+        {
+          "symbol": "CALCR",
+          "overall_score": 0.0074
+        },
+        {
+          "symbol": "HTR1A",
+          "overall_score": 0.0074
+        },
+        {
+          "symbol": "SPX",
+          "overall_score": 0.0074
+        },
+        {
+          "symbol": "TACR2",
+          "overall_score": 0.0074
+        },
+        {
+          "symbol": "PGRMC2",
+          "overall_score": 0.0065
+        },
+        {
+          "symbol": "CALCA",
+          "overall_score": 0.0063
+        },
+        {
+          "symbol": "GLRB",
+          "overall_score": 0.0058
+        },
+        {
+          "symbol": "PTGER3",
+          "overall_score": 0.0057
+        },
+        {
+          "symbol": "PTH",
+          "overall_score": 0.0057
+        },
+        {
+          "symbol": "GRP",
+          "overall_score": 0.0054
+        },
+        {
+          "symbol": "NTS",
+          "overall_score": 0.0052
+        },
+        {
+          "symbol": "CHRNA7",
+          "overall_score": 0.005
+        },
+        {
+          "symbol": "C5AR1",
+          "overall_score": 0.0046
+        },
+        {
+          "symbol": "HRH3",
+          "overall_score": 0.0045
+        },
+        {
+          "symbol": "CYSLTR2",
+          "overall_score": 0.0044
+        },
+        {
+          "symbol": "HTR5A",
+          "overall_score": 0.0044
+        },
+        {
+          "symbol": "PTGFR",
+          "overall_score": 0.0044
+        },
+        {
+          "symbol": "C5",
+          "overall_score": 0.0043
+        },
+        {
+          "symbol": "GRIN2B",
+          "overall_score": 0.0043
+        },
+        {
+          "symbol": "P2RX7",
+          "overall_score": 0.004
+        },
+        {
+          "symbol": "HTR7",
+          "overall_score": 0.0038
+        },
+        {
+          "symbol": "GNRH1",
+          "overall_score": 0.0037
+        },
+        {
+          "symbol": "HTR2A",
+          "overall_score": 0.0037
+        },
+        {
+          "symbol": "AGT",
+          "overall_score": 0.0031
+        },
+        {
+          "symbol": "GRIA4",
+          "overall_score": 0.003
+        },
+        {
+          "symbol": "LPAR1",
+          "overall_score": 0.0028
+        },
+        {
+          "symbol": "GHR",
+          "overall_score": 0.0027
+        },
+        {
+          "symbol": "TBXA2R",
+          "overall_score": 0.0026
+        },
+        {
+          "symbol": "CRHR1",
+          "overall_score": 0.0022
+        },
+        {
+          "symbol": "EDNRA",
+          "overall_score": 0.0022
+        },
+        {
+          "symbol": "P2RY1",
+          "overall_score": 0.0022
+        },
+        {
+          "symbol": "PTAFR",
+          "overall_score": 0.0022
+        },
+        {
+          "symbol": "PTH2",
+          "overall_score": 0.0022
+        },
+        {
+          "symbol": "SSTR1",
+          "overall_score": 0.0022
+        },
+        {
+          "symbol": "SSTR4",
+          "overall_score": 0.0022
+        },
+        {
+          "symbol": "UCN",
+          "overall_score": 0.0022
+        },
+        {
+          "symbol": "PTGER4",
+          "overall_score": 0.0018
+        },
+        {
+          "symbol": "CGA",
+          "overall_score": 0.0015
+        },
+        {
+          "symbol": "EDNRB",
+          "overall_score": 0.0015
+        },
+        {
+          "symbol": "GIP",
+          "overall_score": 0.0015
+        },
+        {
+          "symbol": "GRIK2",
+          "overall_score": 0.0015
+        },
+        {
+          "symbol": "GRIK5",
+          "overall_score": 0.0015
+        },
+        {
+          "symbol": "HCRT",
+          "overall_score": 0.0015
+        },
+        {
+          "symbol": "NMBR",
+          "overall_score": 0.0015
+        },
+        {
+          "symbol": "CHRNA9",
+          "overall_score": 0.0014
+        }
+      ]
+    },
+    "hsa04750": {
+      "id": "hsa04750",
+      "name": "Inflammatory mediator regulation of TRP channels",
+      "total_genes": 99,
+      "ad_target_count": 40,
+      "ad_target_coverage": 0.404,
+      "ad_targets": [
+        {
+          "symbol": "HRH1",
+          "overall_score": 0.5882
+        },
+        {
+          "symbol": "PRKCQ",
+          "overall_score": 0.49
+        },
+        {
+          "symbol": "TRPV1",
+          "overall_score": 0.2994
+        },
+        {
+          "symbol": "IL1R1",
+          "overall_score": 0.2756
+        },
+        {
+          "symbol": "IL1RAP",
+          "overall_score": 0.1006
+        },
+        {
+          "symbol": "NTRK1",
+          "overall_score": 0.0995
+        },
+        {
+          "symbol": "IL1B",
+          "overall_score": 0.0968
+        },
+        {
+          "symbol": "TRPV3",
+          "overall_score": 0.0596
+        },
+        {
+          "symbol": "NGF",
+          "overall_score": 0.0592
+        },
+        {
+          "symbol": "F2RL1",
+          "overall_score": 0.0511
+        },
+        {
+          "symbol": "ITPR3",
+          "overall_score": 0.0407
+        },
+        {
+          "symbol": "TRPA1",
+          "overall_score": 0.0253
+        },
+        {
+          "symbol": "TRPV4",
+          "overall_score": 0.0228
+        },
+        {
+          "symbol": "ASIC3",
+          "overall_score": 0.0203
+        },
+        {
+          "symbol": "PIK3CA",
+          "overall_score": 0.0148
+        },
+        {
+          "symbol": "ADCY1",
+          "overall_score": 0.0134
+        },
+        {
+          "symbol": "MAPK8",
+          "overall_score": 0.0132
+        },
+        {
+          "symbol": "SRC",
+          "overall_score": 0.0115
+        },
+        {
+          "symbol": "IGF1",
+          "overall_score": 0.0112
+        },
+        {
+          "symbol": "KNG1",
+          "overall_score": 0.0104
+        },
+        {
+          "symbol": "TRPM8",
+          "overall_score": 0.0096
+        },
+        {
+          "symbol": "MAP2K3",
+          "overall_score": 0.0093
+        },
+        {
+          "symbol": "BDKRB1",
+          "overall_score": 0.0089
+        },
+        {
+          "symbol": "ALOX12",
+          "overall_score": 0.0083
+        },
+        {
+          "symbol": "CALML5",
+          "overall_score": 0.0082
+        },
+        {
+          "symbol": "CAMK2G",
+          "overall_score": 0.0078
+        },
+        {
+          "symbol": "PLCG1",
+          "overall_score": 0.0074
+        },
+        {
+          "symbol": "PLA2G4A",
+          "overall_score": 0.0055
+        },
+        {
+          "symbol": "PLA2G4B",
+          "overall_score": 0.0052
+        },
+        {
+          "symbol": "CYP2J2",
+          "overall_score": 0.0051
+        },
+        {
+          "symbol": "MAPK9",
+          "overall_score": 0.0044
+        },
+        {
+          "symbol": "PRKCA",
+          "overall_score": 0.0044
+        },
+        {
+          "symbol": "HTR2A",
+          "overall_score": 0.0037
+        },
+        {
+          "symbol": "PIK3CD",
+          "overall_score": 0.0033
+        },
+        {
+          "symbol": "PIK3R1",
+          "overall_score": 0.0033
+        },
+        {
+          "symbol": "MAPK14",
+          "overall_score": 0.0026
+        },
+        {
+          "symbol": "PLA2G4D",
+          "overall_score": 0.0022
+        },
+        {
+          "symbol": "PLCB3",
+          "overall_score": 0.0018
+        },
+        {
+          "symbol": "PTGER4",
+          "overall_score": 0.0018
+        },
+        {
+          "symbol": "PLA2G6",
+          "overall_score": 0.0015
+        }
+      ]
+    },
+    "hsa04613": {
+      "id": "hsa04613",
+      "name": "Neutrophil extracellular trap formation",
+      "total_genes": 193,
+      "ad_target_count": 75,
+      "ad_target_coverage": 0.389,
+      "ad_targets": [
+        {
+          "symbol": "NCF4",
+          "overall_score": 0.2923
+        },
+        {
+          "symbol": "H3-7",
+          "overall_score": 0.1838
+        },
+        {
+          "symbol": "SYK",
+          "overall_score": 0.111
+        },
+        {
+          "symbol": "ITGB2",
+          "overall_score": 0.102
+        },
+        {
+          "symbol": "ITGAL",
+          "overall_score": 0.0837
+        },
+        {
+          "symbol": "SELP",
+          "overall_score": 0.0771
+        },
+        {
+          "symbol": "TLR2",
+          "overall_score": 0.0465
+        },
+        {
+          "symbol": "H4C1",
+          "overall_score": 0.0419
+        },
+        {
+          "symbol": "H4C11",
+          "overall_score": 0.0419
+        },
+        {
+          "symbol": "H4C12",
+          "overall_score": 0.0419
+        },
+        {
+          "symbol": "H4C13",
+          "overall_score": 0.0419
+        },
+        {
+          "symbol": "H4C14",
+          "overall_score": 0.0419
+        },
+        {
+          "symbol": "H4C15",
+          "overall_score": 0.0419
+        },
+        {
+          "symbol": "H4C16",
+          "overall_score": 0.0419
+        },
+        {
+          "symbol": "H4C2",
+          "overall_score": 0.0419
+        },
+        {
+          "symbol": "H4C3",
+          "overall_score": 0.0419
+        },
+        {
+          "symbol": "H4C4",
+          "overall_score": 0.0419
+        },
+        {
+          "symbol": "H4C5",
+          "overall_score": 0.0419
+        },
+        {
+          "symbol": "H4C6",
+          "overall_score": 0.0419
+        },
+        {
+          "symbol": "H4C8",
+          "overall_score": 0.0419
+        },
+        {
+          "symbol": "H4C9",
+          "overall_score": 0.0419
+        },
+        {
+          "symbol": "NCF1",
+          "overall_score": 0.0397
+        },
+        {
+          "symbol": "SELPLG",
+          "overall_score": 0.0377
+        },
+        {
+          "symbol": "HMGB1",
+          "overall_score": 0.0374
+        },
+        {
+          "symbol": "AGER",
+          "overall_score": 0.0312
+        },
+        {
+          "symbol": "TLR4",
+          "overall_score": 0.0265
+        },
+        {
+          "symbol": "NFKB1",
+          "overall_score": 0.0247
+        },
+        {
+          "symbol": "HDAC3",
+          "overall_score": 0.0234
+        },
+        {
+          "symbol": "AKT1",
+          "overall_score": 0.0205
+        },
+        {
+          "symbol": "CAMP",
+          "overall_score": 0.0204
+        },
+        {
+          "symbol": "HDAC6",
+          "overall_score": 0.0201
+        },
+        {
+          "symbol": "CASP1",
+          "overall_score": 0.018
+        },
+        {
+          "symbol": "GSDMD",
+          "overall_score": 0.0179
+        },
+        {
+          "symbol": "ITGAM",
+          "overall_score": 0.0177
+        },
+        {
+          "symbol": "MTOR",
+          "overall_score": 0.017
+        },
+        {
+          "symbol": "MPO",
+          "overall_score": 0.0168
+        },
+        {
+          "symbol": "PIK3CA",
+          "overall_score": 0.0148
+        },
+        {
+          "symbol": "AQP9",
+          "overall_score": 0.0121
+        },
+        {
+          "symbol": "CR1",
+          "overall_score": 0.0119
+        },
+        {
+          "symbol": "TLR8",
+          "overall_score": 0.0116
+        },
+        {
+          "symbol": "SRC",
+          "overall_score": 0.0115
+        },
+        {
+          "symbol": "CLEC7A",
+          "overall_score": 0.0109
+        },
+        {
+          "symbol": "FPR2",
+          "overall_score": 0.0107
+        },
+        {
+          "symbol": "MAPK3",
+          "overall_score": 0.0105
+        },
+        {
+          "symbol": "RELA",
+          "overall_score": 0.0104
+        },
+        {
+          "symbol": "H2AX",
+          "overall_score": 0.0096
+        },
+        {
+          "symbol": "FCGR2A",
+          "overall_score": 0.0095
+        },
+        {
+          "symbol": "C3",
+          "overall_score": 0.0092
+        },
+        {
+          "symbol": "FPR1",
+          "overall_score": 0.0083
+        },
+        {
+          "symbol": "CTSG",
+          "overall_score": 0.008
+        },
+        {
+          "symbol": "MAP2K1",
+          "overall_score": 0.008
+        },
+        {
+          "symbol": "HDAC1",
+          "overall_score": 0.0074
+        },
+        {
+          "symbol": "MAP2K2",
+          "overall_score": 0.0074
+        },
+        {
+          "symbol": "PLCG1",
+          "overall_score": 0.0074
+        },
+        {
+          "symbol": "MAPK1",
+          "overall_score": 0.0072
+        },
+        {
+          "symbol": "ELANE",
+          "overall_score": 0.0069
+        },
+        {
+          "symbol": "RAF1",
+          "overall_score": 0.0068
+        },
+        {
+          "symbol": "FCGR3B",
+          "overall_score": 0.0067
+        },
+        {
+          "symbol": "TLR7",
+          "overall_score": 0.006
+        },
+        {
+          "symbol": "C5AR1",
+          "overall_score": 0.0046
+        },
+        {
+          "symbol": "FCGR1A",
+          "overall_score": 0.0044
+        },
+        {
+          "symbol": "PRKCA",
+          "overall_score": 0.0044
+        },
+        {
+          "symbol": "C5",
+          "overall_score": 0.0043
+        },
+        {
+          "symbol": "H2AZ1",
+          "overall_score": 0.0037
+        },
+        {
+          "symbol": "H2AZ2",
+          "overall_score": 0.0037
+        },
+        {
+          "symbol": "PIK3CD",
+          "overall_score": 0.0033
+        },
+        {
+          "symbol": "PIK3R1",
+          "overall_score": 0.0033
+        },
+        {
+          "symbol": "MAPK14",
+          "overall_score": 0.0026
+        },
+        {
+          "symbol": "CYBA",
+          "overall_score": 0.0023
+        },
+        {
+          "symbol": "ACTB",
+          "overall_score": 0.0022
+        },
+        {
+          "symbol": "FCGR3A",
+          "overall_score": 0.0022
+        },
+        {
+          "symbol": "CYBB",
+          "overall_score": 0.0018
+        },
+        {
+          "symbol": "HDAC9",
+          "overall_score": 0.0018
+        },
+        {
+          "symbol": "PLCB3",
+          "overall_score": 0.0018
+        },
+        {
+          "symbol": "ITGA2B",
+          "overall_score": 0.0015
+        }
+      ]
+    }
+  }
+}

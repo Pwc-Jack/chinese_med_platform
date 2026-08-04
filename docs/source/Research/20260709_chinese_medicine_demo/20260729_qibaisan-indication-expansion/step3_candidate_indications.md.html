@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>step3_candidate_indications.md</title>
+<style>:root{--brand:#d04a02;--bg:#f5f4f2;--surface:#fff;--surface-2:#faf9f8;--border:#e8e6e3;
+  --border-strong:#d1cecb;--neutral-bg:#f0efed;--text:#2d2d2d;--text-2:#545454;--text-3:#8c8c8c;
+  --mono:"SF Mono","JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);line-height:1.6;
+  font-family:"Inter","PingFang TC","Microsoft JhengHei","Noto Sans TC",system-ui,sans-serif}
+header{background:var(--surface);border-bottom:1px solid var(--border);padding:14px 24px;
+  display:flex;align-items:center;gap:16px;flex-wrap:wrap;position:sticky;top:0;z-index:5}
+.tag{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--text-3)}
+h1.fname{margin:2px 0 0;font-size:17px;font-weight:650;word-break:break-all}
+.path{font-size:12px;color:var(--text-3);word-break:break-all;margin-top:3px}
+.spacer{margin-left:auto}
+a.btn,button.btn{display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:7px;
+  background:var(--brand);color:#fff;text-decoration:none;font-size:13px;font-weight:550;
+  white-space:nowrap;border:none;cursor:pointer;font-family:inherit}
+.seg{display:flex;border:1px solid var(--border-strong);border-radius:7px;overflow:hidden}
+.seg button{background:var(--surface);color:var(--text-2);border:none;padding:7px 14px;
+  font-size:13px;font-family:inherit;cursor:pointer}
+.seg button+button{border-left:1px solid var(--border)}
+.seg button.on{background:var(--brand);color:#fff}
+main{padding:28px 24px 64px;max-width:960px;margin:0 auto}
+.note{background:#fdf2e0;border:1px solid #f3d9a8;color:#8a5a00;border-radius:8px;
+  padding:11px 15px;font-size:13px;margin-bottom:18px}
+
+/* 原始碼檢視 */
+pre.raw{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:20px;
+  overflow-x:auto;font-size:12.5px;line-height:1.65;white-space:pre-wrap;word-break:break-word;
+  font-family:var(--mono)}
+
+/* 閱讀檢視（比照 app 的 .md-body） */
+.md-body{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:32px 36px}
+.md-body>:first-child{margin-top:0}
+.md-body h1{font-size:23px;margin:22px 0 10px}
+.md-body h2{font-size:18px;margin:22px 0 8px;padding-bottom:6px;border-bottom:1px solid var(--border)}
+.md-body h3{font-size:15.5px;margin:18px 0 6px}
+.md-body h4,.md-body h5,.md-body h6{font-size:14px;margin:14px 0 4px}
+.md-body p{margin:0 0 11px;color:var(--text-2)}
+.md-body ul,.md-body ol{margin:8px 0 12px;padding-left:24px;color:var(--text-2)}
+.md-body li{margin:4px 0}
+.md-body blockquote{border-left:3px solid var(--border-strong);margin:12px 0;padding:8px 16px;
+  color:var(--text-3);background:var(--surface-2);border-radius:0 8px 8px 0}
+.md-body hr{border:none;border-top:1px solid var(--border);margin:22px 0}
+.md-body a{color:var(--brand);text-decoration:underline}
+.md-body code{font-family:var(--mono);font-size:.88em;background:var(--neutral-bg);
+  padding:1px 5px;border-radius:4px}
+.md-body pre.code-block{background:#0f1729;color:#e6edf7;padding:14px 16px;border-radius:8px;
+  overflow:auto;font-family:var(--mono);font-size:12px;margin:12px 0;line-height:1.6}
+.md-body pre.code-block code{background:none;padding:0;color:inherit}
+.md-body .table-wrap{overflow-x:auto;margin:12px 0}
+.md-body table.tbl{width:100%;border-collapse:collapse;font-size:13px}
+.md-body table.tbl th,.md-body table.tbl td{border:1px solid var(--border);padding:7px 11px;
+  text-align:left;vertical-align:top}
+.md-body table.tbl th{background:var(--surface-2);font-weight:600;white-space:nowrap}
+.md-body table.tbl tr:nth-child(even) td{background:#fcfcfb}
+
+/* 兩種檢視切換 */
+body:not(.raw-mode) #raw{display:none}
+body.raw-mode #read{display:none}
+
+ul.files{list-style:none;padding:0;margin:0;background:var(--surface);
+  border:1px solid var(--border);border-radius:10px;overflow:hidden}
+ul.files li{border-bottom:1px solid var(--border)}
+ul.files li:last-child{border-bottom:none}
+ul.files a{display:flex;gap:12px;padding:11px 18px;text-decoration:none;color:var(--text);font-size:13.5px}
+ul.files a:hover{background:var(--bg)}
+ul.files .sz{margin-left:auto;color:var(--text-3);font-size:12px}</style>
+</head>
+<body>
+<header><div>
+      <div class="tag">來源檔案 · 12.0 KB</div>
+      <h1 class="fname">step3_candidate_indications.md</h1>
+      <div class="path">Research/20260709_chinese_medicine_demo/20260729_qibaisan-indication-expansion</div>
+    </div><div class="spacer"></div><div class="seg">
+      <button id="t-read" class="on" type="button">閱讀</button>
+      <button id="t-raw" type="button">原始碼</button>
+    </div><a class="btn" href="step3_candidate_indications.md" download>下載原始檔</a></header>
+<main>
+<div id="read" class="md-body"><hr><p>session_id: "20260729"<br>step: "3 — 候選適應症生成(執行完成)"<br>date: "2026-07-29"<br>status: "完成 — 含兩個必須在 Step 4 處理的結構性問題"<br>counts: {candidates: 3089, targets_queried: 299, pan_targets: 64, cancer_share: "27%"}</p><hr><h1>Step 3 — 候選適應症清單(靶點 → 疾病反查)</h1><blockquote><strong>執行依據</strong>: <a href="step3_plan.md.html" target="_blank" rel="noreferrer">step3_plan.md</a> · <strong>輸入</strong>: <a href="step2_target_space.md.html" target="_blank" rel="noreferrer">step2_target_space.md</a> 的 299 個人類 T1 靶點<br><strong>方法</strong>: UniProt REST → Ensembl 映射 → Open Targets GraphQL <code>associatedDiseases</code> → promiscuity 標記 → 疾病層級聚合<br><strong>腳本</strong>: <a href="scripts/fetch_indications.py.html" target="_blank" rel="noreferrer">scripts/fetch_indications.py</a> · <strong>產物</strong>: <a href="data/indications.json.html" target="_blank" rel="noreferrer">data/indications.json</a><br><strong>⚠️ 本步不做存活判定</strong> —— S1/S2/S3 是 Step 4 的職責。<strong>產物含大量雜訊,這是預期的。</strong></blockquote><hr><h2>一、執行結果總覽</h2>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>項目</th><th>數字</th></tr></thead><tbody><tr><td>UniProt → Ensembl 映射</td><td><strong>299 / 299 = 100%</strong>(零失敗)</td></tr><tr><td>Open Targets 反查成功</td><td>299 / 299</td></tr><tr><td><strong>候選適應症(去重疾病)</strong></td><td><strong>3,089</strong></td></tr><tr><td>泛靶點(雙軌判定)</td><td><strong>64 / 299 = 21%</strong></td></tr><tr><td>癌症類佔比(R9 檢查)</td><td><strong>27%</strong></td></tr><tr><td><code>driven_by_pan_compound</code> 旗標</td><td>441 / 3,089</td></tr></tbody></table></div>
+<h3>泛靶點雙軌判定實效</h3>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>軌</th><th>判準</th><th>命中</th></tr></thead><tbody><tr><td>track_A(校正後)</td><td>score ≥ 0.3 的關聯疾病數 &gt; 40</td><td><strong>58</strong></td></tr><tr><td>track_B(先驗名單)</td><td>13 個預設泛發炎節點</td><td><strong>6</strong>(AKT1, MAPK1, MAPK3, NFKB1, PTGS2, TP53)</td></tr></tbody></table></div>
+<blockquote><strong>M11 校正證明有效</strong>:校正後 64/299(21%)被判為泛靶點 —— 這是<strong>有鑑別力的比例</strong>。<br>若照 Step 0 原判準(總關聯數 &gt; 300),<strong>299 個靶點會全部被判泛靶點,候選歸零</strong> —— 見 <a href="step3_plan.md.html" target="_blank" rel="noreferrer">step3_plan.md §六</a> 的 M11 說明。<br><strong>track_B 接住了 A 軌漏掉的</strong>:PTGS2(COX-2)、NFKB1 等的高分關聯數未達 40,但先驗名單正確捕獲。雙軌設計兌現。<br>⚠️ 先驗名單 13 個中僅 6 個實際出現在池中 —— <strong>TNF / IL6 / IL1B / STAT3 / NOS2 / RELA / CASP3 並未被七白散化合物直接命中</strong>。這修正了一個隱含預期:母 session 的 cytokine 軸(TNF-α/IL-6)是<strong>細胞層級表現型讀出</strong>,不是分子靶點結合 —— 呼應 <a href="step2_target_space.md.html" target="_blank" rel="noreferrer">Step 2 §五</a>「表現型 vs 機制型 MoA」的資料層證據。</blockquote><hr><h2>二、✅ 內部效度檢查 —— 通過(3/3)</h2><p>config <code>internal_validity_check</code> 的三個對照適應症(母 session 已證有 MoA 理據)<strong>全部自行浮現</strong>:</p>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>對照適應症</th><th>排名</th><th>特異高分靶點</th><th>命中藥材數</th><th>最高分</th><th>證據性質</th></tr></thead><tbody><tr><td><strong>psoriasis 乾癬</strong></td><td><strong>73</strong> / 3,089</td><td>6</td><td>4</td><td>0.64</td><td>clinical_driven</td></tr><tr><td><strong>atopic eczema 異位性皮膚炎</strong></td><td><strong>149</strong> / 3,089</td><td>4</td><td>3</td><td>0.61</td><td>clinical_driven</td></tr><tr><td>psoriasis vulgaris</td><td>150</td><td>4</td><td>3</td><td>0.61</td><td>clinical_driven</td></tr><tr><td><strong>acne 痤瘡</strong></td><td><strong>389</strong> / 3,089</td><td>1</td><td><strong>5</strong></td><td>0.61</td><td>clinical_driven</td></tr></tbody></table></div>
+<p><strong>依 config 門檻:3/3 進入候選 → <code>pass</code> → 正常繼續。</strong></p><blockquote><strong>這個檢查的價值</strong>:反向流程(完全不預設疾病、從 35 個化合物的 306 個靶點出發)<strong>獨立重新發現了母 session 正向流程確認的三個適應症</strong>。方法論的內部一致性成立。<br><strong>但要誠實看排名</strong>:乾癬 73 名、痤瘡 389 名 —— <strong>它們不在前列</strong>。這不是方法失效(門檻是「進入 A/B 級」不是「排前 10」),但揭示了下一節的問題。</blockquote><hr><h2>三、🔴 問題一:排序被「傘狀泛稱」霸佔</h2><p>依 <code>n_specific_hi_target_hits</code> 排序的前 20 名:</p>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>排名</th><th>特異高分靶點</th><th>藥材數</th><th>疾病</th><th>問題</th></tr></thead><tbody><tr><td>1</td><td><strong>93</strong></td><td>6</td><td>neurodegenerative disease</td><td>⚠️ 傘狀泛稱</td></tr><tr><td>2</td><td>30</td><td>6</td><td>Alzheimer disease</td><td></td></tr><tr><td>3</td><td>30</td><td>6</td><td>Parkinson disease</td><td></td></tr><tr><td>4</td><td>29</td><td>7</td><td><strong>hereditary disease</strong></td><td>⚠️ 傘狀泛稱(且無意義)</td></tr><tr><td>5</td><td>25</td><td>7</td><td>type 2 diabetes mellitus</td><td></td></tr><tr><td>6</td><td>22</td><td>6</td><td><strong>neoplasm</strong></td><td>⚠️ 傘狀泛稱</td></tr><tr><td>7</td><td>20</td><td>6</td><td>major depressive disorder</td><td></td></tr><tr><td>8</td><td>19</td><td>5</td><td><strong>cancer</strong></td><td>⚠️ 傘狀泛稱</td></tr><tr><td>9</td><td>19</td><td>5</td><td>asthma</td><td></td></tr><tr><td>10</td><td>18</td><td>6</td><td><strong>cardiovascular disorder</strong></td><td>⚠️ 傘狀泛稱</td></tr><tr><td>13</td><td>18</td><td>5</td><td>COVID-19</td><td>⚠️ 見下</td></tr></tbody></table></div>
+<p><strong>兩個獨立的問題</strong>:</p><p><strong>(a) 傘狀泛稱(umbrella terms)</strong>:<code>neurodegenerative disease</code>、<code>cancer</code>、<code>neoplasm</code>、<code>hereditary disease</code>、<code>cardiovascular disorder</code> 不是可操作的適應症 —— 它們是<strong>疾病本體論(ontology)的上層節點</strong>,自然聚集最多靶點關聯。「七白散可治神經退化性疾病」是<strong>無法驗證也無法開發的陳述</strong>。<br>→ <strong>Step 4 須新增傘狀詞過濾</strong>(依 EFO 本體層級或黑名單)。</p><p><strong>(b) 靶點數多 ≠ 有理據</strong>:<code>neurodegenerative disease</code> 有 93 個特異高分靶點,是因為神經退化領域<strong>被研究得極廣</strong>,任何有數百個靶點的化合物集合都會命中。這是 <strong>R10 研究強度偏差的疾病端版本</strong> —— 我在 Step 2 只防了化合物端(<code>driven_by_pan_compound</code>),<strong>沒防疾病端</strong>。<br>→ <strong>Step 4 須新增疾病端偏差校正</strong>(如以該疾病的總靶點基數做正規化)。</p><blockquote><strong>誠實評估</strong>:<code>n_specific_hi_target_hits</code> 這個排序指標,我在 <a href="step3_plan.md.html" target="_blank" rel="noreferrer">step3_plan.md §4.2</a> 設計時認為「最抗偏差」。<strong>實測證明它抗了化合物端偏差,但完全沒抗疾病端偏差。</strong> 這是本步的設計缺陷,已記為 M16。</blockquote><hr><h2>四、🔴 問題二:癌症佔比 27% —— R9 檢查需判讀</h2><p><a href="step2_target_space.md.html" target="_blank" rel="noreferrer">Step 2 §九</a> 交接:「Step 3 若發現癌症類適應症大量湧現,代表 T2 攔截漏了」。</p><p><strong>實測:855 / 3,089 = 27% 為癌症類。</strong> 需要判斷這是攔截失敗還是真實訊號。</p><p><strong>判讀結論:不是 T2 攔截失敗,原因有三</strong></p><ol><li><strong>T2 已確實攔下</strong> —— <a href="data/targets.json.html" target="_blank" rel="noreferrer">data/targets.json</a> 中 909 筆細胞株(HepG2/A549/MCF7/HL-60)標記 <code>tier=T2</code>,<strong>未進入本步輸入</strong>。本步 299 個輸入全部是 <code>SINGLE PROTEIN</code> 人類蛋白。</li><li><strong>癌症在 Open Targets 本體中佔比本就極高</strong> —— 疾病本體裡癌症亞型數量龐大(各器官 × 各組織型),27% 接近該資料庫的基礎比率,非異常富集。</li><li><strong><code>somatic_mutation</code> datatype 貢獻 432 筆</strong> —— 這些關聯來自體細胞突變資料(癌症基因體學),與化合物活性無關,是 Open Targets 對「該基因在癌症中突變」的紀錄。</li></ol><blockquote><strong>但仍有一個真實風險必須標記</strong>:<code>skin basal cell carcinoma</code>、<code>skin squamous cell carcinoma</code>、<code>cutaneous melanoma</code> 出現在皮膚類候選前列(各 5 / 5 / 3 個特異高分靶點)。<br>⚠️ <strong>這些極可能由白芷的 Xanthotoxin / Bergapten 驅動 —— 而那兩個化合物是光敏物質,PUVA 療法的已知風險正是「增加皮膚癌風險」。</strong><br><strong>方向完全相反:它們是致癌風險,不是治療適應症。</strong> Step 4/5 必須反轉解讀。這是 <a href="step1_compound_pool.md.html" target="_blank" rel="noreferrer">Step 1 §二</a> 標記「Xanthotoxin 有光毒性」的具體兌現。</blockquote><hr><h2>五、皮膚類候選(與配方原用途最相關)</h2><p>211 筆皮膚類候選,前列:</p>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>特異高分靶點</th><th>藥材數</th><th>最高分</th><th>疾病</th><th>判讀</th></tr></thead><tbody><tr><td>13</td><td>4</td><td>0.58</td><td>duodenal ulcer</td><td>(誤歸皮膚類,實為消化道)</td></tr><tr><td><strong>6</strong></td><td><strong>4</strong></td><td><strong>0.64</strong></td><td><strong>psoriasis 乾癬</strong></td><td>✅ 對照組,已知</td></tr><tr><td>6</td><td>3</td><td>0.59</td><td>edema 水腫</td><td>🟡 值得看</td></tr><tr><td>5</td><td>5</td><td>0.39</td><td>skin basal cell carcinoma</td><td>⚠️ <strong>光毒性風險,非適應症</strong></td></tr><tr><td>5</td><td>5</td><td>0.39</td><td>skin squamous cell carcinoma</td><td>⚠️ <strong>同上</strong></td></tr><tr><td><strong>4</strong></td><td><strong>3</strong></td><td><strong>0.61</strong></td><td><strong>atopic eczema 異位性皮膚炎</strong></td><td>✅ 對照組,已知</td></tr><tr><td>3</td><td>5</td><td>0.54</td><td>cutaneous melanoma</td><td>⚠️ <strong>同上</strong></td></tr><tr><td>2</td><td>4</td><td>0.57</td><td>primary cutaneous T-cell lymphoma</td><td>⚠️ <strong>但 PUVA 確實用於治 CTCL —— 見下</strong></td></tr></tbody></table></div>
+<blockquote>🎯 <strong>一條值得深追的線索</strong>:<strong>primary cutaneous T-cell lymphoma(CTCL,皮膚 T 細胞淋巴瘤)</strong>。<br>PUVA(psoralen + UVA)<strong>是 CTCL 的標準治療之一</strong>,而白芷的 Xanthotoxin(methoxsalen)<strong>正是 PUVA 的光敏劑本體</strong>。<br>這與其他癌症候選<strong>性質不同</strong>:不是細胞毒性誤讀,而是<strong>有真實臨床先例的適應症</strong>。Step 5 應優先驗證。<br>⚠️ 但必須誠實:這條的「發現」成分有限 —— methoxsalen 治 CTCL 是既有藥物知識,反向鏈的貢獻是<strong>指出白芷含此成分</strong>,而非發現新用途。</blockquote><hr><h2>六、證據性質分布(M12)</h2>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>evidence_flavor</th><th>數量</th><th>意義</th></tr></thead><tbody><tr><td>clinical_driven</td><td>1,136</td><td>⚠️ 反映<strong>成藥性</strong>,可能是紅海</td></tr><tr><td><strong>genetic_driven</strong></td><td><strong>1,095</strong></td><td>🎯 <strong>致病證據較硬,白地價值高</strong></td></tr><tr><td>somatic_mutation</td><td>432</td><td>癌症基因體學,與化合物無關</td></tr><tr><td>genetic_literature</td><td>184</td><td></td></tr><tr><td>literature_driven</td><td>151</td><td>需 Step 5 文獻背書</td></tr><tr><td>animal_model</td><td>60</td><td></td></tr><tr><td>affected_pathway</td><td>31</td><td></td></tr></tbody></table></div>
+<blockquote><strong><code>clinical_driven</code> 佔 37%,證實了 <a href="step3_plan.md.html" target="_blank" rel="noreferrer">step3_plan.md 實測 4</a> 的擔憂</strong>:Open Targets 的高分關聯大量來自「該靶點已有藥做過臨床試驗」,不是「該靶點驅動疾病」。<br>這正是 mechanism-mapper 的紅線「databases rank by druggability, not mechanistic importance」與母 session <a href="../FINAL_ground_truth_reconstruction_report.md.html" target="_blank" rel="noreferrer">結案報告 §六-1</a> 的實測重現。<br><strong>對「潛能」問題的直接影響</strong>:使用者問的是「還能治什麼」(白地);<code>clinical_driven</code> 的高分項多半是<strong>已被開發的紅海</strong>。<strong>Step 4 應優先看 <code>genetic_driven</code>。</strong></blockquote><hr><h2>七、Step 4 存活判定預備</h2><p>以 config 凍結的存活條件粗篩(<strong>Step 4 才做正式判定</strong>):</p>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>條件</th><th>符合數</th></tr></thead><tbody><tr><td>S1 預備(≥1 特異靶點 score ≥ 0.3)</td><td>1,055</td></tr><tr><td>S3 預備(≥2 味藥材 且 ≥1 特異高分靶點)</td><td>843</td></tr><tr><td><code>driven_by_pan_compound</code>(僅 Quercetin/Resveratrol/Gallic acid 貢獻)</td><td>441</td></tr></tbody></table></div>
+<blockquote><strong>R1 觸發判定</strong>:config R1 定「Step 3 候選 &gt; 100 個」即觸發泛靶點淹沒風險 → <strong>3,089 遠超,R1 正式觸發</strong>。<br>config 的 R1 應對是「若仍 &gt;100,收緊 S1 閾值至 0.5 並記錄」。<strong>Step 4 執行時將照此收緊</strong>,並疊加本步發現的兩個新過濾(傘狀詞、疾病端偏差)。</blockquote><hr><h2>八、對 config 的修訂(依 R6 明文記錄)</h2>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>#</th><th>修訂</th><th>依據</th><th>性質</th></tr></thead><tbody><tr><td>M11</td><td>track_A 改「score≥0.3 關聯數 &gt; 40」</td><td>原判準會全殺(299/299 皆 &gt;300)</td><td><strong>指標校正</strong>(見 <a href="step3_plan.md.html" target="_blank" rel="noreferrer">step3_plan.md §六</a>)</td></tr><tr><td>M12</td><td>新增 <code>evidence_flavor</code></td><td>clinical 主導 = 成藥性偏差</td><td>新增誠實度</td></tr><tr><td>M13</td><td>新增 <code>driven_by_pan_compound</code></td><td>R10 化合物端偏差</td><td>新增更嚴限制</td></tr><tr><td>M14</td><td>癌症佔比檢查關卡</td><td>R9 驗證</td><td>新增檢查</td></tr><tr><td>M15</td><td>R4 解除(OT API 可用)</td><td>實測 299/299 成功</td><td>依實測下修風險</td></tr><tr><td><strong>M16</strong></td><td><strong>新增「傘狀泛稱過濾」+「疾病端偏差校正」</strong></td><td><strong>本步實測:排序被 umbrella terms 霸佔;<code>n_specific_hi_target_hits</code> 未防疾病端偏差(我的設計缺陷)</strong></td><td><strong>新增更嚴限制</strong></td></tr><tr><td><strong>M17</strong></td><td><strong>新增 R11「光毒性適應症反轉」</strong></td><td>皮膚癌候選極可能是 Xanthotoxin/Bergapten 光毒性<strong>風險</strong>而非適應症</td><td><strong>新增風險</strong></td></tr></tbody></table></div>
+<blockquote>七條全部收緊、校正或增加誠實度,<strong>無一放寬過濾標準</strong>。符合 R6。</blockquote><hr><h2>九、Step 4 交接:五個必須處理的事</h2><ol><li><strong>R1 已觸發(3,089 » 100)</strong> —— 照 config 收緊 S1 至 0.5,並疊加 M16 兩項新過濾。</li><li><strong>必須過濾傘狀泛稱</strong> —— <code>neurodegenerative disease</code> / <code>cancer</code> / <code>neoplasm</code> / <code>hereditary disease</code> / <code>cardiovascular disorder</code> 等本體上層節點不是適應症。</li><li><strong>必須做疾病端偏差校正</strong> —— 靶點數多可能只反映該疾病研究得廣(M16)。</li><li><strong>皮膚癌候選須反轉解讀</strong>(R11)—— Xanthotoxin/Bergapten 的光毒性<strong>風險</strong>,不是治療適應症。唯一例外是 <strong>CTCL</strong>(PUVA 有真實臨床先例)。</li><li><strong>優先看 <code>genetic_driven</code> 而非 <code>clinical_driven</code></strong> —— 後者偏向已開發的紅海,前者才接近使用者問的「白地潛能」。</li></ol><p><strong>已浮現值得深追的非傘狀線索</strong>(Step 4 驗證後交 Step 5):</p><ul><li><strong>CTCL</strong>(白芷 Xanthotoxin = PUVA 光敏劑,有臨床先例)</li><li><strong>edema 水腫</strong>(6 特異高分靶點 / 3 藥材)</li><li><strong>type 2 diabetes / obesity</strong>(25 / 17 特異高分靶點,7 味藥全命中 —— 但須先過傘狀詞與偏差校正)</li><li><strong>asthma</strong>(19 / 5 藥材;呼應 <a href="step1_compound_pool.md.html" target="_blank" rel="noreferrer">Step 1</a> 檢索到的細辛過敏性鼻炎/氣喘文獻,且 ALOX5 是氣喘標靶)</li></ul></div>
+<pre id="raw" class="raw">---
+session_id: &quot;20260729&quot;
+step: &quot;3 — 候選適應症生成(執行完成)&quot;
+date: &quot;2026-07-29&quot;
+status: &quot;完成 — 含兩個必須在 Step 4 處理的結構性問題&quot;
+counts: {candidates: 3089, targets_queried: 299, pan_targets: 64, cancer_share: &quot;27%&quot;}
+---
+
+# Step 3 — 候選適應症清單(靶點 → 疾病反查)
+
+&gt; **執行依據**: [step3_plan.md](step3_plan.md) · **輸入**: [step2_target_space.md](step2_target_space.md) 的 299 個人類 T1 靶點
+&gt; **方法**: UniProt REST → Ensembl 映射 → Open Targets GraphQL `associatedDiseases` → promiscuity 標記 → 疾病層級聚合
+&gt; **腳本**: [scripts/fetch_indications.py](scripts/fetch_indications.py) · **產物**: [data/indications.json](data/indications.json)
+&gt; **⚠️ 本步不做存活判定** —— S1/S2/S3 是 Step 4 的職責。**產物含大量雜訊,這是預期的。**
+
+---
+
+## 一、執行結果總覽
+
+| 項目 | 數字 |
+|---|---|
+| UniProt → Ensembl 映射 | **299 / 299 = 100%**(零失敗) |
+| Open Targets 反查成功 | 299 / 299 |
+| **候選適應症(去重疾病)** | **3,089** |
+| 泛靶點(雙軌判定) | **64 / 299 = 21%** |
+| 癌症類佔比(R9 檢查) | **27%** |
+| `driven_by_pan_compound` 旗標 | 441 / 3,089 |
+
+### 泛靶點雙軌判定實效
+
+| 軌 | 判準 | 命中 |
+|---|---|---|
+| track_A(校正後) | score ≥ 0.3 的關聯疾病數 &gt; 40 | **58** |
+| track_B(先驗名單) | 13 個預設泛發炎節點 | **6**(AKT1, MAPK1, MAPK3, NFKB1, PTGS2, TP53) |
+
+&gt; **M11 校正證明有效**:校正後 64/299(21%)被判為泛靶點 —— 這是**有鑑別力的比例**。
+&gt; 若照 Step 0 原判準(總關聯數 &gt; 300),**299 個靶點會全部被判泛靶點,候選歸零** —— 見 [step3_plan.md §六](step3_plan.md) 的 M11 說明。
+&gt; **track_B 接住了 A 軌漏掉的**:PTGS2(COX-2)、NFKB1 等的高分關聯數未達 40,但先驗名單正確捕獲。雙軌設計兌現。
+&gt; ⚠️ 先驗名單 13 個中僅 6 個實際出現在池中 —— **TNF / IL6 / IL1B / STAT3 / NOS2 / RELA / CASP3 並未被七白散化合物直接命中**。這修正了一個隱含預期:母 session 的 cytokine 軸(TNF-α/IL-6)是**細胞層級表現型讀出**,不是分子靶點結合 —— 呼應 [Step 2 §五](step2_target_space.md)「表現型 vs 機制型 MoA」的資料層證據。
+
+---
+
+## 二、✅ 內部效度檢查 —— 通過(3/3)
+
+config `internal_validity_check` 的三個對照適應症(母 session 已證有 MoA 理據)**全部自行浮現**:
+
+| 對照適應症 | 排名 | 特異高分靶點 | 命中藥材數 | 最高分 | 證據性質 |
+|---|---|---|---|---|---|
+| **psoriasis 乾癬** | **73** / 3,089 | 6 | 4 | 0.64 | clinical_driven |
+| **atopic eczema 異位性皮膚炎** | **149** / 3,089 | 4 | 3 | 0.61 | clinical_driven |
+| psoriasis vulgaris | 150 | 4 | 3 | 0.61 | clinical_driven |
+| **acne 痤瘡** | **389** / 3,089 | 1 | **5** | 0.61 | clinical_driven |
+
+**依 config 門檻:3/3 進入候選 → `pass` → 正常繼續。**
+
+&gt; **這個檢查的價值**:反向流程(完全不預設疾病、從 35 個化合物的 306 個靶點出發)**獨立重新發現了母 session 正向流程確認的三個適應症**。方法論的內部一致性成立。
+&gt; **但要誠實看排名**:乾癬 73 名、痤瘡 389 名 —— **它們不在前列**。這不是方法失效(門檻是「進入 A/B 級」不是「排前 10」),但揭示了下一節的問題。
+
+---
+
+## 三、🔴 問題一:排序被「傘狀泛稱」霸佔
+
+依 `n_specific_hi_target_hits` 排序的前 20 名:
+
+| 排名 | 特異高分靶點 | 藥材數 | 疾病 | 問題 |
+|---|---|---|---|---|
+| 1 | **93** | 6 | neurodegenerative disease | ⚠️ 傘狀泛稱 |
+| 2 | 30 | 6 | Alzheimer disease | |
+| 3 | 30 | 6 | Parkinson disease | |
+| 4 | 29 | 7 | **hereditary disease** | ⚠️ 傘狀泛稱(且無意義) |
+| 5 | 25 | 7 | type 2 diabetes mellitus | |
+| 6 | 22 | 6 | **neoplasm** | ⚠️ 傘狀泛稱 |
+| 7 | 20 | 6 | major depressive disorder | |
+| 8 | 19 | 5 | **cancer** | ⚠️ 傘狀泛稱 |
+| 9 | 19 | 5 | asthma | |
+| 10 | 18 | 6 | **cardiovascular disorder** | ⚠️ 傘狀泛稱 |
+| 13 | 18 | 5 | COVID-19 | ⚠️ 見下 |
+
+**兩個獨立的問題**:
+
+**(a) 傘狀泛稱(umbrella terms)**:`neurodegenerative disease`、`cancer`、`neoplasm`、`hereditary disease`、`cardiovascular disorder` 不是可操作的適應症 —— 它們是**疾病本體論(ontology)的上層節點**,自然聚集最多靶點關聯。「七白散可治神經退化性疾病」是**無法驗證也無法開發的陳述**。
+→ **Step 4 須新增傘狀詞過濾**(依 EFO 本體層級或黑名單)。
+
+**(b) 靶點數多 ≠ 有理據**:`neurodegenerative disease` 有 93 個特異高分靶點,是因為神經退化領域**被研究得極廣**,任何有數百個靶點的化合物集合都會命中。這是 **R10 研究強度偏差的疾病端版本** —— 我在 Step 2 只防了化合物端(`driven_by_pan_compound`),**沒防疾病端**。
+→ **Step 4 須新增疾病端偏差校正**(如以該疾病的總靶點基數做正規化)。
+
+&gt; **誠實評估**:`n_specific_hi_target_hits` 這個排序指標,我在 [step3_plan.md §4.2](step3_plan.md) 設計時認為「最抗偏差」。**實測證明它抗了化合物端偏差,但完全沒抗疾病端偏差。** 這是本步的設計缺陷,已記為 M16。
+
+---
+
+## 四、🔴 問題二:癌症佔比 27% —— R9 檢查需判讀
+
+[Step 2 §九](step2_target_space.md) 交接:「Step 3 若發現癌症類適應症大量湧現,代表 T2 攔截漏了」。
+
+**實測:855 / 3,089 = 27% 為癌症類。** 需要判斷這是攔截失敗還是真實訊號。
+
+**判讀結論:不是 T2 攔截失敗,原因有三**
+
+1. **T2 已確實攔下** —— [data/targets.json](data/targets.json) 中 909 筆細胞株(HepG2/A549/MCF7/HL-60)標記 `tier=T2`,**未進入本步輸入**。本步 299 個輸入全部是 `SINGLE PROTEIN` 人類蛋白。
+2. **癌症在 Open Targets 本體中佔比本就極高** —— 疾病本體裡癌症亞型數量龐大(各器官 × 各組織型),27% 接近該資料庫的基礎比率,非異常富集。
+3. **`somatic_mutation` datatype 貢獻 432 筆** —— 這些關聯來自體細胞突變資料(癌症基因體學),與化合物活性無關,是 Open Targets 對「該基因在癌症中突變」的紀錄。
+
+&gt; **但仍有一個真實風險必須標記**:`skin basal cell carcinoma`、`skin squamous cell carcinoma`、`cutaneous melanoma` 出現在皮膚類候選前列(各 5 / 5 / 3 個特異高分靶點)。
+&gt; ⚠️ **這些極可能由白芷的 Xanthotoxin / Bergapten 驅動 —— 而那兩個化合物是光敏物質,PUVA 療法的已知風險正是「增加皮膚癌風險」。**
+&gt; **方向完全相反:它們是致癌風險,不是治療適應症。** Step 4/5 必須反轉解讀。這是 [Step 1 §二](step1_compound_pool.md) 標記「Xanthotoxin 有光毒性」的具體兌現。
+
+---
+
+## 五、皮膚類候選(與配方原用途最相關)
+
+211 筆皮膚類候選,前列:
+
+| 特異高分靶點 | 藥材數 | 最高分 | 疾病 | 判讀 |
+|---|---|---|---|---|
+| 13 | 4 | 0.58 | duodenal ulcer | (誤歸皮膚類,實為消化道) |
+| **6** | **4** | **0.64** | **psoriasis 乾癬** | ✅ 對照組,已知 |
+| 6 | 3 | 0.59 | edema 水腫 | 🟡 值得看 |
+| 5 | 5 | 0.39 | skin basal cell carcinoma | ⚠️ **光毒性風險,非適應症** |
+| 5 | 5 | 0.39 | skin squamous cell carcinoma | ⚠️ **同上** |
+| **4** | **3** | **0.61** | **atopic eczema 異位性皮膚炎** | ✅ 對照組,已知 |
+| 3 | 5 | 0.54 | cutaneous melanoma | ⚠️ **同上** |
+| 2 | 4 | 0.57 | primary cutaneous T-cell lymphoma | ⚠️ **但 PUVA 確實用於治 CTCL —— 見下** |
+
+&gt; 🎯 **一條值得深追的線索**:**primary cutaneous T-cell lymphoma(CTCL,皮膚 T 細胞淋巴瘤)**。
+&gt; PUVA(psoralen + UVA)**是 CTCL 的標準治療之一**,而白芷的 Xanthotoxin(methoxsalen)**正是 PUVA 的光敏劑本體**。
+&gt; 這與其他癌症候選**性質不同**:不是細胞毒性誤讀,而是**有真實臨床先例的適應症**。Step 5 應優先驗證。
+&gt; ⚠️ 但必須誠實:這條的「發現」成分有限 —— methoxsalen 治 CTCL 是既有藥物知識,反向鏈的貢獻是**指出白芷含此成分**,而非發現新用途。
+
+---
+
+## 六、證據性質分布(M12)
+
+| evidence_flavor | 數量 | 意義 |
+|---|---|---|
+| clinical_driven | 1,136 | ⚠️ 反映**成藥性**,可能是紅海 |
+| **genetic_driven** | **1,095** | 🎯 **致病證據較硬,白地價值高** |
+| somatic_mutation | 432 | 癌症基因體學,與化合物無關 |
+| genetic_literature | 184 | |
+| literature_driven | 151 | 需 Step 5 文獻背書 |
+| animal_model | 60 | |
+| affected_pathway | 31 | |
+
+&gt; **`clinical_driven` 佔 37%,證實了 [step3_plan.md 實測 4](step3_plan.md) 的擔憂**:Open Targets 的高分關聯大量來自「該靶點已有藥做過臨床試驗」,不是「該靶點驅動疾病」。
+&gt; 這正是 [mechanism-mapper](../../.claude/skills/mechanism-mapper/SKILL.md) 的紅線「databases rank by druggability, not mechanistic importance」與母 session [結案報告 §六-1](../FINAL_ground_truth_reconstruction_report.md) 的實測重現。
+&gt; **對「潛能」問題的直接影響**:使用者問的是「還能治什麼」(白地);`clinical_driven` 的高分項多半是**已被開發的紅海**。**Step 4 應優先看 `genetic_driven`。**
+
+---
+
+## 七、Step 4 存活判定預備
+
+以 config 凍結的存活條件粗篩(**Step 4 才做正式判定**):
+
+| 條件 | 符合數 |
+|---|---|
+| S1 預備(≥1 特異靶點 score ≥ 0.3) | 1,055 |
+| S3 預備(≥2 味藥材 且 ≥1 特異高分靶點) | 843 |
+| `driven_by_pan_compound`(僅 Quercetin/Resveratrol/Gallic acid 貢獻) | 441 |
+
+&gt; **R1 觸發判定**:config R1 定「Step 3 候選 &gt; 100 個」即觸發泛靶點淹沒風險 → **3,089 遠超,R1 正式觸發**。
+&gt; config 的 R1 應對是「若仍 &gt;100,收緊 S1 閾值至 0.5 並記錄」。**Step 4 執行時將照此收緊**,並疊加本步發現的兩個新過濾(傘狀詞、疾病端偏差)。
+
+---
+
+## 八、對 config 的修訂(依 R6 明文記錄)
+
+| # | 修訂 | 依據 | 性質 |
+|---|---|---|---|
+| M11 | track_A 改「score≥0.3 關聯數 &gt; 40」 | 原判準會全殺(299/299 皆 &gt;300) | **指標校正**(見 [step3_plan.md §六](step3_plan.md)) |
+| M12 | 新增 `evidence_flavor` | clinical 主導 = 成藥性偏差 | 新增誠實度 |
+| M13 | 新增 `driven_by_pan_compound` | R10 化合物端偏差 | 新增更嚴限制 |
+| M14 | 癌症佔比檢查關卡 | R9 驗證 | 新增檢查 |
+| M15 | R4 解除(OT API 可用) | 實測 299/299 成功 | 依實測下修風險 |
+| **M16** | **新增「傘狀泛稱過濾」+「疾病端偏差校正」** | **本步實測:排序被 umbrella terms 霸佔;`n_specific_hi_target_hits` 未防疾病端偏差(我的設計缺陷)** | **新增更嚴限制** |
+| **M17** | **新增 R11「光毒性適應症反轉」** | 皮膚癌候選極可能是 Xanthotoxin/Bergapten 光毒性**風險**而非適應症 | **新增風險** |
+
+&gt; 七條全部收緊、校正或增加誠實度,**無一放寬過濾標準**。符合 R6。
+
+---
+
+## 九、Step 4 交接:五個必須處理的事
+
+1. **R1 已觸發(3,089 » 100)** —— 照 config 收緊 S1 至 0.5,並疊加 M16 兩項新過濾。
+2. **必須過濾傘狀泛稱** —— `neurodegenerative disease` / `cancer` / `neoplasm` / `hereditary disease` / `cardiovascular disorder` 等本體上層節點不是適應症。
+3. **必須做疾病端偏差校正** —— 靶點數多可能只反映該疾病研究得廣(M16)。
+4. **皮膚癌候選須反轉解讀**(R11)—— Xanthotoxin/Bergapten 的光毒性**風險**,不是治療適應症。唯一例外是 **CTCL**(PUVA 有真實臨床先例)。
+5. **優先看 `genetic_driven` 而非 `clinical_driven`** —— 後者偏向已開發的紅海,前者才接近使用者問的「白地潛能」。
+
+**已浮現值得深追的非傘狀線索**(Step 4 驗證後交 Step 5):
+- **CTCL**(白芷 Xanthotoxin = PUVA 光敏劑,有臨床先例)
+- **edema 水腫**(6 特異高分靶點 / 3 藥材)
+- **type 2 diabetes / obesity**(25 / 17 特異高分靶點,7 味藥全命中 —— 但須先過傘狀詞與偏差校正)
+- **asthma**(19 / 5 藥材;呼應 [Step 1](step1_compound_pool.md) 檢索到的細辛過敏性鼻炎/氣喘文獻,且 ALOX5 是氣喘標靶)
+</pre></main>
+<script>(function(){
+  var b=document.body, r=document.getElementById('t-raw'), d=document.getElementById('t-read');
+  if(!r||!d) return;
+  function set(raw){ b.classList.toggle('raw-mode',raw); r.classList.toggle('on',raw); d.classList.toggle('on',!raw); }
+  r.onclick=function(){set(true)}; d.onclick=function(){set(false)};
+})();</script>
+</body>
+</html>

@@ -1,0 +1,395 @@
+{
+ "nodes": [
+  {
+   "id": "title",
+   "type": "text",
+   "text": "# 異位性皮膚炎 Pathway Landscape\n四大軸 → 靶點(色:🔴紅海 🟠新興 🟢白地) → 代表藥物\n綜合分見 step6_pathway_ranking.md",
+   "x": -200,
+   "y": -400,
+   "width": 700,
+   "height": 120,
+   "color": "6"
+  },
+  {
+   "id": "axis-0",
+   "type": "group",
+   "x": 0,
+   "y": 0,
+   "width": 620,
+   "height": 1440,
+   "label": "免疫/發炎軸 Th2 (Immune)"
+  },
+  {
+   "id": "t-0-IL13",
+   "type": "text",
+   "text": "**IL13** (綜合 0.673)\nD1因果 0.753 | AD ph4",
+   "x": 30,
+   "y": 60,
+   "width": 250,
+   "height": 90,
+   "color": "1"
+  },
+  {
+   "id": "d-0-IL13",
+   "type": "text",
+   "text": "Dupilumab/Tralokinumab/Lebrikizumab",
+   "x": 330,
+   "y": 60,
+   "width": 250,
+   "height": 70,
+   "color": "5"
+  },
+  {
+   "id": "t-0-IL4R",
+   "type": "text",
+   "text": "**IL4R** (綜合 0.359)\nD1因果 0.08 | AD ph4",
+   "x": 30,
+   "y": 210,
+   "width": 250,
+   "height": 90,
+   "color": "1"
+  },
+  {
+   "id": "d-0-IL4R",
+   "type": "text",
+   "text": "Dupilumab",
+   "x": 330,
+   "y": 210,
+   "width": 250,
+   "height": 70,
+   "color": "5"
+  },
+  {
+   "id": "t-0-JAK1",
+   "type": "text",
+   "text": "**JAK1** (綜合 0.422)\nD1因果 0.009 | AD ph4",
+   "x": 30,
+   "y": 360,
+   "width": 250,
+   "height": 90,
+   "color": "1"
+  },
+  {
+   "id": "d-0-JAK1",
+   "type": "text",
+   "text": "Upadacitinib/Abrocitinib",
+   "x": 330,
+   "y": 360,
+   "width": 250,
+   "height": 70,
+   "color": "5"
+  },
+  {
+   "id": "t-0-JAK2",
+   "type": "text",
+   "text": "**JAK2** (綜合 0.399)\nD1因果 0.028 | AD ph4",
+   "x": 30,
+   "y": 510,
+   "width": 250,
+   "height": 90,
+   "color": "1"
+  },
+  {
+   "id": "d-0-JAK2",
+   "type": "text",
+   "text": "Baricitinib",
+   "x": 330,
+   "y": 510,
+   "width": 250,
+   "height": 70,
+   "color": "5"
+  },
+  {
+   "id": "t-0-TYK2",
+   "type": "text",
+   "text": "**TYK2** (綜合 0.442)\nD1因果 0.019 | AD ph3",
+   "x": 30,
+   "y": 660,
+   "width": 250,
+   "height": 90,
+   "color": "1"
+  },
+  {
+   "id": "d-0-TYK2",
+   "type": "text",
+   "text": "(ph3)",
+   "x": 330,
+   "y": 660,
+   "width": 250,
+   "height": 70,
+   "color": "5"
+  },
+  {
+   "id": "t-0-IL2",
+   "type": "text",
+   "text": "**IL2** (綜合 0.709)\nD1因果 0.44 | AD ph0",
+   "x": 30,
+   "y": 810,
+   "width": 250,
+   "height": 90,
+   "color": "4"
+  },
+  {
+   "id": "t-0-IL6R",
+   "type": "text",
+   "text": "**IL6R** (綜合 0.709)\nD1因果 0.665 | AD ph0",
+   "x": 30,
+   "y": 960,
+   "width": 250,
+   "height": 90,
+   "color": "4"
+  },
+  {
+   "id": "t-0-IL7R",
+   "type": "text",
+   "text": "**IL7R** (綜合 0.673)\nD1因果 0.71 | AD ph0",
+   "x": 30,
+   "y": 1110,
+   "width": 250,
+   "height": 90,
+   "color": "4"
+  },
+  {
+   "id": "t-0-IL22",
+   "type": "text",
+   "text": "**IL22** (綜合 0.647)\nD1因果 0.567 | AD ph2",
+   "x": 30,
+   "y": 1260,
+   "width": 250,
+   "height": 90,
+   "color": "2"
+  },
+  {
+   "id": "axis-1",
+   "type": "group",
+   "x": 700,
+   "y": 0,
+   "width": 620,
+   "height": 690,
+   "label": "癢覺/神經軸 (Pruritus)"
+  },
+  {
+   "id": "t-1-IL31RA",
+   "type": "text",
+   "text": "**IL31RA** (綜合 0.258)\nD1因果 0.0 | AD ph4",
+   "x": 730,
+   "y": 60,
+   "width": 250,
+   "height": 90,
+   "color": "1"
+  },
+  {
+   "id": "d-1-IL31RA",
+   "type": "text",
+   "text": "Nemolizumab",
+   "x": 1030,
+   "y": 60,
+   "width": 250,
+   "height": 70,
+   "color": "5"
+  },
+  {
+   "id": "t-1-HRH1",
+   "type": "text",
+   "text": "**HRH1** (綜合 0.265)\nD1因果 0.0 | AD ph4",
+   "x": 730,
+   "y": 210,
+   "width": 250,
+   "height": 90,
+   "color": "1"
+  },
+  {
+   "id": "d-1-HRH1",
+   "type": "text",
+   "text": "抗組織胺",
+   "x": 1030,
+   "y": 210,
+   "width": 250,
+   "height": 70,
+   "color": "5"
+  },
+  {
+   "id": "t-1-TRPV1",
+   "type": "text",
+   "text": "**TRPV1** (綜合 0.488)\nD1因果 0.0 | AD ph0",
+   "x": 730,
+   "y": 360,
+   "width": 250,
+   "height": 90,
+   "color": "4"
+  },
+  {
+   "id": "t-1-TACR1",
+   "type": "text",
+   "text": "**TACR1** (綜合 0.338)\nD1因果 0.009 | AD ph3",
+   "x": 730,
+   "y": 510,
+   "width": 250,
+   "height": 90,
+   "color": "1"
+  },
+  {
+   "id": "axis-2",
+   "type": "group",
+   "x": 1400,
+   "y": 0,
+   "width": 620,
+   "height": 390,
+   "label": "屏障軸 (Barrier)"
+  },
+  {
+   "id": "t-2-FLG",
+   "type": "text",
+   "text": "**FLG** (綜合 0.684)\nD1因果 0.741 | AD ph0",
+   "x": 1430,
+   "y": 60,
+   "width": 250,
+   "height": 90,
+   "color": "6"
+  },
+  {
+   "id": "d-2-FLG",
+   "type": "text",
+   "text": "(無藥-emollient only)",
+   "x": 1730,
+   "y": 60,
+   "width": 250,
+   "height": 70,
+   "color": "5"
+  },
+  {
+   "id": "t-2-DSC1",
+   "type": "text",
+   "text": "**DSC1** (綜合 0.49)\nD1因果 0.359 | AD ph0",
+   "x": 1430,
+   "y": 210,
+   "width": 250,
+   "height": 90,
+   "color": "4"
+  },
+  {
+   "id": "axis-3",
+   "type": "group",
+   "x": 2100,
+   "y": 0,
+   "width": 620,
+   "height": 690,
+   "label": "警報素/先天免疫軸 (Alarmin/Innate)"
+  },
+  {
+   "id": "t-3-IL1RL1",
+   "type": "text",
+   "text": "**IL1RL1** (綜合 0.475)\nD1因果 0.607 | AD ph3",
+   "x": 2130,
+   "y": 60,
+   "width": 250,
+   "height": 90,
+   "color": "1"
+  },
+  {
+   "id": "d-3-IL1RL1",
+   "type": "text",
+   "text": "Astegolimab(ph3)",
+   "x": 2430,
+   "y": 60,
+   "width": 250,
+   "height": 70,
+   "color": "5"
+  },
+  {
+   "id": "t-3-IL18R1",
+   "type": "text",
+   "text": "**IL18R1** (綜合 0.592)\nD1因果 0.659 | AD ph0",
+   "x": 2130,
+   "y": 210,
+   "width": 250,
+   "height": 90,
+   "color": "4"
+  },
+  {
+   "id": "t-3-TLR1",
+   "type": "text",
+   "text": "**TLR1** (綜合 0.583)\nD1因果 0.426 | AD ph0",
+   "x": 2130,
+   "y": 360,
+   "width": 250,
+   "height": 90,
+   "color": "4"
+  },
+  {
+   "id": "t-3-NLRP10",
+   "type": "text",
+   "text": "**NLRP10** (綜合 0.548)\nD1因果 0.571 | AD ph0",
+   "x": 2130,
+   "y": 510,
+   "width": 250,
+   "height": 90,
+   "color": "4"
+  }
+ ],
+ "edges": [
+  {
+   "id": "e-0-IL13",
+   "fromNode": "t-0-IL13",
+   "toNode": "d-0-IL13",
+   "fromSide": "right",
+   "toSide": "left"
+  },
+  {
+   "id": "e-0-IL4R",
+   "fromNode": "t-0-IL4R",
+   "toNode": "d-0-IL4R",
+   "fromSide": "right",
+   "toSide": "left"
+  },
+  {
+   "id": "e-0-JAK1",
+   "fromNode": "t-0-JAK1",
+   "toNode": "d-0-JAK1",
+   "fromSide": "right",
+   "toSide": "left"
+  },
+  {
+   "id": "e-0-JAK2",
+   "fromNode": "t-0-JAK2",
+   "toNode": "d-0-JAK2",
+   "fromSide": "right",
+   "toSide": "left"
+  },
+  {
+   "id": "e-0-TYK2",
+   "fromNode": "t-0-TYK2",
+   "toNode": "d-0-TYK2",
+   "fromSide": "right",
+   "toSide": "left"
+  },
+  {
+   "id": "e-1-IL31RA",
+   "fromNode": "t-1-IL31RA",
+   "toNode": "d-1-IL31RA",
+   "fromSide": "right",
+   "toSide": "left"
+  },
+  {
+   "id": "e-1-HRH1",
+   "fromNode": "t-1-HRH1",
+   "toNode": "d-1-HRH1",
+   "fromSide": "right",
+   "toSide": "left"
+  },
+  {
+   "id": "e-2-FLG",
+   "fromNode": "t-2-FLG",
+   "toNode": "d-2-FLG",
+   "fromSide": "right",
+   "toSide": "left"
+  },
+  {
+   "id": "e-3-IL1RL1",
+   "fromNode": "t-3-IL1RL1",
+   "toNode": "d-3-IL1RL1",
+   "fromSide": "right",
+   "toSide": "left"
+  }
+ ]
+}

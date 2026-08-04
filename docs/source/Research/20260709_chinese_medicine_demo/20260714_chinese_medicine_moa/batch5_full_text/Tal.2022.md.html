@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tal.2022.md</title>
+<style>:root{--brand:#d04a02;--bg:#f5f4f2;--surface:#fff;--surface-2:#faf9f8;--border:#e8e6e3;
+  --border-strong:#d1cecb;--neutral-bg:#f0efed;--text:#2d2d2d;--text-2:#545454;--text-3:#8c8c8c;
+  --mono:"SF Mono","JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);line-height:1.6;
+  font-family:"Inter","PingFang TC","Microsoft JhengHei","Noto Sans TC",system-ui,sans-serif}
+header{background:var(--surface);border-bottom:1px solid var(--border);padding:14px 24px;
+  display:flex;align-items:center;gap:16px;flex-wrap:wrap;position:sticky;top:0;z-index:5}
+.tag{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--text-3)}
+h1.fname{margin:2px 0 0;font-size:17px;font-weight:650;word-break:break-all}
+.path{font-size:12px;color:var(--text-3);word-break:break-all;margin-top:3px}
+.spacer{margin-left:auto}
+a.btn,button.btn{display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:7px;
+  background:var(--brand);color:#fff;text-decoration:none;font-size:13px;font-weight:550;
+  white-space:nowrap;border:none;cursor:pointer;font-family:inherit}
+.seg{display:flex;border:1px solid var(--border-strong);border-radius:7px;overflow:hidden}
+.seg button{background:var(--surface);color:var(--text-2);border:none;padding:7px 14px;
+  font-size:13px;font-family:inherit;cursor:pointer}
+.seg button+button{border-left:1px solid var(--border)}
+.seg button.on{background:var(--brand);color:#fff}
+main{padding:28px 24px 64px;max-width:960px;margin:0 auto}
+.note{background:#fdf2e0;border:1px solid #f3d9a8;color:#8a5a00;border-radius:8px;
+  padding:11px 15px;font-size:13px;margin-bottom:18px}
+
+/* 原始碼檢視 */
+pre.raw{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:20px;
+  overflow-x:auto;font-size:12.5px;line-height:1.65;white-space:pre-wrap;word-break:break-word;
+  font-family:var(--mono)}
+
+/* 閱讀檢視（比照 app 的 .md-body） */
+.md-body{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:32px 36px}
+.md-body>:first-child{margin-top:0}
+.md-body h1{font-size:23px;margin:22px 0 10px}
+.md-body h2{font-size:18px;margin:22px 0 8px;padding-bottom:6px;border-bottom:1px solid var(--border)}
+.md-body h3{font-size:15.5px;margin:18px 0 6px}
+.md-body h4,.md-body h5,.md-body h6{font-size:14px;margin:14px 0 4px}
+.md-body p{margin:0 0 11px;color:var(--text-2)}
+.md-body ul,.md-body ol{margin:8px 0 12px;padding-left:24px;color:var(--text-2)}
+.md-body li{margin:4px 0}
+.md-body blockquote{border-left:3px solid var(--border-strong);margin:12px 0;padding:8px 16px;
+  color:var(--text-3);background:var(--surface-2);border-radius:0 8px 8px 0}
+.md-body hr{border:none;border-top:1px solid var(--border);margin:22px 0}
+.md-body a{color:var(--brand);text-decoration:underline}
+.md-body code{font-family:var(--mono);font-size:.88em;background:var(--neutral-bg);
+  padding:1px 5px;border-radius:4px}
+.md-body pre.code-block{background:#0f1729;color:#e6edf7;padding:14px 16px;border-radius:8px;
+  overflow:auto;font-family:var(--mono);font-size:12px;margin:12px 0;line-height:1.6}
+.md-body pre.code-block code{background:none;padding:0;color:inherit}
+.md-body .table-wrap{overflow-x:auto;margin:12px 0}
+.md-body table.tbl{width:100%;border-collapse:collapse;font-size:13px}
+.md-body table.tbl th,.md-body table.tbl td{border:1px solid var(--border);padding:7px 11px;
+  text-align:left;vertical-align:top}
+.md-body table.tbl th{background:var(--surface-2);font-weight:600;white-space:nowrap}
+.md-body table.tbl tr:nth-child(even) td{background:#fcfcfb}
+
+/* 兩種檢視切換 */
+body:not(.raw-mode) #raw{display:none}
+body.raw-mode #read{display:none}
+
+ul.files{list-style:none;padding:0;margin:0;background:var(--surface);
+  border:1px solid var(--border);border-radius:10px;overflow:hidden}
+ul.files li{border-bottom:1px solid var(--border)}
+ul.files li:last-child{border-bottom:none}
+ul.files a{display:flex;gap:12px;padding:11px 18px;text-decoration:none;color:var(--text);font-size:13.5px}
+ul.files a:hover{background:var(--bg)}
+ul.files .sz{margin-left:auto;color:var(--text-3);font-size:12px}</style>
+</head>
+<body>
+<header><div>
+      <div class="tag">來源檔案 · 3.9 KB</div>
+      <h1 class="fname">Tal.2022.md</h1>
+      <div class="path">Research/20260709_chinese_medicine_demo/20260714_chinese_medicine_moa/batch5_full_text</div>
+    </div><div class="spacer"></div><div class="seg">
+      <button id="t-read" class="on" type="button">閱讀</button>
+      <button id="t-raw" type="button">原始碼</button>
+    </div><a class="btn" href="Tal.2022.md" download>下載原始檔</a></header>
+<main>
+<div id="read" class="md-body"><hr><p>citation_key: "Tal.2022"<br>title: "Anti-Inflammatory Lignans from the Roots of Asarum heterotropoides var. mandshuricum and Their Mechanism of Action"<br>authors: "Thanh Le T; Tuan Ha M; Han KH; Kim YB; Ah Kim J; Sun Min B"<br>year: 2022<br>doi: "10.1002/cbdv.202100986"<br>source: "PubMed (paywalled publisher; not in PubMed Central)"<br>access_level: "abstract-only"<br>retrieved_date: "2026-07-14"</p><hr><h1>Anti-Inflammatory Lignans from the Roots of Asarum heterotropoides var. mandshuricum and Their Mechanism of Action</h1><p><strong>Journal</strong>: Chemistry &amp; Biodiversity, 2022 Jun;19(6):e202100986. Epub 2022 May 24.<br><strong>PMID</strong>: 35502747<br><strong>Author affiliations</strong>: College of Pharmacy, Drug Research and Development Center, Daegu Catholic University, Gyeongbuk, Republic of Korea; Korea Institute of Toxicology, Daejeon, Republic of Korea; College of Pharmacy, Research Institute of Pharmaceutical Sciences, Kyungpook National University, Daegu, Republic of Korea.</p><h2>Access status</h2><p>Full text could not be retrieved. Attempted access routes, in order:</p><ol><li><code>https://doi.org/10.1002/cbdv.202100986</code> → redirected to Wiley Online Library (<code>onlinelibrary.wiley.com</code>) → HTTP 402 Payment Required.</li><li>PubMed Central lookup via NCBI ID Converter (PMID 35502747) → error: "Identifier not found in PMC" (article is not deposited in PMC / not open access).</li><li>No alternate PDF source located.</li></ol><p>This is a Wiley (Chemistry &amp; Biodiversity) primary-research paper without a PMC deposit, i.e., genuinely paywalled — consistent with the task brief's expectation ("Chemistry &amp; Biodiversity (Wiley) may be paywalled"). Only the PubMed abstract is available below. Manual retrieval (e.g., institutional subscription access) would be required for full text.</p><h2>Abstract (verbatim, via PubMed)</h2><p>Bioassay-guided fractionation of <em>Asarum heterotropoides</em> var. <em>mandshuricum</em> F. Maekawa (Aristolochiaceae) root extract led to the isolation and characterization of one new ferulic acid glucose ester (1) and nine known lignans (2-10). Their structures were elucidated using extensive spectroscopic methods, including 1D and 2D NMR, and MS spectra. The anti-inflammatory effects of the isolated compounds were investigated via their inhibition against nitric oxide (NO) production in lipopolysaccharide (LPS)-stimulated RAW264.7 mouse macrophage cells. Among them, compound 7 ((1R,2S,5R,6R)-5'-O-methylpluviatilol) showed the most effective inhibitory activity against NO production and expression of inducible nitric oxide synthase (iNOS) and cyclooxygenase-2 (COX-2) protein in an exceedingly dose-dependent manner. In addition, further study revealed that the mechanism of anti-inflammatory activity of the most active lignan (7) might be associated with the inhibition of extracellular-signal-regulated kinase (ERK) and nuclear factor kappa B (NF-κB) phosphorylation.</p><p>© 2022 The Authors. Chemistry &amp; Biodiversity published by Wiley-VHCA AG, Zurich, Switzerland.</p><h2>Key facts extractable from the abstract (for downstream MoA synthesis)</h2><ul><li><strong>Plant/part</strong>: <em>Asarum heterotropoides</em> var. <em>mandshuricum</em> (Aristolochiaceae) — roots, i.e. the Xixin (細辛) root source material (distinct from the essential-oil-focused studies of the same species, e.g. YEtAl2023).</li><li><strong>Compounds isolated</strong>: 1 new ferulic acid glucose ester + 9 known lignans (10 total), numbered 1–10.</li><li><strong>Most active compound</strong>: Compound 7, identified as (1R,2S,5R,6R)-5'-O-methylpluviatilol — a lignan.</li><li><strong>Assay</strong>: LPS-stimulated RAW264.7 macrophages; endpoint = NO production inhibition, plus iNOS and COX-2 protein expression (dose-dependent inhibition by compound 7).</li><li><strong>Proposed mechanism</strong>: inhibition of ERK phosphorylation and NF-κB phosphorylation — i.e., a MAPK(ERK)/NF-κB axis, mechanistically parallel in target (NF-κB) though distinct in upstream node (ERK/MAPK vs. PTEN/AKT) to the Bletilla striata coelonin mechanism reported in FEtAl2019.</li></ul><hr><p><em>Note: DOI for manual full-text retrieval: https://doi.org/10.1002/cbdv.202100986</em></p></div>
+<pre id="raw" class="raw">---
+citation_key: &quot;Tal.2022&quot;
+title: &quot;Anti-Inflammatory Lignans from the Roots of Asarum heterotropoides var. mandshuricum and Their Mechanism of Action&quot;
+authors: &quot;Thanh Le T; Tuan Ha M; Han KH; Kim YB; Ah Kim J; Sun Min B&quot;
+year: 2022
+doi: &quot;10.1002/cbdv.202100986&quot;
+source: &quot;PubMed (paywalled publisher; not in PubMed Central)&quot;
+access_level: &quot;abstract-only&quot;
+retrieved_date: &quot;2026-07-14&quot;
+---
+
+# Anti-Inflammatory Lignans from the Roots of Asarum heterotropoides var. mandshuricum and Their Mechanism of Action
+
+**Journal**: Chemistry &amp; Biodiversity, 2022 Jun;19(6):e202100986. Epub 2022 May 24.
+**PMID**: 35502747
+**Author affiliations**: College of Pharmacy, Drug Research and Development Center, Daegu Catholic University, Gyeongbuk, Republic of Korea; Korea Institute of Toxicology, Daejeon, Republic of Korea; College of Pharmacy, Research Institute of Pharmaceutical Sciences, Kyungpook National University, Daegu, Republic of Korea.
+
+## Access status
+
+Full text could not be retrieved. Attempted access routes, in order:
+1. `https://doi.org/10.1002/cbdv.202100986` → redirected to Wiley Online Library (`onlinelibrary.wiley.com`) → HTTP 402 Payment Required.
+2. PubMed Central lookup via NCBI ID Converter (PMID 35502747) → error: &quot;Identifier not found in PMC&quot; (article is not deposited in PMC / not open access).
+3. No alternate PDF source located.
+
+This is a Wiley (Chemistry &amp; Biodiversity) primary-research paper without a PMC deposit, i.e., genuinely paywalled — consistent with the task brief's expectation (&quot;Chemistry &amp; Biodiversity (Wiley) may be paywalled&quot;). Only the PubMed abstract is available below. Manual retrieval (e.g., institutional subscription access) would be required for full text.
+
+## Abstract (verbatim, via PubMed)
+
+Bioassay-guided fractionation of *Asarum heterotropoides* var. *mandshuricum* F. Maekawa (Aristolochiaceae) root extract led to the isolation and characterization of one new ferulic acid glucose ester (1) and nine known lignans (2-10). Their structures were elucidated using extensive spectroscopic methods, including 1D and 2D NMR, and MS spectra. The anti-inflammatory effects of the isolated compounds were investigated via their inhibition against nitric oxide (NO) production in lipopolysaccharide (LPS)-stimulated RAW264.7 mouse macrophage cells. Among them, compound 7 ((1R,2S,5R,6R)-5'-O-methylpluviatilol) showed the most effective inhibitory activity against NO production and expression of inducible nitric oxide synthase (iNOS) and cyclooxygenase-2 (COX-2) protein in an exceedingly dose-dependent manner. In addition, further study revealed that the mechanism of anti-inflammatory activity of the most active lignan (7) might be associated with the inhibition of extracellular-signal-regulated kinase (ERK) and nuclear factor kappa B (NF-κB) phosphorylation.
+
+© 2022 The Authors. Chemistry &amp; Biodiversity published by Wiley-VHCA AG, Zurich, Switzerland.
+
+## Key facts extractable from the abstract (for downstream MoA synthesis)
+
+- **Plant/part**: *Asarum heterotropoides* var. *mandshuricum* (Aristolochiaceae) — roots, i.e. the Xixin (細辛) root source material (distinct from the essential-oil-focused studies of the same species, e.g. YEtAl2023).
+- **Compounds isolated**: 1 new ferulic acid glucose ester + 9 known lignans (10 total), numbered 1–10.
+- **Most active compound**: Compound 7, identified as (1R,2S,5R,6R)-5'-O-methylpluviatilol — a lignan.
+- **Assay**: LPS-stimulated RAW264.7 macrophages; endpoint = NO production inhibition, plus iNOS and COX-2 protein expression (dose-dependent inhibition by compound 7).
+- **Proposed mechanism**: inhibition of ERK phosphorylation and NF-κB phosphorylation — i.e., a MAPK(ERK)/NF-κB axis, mechanistically parallel in target (NF-κB) though distinct in upstream node (ERK/MAPK vs. PTEN/AKT) to the Bletilla striata coelonin mechanism reported in FEtAl2019.
+
+---
+*Note: DOI for manual full-text retrieval: https://doi.org/10.1002/cbdv.202100986*
+</pre></main>
+<script>(function(){
+  var b=document.body, r=document.getElementById('t-raw'), d=document.getElementById('t-read');
+  if(!r||!d) return;
+  function set(raw){ b.classList.toggle('raw-mode',raw); r.classList.toggle('on',raw); d.classList.toggle('on',!raw); }
+  r.onclick=function(){set(true)}; d.onclick=function(){set(false)};
+})();</script>
+</body>
+</html>

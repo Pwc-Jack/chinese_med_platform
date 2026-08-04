@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>build_ranking.py</title>
+<style>:root{--brand:#d04a02;--bg:#f5f4f2;--surface:#fff;--surface-2:#faf9f8;--border:#e8e6e3;
+  --border-strong:#d1cecb;--neutral-bg:#f0efed;--text:#2d2d2d;--text-2:#545454;--text-3:#8c8c8c;
+  --mono:"SF Mono","JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);line-height:1.6;
+  font-family:"Inter","PingFang TC","Microsoft JhengHei","Noto Sans TC",system-ui,sans-serif}
+header{background:var(--surface);border-bottom:1px solid var(--border);padding:14px 24px;
+  display:flex;align-items:center;gap:16px;flex-wrap:wrap;position:sticky;top:0;z-index:5}
+.tag{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--text-3)}
+h1.fname{margin:2px 0 0;font-size:17px;font-weight:650;word-break:break-all}
+.path{font-size:12px;color:var(--text-3);word-break:break-all;margin-top:3px}
+.spacer{margin-left:auto}
+a.btn,button.btn{display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:7px;
+  background:var(--brand);color:#fff;text-decoration:none;font-size:13px;font-weight:550;
+  white-space:nowrap;border:none;cursor:pointer;font-family:inherit}
+.seg{display:flex;border:1px solid var(--border-strong);border-radius:7px;overflow:hidden}
+.seg button{background:var(--surface);color:var(--text-2);border:none;padding:7px 14px;
+  font-size:13px;font-family:inherit;cursor:pointer}
+.seg button+button{border-left:1px solid var(--border)}
+.seg button.on{background:var(--brand);color:#fff}
+main{padding:28px 24px 64px;max-width:960px;margin:0 auto}
+.note{background:#fdf2e0;border:1px solid #f3d9a8;color:#8a5a00;border-radius:8px;
+  padding:11px 15px;font-size:13px;margin-bottom:18px}
+
+/* 原始碼檢視 */
+pre.raw{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:20px;
+  overflow-x:auto;font-size:12.5px;line-height:1.65;white-space:pre-wrap;word-break:break-word;
+  font-family:var(--mono)}
+
+/* 閱讀檢視（比照 app 的 .md-body） */
+.md-body{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:32px 36px}
+.md-body>:first-child{margin-top:0}
+.md-body h1{font-size:23px;margin:22px 0 10px}
+.md-body h2{font-size:18px;margin:22px 0 8px;padding-bottom:6px;border-bottom:1px solid var(--border)}
+.md-body h3{font-size:15.5px;margin:18px 0 6px}
+.md-body h4,.md-body h5,.md-body h6{font-size:14px;margin:14px 0 4px}
+.md-body p{margin:0 0 11px;color:var(--text-2)}
+.md-body ul,.md-body ol{margin:8px 0 12px;padding-left:24px;color:var(--text-2)}
+.md-body li{margin:4px 0}
+.md-body blockquote{border-left:3px solid var(--border-strong);margin:12px 0;padding:8px 16px;
+  color:var(--text-3);background:var(--surface-2);border-radius:0 8px 8px 0}
+.md-body hr{border:none;border-top:1px solid var(--border);margin:22px 0}
+.md-body a{color:var(--brand);text-decoration:underline}
+.md-body code{font-family:var(--mono);font-size:.88em;background:var(--neutral-bg);
+  padding:1px 5px;border-radius:4px}
+.md-body pre.code-block{background:#0f1729;color:#e6edf7;padding:14px 16px;border-radius:8px;
+  overflow:auto;font-family:var(--mono);font-size:12px;margin:12px 0;line-height:1.6}
+.md-body pre.code-block code{background:none;padding:0;color:inherit}
+.md-body .table-wrap{overflow-x:auto;margin:12px 0}
+.md-body table.tbl{width:100%;border-collapse:collapse;font-size:13px}
+.md-body table.tbl th,.md-body table.tbl td{border:1px solid var(--border);padding:7px 11px;
+  text-align:left;vertical-align:top}
+.md-body table.tbl th{background:var(--surface-2);font-weight:600;white-space:nowrap}
+.md-body table.tbl tr:nth-child(even) td{background:#fcfcfb}
+
+/* 兩種檢視切換 */
+body:not(.raw-mode) #raw{display:none}
+body.raw-mode #read{display:none}
+
+ul.files{list-style:none;padding:0;margin:0;background:var(--surface);
+  border:1px solid var(--border);border-radius:10px;overflow:hidden}
+ul.files li{border-bottom:1px solid var(--border)}
+ul.files li:last-child{border-bottom:none}
+ul.files a{display:flex;gap:12px;padding:11px 18px;text-decoration:none;color:var(--text);font-size:13.5px}
+ul.files a:hover{background:var(--bg)}
+ul.files .sz{margin-left:auto;color:var(--text-3);font-size:12px}</style>
+</head>
+<body>
+<header><div>
+      <div class="tag">來源檔案 · 6.9 KB</div>
+      <h1 class="fname">build_ranking.py</h1>
+      <div class="path">Research/20260709_chinese_medicine_demo/20260714_ad-pathogenesis-batch/scripts</div>
+    </div><div class="spacer"></div><a class="btn" href="build_ranking.py" download>下載原始檔</a></header>
+<main><pre class="raw">#!/usr/bin/env python3
+&quot;&quot;&quot;
+Batch 5 — 6 維 normalize + 加權 → 兩層 ranking + 雙榜
+讀 Batch 1-4 的 data/*.json,輸出:
+  - step6_pathway_ranking.md  : 兩層 ranking + 雙榜(驗證度榜 / 白地榜)
+  - data/ranking_scored.json  : 每靶點 6 維分數 + 綜合分(可調權重重跑)
+可重跑:python3 build_ranking.py
+&quot;&quot;&quot;
+import json, os
+
+OUT_DIR = os.path.join(os.path.dirname(__file__), &quot;..&quot;, &quot;data&quot;)
+SESSION = os.path.join(os.path.dirname(__file__), &quot;..&quot;)
+
+def load(name):
+    return json.load(open(os.path.join(OUT_DIR, name)))
+
+def norm(v, lo, hi):
+    if hi == lo: return 0.0
+    return max(0.0, min(1.0, (v - lo) / (hi - lo)))
+
+def main():
+    ot = load(&quot;opentargets_targets.json&quot;)[&quot;targets&quot;]          # top 150
+    ot_by = {t[&quot;symbol&quot;]: t for t in ot}
+    ev = load(&quot;evidence_batch3.json&quot;)
+    comp = load(&quot;competitive_batch4.json&quot;)
+    t2p = load(&quot;target_to_pathway.json&quot;)
+    kegg = load(&quot;kegg_pathways.json&quot;)[&quot;pathways&quot;]
+    barrier = ev[&quot;reactome_barrier&quot;]
+    string_deg = ev[&quot;string_degree&quot;]
+    gwas = ev[&quot;gwas&quot;][&quot;ad_target_gene_counts&quot;]
+    comp_c = comp[&quot;competitive&quot;]
+    safety = comp[&quot;safety_tractability&quot;]
+
+    # 把屏障軸 pathway 也併入 target→pathway 映射
+    for stid, pw in barrier.items():
+        for t in pw[&quot;ad_targets&quot;]:
+            t2p.setdefault(t[&quot;symbol&quot;], []).append(stid)
+
+    # normalize 用的 max
+    max_deg = max(string_deg.values()) if string_deg else 1
+    max_gwas = max(gwas.values()) if gwas else 1
+    max_safety = max((s[&quot;n_safety&quot;] for s in safety.values()), default=1)
+
+    scored = []
+    for t in ot:
+        sym = t[&quot;symbol&quot;]
+        dts = t[&quot;datatype_scores&quot;]
+        c = comp_c.get(sym, {})
+        s = safety.get(sym, {})
+
+        # D1 因果關聯: OT genetic_association + GWAS 命中
+        d1 = 0.6 * dts.get(&quot;genetic_association&quot;, 0) + 0.4 * norm(gwas.get(sym, 0), 0, max_gwas)
+        # D2 人類證據: OT literature + rna_expression
+        d2 = 0.7 * dts.get(&quot;literature&quot;, 0) + 0.3 * dts.get(&quot;rna_expression&quot;, 0)
+        # D3 可成藥性: tractable(SM 或 AB)= 1,皆無 = 0;有一種 0.6
+        sm, ab = s.get(&quot;sm_tractable&quot;), s.get(&quot;ab_tractable&quot;)
+        d3 = 1.0 if (sm and ab) else (0.6 if (sm or ab) else 0.1)
+        # D4 中心性: STRING degree
+        d4 = norm(string_deg.get(sym, 0), 0, max_deg)
+        # D5 安全(反向): 安全旗標越多扣越多
+        d5 = 1.0 - norm(s.get(&quot;n_safety&quot;, 0), 0, max_safety)
+        # D6 競品差異化(反向): AD 階段越高越擠 → 分越低;無 AD 藥 = 白地滿分
+        ad_phase = c.get(&quot;max_phase_ad&quot;, 0)
+        d6 = {0: 1.0, 1: 0.8, 2: 0.6, 3: 0.35, 4: 0.15}.get(int(ad_phase), 1.0)
+
+        dims = {&quot;D1_causal&quot;: d1, &quot;D2_human&quot;: d2, &quot;D3_drug&quot;: d3,
+                &quot;D4_central&quot;: d4, &quot;D5_safety&quot;: d5, &quot;D6_compete&quot;: d6}
+        # 加權綜合分:證據(D1+D2)是主幹,可成藥/中心性次之,安全/競品為調節。
+        # 不用等權 —— 等權會讓 D6(無AD藥=1.0)凌駕證據,把弱證據的冷門靶點推到頂。
+        W = {&quot;D1_causal&quot;: 0.30, &quot;D2_human&quot;: 0.15, &quot;D3_drug&quot;: 0.20,
+             &quot;D4_central&quot;: 0.10, &quot;D5_safety&quot;: 0.10, &quot;D6_compete&quot;: 0.15}
+        overall = sum(dims[k] * W[k] for k in W)
+        # 驗證度分(只看證據+可成藥,不管競爭)= fast-follow 價值
+        validated = (d1 + d2 + d3 + d4) / 4
+        # 白地分 = 證據強 × 競爭少
+        whitespace = (0.5 * d1 + 0.3 * d2 + 0.2 * d4) * d6
+
+        scored.append({
+            &quot;symbol&quot;: sym, &quot;name&quot;: t[&quot;name&quot;], &quot;ot_score&quot;: t[&quot;overall_score&quot;],
+            &quot;dims&quot;: {k: round(v, 3) for k, v in dims.items()},
+            &quot;overall&quot;: round(overall, 3), &quot;validated&quot;: round(validated, 3),
+            &quot;whitespace&quot;: round(whitespace, 3),
+            &quot;ad_phase&quot;: ad_phase, &quot;n_ad_drugs&quot;: c.get(&quot;n_ad_drugs&quot;, 0),
+            &quot;pathways&quot;: sorted(set(t2p.get(sym, []))),
+        })
+
+    with open(os.path.join(OUT_DIR, &quot;ranking_scored.json&quot;), &quot;w&quot;) as f:
+        json.dump(scored, f, indent=2, ensure_ascii=False)
+
+    # === 產出 markdown ===
+    def fmt_row(r):
+        d = r[&quot;dims&quot;]
+        return (f&quot;| {r['symbol']} | {r['overall']} | {d['D1_causal']} | {d['D2_human']} | &quot;
+                f&quot;{d['D3_drug']} | {d['D4_central']} | {d['D5_safety']} | {d['D6_compete']} | &quot;
+                f&quot;ph{int(r['ad_phase'])} |&quot;)
+
+    by_overall = sorted(scored, key=lambda x: -x[&quot;overall&quot;])
+    by_validated = sorted(scored, key=lambda x: -x[&quot;validated&quot;])
+    by_whitespace = sorted([r for r in scored if r[&quot;ad_phase&quot;] == 0], key=lambda x: -x[&quot;whitespace&quot;])
+
+    lines = []
+    lines.append(&quot;# Batch 5 — AD 靶點 Ranking(6 維評分)\n&quot;)
+    lines.append(&quot;&gt; 執行日: 2026-06-30 | 來源: Batch 1-4 整合 | 等權 6 維,可在 ranking_scored.json 調權重重跑\n&quot;)
+    lines.append(&quot;\n維度: D1因果 D2人類證據 D3可成藥 D4中心性 D5安全(反向) D6競品(反向,無AD藥=高分)\n&quot;)
+
+    lines.append(&quot;\n## 榜 A — 綜合分 Top 25(平衡所有維度)\n&quot;)
+    lines.append(&quot;| 靶點 | 綜合 | D1 | D2 | D3 | D4 | D5 | D6 | AD階段 |&quot;)
+    lines.append(&quot;|---|---|---|---|---|---|---|---|---|&quot;)
+    for r in by_overall[:25]:
+        lines.append(fmt_row(r))
+
+    lines.append(&quot;\n## 榜 B — 驗證度榜 Top 15(fast-follow / me-better,證據最硬不管競爭)\n&quot;)
+    lines.append(&quot;| 靶點 | 驗證分 | 名稱 | AD階段 | AD藥數 |&quot;)
+    lines.append(&quot;|---|---|---|---|---|&quot;)
+    for r in by_validated[:15]:
+        lines.append(f&quot;| {r['symbol']} | {r['validated']} | {r['name'][:32]} | ph{int(r['ad_phase'])} | {r['n_ad_drugs']} |&quot;)
+
+    lines.append(&quot;\n## 榜 C — 白地榜 Top 15(first-mover:有證據但零 AD 藥)\n&quot;)
+    lines.append(&quot;| 靶點 | 白地分 | D1因果 | D4中心性 | 名稱 |&quot;)
+    lines.append(&quot;|---|---|---|---|---|&quot;)
+    for r in by_whitespace[:15]:
+        lines.append(f&quot;| {r['symbol']} | {r['whitespace']} | {r['dims']['D1_causal']} | {r['dims']['D4_central']} | {r['name'][:32]} |&quot;)
+
+    # === 兩層:每條 pathway 下的 top 靶點(按綜合分)===
+    lines.append(&quot;\n## 兩層結構 — Pathway → 靶點(按綜合分排序)\n&quot;)
+    # pathway 顯示名
+    pw_name = {pid: kegg[pid][&quot;name&quot;] for pid in kegg}
+    pw_name.update({stid: barrier[stid][&quot;name&quot;] for stid in barrier})
+    # pathway 重要性(用其下靶點綜合分 top5 和)
+    pw_targets = {}
+    for r in scored:
+        for pid in r[&quot;pathways&quot;]:
+            pw_targets.setdefault(pid, []).append(r)
+    pw_rank = sorted(pw_targets.items(),
+                     key=lambda kv: -sum(sorted((x[&quot;overall&quot;] for x in kv[1]), reverse=True)[:5]))
+    for pid, rs in pw_rank:
+        if pid not in pw_name: continue
+        top = sorted(rs, key=lambda x: -x[&quot;overall&quot;])[:6]
+        names = &quot;, &quot;.join(f&quot;{x['symbol']}({x['overall']})&quot; for x in top)
+        lines.append(f&quot;- **{pw_name[pid]}** `{pid}` → {names}&quot;)
+
+    with open(os.path.join(SESSION, &quot;step6_pathway_ranking.md&quot;), &quot;w&quot;) as f:
+        f.write(&quot;\n&quot;.join(lines))
+    print(&quot;Saved step6_pathway_ranking.md&quot;)
+    print(f&quot;\nTop 5 綜合: {[r['symbol'] for r in by_overall[:5]]}&quot;)
+    print(f&quot;Top 5 白地: {[r['symbol'] for r in by_whitespace[:5]]}&quot;)
+
+if __name__ == &quot;__main__&quot;:
+    main()
+</pre></main>
+
+</body>
+</html>

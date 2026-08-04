@@ -1,0 +1,54 @@
+{
+  "session_id": "20260708",
+  "topic": "Phellopterin and Imperatorin from Angelica dahurica: anti-inflammatory molecular mechanism (MoA) in atopic dermatitis and keratinocytes",
+  "topic_original": "Phellopterin and Imperatorin from Angelica dahurica (白芷): anti-inflammatory molecular mechanism (MoA) in atopic dermatitis and keratinocytes — which molecular targets and cytokines they act on",
+  "topic_slug": "baizhi-phellopterin-moa",
+  "timestamp": "2026-07-08T00:00:00+08:00",
+  "current_step": 4,
+  "project_context": {
+    "role": "Task B POC (階段一工程驗證) — B-2 白芷",
+    "ground_truth": "Mechanism of chronic inflammatory skin diseases.docx §2 (白芷列)",
+    "parent_plan": "10_Research/PLAN_taskAB_execution.md"
+  },
+  "pico": {
+    "population": "Keratinocytes, mast cells, and murine atopic dermatitis (AD) models; inflammatory skin disease contexts",
+    "intervention": "Phellopterin and Imperatorin (Angelica dahurica furanocoumarins); secondary: Angelica dahurica root extract (ADR)",
+    "comparison": "Vehicle / untreated control; where relevant, dexamethasone or other reference anti-inflammatory",
+    "outcome": "Molecular target + direction (inhibit/activate) + downstream pathway + cytokines affected — e.g. STAT3 inhibition -> down TSLP/IL-33; down IL-4/IL-6/TNF-a; down IgE; mast-cell infiltration",
+    "setting": "In-vitro (cell lines) and in-vivo (mouse models)",
+    "timeframe": "2010-2026"
+  },
+  "source_urls": [],
+  "queries": [
+    {
+      "id": "Q1",
+      "strategy": "Core terms + Population",
+      "query": "(Phellopterin OR Imperatorin) AND (atopic dermatitis OR keratinocyte OR \"skin inflammation\")",
+      "rationale": "Direct hit — Angelica dahurica primary compounds studied in AD / keratinocyte context"
+    },
+    {
+      "id": "Q2",
+      "strategy": "Synonyms + alternative terminology",
+      "query": "(\"Angelica dahurica\" OR \"Angelicae Dahuricae Radix\" OR \"Baizhi\" OR furanocoumarin) AND (anti-inflammatory OR dermatitis OR cytokine)",
+      "rationale": "Catches whole-extract (ADR) and furanocoumarin-class studies that single-compound queries miss — TCM compounds carry many names"
+    },
+    {
+      "id": "Q3",
+      "strategy": "Mechanism + theoretical basis",
+      "query": "(Phellopterin OR Imperatorin) AND (STAT3 OR TSLP OR \"IL-33\" OR \"IL-4\" OR NF-kB OR \"mast cell\")",
+      "rationale": "Directly targets molecular MoA — hits the STAT3/TSLP/IL-33 core pathway named in Word §2"
+    },
+    {
+      "id": "Q4",
+      "strategy": "Methodology + study design",
+      "query": "(Phellopterin OR \"Angelica dahurica\") AND (mouse OR \"in vivo\" OR \"NC/Nga\" OR DNCB OR \"dust mite\") AND (dermatitis OR IgE)",
+      "rationale": "Locks onto animal-model experiments (AD-like skin lesions) providing in-vivo mechanistic evidence"
+    },
+    {
+      "id": "Q5",
+      "strategy": "Cross-disciplinary + adjacent compounds",
+      "query": "furanocoumarin AND (STAT3 OR \"type 2 inflammation\" OR Th2) AND skin",
+      "rationale": "Broadens to the furanocoumarin class's shared anti-inflammatory mechanisms — may surface 更優解 leads Word omitted"
+    }
+  ]
+}

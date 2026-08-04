@@ -22,6 +22,25 @@ python3 -m http.server 8080        # 或： npx serve -l 8080
 
 ---
 
+## 登入
+
+開啟後會先擋在登入畫面，登入後才進得了平台。**這是前端模擬**：沒有後端、沒有加密，
+帳號來源就是系統管理裡的使用者清單，密碼一律是 `demo1234`（登入頁點使用者卡片即可自動帶入）。
+
+| 帳號 | 角色 |
+|---|---|
+| `sam.liao.dev@gmail.com` | 系統管理員 |
+| `chen@research.io` | 研究員 |
+| `wang@research.io` | 研究員 |
+| `lin@research.io` | 檢視者 |
+
+- 勾「記住我」存 `localStorage`（關掉瀏覽器仍在），不勾則存 `sessionStorage`（關掉分頁就要重登）。
+- 頂部列的「切換使用者」是 demo 用的快速換身分（不需密碼），換完 session 也跟著換，重新整理仍是新身分。
+- 在系統管理停用某個帳號，該帳號的 session 立即失效，下次重繪就會被踢回登入頁。
+- 登入狀態與研究資料分開存：登出不會清掉研究資料，「重置為範例資料」也不會把你登出。
+
+---
+
 ## 三種研究情境
 
 建立研究時要先選情境。三者的差別**不只在步驟順序，更在使用者手上已知什麼**——
@@ -70,7 +89,7 @@ python3 -m http.server 8080        # 或： npx serve -l 8080
 | **候選假設清單**（初步假設那張表） | `js/mock/candidates.js` |
 | **適應症候選清單**（A/B/C/C−/D 分級，單選） | `js/mock/indicationCandidates.js` |
 | **化合物候選清單**（含配方組合，複選） | `js/mock/compoundCandidates.js` |
-| **文件式步驟的內容**（適應症探索 / 致病機轉 / 作用機轉） | 改 `20260*/` 下的來源 `.md` 後重跑 `node tools/build_research_docs.mjs` |
+| **文件式步驟的內容**（適應症探索 / 致病機轉 / 作用機轉） | 改 `20260*/` 下的來源 `.md` 後重跑 `node tools/build_research_docs.mjs && node tools/collect_docs.mjs`（順序不可反，見下方「文件內的來源檔案連結」） |
 | **化合物探索的內容** | 直接改 `js/mock/compoundDocs.js`（**手寫**，非 build 產物，見該檔檔頭說明） |
 | **提案 / 審核文件** | `js/mock/proposalDocs.js`、`js/config/approvalPolicy.js` |
 | **角色權限** | `js/config/permissions.js` |
@@ -79,6 +98,7 @@ python3 -m http.server 8080        # 或： npx serve -l 8080
 
 ```
 index.html
+docs/source/       研究文件引用到的來源檔案（原始檔 + 每檔一個 .html 檢視頁）
 styles/            tokens.css（設計變數）, main.css（元件樣式）
 js/
   app.js           進入點：事件委派 + 渲染
@@ -86,14 +106,42 @@ js/
   router.js        hash 路由
   seed.js          初始範例資料（三種情境各有種子）
   dom.js           工具（圖示 / 格式化 / action 註冊）
-  config/          pipelineStages.js（★情境與流程定義）, branch.js, permissions.js, approvalPolicy.js
+  config/          pipelineStages.js（★情境與流程定義）, branch.js, permissions.js, approvalPolicy.js, docSources.js
+  lib/             markdown.js, docPath.js, docLinks.js, kbLinks.js, kbQuery.js, diff.js
   mock/            agentTraces, candidates, indicationCandidates, compoundCandidates,
                    indicationDocs / compoundDocs / pathogenesisDocs / chineseMoaDocs, proposalDocs, clinical
   components/      shell, steps, miniProgress, docStage, docEditor, approvalStage,
                    indicationPicker, compoundPicker, pickerParts, agentConsole, branchModal, modal, toast
   views/           dashboard, newPipeline, pipelines, pipelineDetail, admin, audit
 tools/             build_research_docs.mjs（.md → js/mock/*Docs.js）
+                   build_kb.mjs（知識卡 → js/mock/kbIndex.js, kbDocs.js）
+                   collect_docs.mjs（文件引用的來源檔 → docs/source/, js/mock/docFiles.js）
 ```
+
+### 文件內的來源檔案連結
+
+研究文件（PLAN / 中間步驟 / Paper Outline）內文引用了大量來源檔案，例如
+`[step2_target_space.md §3](step2_target_space.md)`。這些連結指向 `docs/source/` 下產生的
+**HTML 檢視頁**，點擊在新分頁開啟：`.md` 以排版後的閱讀格式呈現（沿用 app 的 markdown
+引擎與樣式，標題／表格／程式碼區塊都有格式），右上角可切換「原始碼」或下載原始檔；
+其餘型別維持等寬原文。檢視頁之間的內部連結也接通了，可以一層層點進去看。
+
+```bash
+node tools/collect_docs.mjs           # 掃描文件 → 收檔 → 產生檢視頁與 manifest
+node tools/collect_docs.mjs --check   # 只驗證：每個連結都指到真的存在的檔案
+node tools/collect_docs.mjs --prune   # 一併清掉不再被引用的孤兒檔
+```
+
+幾個要知道的點：
+
+- 連結**指向檢視頁而非原始檔**，是因為 `python3 -m http.server` 送 `text/markdown` 不帶
+  charset，直接開 `.md` 中文會整片亂碼；`.bib` / `.canvas` 更會被當二進位直接下載。
+- 解析基準在 `js/config/docSources.js`（哪個文件模板對應哪個來源 session 資料夾）。
+- 收不到的檔案不會留 404 連結，會降級成「⚠ 檔名（未收錄）」純文字。
+- 收集工具需要 `PharmAI_KB/`（被 `.gitignore` 排除）；只是要跑 demo 的話不需要執行它，
+  `docs/source/` 已經在版控裡。
+- **與 `build_research_docs.mjs` 有先後相依**：改了來源 `.md` 要先重烘焙內容、再收檔案，
+  反過來跑會漏收新增的引用。
 
 ### 資料模型要點
 

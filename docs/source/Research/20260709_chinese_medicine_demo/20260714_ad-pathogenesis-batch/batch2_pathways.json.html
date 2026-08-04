@@ -1,0 +1,6145 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>batch2_pathways.json</title>
+<style>:root{--brand:#d04a02;--bg:#f5f4f2;--surface:#fff;--surface-2:#faf9f8;--border:#e8e6e3;
+  --border-strong:#d1cecb;--neutral-bg:#f0efed;--text:#2d2d2d;--text-2:#545454;--text-3:#8c8c8c;
+  --mono:"SF Mono","JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);line-height:1.6;
+  font-family:"Inter","PingFang TC","Microsoft JhengHei","Noto Sans TC",system-ui,sans-serif}
+header{background:var(--surface);border-bottom:1px solid var(--border);padding:14px 24px;
+  display:flex;align-items:center;gap:16px;flex-wrap:wrap;position:sticky;top:0;z-index:5}
+.tag{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--text-3)}
+h1.fname{margin:2px 0 0;font-size:17px;font-weight:650;word-break:break-all}
+.path{font-size:12px;color:var(--text-3);word-break:break-all;margin-top:3px}
+.spacer{margin-left:auto}
+a.btn,button.btn{display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:7px;
+  background:var(--brand);color:#fff;text-decoration:none;font-size:13px;font-weight:550;
+  white-space:nowrap;border:none;cursor:pointer;font-family:inherit}
+.seg{display:flex;border:1px solid var(--border-strong);border-radius:7px;overflow:hidden}
+.seg button{background:var(--surface);color:var(--text-2);border:none;padding:7px 14px;
+  font-size:13px;font-family:inherit;cursor:pointer}
+.seg button+button{border-left:1px solid var(--border)}
+.seg button.on{background:var(--brand);color:#fff}
+main{padding:28px 24px 64px;max-width:960px;margin:0 auto}
+.note{background:#fdf2e0;border:1px solid #f3d9a8;color:#8a5a00;border-radius:8px;
+  padding:11px 15px;font-size:13px;margin-bottom:18px}
+
+/* 原始碼檢視 */
+pre.raw{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:20px;
+  overflow-x:auto;font-size:12.5px;line-height:1.65;white-space:pre-wrap;word-break:break-word;
+  font-family:var(--mono)}
+
+/* 閱讀檢視（比照 app 的 .md-body） */
+.md-body{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:32px 36px}
+.md-body>:first-child{margin-top:0}
+.md-body h1{font-size:23px;margin:22px 0 10px}
+.md-body h2{font-size:18px;margin:22px 0 8px;padding-bottom:6px;border-bottom:1px solid var(--border)}
+.md-body h3{font-size:15.5px;margin:18px 0 6px}
+.md-body h4,.md-body h5,.md-body h6{font-size:14px;margin:14px 0 4px}
+.md-body p{margin:0 0 11px;color:var(--text-2)}
+.md-body ul,.md-body ol{margin:8px 0 12px;padding-left:24px;color:var(--text-2)}
+.md-body li{margin:4px 0}
+.md-body blockquote{border-left:3px solid var(--border-strong);margin:12px 0;padding:8px 16px;
+  color:var(--text-3);background:var(--surface-2);border-radius:0 8px 8px 0}
+.md-body hr{border:none;border-top:1px solid var(--border);margin:22px 0}
+.md-body a{color:var(--brand);text-decoration:underline}
+.md-body code{font-family:var(--mono);font-size:.88em;background:var(--neutral-bg);
+  padding:1px 5px;border-radius:4px}
+.md-body pre.code-block{background:#0f1729;color:#e6edf7;padding:14px 16px;border-radius:8px;
+  overflow:auto;font-family:var(--mono);font-size:12px;margin:12px 0;line-height:1.6}
+.md-body pre.code-block code{background:none;padding:0;color:inherit}
+.md-body .table-wrap{overflow-x:auto;margin:12px 0}
+.md-body table.tbl{width:100%;border-collapse:collapse;font-size:13px}
+.md-body table.tbl th,.md-body table.tbl td{border:1px solid var(--border);padding:7px 11px;
+  text-align:left;vertical-align:top}
+.md-body table.tbl th{background:var(--surface-2);font-weight:600;white-space:nowrap}
+.md-body table.tbl tr:nth-child(even) td{background:#fcfcfb}
+
+/* 兩種檢視切換 */
+body:not(.raw-mode) #raw{display:none}
+body.raw-mode #read{display:none}
+
+ul.files{list-style:none;padding:0;margin:0;background:var(--surface);
+  border:1px solid var(--border);border-radius:10px;overflow:hidden}
+ul.files li{border-bottom:1px solid var(--border)}
+ul.files li:last-child{border-bottom:none}
+ul.files a{display:flex;gap:12px;padding:11px 18px;text-decoration:none;color:var(--text);font-size:13.5px}
+ul.files a:hover{background:var(--bg)}
+ul.files .sz{margin-left:auto;color:var(--text-3);font-size:12px}</style>
+</head>
+<body>
+<header><div>
+      <div class="tag">來源檔案 · 124.1 KB</div>
+      <h1 class="fname">batch2_pathways.json</h1>
+      <div class="path">Research/20260709_chinese_medicine_demo/20260714_ad-pathogenesis-batch</div>
+    </div><div class="spacer"></div><a class="btn" href="batch2_pathways.json" download>下載原始檔</a></header>
+<main><pre class="raw">{
+  &quot;batch&quot;: 2,
+  &quot;run&quot;: &quot;A&quot;,
+  &quot;session_id&quot;: &quot;20260714_ad-pathogenesis-batch&quot;,
+  &quot;date&quot;: &quot;2026-07-14&quot;,
+  &quot;sources&quot;: {
+    &quot;kegg&quot;: {
+      &quot;status&quot;: &quot;success&quot;,
+      &quot;pathway_count&quot;: 16,
+      &quot;api&quot;: &quot;rest.kegg.jp&quot;
+    },
+    &quot;reactome&quot;: {
+      &quot;status&quot;: &quot;success&quot;,
+      &quot;pathway_count&quot;: 1,
+      &quot;api&quot;: &quot;reactome.org/ContentService&quot;,
+      &quot;note&quot;: &quot;Fills the barrier-axis gap KEGG pathways don't cover (cornified envelope / keratinization) — same methodology as prior AD and acne sessions.&quot;
+    },
+    &quot;wikipathways&quot;: {
+      &quot;status&quot;: &quot;unavailable&quot;,
+      &quot;reason&quot;: &quot;WikiPathways legacy web API returns 404 (architecture change on their end) — consistent with prior AD (20260630) and acne (20260708) sessions. KEGG + Reactome cover the pathway layer; not blocking.&quot;
+    }
+  },
+  &quot;kegg_pathways&quot;: {
+    &quot;hsa04621&quot;: {
+      &quot;id&quot;: &quot;hsa04621&quot;,
+      &quot;name&quot;: &quot;NOD-like receptor signaling pathway&quot;,
+      &quot;total_genes&quot;: 187,
+      &quot;ad_target_count&quot;: 90,
+      &quot;ad_target_coverage&quot;: 0.481,
+      &quot;ad_targets&quot;: [
+        {
+          &quot;symbol&quot;: &quot;JAK1&quot;,
+          &quot;overall_score&quot;: 0.5985
+        },
+        {
+          &quot;symbol&quot;: &quot;TYK2&quot;,
+          &quot;overall_score&quot;: 0.5813
+        },
+        {
+          &quot;symbol&quot;: &quot;TRAF3&quot;,
+          &quot;overall_score&quot;: 0.4416
+        },
+        {
+          &quot;symbol&quot;: &quot;MFN2&quot;,
+          &quot;overall_score&quot;: 0.3026
+        },
+        {
+          &quot;symbol&quot;: &quot;IL6&quot;,
+          &quot;overall_score&quot;: 0.2566
+        },
+        {
+          &quot;symbol&quot;: &quot;TNFAIP3&quot;,
+          &quot;overall_score&quot;: 0.186
+        },
+        {
+          &quot;symbol&quot;: &quot;NFKBIA&quot;,
+          &quot;overall_score&quot;: 0.1703
+        },
+        {
+          &quot;symbol&quot;: &quot;NLRC4&quot;,
+          &quot;overall_score&quot;: 0.1192
+        },
+        {
+          &quot;symbol&quot;: &quot;IL18&quot;,
+          &quot;overall_score&quot;: 0.1126
+        },
+        {
+          &quot;symbol&quot;: &quot;IL1B&quot;,
+          &quot;overall_score&quot;: 0.0968
+        },
+        {
+          &quot;symbol&quot;: &quot;TRAF6&quot;,
+          &quot;overall_score&quot;: 0.0629
+        },
+        {
+          &quot;symbol&quot;: &quot;IKBKG&quot;,
+          &quot;overall_score&quot;: 0.0527
+        },
+        {
+          &quot;symbol&quot;: &quot;CHUK&quot;,
+          &quot;overall_score&quot;: 0.045
+        },
+        {
+          &quot;symbol&quot;: &quot;ITPR3&quot;,
+          &quot;overall_score&quot;: 0.0407
+        },
+        {
+          &quot;symbol&quot;: &quot;CXCL8&quot;,
+          &quot;overall_score&quot;: 0.0405
+        },
+        {
+          &quot;symbol&quot;: &quot;DNM1L&quot;,
+          &quot;overall_score&quot;: 0.0398
+        },
+        {
+          &quot;symbol&quot;: &quot;SHARPIN&quot;,
+          &quot;overall_score&quot;: 0.039
+        },
+        {
+          &quot;symbol&quot;: &quot;IRGM&quot;,
+          &quot;overall_score&quot;: 0.0378
+        },
+        {
+          &quot;symbol&quot;: &quot;TNF&quot;,
+          &quot;overall_score&quot;: 0.0351
+        },
+        {
+          &quot;symbol&quot;: &quot;NAMPT&quot;,
+          &quot;overall_score&quot;: 0.0338
+        },
+        {
+          &quot;symbol&quot;: &quot;CCL5&quot;,
+          &quot;overall_score&quot;: 0.0327
+        },
+        {
+          &quot;symbol&quot;: &quot;HSP90AA1&quot;,
+          &quot;overall_score&quot;: 0.0302
+        },
+        {
+          &quot;symbol&quot;: &quot;STAT2&quot;,
+          &quot;overall_score&quot;: 0.0266
+        },
+        {
+          &quot;symbol&quot;: &quot;TLR4&quot;,
+          &quot;overall_score&quot;: 0.0265
+        },
+        {
+          &quot;symbol&quot;: &quot;NFKB1&quot;,
+          &quot;overall_score&quot;: 0.0247
+        },
+        {
+          &quot;symbol&quot;: &quot;NLRP3&quot;,
+          &quot;overall_score&quot;: 0.0236
+        },
+        {
+          &quot;symbol&quot;: &quot;JUN&quot;,
+          &quot;overall_score&quot;: 0.022
+        },
+        {
+          &quot;symbol&quot;: &quot;CAMP&quot;,
+          &quot;overall_score&quot;: 0.0204
+        },
+        {
+          &quot;symbol&quot;: &quot;CCL2&quot;,
+          &quot;overall_score&quot;: 0.0202
+        },
+        {
+          &quot;symbol&quot;: &quot;CASP1&quot;,
+          &quot;overall_score&quot;: 0.018
+        },
+        {
+          &quot;symbol&quot;: &quot;GSDMD&quot;,
+          &quot;overall_score&quot;: 0.0179
+        },
+        {
+          &quot;symbol&quot;: &quot;HSP90AB1&quot;,
+          &quot;overall_score&quot;: 0.0173
+        },
+        {
+          &quot;symbol&quot;: &quot;NOD1&quot;,
+          &quot;overall_score&quot;: 0.0167
+        },
+        {
+          &quot;symbol&quot;: &quot;IFNA1&quot;,
+          &quot;overall_score&quot;: 0.0166
+        },
+        {
+          &quot;symbol&quot;: &quot;TXN&quot;,
+          &quot;overall_score&quot;: 0.0163
+        },
+        {
+          &quot;symbol&quot;: &quot;NOD2&quot;,
+          &quot;overall_score&quot;: 0.0159
+        },
+        {
+          &quot;symbol&quot;: &quot;STAT1&quot;,
+          &quot;overall_score&quot;: 0.0155
+        },
+        {
+          &quot;symbol&quot;: &quot;MAPK8&quot;,
+          &quot;overall_score&quot;: 0.0132
+        },
+        {
+          &quot;symbol&quot;: &quot;CASP8&quot;,
+          &quot;overall_score&quot;: 0.0124
+        },
+        {
+          &quot;symbol&quot;: &quot;IRAK4&quot;,
+          &quot;overall_score&quot;: 0.0123
+        },
+        {
+          &quot;symbol&quot;: &quot;CTSB&quot;,
+          &quot;overall_score&quot;: 0.0121
+        },
+        {
+          &quot;symbol&quot;: &quot;MYD88&quot;,
+          &quot;overall_score&quot;: 0.0116
+        },
+        {
+          &quot;symbol&quot;: &quot;BCL2&quot;,
+          &quot;overall_score&quot;: 0.0109
+        },
+        {
+          &quot;symbol&quot;: &quot;NLRP1&quot;,
+          &quot;overall_score&quot;: 0.0107
+        },
+        {
+          &quot;symbol&quot;: &quot;MAPK3&quot;,
+          &quot;overall_score&quot;: 0.0105
+        },
+        {
+          &quot;symbol&quot;: &quot;NLRX1&quot;,
+          &quot;overall_score&quot;: 0.0105
+        },
+        {
+          &quot;symbol&quot;: &quot;CXCL1&quot;,
+          &quot;overall_score&quot;: 0.0104
+        },
+        {
+          &quot;symbol&quot;: &quot;RELA&quot;,
+          &quot;overall_score&quot;: 0.0104
+        },
+        {
+          &quot;symbol&quot;: &quot;IKBKB&quot;,
+          &quot;overall_score&quot;: 0.0103
+        },
+        {
+          &quot;symbol&quot;: &quot;RHOA&quot;,
+          &quot;overall_score&quot;: 0.0102
+        },
+        {
+          &quot;symbol&quot;: &quot;STING1&quot;,
+          &quot;overall_score&quot;: 0.0094
+        },
+        {
+          &quot;symbol&quot;: &quot;IRF7&quot;,
+          &quot;overall_score&quot;: 0.0092
+        },
+        {
+          &quot;symbol&quot;: &quot;TRAF2&quot;,
+          &quot;overall_score&quot;: 0.0092
+        },
+        {
+          &quot;symbol&quot;: &quot;IFNA2&quot;,
+          &quot;overall_score&quot;: 0.009
+        },
+        {
+          &quot;symbol&quot;: &quot;DEFA5&quot;,
+          &quot;overall_score&quot;: 0.0089
+        },
+        {
+          &quot;symbol&quot;: &quot;IFNAR1&quot;,
+          &quot;overall_score&quot;: 0.0083
+        },
+        {
+          &quot;symbol&quot;: &quot;TRPM2&quot;,
+          &quot;overall_score&quot;: 0.0083
+        },
+        {
+          &quot;symbol&quot;: &quot;RIPK1&quot;,
+          &quot;overall_score&quot;: 0.0078
+        },
+        {
+          &quot;symbol&quot;: &quot;CARD18&quot;,
+          &quot;overall_score&quot;: 0.0074
+        },
+        {
+          &quot;symbol&quot;: &quot;MAPK1&quot;,
+          &quot;overall_score&quot;: 0.0072
+        },
+        {
+          &quot;symbol&quot;: &quot;NLRP12&quot;,
+          &quot;overall_score&quot;: 0.006
+        },
+        {
+          &quot;symbol&quot;: &quot;OAS2&quot;,
+          &quot;overall_score&quot;: 0.0056
+        },
+        {
+          &quot;symbol&quot;: &quot;IRF3&quot;,
+          &quot;overall_score&quot;: 0.0053
+        },
+        {
+          &quot;symbol&quot;: &quot;YWHAE&quot;,
+          &quot;overall_score&quot;: 0.0051
+        },
+        {
+          &quot;symbol&quot;: &quot;CXCL2&quot;,
+          &quot;overall_score&quot;: 0.005
+        },
+        {
+          &quot;symbol&quot;: &quot;OAS3&quot;,
+          &quot;overall_score&quot;: 0.0046
+        },
+        {
+          &quot;symbol&quot;: &quot;BCL2L1&quot;,
+          &quot;overall_score&quot;: 0.0044
+        },
+        {
+          &quot;symbol&quot;: &quot;MAPK9&quot;,
+          &quot;overall_score&quot;: 0.0044
+        },
+        {
+          &quot;symbol&quot;: &quot;CASR&quot;,
+          &quot;overall_score&quot;: 0.0041
+        },
+        {
+          &quot;symbol&quot;: &quot;P2RX7&quot;,
+          &quot;overall_score&quot;: 0.004
+        },
+        {
+          &quot;symbol&quot;: &quot;MEFV&quot;,
+          &quot;overall_score&quot;: 0.0037
+        },
+        {
+          &quot;symbol&quot;: &quot;AIM2&quot;,
+          &quot;overall_score&quot;: 0.0035
+        },
+        {
+          &quot;symbol&quot;: &quot;DEFB4A&quot;,
+          &quot;overall_score&quot;: 0.0035
+        },
+        {
+          &quot;symbol&quot;: &quot;OAS1&quot;,
+          &quot;overall_score&quot;: 0.0035
+        },
+        {
+          &quot;symbol&quot;: &quot;MAP1LC3B&quot;,
+          &quot;overall_score&quot;: 0.0031
+        },
+        {
+          &quot;symbol&quot;: &quot;GBP2&quot;,
+          &quot;overall_score&quot;: 0.003
+        },
+        {
+          &quot;symbol&quot;: &quot;MAPK14&quot;,
+          &quot;overall_score&quot;: 0.0026
+        },
+        {
+          &quot;symbol&quot;: &quot;GBP1&quot;,
+          &quot;overall_score&quot;: 0.0025
+        },
+        {
+          &quot;symbol&quot;: &quot;CYBA&quot;,
+          &quot;overall_score&quot;: 0.0023
+        },
+        {
+          &quot;symbol&quot;: &quot;MAP1LC3A&quot;,
+          &quot;overall_score&quot;: 0.0022
+        },
+        {
+          &quot;symbol&quot;: &quot;PKN1&quot;,
+          &quot;overall_score&quot;: 0.0022
+        },
+        {
+          &quot;symbol&quot;: &quot;CYBB&quot;,
+          &quot;overall_score&quot;: 0.0018
+        },
+        {
+          &quot;symbol&quot;: &quot;PLCB3&quot;,
+          &quot;overall_score&quot;: 0.0018
+        },
+        {
+          &quot;symbol&quot;: &quot;TBK1&quot;,
+          &quot;overall_score&quot;: 0.0018
+        },
+        {
+          &quot;symbol&quot;: &quot;BIRC3&quot;,
+          &quot;overall_score&quot;: 0.0015
+        },
+        {
+          &quot;symbol&quot;: &quot;DEFB4B&quot;,
+          &quot;overall_score&quot;: 0.0015
+        },
+        {
+          &quot;symbol&quot;: &quot;RBCK1&quot;,
+          &quot;overall_score&quot;: 0.0015
+        },
+        {
+          &quot;symbol&quot;: &quot;RNF31&quot;,
+          &quot;overall_score&quot;: 0.0015
+        },
+        {
+          &quot;symbol&quot;: &quot;TXNIP&quot;,
+          &quot;overall_score&quot;: 0.0015
+        },
+        {
+          &quot;symbol&quot;: &quot;XIAP&quot;,
+          &quot;overall_score&quot;: 0.0015
+        }
+      ]
+    },
+    &quot;hsa04620&quot;: {
+      &quot;id&quot;: &quot;hsa04620&quot;,
+      &quot;name&quot;: &quot;Toll-like receptor signaling pathway&quot;,
+      &quot;total_genes&quot;: 109,
+      &quot;ad_target_count&quot;: 68,
+      &quot;ad_target_coverage&quot;: 0.624,
+      &quot;ad_targets&quot;: [
+        {
+          &quot;symbol&quot;: &quot;JAK1&quot;,
+          &quot;overall_score&quot;: 0.5985
+        },
+        {
+          &quot;symbol&quot;: &quot;TYK2&quot;,
+          &quot;overall_score&quot;: 0.5813
+        },
+        {
+          &quot;symbol&quot;: &quot;TRAF3&quot;,
+          &quot;overall_score&quot;: 0.4416
+        },
+        {
+          &quot;symbol&quot;: &quot;TLR1&quot;,
+          &quot;overall_score&quot;: 0.32
+        },
+        {
+          &quot;symbol&quot;: &quot;IL6&quot;,
+          &quot;overall_score&quot;: 0.2566
+        },
+        {
+          &quot;symbol&quot;: &quot;NFKBIA&quot;,
+          &quot;overall_score&quot;: 0.1703
+        },
+        {
+          &quot;symbol&quot;: &quot;IL12B&quot;,
+          &quot;overall_score&quot;: 0.105
+        },
+        {
+          &quot;symbol&quot;: &quot;IL1B&quot;,
+          &quot;overall_score&quot;: 0.0968
+        },
+        {
+          &quot;symbol&quot;: &quot;IL12A&quot;,
+          &quot;overall_score&quot;: 0.0953
+        },
+        {
+          &quot;symbol&quot;: &quot;TRAF6&quot;,
+          &quot;overall_score&quot;: 0.0629
+        },
+        {
+          &quot;symbol&quot;: &quot;IKBKG&quot;,
+          &quot;overall_score&quot;: 0.0527
+        },
+        {
+          &quot;symbol&quot;: &quot;TLR2&quot;,
+          &quot;overall_score&quot;: 0.0465
+        },
+        {
+          &quot;symbol&quot;: &quot;CHUK&quot;,
+          &quot;overall_score&quot;: 0.045
+        },
+        {
+          &quot;symbol&quot;: &quot;CXCL10&quot;,
+          &quot;overall_score&quot;: 0.0405
+        },
+        {
+          &quot;symbol&quot;: &quot;CXCL8&quot;,
+          &quot;overall_score&quot;: 0.0405
+        },
+        {
+          &quot;symbol&quot;: &quot;CD86&quot;,
+          &quot;overall_score&quot;: 0.0395
+        },
+        {
+          &quot;symbol&quot;: &quot;CD40&quot;,
+          &quot;overall_score&quot;: 0.0369
+        },
+        {
+          &quot;symbol&quot;: &quot;TNF&quot;,
+          &quot;overall_score&quot;: 0.0351
+        },
+        {
+          &quot;symbol&quot;: &quot;CCL5&quot;,
+          &quot;overall_score&quot;: 0.0327
+        },
+        {
+          &quot;symbol&quot;: &quot;SPP1&quot;,
+          &quot;overall_score&quot;: 0.0325
+        },
+        {
+          &quot;symbol&quot;: &quot;STAT2&quot;,
+          &quot;overall_score&quot;: 0.0266
+        },
+        {
+          &quot;symbol&quot;: &quot;TLR4&quot;,
+          &quot;overall_score&quot;: 0.0265
+        },
+        {
+          &quot;symbol&quot;: &quot;NFKB1&quot;,
+          &quot;overall_score&quot;: 0.0247
+        },
+        {
+          &quot;symbol&quot;: &quot;JUN&quot;,
+          &quot;overall_score&quot;: 0.022
+        },
+        {
+          &quot;symbol&quot;: &quot;AKT1&quot;,
+          &quot;overall_score&quot;: 0.0205
+        },
+        {
+          &quot;symbol&quot;: &quot;FOS&quot;,
+          &quot;overall_score&quot;: 0.0178
+        },
+        {
+          &quot;symbol&quot;: &quot;CXCL9&quot;,
+          &quot;overall_score&quot;: 0.0177
+        },
+        {
+          &quot;symbol&quot;: &quot;IFNA1&quot;,
+          &quot;overall_score&quot;: 0.0166
+        },
+        {
+          &quot;symbol&quot;: &quot;STAT1&quot;,
+          &quot;overall_score&quot;: 0.0155
+        },
+        {
+          &quot;symbol&quot;: &quot;PIK3CA&quot;,
+          &quot;overall_score&quot;: 0.0148
+        },
+        {
+          &quot;symbol&quot;: &quot;CD14&quot;,
+          &quot;overall_score&quot;: 0.0145
+        },
+        {
+          &quot;symbol&quot;: &quot;TLR5&quot;,
+          &quot;overall_score&quot;: 0.0133
+        },
+        {
+          &quot;symbol&quot;: &quot;MAPK8&quot;,
+          &quot;overall_score&quot;: 0.0132
+        },
+        {
+          &quot;symbol&quot;: &quot;TLR9&quot;,
+          &quot;overall_score&quot;: 0.0129
+        },
+        {
+          &quot;symbol&quot;: &quot;CD80&quot;,
+          &quot;overall_score&quot;: 0.0127
+        },
+        {
+          &quot;symbol&quot;: &quot;TLR6&quot;,
+          &quot;overall_score&quot;: 0.0126
+        },
+        {
+          &quot;symbol&quot;: &quot;CASP8&quot;,
+          &quot;overall_score&quot;: 0.0124
+        },
+        {
+          &quot;symbol&quot;: &quot;IRAK4&quot;,
+          &quot;overall_score&quot;: 0.0123
+        },
+        {
+          &quot;symbol&quot;: &quot;MYD88&quot;,
+          &quot;overall_score&quot;: 0.0116
+        },
+        {
+          &quot;symbol&quot;: &quot;TLR8&quot;,
+          &quot;overall_score&quot;: 0.0116
+        },
+        {
+          &quot;symbol&quot;: &quot;TOLLIP&quot;,
+          &quot;overall_score&quot;: 0.0106
+        },
+        {
+          &quot;symbol&quot;: &quot;MAPK3&quot;,
+          &quot;overall_score&quot;: 0.0105
+        },
+        {
+          &quot;symbol&quot;: &quot;RELA&quot;,
+          &quot;overall_score&quot;: 0.0104
+        },
+        {
+          &quot;symbol&quot;: &quot;TLR3&quot;,
+          &quot;overall_score&quot;: 0.0104
+        },
+        {
+          &quot;symbol&quot;: &quot;IKBKB&quot;,
+          &quot;overall_score&quot;: 0.0103
+        },
+        {
+          &quot;symbol&quot;: &quot;MAP2K3&quot;,
+          &quot;overall_score&quot;: 0.0093
+        },
+        {
+          &quot;symbol&quot;: &quot;IRF7&quot;,
+          &quot;overall_score&quot;: 0.0092
+        },
+        {
+          &quot;symbol&quot;: &quot;CCL3&quot;,
+          &quot;overall_score&quot;: 0.0091
+        },
+        {
+          &quot;symbol&quot;: &quot;IFNA2&quot;,
+          &quot;overall_score&quot;: 0.009
+        },
+        {
+          &quot;symbol&quot;: &quot;IFNAR1&quot;,
+          &quot;overall_score&quot;: 0.0083
+        },
+        {
+          &quot;symbol&quot;: &quot;MAP2K1&quot;,
+          &quot;overall_score&quot;: 0.008
+        },
+        {
+          &quot;symbol&quot;: &quot;RIPK1&quot;,
+          &quot;overall_score&quot;: 0.0078
+        },
+        {
+          &quot;symbol&quot;: &quot;CCL4L2&quot;,
+          &quot;overall_score&quot;: 0.0074
+        },
+        {
+          &quot;symbol&quot;: &quot;MAP2K2&quot;,
+          &quot;overall_score&quot;: 0.0074
+        },
+        {
+          &quot;symbol&quot;: &quot;MAP2K4&quot;,
+          &quot;overall_score&quot;: 0.0074
+        },
+        {
+          &quot;symbol&quot;: &quot;MAPK1&quot;,
+          &quot;overall_score&quot;: 0.0072
+        },
+        {
+          &quot;symbol&quot;: &quot;TLR7&quot;,
+          &quot;overall_score&quot;: 0.006
+        },
+        {
+          &quot;symbol&quot;: &quot;IRF3&quot;,
+          &quot;overall_score&quot;: 0.0053
+        },
+        {
+          &quot;symbol&quot;: &quot;CXCL11&quot;,
+          &quot;overall_score&quot;: 0.0052
+        },
+        {
+          &quot;symbol&quot;: &quot;MAP3K8&quot;,
+          &quot;overall_score&quot;: 0.0052
+        },
+        {
+          &quot;symbol&quot;: &quot;CTSK&quot;,
+          &quot;overall_score&quot;: 0.0047
+        },
+        {
+          &quot;symbol&quot;: &quot;MAPK9&quot;,
+          &quot;overall_score&quot;: 0.0044
+        },
+        {
+          &quot;symbol&quot;: &quot;PIK3CD&quot;,
+          &quot;overall_score&quot;: 0.0033
+        },
+        {
+          &quot;symbol&quot;: &quot;PIK3R1&quot;,
+          &quot;overall_score&quot;: 0.0033
+        },
+        {
+          &quot;symbol&quot;: &quot;CCL4&quot;,
+          &quot;overall_score&quot;: 0.0029
+        },
+        {
+          &quot;symbol&quot;: &quot;MAPK14&quot;,
+          &quot;overall_score&quot;: 0.0026
+        },
+        {
+          &quot;symbol&quot;: &quot;TBK1&quot;,
+          &quot;overall_score&quot;: 0.0018
+        },
+        {
+          &quot;symbol&quot;: &quot;CCL3L3&quot;,
+          &quot;overall_score&quot;: 0.0015
+        }
+      ]
+    },
+    &quot;hsa04151&quot;: {
+      &quot;id&quot;: &quot;hsa04151&quot;,
+      &quot;name&quot;: &quot;PI3K-Akt signaling pathway&quot;,
+      &quot;total_genes&quot;: 361,
+      &quot;ad_target_count&quot;: 158,
+      &quot;ad_target_coverage&quot;: 0.438,
+      &quot;ad_targets&quot;: [
+        {
+          &quot;symbol&quot;: &quot;IL4R&quot;,
+          &quot;overall_score&quot;: 0.6101
+        },
+        {
+          &quot;symbol&quot;: &quot;JAK1&quot;,
+          &quot;overall_score&quot;: 0.5985
+        },
+        {
+          &quot;symbol&quot;: &quot;JAK2&quot;,
+          &quot;overall_score&quot;: 0.5845
+        },
+        {
+          &quot;symbol&quot;: &quot;JAK3&quot;,
+          &quot;overall_score&quot;: 0.5782
+        },
+        {
+          &quot;symbol&quot;: &quot;IL6R&quot;,
+          &quot;overall_score&quot;: 0.5537
+        },
+        {
+          &quot;symbol&quot;: &quot;IL7R&quot;,
+          &quot;overall_score&quot;: 0.5526
+        },
+        {
+          &quot;symbol&quot;: &quot;CREB5&quot;,
+          &quot;overall_score&quot;: 0.4604
+        },
+        {
+          &quot;symbol&quot;: &quot;IL2RA&quot;,
+          &quot;overall_score&quot;: 0.4121
+        },
+        {
+          &quot;symbol&quot;: &quot;RXRA&quot;,
+          &quot;overall_score&quot;: 0.387
+        },
+        {
+          &quot;symbol&quot;: &quot;IL2&quot;,
+          &quot;overall_score&quot;: 0.3503
+        },
+        {
+          &quot;symbol&quot;: &quot;FGF2&quot;,
+          &quot;overall_score&quot;: 0.3422
+        },
+        {
+          &quot;symbol&quot;: &quot;IL3&quot;,
+          &quot;overall_score&quot;: 0.3376
+        },
+        {
+          &quot;symbol&quot;: &quot;PPP2R3C&quot;,
+          &quot;overall_score&quot;: 0.295
+        },
+        {
+          &quot;symbol&quot;: &quot;FASLG&quot;,
+          &quot;overall_score&quot;: 0.292
+        },
+        {
+          &quot;symbol&quot;: &quot;IL4&quot;,
+          &quot;overall_score&quot;: 0.2718
+        },
+        {
+          &quot;symbol&quot;: &quot;IRS1&quot;,
+          &quot;overall_score&quot;: 0.2587
+        },
+        {
+          &quot;symbol&quot;: &quot;IL6&quot;,
+          &quot;overall_score&quot;: 0.2566
+        },
+        {
+          &quot;symbol&quot;: &quot;ERBB3&quot;,
+          &quot;overall_score&quot;: 0.1677
+        },
+        {
+          &quot;symbol&quot;: &quot;BCL2L11&quot;,
+          &quot;overall_score&quot;: 0.1132
+        },
+        {
+          &quot;symbol&quot;: &quot;SYK&quot;,
+          &quot;overall_score&quot;: 0.111
+        },
+        {
+          &quot;symbol&quot;: &quot;NTRK1&quot;,
+          &quot;overall_score&quot;: 0.0995
+        },
+        {
+          &quot;symbol&quot;: &quot;ITGA9&quot;,
+          &quot;overall_score&quot;: 0.0967
+        },
+        {
+          &quot;symbol&quot;: &quot;ITGA10&quot;,
+          &quot;overall_score&quot;: 0.0766
+        },
+        {
+          &quot;symbol&quot;: &quot;TGFA&quot;,
+          &quot;overall_score&quot;: 0.0648
+        },
+        {
+          &quot;symbol&quot;: &quot;EGFR&quot;,
+          &quot;overall_score&quot;: 0.0626
+        },
+        {
+          &quot;symbol&quot;: &quot;NGF&quot;,
+          &quot;overall_score&quot;: 0.0592
+        },
+        {
+          &quot;symbol&quot;: &quot;IKBKG&quot;,
+          &quot;overall_score&quot;: 0.0527
+        },
+        {
+          &quot;symbol&quot;: &quot;TLR2&quot;,
+          &quot;overall_score&quot;: 0.0465
+        },
+        {
+          &quot;symbol&quot;: &quot;BDNF&quot;,
+          &quot;overall_score&quot;: 0.0462
+        },
+        {
+          &quot;symbol&quot;: &quot;CHUK&quot;,
+          &quot;overall_score&quot;: 0.045
+        },
+        {
+          &quot;symbol&quot;: &quot;COL4A1&quot;,
+          &quot;overall_score&quot;: 0.0448
+        },
+        {
+          &quot;symbol&quot;: &quot;FGF9&quot;,
+          &quot;overall_score&quot;: 0.0429
+        },
+        {
+          &quot;symbol&quot;: &quot;PRL&quot;,
+          &quot;overall_score&quot;: 0.0426
+        },
+        {
+          &quot;symbol&quot;: &quot;THBS1&quot;,
+          &quot;overall_score&quot;: 0.0423
+        },
+        {
+          &quot;symbol&quot;: &quot;CREB3L2&quot;,
+          &quot;overall_score&quot;: 0.0422
+        },
+        {
+          &quot;symbol&quot;: &quot;ITGB4&quot;,
+          &quot;overall_score&quot;: 0.0404
+        },
+        {
+          &quot;symbol&quot;: &quot;OSMR&quot;,
+          &quot;overall_score&quot;: 0.0395
+        },
+        {
+          &quot;symbol&quot;: &quot;NRTN&quot;,
+          &quot;overall_score&quot;: 0.039
+        },
+        {
+          &quot;symbol&quot;: &quot;NTF3&quot;,
+          &quot;overall_score&quot;: 0.039
+        },
+        {
+          &quot;symbol&quot;: &quot;LAMA4&quot;,
+          &quot;overall_score&quot;: 0.0372
+        },
+        {
+          &quot;symbol&quot;: &quot;THBS2&quot;,
+          &quot;overall_score&quot;: 0.0371
+        },
+        {
+          &quot;symbol&quot;: &quot;TP53&quot;,
+          &quot;overall_score&quot;: 0.0346
+        },
+        {
+          &quot;symbol&quot;: &quot;SPP1&quot;,
+          &quot;overall_score&quot;: 0.0325
+        },
+        {
+          &quot;symbol&quot;: &quot;FGF10&quot;,
+          &quot;overall_score&quot;: 0.0312
+        },
+        {
+          &quot;symbol&quot;: &quot;GNG12&quot;,
+          &quot;overall_score&quot;: 0.0308
+        },
+        {
+          &quot;symbol&quot;: &quot;HSP90AA1&quot;,
+          &quot;overall_score&quot;: 0.0302
+        },
+        {
+          &quot;symbol&quot;: &quot;MYB&quot;,
+          &quot;overall_score&quot;: 0.0267
+        },
+        {
+          &quot;symbol&quot;: &quot;TLR4&quot;,
+          &quot;overall_score&quot;: 0.0265
+        },
+        {
+          &quot;symbol&quot;: &quot;ARTN&quot;,
+          &quot;overall_score&quot;: 0.0261
+        },
+        {
+          &quot;symbol&quot;: &quot;MCL1&quot;,
+          &quot;overall_score&quot;: 0.0259
+        },
+        {
+          &quot;symbol&quot;: &quot;THEM4&quot;,
+          &quot;overall_score&quot;: 0.0256
+        },
+        {
+          &quot;symbol&quot;: &quot;EGF&quot;,
+          &quot;overall_score&quot;: 0.0251
+        },
+        {
+          &quot;symbol&quot;: &quot;CD19&quot;,
+          &quot;overall_score&quot;: 0.0248
+        },
+        {
+          &quot;symbol&quot;: &quot;INS&quot;,
+          &quot;overall_score&quot;: 0.0247
+        },
+        {
+          &quot;symbol&quot;: &quot;NFKB1&quot;,
+          &quot;overall_score&quot;: 0.0247
+        },
+        {
+          &quot;symbol&quot;: &quot;NR4A1&quot;,
+          &quot;overall_score&quot;: 0.0243
+        },
+        {
+          &quot;symbol&quot;: &quot;VEGFA&quot;,
+          &quot;overall_score&quot;: 0.0242
+        },
+        {
+          &quot;symbol&quot;: &quot;GH1&quot;,
+          &quot;overall_score&quot;: 0.0219
+        },
+        {
+          &quot;symbol&quot;: &quot;AKT1&quot;,
+          &quot;overall_score&quot;: 0.0205
+        },
+        {
+          &quot;symbol&quot;: &quot;SGK1&quot;,
+          &quot;overall_score&quot;: 0.0188
+        },
+        {
+          &quot;symbol&quot;: &quot;COL6A6&quot;,
+          &quot;overall_score&quot;: 0.0176
+        },
+        {
+          &quot;symbol&quot;: &quot;HSP90AB1&quot;,
+          &quot;overall_score&quot;: 0.0173
+        },
+        {
+          &quot;symbol&quot;: &quot;MTOR&quot;,
+          &quot;overall_score&quot;: 0.017
+        },
+        {
+          &quot;symbol&quot;: &quot;IFNA1&quot;,
+          &quot;overall_score&quot;: 0.0166
+        },
+        {
+          &quot;symbol&quot;: &quot;NTF4&quot;,
+          &quot;overall_score&quot;: 0.016
+        },
+        {
+          &quot;symbol&quot;: &quot;ITGB1&quot;,
+          &quot;overall_score&quot;: 0.0157
+        },
+        {
+          &quot;symbol&quot;: &quot;NOS3&quot;,
+          &quot;overall_score&quot;: 0.0154
+        },
+        {
+          &quot;symbol&quot;: &quot;PIK3CG&quot;,
+          &quot;overall_score&quot;: 0.0153
+        },
+        {
+          &quot;symbol&quot;: &quot;PIK3CA&quot;,
+          &quot;overall_score&quot;: 0.0148
+        },
+        {
+          &quot;symbol&quot;: &quot;TNC&quot;,
+          &quot;overall_score&quot;: 0.0144
+        },
+        {
+          &quot;symbol&quot;: &quot;IL7&quot;,
+          &quot;overall_score&quot;: 0.0136
+        },
+        {
+          &quot;symbol&quot;: &quot;NGFR&quot;,
+          &quot;overall_score&quot;: 0.0133
+        },
+        {
+          &quot;symbol&quot;: &quot;FN1&quot;,
+          &quot;overall_score&quot;: 0.0127
+        },
+        {
+          &quot;symbol&quot;: &quot;OSM&quot;,
+          &quot;overall_score&quot;: 0.0126
+        },
+        {
+          &quot;symbol&quot;: &quot;ANGPT2&quot;,
+          &quot;overall_score&quot;: 0.0122
+        },
+        {
+          &quot;symbol&quot;: &quot;IGF1&quot;,
+          &quot;overall_score&quot;: 0.0112
+        },
+        {
+          &quot;symbol&quot;: &quot;COL6A5&quot;,
+          &quot;overall_score&quot;: 0.011
+        },
+        {
+          &quot;symbol&quot;: &quot;BCL2&quot;,
+          &quot;overall_score&quot;: 0.0109
+        },
+        {
+          &quot;symbol&quot;: &quot;EPO&quot;,
+          &quot;overall_score&quot;: 0.0105
+        },
+        {
+          &quot;symbol&quot;: &quot;MAPK3&quot;,
+          &quot;overall_score&quot;: 0.0105
+        },
+        {
+          &quot;symbol&quot;: &quot;RELA&quot;,
+          &quot;overall_score&quot;: 0.0104
+        },
+        {
+          &quot;symbol&quot;: &quot;IKBKB&quot;,
+          &quot;overall_score&quot;: 0.0103
+        },
+        {
+          &quot;symbol&quot;: &quot;DDIT4&quot;,
+          &quot;overall_score&quot;: 0.0102
+        },
+        {
+          &quot;symbol&quot;: &quot;KITLG&quot;,
+          &quot;overall_score&quot;: 0.0101
+        },
+        {
+          &quot;symbol&quot;: &quot;KDR&quot;,
+          &quot;overall_score&quot;: 0.01
+        },
+        {
+          &quot;symbol&quot;: &quot;FLT4&quot;,
+          &quot;overall_score&quot;: 0.0096
+        },
+        {
+          &quot;symbol&quot;: &quot;ITGA6&quot;,
+          &quot;overall_score&quot;: 0.0096
+        },
+        {
+          &quot;symbol&quot;: &quot;KIT&quot;,
+          &quot;overall_score&quot;: 0.0091
+        },
+        {
+          &quot;symbol&quot;: &quot;ERBB2&quot;,
+          &quot;overall_score&quot;: 0.009
+        },
+        {
+          &quot;symbol&quot;: &quot;IFNA2&quot;,
+          &quot;overall_score&quot;: 0.009
+        },
+        {
+          &quot;symbol&quot;: &quot;AREG&quot;,
+          &quot;overall_score&quot;: 0.0084
+        },
+        {
+          &quot;symbol&quot;: &quot;IFNAR1&quot;,
+          &quot;overall_score&quot;: 0.0083
+        },
+        {
+          &quot;symbol&quot;: &quot;GDNF&quot;,
+          &quot;overall_score&quot;: 0.0081
+        },
+        {
+          &quot;symbol&quot;: &quot;MAP2K1&quot;,
+          &quot;overall_score&quot;: 0.008
+        },
+        {
+          &quot;symbol&quot;: &quot;FGF21&quot;,
+          &quot;overall_score&quot;: 0.0079
+        },
+        {
+          &quot;symbol&quot;: &quot;VEGFC&quot;,
+          &quot;overall_score&quot;: 0.0078
+        },
+        {
+          &quot;symbol&quot;: &quot;HRAS&quot;,
+          &quot;overall_score&quot;: 0.0076
+        },
+        {
+          &quot;symbol&quot;: &quot;FLT1&quot;,
+          &quot;overall_score&quot;: 0.0074
+        },
+        {
+          &quot;symbol&quot;: &quot;LAMA3&quot;,
+          &quot;overall_score&quot;: 0.0074
+        },
+        {
+          &quot;symbol&quot;: &quot;MAP2K2&quot;,
+          &quot;overall_score&quot;: 0.0074
+        },
+        {
+          &quot;symbol&quot;: &quot;PDGFRB&quot;,
+          &quot;overall_score&quot;: 0.0074
+        },
+        {
+          &quot;symbol&quot;: &quot;PRKAA1&quot;,
+          &quot;overall_score&quot;: 0.0074
+        },
+        {
+          &quot;symbol&quot;: &quot;PTK2&quot;,
+          &quot;overall_score&quot;: 0.0074
+        },
+        {
+          &quot;symbol&quot;: &quot;RPS6&quot;,
+          &quot;overall_score&quot;: 0.0074
+        },
+        {
+          &quot;symbol&quot;: &quot;FGFR2&quot;,
+          &quot;overall_score&quot;: 0.0072
+        },
+        {
+          &quot;symbol&quot;: &quot;MAPK1&quot;,
+          &quot;overall_score&quot;: 0.0072
+        },
+        {
+          &quot;symbol&quot;: &quot;RAF1&quot;,
+          &quot;overall_score&quot;: 0.0068
+        },
+        {
+          &quot;symbol&quot;: &quot;CDKN1A&quot;,
+          &quot;overall_score&quot;: 0.0058
+        },
+        {
+          &quot;symbol&quot;: &quot;CCND1&quot;,
+          &quot;overall_score&quot;: 0.0054
+        },
+        {
+          &quot;symbol&quot;: &quot;IL2RG&quot;,
+          &quot;overall_score&quot;: 0.0052
+        },
+        {
+          &quot;symbol&quot;: &quot;YWHAE&quot;,
+          &quot;overall_score&quot;: 0.0051
+        },
+        {
+          &quot;symbol&quot;: &quot;COL4A4&quot;,
+          &quot;overall_score&quot;: 0.005
+        },
+        {
+          &quot;symbol&quot;: &quot;PDGFD&quot;,
+          &quot;overall_score&quot;: 0.0047
+        },
+        {
+          &quot;symbol&quot;: &quot;INSR&quot;,
+          &quot;overall_score&quot;: 0.0046
+        },
+        {
+          &quot;symbol&quot;: &quot;BCL2L1&quot;,
+          &quot;overall_score&quot;: 0.0044
+        },
+        {
+          &quot;symbol&quot;: &quot;FGFR1&quot;,
+          &quot;overall_score&quot;: 0.0044
+        },
+        {
+          &quot;symbol&quot;: &quot;ITGA1&quot;,
+          &quot;overall_score&quot;: 0.0044
+        },
+        {
+          &quot;symbol&quot;: &quot;PRKCA&quot;,
+          &quot;overall_score&quot;: 0.0044
+        },
+        {
+          &quot;symbol&quot;: &quot;TEK&quot;,
+          &quot;overall_score&quot;: 0.0044
+        },
+        {
+          &quot;symbol&quot;: &quot;COL6A3&quot;,
+          &quot;overall_score&quot;: 0.0043
+        },
+        {
+          &quot;symbol&quot;: &quot;ITGA4&quot;,
+          &quot;overall_score&quot;: 0.0043
+        },
+        {
+          &quot;symbol&quot;: &quot;CCND2&quot;,
+          &quot;overall_score&quot;: 0.0041
+        },
+        {
+          &quot;symbol&quot;: &quot;EREG&quot;,
+          &quot;overall_score&quot;: 0.004
+        },
+        {
+          &quot;symbol&quot;: &quot;ATF6B&quot;,
+          &quot;overall_score&quot;: 0.0037
+        },
+        {
+          &quot;symbol&quot;: &quot;EIF4EBP1&quot;,
+          &quot;overall_score&quot;: 0.0037
+        },
+        {
+          &quot;symbol&quot;: &quot;TNXB&quot;,
+          &quot;overall_score&quot;: 0.0037
+        },
+        {
+          &quot;symbol&quot;: &quot;PCK1&quot;,
+          &quot;overall_score&quot;: 0.0036
+        },
+        {
+          &quot;symbol&quot;: &quot;ITGA5&quot;,
+          &quot;overall_score&quot;: 0.0035
+        },
+        {
+          &quot;symbol&quot;: &quot;MAGI2&quot;,
+          &quot;overall_score&quot;: 0.0035
+        },
+        {
+          &quot;symbol&quot;: &quot;PPP2R3B&quot;,
+          &quot;overall_score&quot;: 0.0035
+        },
+        {
+          &quot;symbol&quot;: &quot;PIK3CD&quot;,
+          &quot;overall_score&quot;: 0.0033
+        },
+        {
+          &quot;symbol&quot;: &quot;PIK3R1&quot;,
+          &quot;overall_score&quot;: 0.0033
+        },
+        {
+          &quot;symbol&quot;: &quot;PDGFRA&quot;,
+          &quot;overall_score&quot;: 0.0032
+        },
+        {
+          &quot;symbol&quot;: &quot;EPHA2&quot;,
+          &quot;overall_score&quot;: 0.0031
+        },
+        {
+          &quot;symbol&quot;: &quot;CCNE2&quot;,
+          &quot;overall_score&quot;: 0.0028
+        },
+        {
+          &quot;symbol&quot;: &quot;FLT3LG&quot;,
+          &quot;overall_score&quot;: 0.0028
+        },
+        {
+          &quot;symbol&quot;: &quot;LPAR1&quot;,
+          &quot;overall_score&quot;: 0.0028
+        },
+        {
+          &quot;symbol&quot;: &quot;GHR&quot;,
+          &quot;overall_score&quot;: 0.0027
+        },
+        {
+          &quot;symbol&quot;: &quot;MDM2&quot;,
+          &quot;overall_score&quot;: 0.0026
+        },
+        {
+          &quot;symbol&quot;: &quot;COL6A1&quot;,
+          &quot;overall_score&quot;: 0.0022
+        },
+        {
+          &quot;symbol&quot;: &quot;COL6A2&quot;,
+          &quot;overall_score&quot;: 0.0022
+        },
+        {
+          &quot;symbol&quot;: &quot;CSF3&quot;,
+          &quot;overall_score&quot;: 0.0022
+        },
+        {
+          &quot;symbol&quot;: &quot;EPOR&quot;,
+          &quot;overall_score&quot;: 0.0022
+        },
+        {
+          &quot;symbol&quot;: &quot;HGF&quot;,
+          &quot;overall_score&quot;: 0.0022
+        },
+        {
+          &quot;symbol&quot;: &quot;LAMA2&quot;,
+          &quot;overall_score&quot;: 0.0022
+        },
+        {
+          &quot;symbol&quot;: &quot;PGF&quot;,
+          &quot;overall_score&quot;: 0.0022
+        },
+        {
+          &quot;symbol&quot;: &quot;PKN1&quot;,
+          &quot;overall_score&quot;: 0.0022
+        },
+        {
+          &quot;symbol&quot;: &quot;THBS3&quot;,
+          &quot;overall_score&quot;: 0.0022
+        },
+        {
+          &quot;symbol&quot;: &quot;COMP&quot;,
+          &quot;overall_score&quot;: 0.0021
+        },
+        {
+          &quot;symbol&quot;: &quot;CREB1&quot;,
+          &quot;overall_score&quot;: 0.0018
+        },
+        {
+          &quot;symbol&quot;: &quot;ATF2&quot;,
+          &quot;overall_score&quot;: 0.0015
+        },
+        {
+          &quot;symbol&quot;: &quot;ATF4&quot;,
+          &quot;overall_score&quot;: 0.0015
+        },
+        {
+          &quot;symbol&quot;: &quot;CSF1&quot;,
+          &quot;overall_score&quot;: 0.0015
+        },
+        {
+          &quot;symbol&quot;: &quot;ITGA2B&quot;,
+          &quot;overall_score&quot;: 0.0015
+        },
+        {
+          &quot;symbol&quot;: &quot;NTRK2&quot;,
+          &quot;overall_score&quot;: 0.0015
+        },
+        {
+          &quot;symbol&quot;: &quot;PDGFC&quot;,
+          &quot;overall_score&quot;: 0.0015
+        },
+        {
+          &quot;symbol&quot;: &quot;RPTOR&quot;,
+          &quot;overall_score&quot;: 0.0015
+        },
+        {
+          &quot;symbol&quot;: &quot;ERBB4&quot;,
+          &quot;overall_score&quot;: 0.0011
+        }
+      ]
+    },
+    &quot;hsa04630&quot;: {
+      &quot;id&quot;: &quot;hsa04630&quot;,
+      &quot;name&quot;: &quot;JAK-STAT signaling pathway&quot;,
+      &quot;total_genes&quot;: 168,
+      &quot;ad_target_count&quot;: 105,
+      &quot;ad_target_coverage&quot;: 0.625,
+      &quot;ad_targets&quot;: [
+        {
+          &quot;symbol&quot;: &quot;IL13&quot;,
+          &quot;overall_score&quot;: 0.728
+        },
+        {
+          &quot;symbol&quot;: &quot;IL4R&quot;,
+          &quot;overall_score&quot;: 0.6101
+        },
+        {
+          &quot;symbol&quot;: &quot;JAK1&quot;,
+          &quot;overall_score&quot;: 0.5985
+        },
+        {
+          &quot;symbol&quot;: &quot;JAK2&quot;,
+          &quot;overall_score&quot;: 0.5845
+        },
+        {
+          &quot;symbol&quot;: &quot;TYK2&quot;,
+          &quot;overall_score&quot;: 0.5813
+        },
+        {
+          &quot;symbol&quot;: &quot;JAK3&quot;,
+          &quot;overall_score&quot;: 0.5782
+        },
+        {
+          &quot;symbol&quot;: &quot;IL6R&quot;,
+          &quot;overall_score&quot;: 0.5537
+        },
+        {
+          &quot;symbol&quot;: &quot;IL7R&quot;,
+          &quot;overall_score&quot;: 0.5526
+        },
+        {
+          &quot;symbol&quot;: &quot;IL31RA&quot;,
+          &quot;overall_score&quot;: 0.5361
+        },
+        {
+          &quot;symbol&quot;: &quot;IL22&quot;,
+          &quot;overall_score&quot;: 0.5303
+        },
+        {
+          &quot;symbol&quot;: &quot;IL2RA&quot;,
+          &quot;overall_score&quot;: 0.4121
+        },
+        {
+          &quot;symbol&quot;: &quot;CSF2RB&quot;,
+          &quot;overall_score&quot;: 0.411
+        },
+        {
+          &quot;symbol&quot;: &quot;IL2&quot;,
+          &quot;overall_score&quot;: 0.3503
+        },
+        {
+          &quot;symbol&quot;: &quot;IL22RA2&quot;,
+          &quot;overall_score&quot;: 0.3427
+        },
+        {
+          &quot;symbol&quot;: &quot;IL3&quot;,
+          &quot;overall_score&quot;: 0.3376
+        },
+        {
+          &quot;symbol&quot;: &quot;IL4&quot;,
+          &quot;overall_score&quot;: 0.2718
+        },
+        {
+          &quot;symbol&quot;: &quot;IL6&quot;,
+          &quot;overall_score&quot;: 0.2566
+        },
+        {
+          &quot;symbol&quot;: &quot;CSF2&quot;,
+          &quot;overall_score&quot;: 0.2485
+        },
+        {
+          &quot;symbol&quot;: &quot;IL15&quot;,
+          &quot;overall_score&quot;: 0.2317
+        },
+        {
+          &quot;symbol&quot;: &quot;STAT6&quot;,
+          &quot;overall_score&quot;: 0.2029
+        },
+        {
+          &quot;symbol&quot;: &quot;IL31&quot;,
+          &quot;overall_score&quot;: 0.1791
+        },
+        {
+          &quot;symbol&quot;: &quot;IL5&quot;,
+          &quot;overall_score&quot;: 0.1556
+        },
+        {
+          &quot;symbol&quot;: &quot;STAT3&quot;,
+          &quot;overall_score&quot;: 0.1168
+        },
+        {
+          &quot;symbol&quot;: &quot;IL12B&quot;,
+          &quot;overall_score&quot;: 0.105
+        },
+        {
+          &quot;symbol&quot;: &quot;SOCS1&quot;,
+          &quot;overall_score&quot;: 0.1049
+        },
+        {
+          &quot;symbol&quot;: &quot;IL23A&quot;,
+          &quot;overall_score&quot;: 0.103
+        },
+        {
+          &quot;symbol&quot;: &quot;TSLP&quot;,
+          &quot;overall_score&quot;: 0.1029
+        },
+        {
+          &quot;symbol&quot;: &quot;PTPN2&quot;,
+          &quot;overall_score&quot;: 0.1005
+        },
+        {
+          &quot;symbol&quot;: &quot;IL12A&quot;,
+          &quot;overall_score&quot;: 0.0953
+        },
+        {
+          &quot;symbol&quot;: &quot;IL5RA&quot;,
+          &quot;overall_score&quot;: 0.0861
+        },
+        {
+          &quot;symbol&quot;: &quot;IL15RA&quot;,
+          &quot;overall_score&quot;: 0.0752
+        },
+        {
+          &quot;symbol&quot;: &quot;EGFR&quot;,
+          &quot;overall_score&quot;: 0.0626
+        },
+        {
+          &quot;symbol&quot;: &quot;IL6ST&quot;,
+          &quot;overall_score&quot;: 0.0594
+        },
+        {
+          &quot;symbol&quot;: &quot;IL10&quot;,
+          &quot;overall_score&quot;: 0.0587
+        },
+        {
+          &quot;symbol&quot;: &quot;IFNG&quot;,
+          &quot;overall_score&quot;: 0.058
+        },
+        {
+          &quot;symbol&quot;: &quot;IL21&quot;,
+          &quot;overall_score&quot;: 0.048
+        },
+        {
+          &quot;symbol&quot;: &quot;IFNGR1&quot;,
+          &quot;overall_score&quot;: 0.0461
+        },
+        {
+          &quot;symbol&quot;: &quot;PRL&quot;,
+          &quot;overall_score&quot;: 0.0426
+        },
+        {
+          &quot;symbol&quot;: &quot;IL26&quot;,
+          &quot;overall_score&quot;: 0.042
+        },
+        {
+          &quot;symbol&quot;: &quot;OSMR&quot;,
+          &quot;overall_score&quot;: 0.0395
+        },
+        {
+          &quot;symbol&quot;: &quot;IL19&quot;,
+          &quot;overall_score&quot;: 0.0388
+        },
+        {
+          &quot;symbol&quot;: &quot;IL20RA&quot;,
+          &quot;overall_score&quot;: 0.0369
+        },
+        {
+          &quot;symbol&quot;: &quot;PTPN6&quot;,
+          &quot;overall_score&quot;: 0.0359
+        },
+        {
+          &quot;symbol&quot;: &quot;LEP&quot;,
+          &quot;overall_score&quot;: 0.0317
+        },
+        {
+          &quot;symbol&quot;: &quot;IL9&quot;,
+          &quot;overall_score&quot;: 0.0271
+        },
+        {
+          &quot;symbol&quot;: &quot;STAT2&quot;,
+          &quot;overall_score&quot;: 0.0266
+        },
+        {
+          &quot;symbol&quot;: &quot;MCL1&quot;,
+          &quot;overall_score&quot;: 0.0259
+        },
+        {
+          &quot;symbol&quot;: &quot;EGF&quot;,
+          &quot;overall_score&quot;: 0.0251
+        },
+        {
+          &quot;symbol&quot;: &quot;SOCS3&quot;,
+          &quot;overall_score&quot;: 0.0235
+        },
+        {
+          &quot;symbol&quot;: &quot;GH1&quot;,
+          &quot;overall_score&quot;: 0.0219
+        },
+        {
+          &quot;symbol&quot;: &quot;CISH&quot;,
+          &quot;overall_score&quot;: 0.0208
+        },
+        {
+          &quot;symbol&quot;: &quot;AKT1&quot;,
+          &quot;overall_score&quot;: 0.0205
+        },
+        {
+          &quot;symbol&quot;: &quot;IL10RA&quot;,
+          &quot;overall_score&quot;: 0.0177
+        },
+        {
+          &quot;symbol&quot;: &quot;MTOR&quot;,
+          &quot;overall_score&quot;: 0.017
+        },
+        {
+          &quot;symbol&quot;: &quot;IFNA1&quot;,
+          &quot;overall_score&quot;: 0.0166
+        },
+        {
+          &quot;symbol&quot;: &quot;IL9R&quot;,
+          &quot;overall_score&quot;: 0.0162
+        },
+        {
+          &quot;symbol&quot;: &quot;STAT1&quot;,
+          &quot;overall_score&quot;: 0.0155
+        },
+        {
+          &quot;symbol&quot;: &quot;PIK3CA&quot;,
+          &quot;overall_score&quot;: 0.0148
+        },
+        {
+          &quot;symbol&quot;: &quot;IL22RA1&quot;,
+          &quot;overall_score&quot;: 0.0142
+        },
+        {
+          &quot;symbol&quot;: &quot;IL7&quot;,
+          &quot;overall_score&quot;: 0.0136
+        },
+        {
+          &quot;symbol&quot;: &quot;OSM&quot;,
+          &quot;overall_score&quot;: 0.0126
+        },
+        {
+          &quot;symbol&quot;: &quot;IL24&quot;,
+          &quot;overall_score&quot;: 0.0115
+        },
+        {
+          &quot;symbol&quot;: &quot;IL13RA1&quot;,
+          &quot;overall_score&quot;: 0.011
+        },
+        {
+          &quot;symbol&quot;: &quot;BCL2&quot;,
+          &quot;overall_score&quot;: 0.0109
+        },
+        {
+          &quot;symbol&quot;: &quot;IFNK&quot;,
+          &quot;overall_score&quot;: 0.0106
+        },
+        {
+          &quot;symbol&quot;: &quot;EPO&quot;,
+          &quot;overall_score&quot;: 0.0105
+        },
+        {
+          &quot;symbol&quot;: &quot;IL27&quot;,
+          &quot;overall_score&quot;: 0.0098
+        },
+        {
+          &quot;symbol&quot;: &quot;LIF&quot;,
+          &quot;overall_score&quot;: 0.0097
+        },
+        {
+          &quot;symbol&quot;: &quot;STAT5A&quot;,
+          &quot;overall_score&quot;: 0.0095
+        },
+        {
+          &quot;symbol&quot;: &quot;IL20&quot;,
+          &quot;overall_score&quot;: 0.0092
+        },
+        {
+          &quot;symbol&quot;: &quot;IFNA2&quot;,
+          &quot;overall_score&quot;: 0.009
+        },
+        {
+          &quot;symbol&quot;: &quot;IFNAR1&quot;,
+          &quot;overall_score&quot;: 0.0083
+        },
+        {
+          &quot;symbol&quot;: &quot;LEPR&quot;,
+          &quot;overall_score&quot;: 0.0081
+        },
+        {
+          &quot;symbol&quot;: &quot;IL21R&quot;,
+          &quot;overall_score&quot;: 0.0079
+        },
+        {
+          &quot;symbol&quot;: &quot;IL12RB1&quot;,
+          &quot;overall_score&quot;: 0.0078
+        },
+        {
+          &quot;symbol&quot;: &quot;HRAS&quot;,
+          &quot;overall_score&quot;: 0.0076
+        },
+        {
+          &quot;symbol&quot;: &quot;PDGFRB&quot;,
+          &quot;overall_score&quot;: 0.0074
+        },
+        {
+          &quot;symbol&quot;: &quot;SOCS6&quot;,
+          &quot;overall_score&quot;: 0.0074
+        },
+        {
+          &quot;symbol&quot;: &quot;RAF1&quot;,
+          &quot;overall_score&quot;: 0.0068
+        },
+        {
+          &quot;symbol&quot;: &quot;STAT5B&quot;,
+          &quot;overall_score&quot;: 0.0065
+        },
+        {
+          &quot;symbol&quot;: &quot;SOCS2&quot;,
+          &quot;overall_score&quot;: 0.0063
+        },
+        {
+          &quot;symbol&quot;: &quot;CDKN1A&quot;,
+          &quot;overall_score&quot;: 0.0058
+        },
+        {
+          &quot;symbol&quot;: &quot;IFNL1&quot;,
+          &quot;overall_score&quot;: 0.0055
+        },
+        {
+          &quot;symbol&quot;: &quot;CCND1&quot;,
+          &quot;overall_score&quot;: 0.0054
+        },
+        {
+          &quot;symbol&quot;: &quot;AOX1&quot;,
+          &quot;overall_score&quot;: 0.0053
+        },
+        {
+          &quot;symbol&quot;: &quot;IL2RG&quot;,
+          &quot;overall_score&quot;: 0.0052
+        },
+        {
+          &quot;symbol&quot;: &quot;IL12RB2&quot;,
+          &quot;overall_score&quot;: 0.0048
+        },
+        {
+          &quot;symbol&quot;: &quot;BCL2L1&quot;,
+          &quot;overall_score&quot;: 0.0044
+        },
+        {
+          &quot;symbol&quot;: &quot;FHL1&quot;,
+          &quot;overall_score&quot;: 0.0042
+        },
+        {
+          &quot;symbol&quot;: &quot;CCND2&quot;,
+          &quot;overall_score&quot;: 0.0041
+        },
+        {
+          &quot;symbol&quot;: &quot;IL11&quot;,
+          &quot;overall_score&quot;: 0.0038
+        },
+        {
+          &quot;symbol&quot;: &quot;IL13RA2&quot;,
+          &quot;overall_score&quot;: 0.0033
+        },
+        {
+          &quot;symbol&quot;: &quot;PIK3CD&quot;,
+          &quot;overall_score&quot;: 0.0033
+        },
+        {
+          &quot;symbol&quot;: &quot;PIK3R1&quot;,
+          &quot;overall_score&quot;: 0.0033
+        },
+        {
+          &quot;symbol&quot;: &quot;IL27RA&quot;,
+          &quot;overall_score&quot;: 0.0032
+        },
+        {
+          &quot;symbol&quot;: &quot;PDGFRA&quot;,
+          &quot;overall_score&quot;: 0.0032
+        },
+        {
+          &quot;symbol&quot;: &quot;CRLF2&quot;,
+          &quot;overall_score&quot;: 0.0028
+        },
+        {
+          &quot;symbol&quot;: &quot;SOCS5&quot;,
+          &quot;overall_score&quot;: 0.0028
+        },
+        {
+          &quot;symbol&quot;: &quot;GHR&quot;,
+          &quot;overall_score&quot;: 0.0027
+        },
+        {
+          &quot;symbol&quot;: &quot;CSF3&quot;,
+          &quot;overall_score&quot;: 0.0022
+        },
+        {
+          &quot;symbol&quot;: &quot;EPOR&quot;,
+          &quot;overall_score&quot;: 0.0022
+        },
+        {
+          &quot;symbol&quot;: &quot;IL20RB&quot;,
+          &quot;overall_score&quot;: 0.0022
+        },
+        {
+          &quot;symbol&quot;: &quot;STAT4&quot;,
+          &quot;overall_score&quot;: 0.0022
+        },
+        {
+          &quot;symbol&quot;: &quot;GFAP&quot;,
+          &quot;overall_score&quot;: 0.0018
+        },
+        {
+          &quot;symbol&quot;: &quot;IL10RB&quot;,
+          &quot;overall_score&quot;: 0.0015
+        }
+      ]
+    },
+    &quot;hsa04060&quot;: {
+      &quot;id&quot;: &quot;hsa04060&quot;,
+      &quot;name&quot;: &quot;Cytokine-cytokine receptor interaction&quot;,
+      &quot;total_genes&quot;: 298,
+      &quot;ad_target_count&quot;: 198,
+      &quot;ad_target_coverage&quot;: 0.664,
+      &quot;ad_targets&quot;: [
+        {
+          &quot;symbol&quot;: &quot;IL13&quot;,
+          &quot;overall_score&quot;: 0.728
+        },
+        {
+          &quot;symbol&quot;: &quot;IL4R&quot;,
+          &quot;overall_score&quot;: 0.6101
+        },
+        {
+          &quot;symbol&quot;: &quot;IL6R&quot;,
+          &quot;overall_score&quot;: 0.5537
+        },
+        {
+          &quot;symbol&quot;: &quot;IL7R&quot;,
+          &quot;overall_score&quot;: 0.5526
+        },
+        {
+          &quot;symbol&quot;: &quot;IL31RA&quot;,
+          &quot;overall_score&quot;: 0.5361
+        },
+        {
+          &quot;symbol&quot;: &quot;IL22&quot;,
+          &quot;overall_score&quot;: 0.5303
+        },
+        {
+          &quot;symbol&quot;: &quot;TNFSF4&quot;,
+          &quot;overall_score&quot;: 0.5238
+        },
+        {
+          &quot;symbol&quot;: &quot;IL18RAP&quot;,
+          &quot;overall_score&quot;: 0.4328
+        },
+        {
+          &quot;symbol&quot;: &quot;IL1RL1&quot;,
+          &quot;overall_score&quot;: 0.4272
+        },
+        {
+          &quot;symbol&quot;: &quot;IL18R1&quot;,
+          &quot;overall_score&quot;: 0.425
+        },
+        {
+          &quot;symbol&quot;: &quot;IL2RA&quot;,
+          &quot;overall_score&quot;: 0.4121
+        },
+        {
+          &quot;symbol&quot;: &quot;CSF2RB&quot;,
+          &quot;overall_score&quot;: 0.411
+        },
+        {
+          &quot;symbol&quot;: &quot;TNFRSF4&quot;,
+          &quot;overall_score&quot;: 0.4082
+        },
+        {
+          &quot;symbol&quot;: &quot;TNFSF18&quot;,
+          &quot;overall_score&quot;: 0.4073
+        },
+        {
+          &quot;symbol&quot;: &quot;TNFRSF6B&quot;,
+          &quot;overall_score&quot;: 0.3938
+        },
+        {
+          &quot;symbol&quot;: &quot;TNFRSF11A&quot;,
+          &quot;overall_score&quot;: 0.3666
+        },
+        {
+          &quot;symbol&quot;: &quot;IL2&quot;,
+          &quot;overall_score&quot;: 0.3503
+        },
+        {
+          &quot;symbol&quot;: &quot;IL3&quot;,
+          &quot;overall_score&quot;: 0.3376
+        },
+        {
+          &quot;symbol&quot;: &quot;IL1RL2&quot;,
+          &quot;overall_score&quot;: 0.3285
+        },
+        {
+          &quot;symbol&quot;: &quot;IL17A&quot;,
+          &quot;overall_score&quot;: 0.3002
+        },
+        {
+          &quot;symbol&quot;: &quot;FASLG&quot;,
+          &quot;overall_score&quot;: 0.292
+        },
+        {
+          &quot;symbol&quot;: &quot;IL1R1&quot;,
+          &quot;overall_score&quot;: 0.2756
+        },
+        {
+          &quot;symbol&quot;: &quot;IL4&quot;,
+          &quot;overall_score&quot;: 0.2718
+        },
+        {
+          &quot;symbol&quot;: &quot;IL6&quot;,
+          &quot;overall_score&quot;: 0.2566
+        },
+        {
+          &quot;symbol&quot;: &quot;CSF2&quot;,
+          &quot;overall_score&quot;: 0.2485
+        },
+        {
+          &quot;symbol&quot;: &quot;IL15&quot;,
+          &quot;overall_score&quot;: 0.2317
+        },
+        {
+          &quot;symbol&quot;: &quot;IL33&quot;,
+          &quot;overall_score&quot;: 0.1991
+        },
+        {
+          &quot;symbol&quot;: &quot;CCR7&quot;,
+          &quot;overall_score&quot;: 0.1886
+        },
+        {
+          &quot;symbol&quot;: &quot;IL31&quot;,
+          &quot;overall_score&quot;: 0.1791
+        },
+        {
+          &quot;symbol&quot;: &quot;IL5&quot;,
+          &quot;overall_score&quot;: 0.1556
+        },
+        {
+          &quot;symbol&quot;: &quot;CCR4&quot;,
+          &quot;overall_score&quot;: 0.1364
+        },
+        {
+          &quot;symbol&quot;: &quot;IL1A&quot;,
+          &quot;overall_score&quot;: 0.1138
+        },
+        {
+          &quot;symbol&quot;: &quot;IL18&quot;,
+          &quot;overall_score&quot;: 0.1126
+        },
+        {
+          &quot;symbol&quot;: &quot;IL12B&quot;,
+          &quot;overall_score&quot;: 0.105
+        },
+        {
+          &quot;symbol&quot;: &quot;IL23A&quot;,
+          &quot;overall_score&quot;: 0.103
+        },
+        {
+          &quot;symbol&quot;: &quot;TSLP&quot;,
+          &quot;overall_score&quot;: 0.1029
+        },
+        {
+          &quot;symbol&quot;: &quot;IL1RAP&quot;,
+          &quot;overall_score&quot;: 0.1006
+        },
+        {
+          &quot;symbol&quot;: &quot;IL1B&quot;,
+          &quot;overall_score&quot;: 0.0968
+        },
+        {
+          &quot;symbol&quot;: &quot;IL12A&quot;,
+          &quot;overall_score&quot;: 0.0953
+        },
+        {
+          &quot;symbol&quot;: &quot;IL5RA&quot;,
+          &quot;overall_score&quot;: 0.0861
+        },
+        {
+          &quot;symbol&quot;: &quot;IL15RA&quot;,
+          &quot;overall_score&quot;: 0.0752
+        },
+        {
+          &quot;symbol&quot;: &quot;IL36G&quot;,
+          &quot;overall_score&quot;: 0.0726
+        },
+        {
+          &quot;symbol&quot;: &quot;CCL26&quot;,
+          &quot;overall_score&quot;: 0.0705
+        },
+        {
+          &quot;symbol&quot;: &quot;IL1RN&quot;,
+          &quot;overall_score&quot;: 0.0595
+        },
+        {
+          &quot;symbol&quot;: &quot;IL6ST&quot;,
+          &quot;overall_score&quot;: 0.0594
+        },
+        {
+          &quot;symbol&quot;: &quot;NGF&quot;,
+          &quot;overall_score&quot;: 0.0592
+        },
+        {
+          &quot;symbol&quot;: &quot;IL36RN&quot;,
+          &quot;overall_score&quot;: 0.0591
+        },
+        {
+          &quot;symbol&quot;: &quot;IL10&quot;,
+          &quot;overall_score&quot;: 0.0587
+        },
+        {
+          &quot;symbol&quot;: &quot;IFNG&quot;,
+          &quot;overall_score&quot;: 0.058
+        },
+        {
+          &quot;symbol&quot;: &quot;TGFB2&quot;,
+          &quot;overall_score&quot;: 0.0578
+        },
+        {
+          &quot;symbol&quot;: &quot;IL17C&quot;,
+          &quot;overall_score&quot;: 0.0557
+        },
+        {
+          &quot;symbol&quot;: &quot;EDA&quot;,
+          &quot;overall_score&quot;: 0.052
+        },
+        {
+          &quot;symbol&quot;: &quot;TNFRSF8&quot;,
+          &quot;overall_score&quot;: 0.0499
+        },
+        {
+          &quot;symbol&quot;: &quot;IL21&quot;,
+          &quot;overall_score&quot;: 0.048
+        },
+        {
+          &quot;symbol&quot;: &quot;IL17RA&quot;,
+          &quot;overall_score&quot;: 0.0478
+        },
+        {
+          &quot;symbol&quot;: &quot;IFNGR1&quot;,
+          &quot;overall_score&quot;: 0.0461
+        },
+        {
+          &quot;symbol&quot;: &quot;CXCR4&quot;,
+          &quot;overall_score&quot;: 0.0458
+        },
+        {
+          &quot;symbol&quot;: &quot;CCL17&quot;,
+          &quot;overall_score&quot;: 0.0449
+        },
+        {
+          &quot;symbol&quot;: &quot;CD4&quot;,
+          &quot;overall_score&quot;: 0.0431
+        },
+        {
+          &quot;symbol&quot;: &quot;PRL&quot;,
+          &quot;overall_score&quot;: 0.0426
+        },
+        {
+          &quot;symbol&quot;: &quot;IL26&quot;,
+          &quot;overall_score&quot;: 0.042
+        },
+        {
+          &quot;symbol&quot;: &quot;TGFB1&quot;,
+          &quot;overall_score&quot;: 0.0414
+        },
+        {
+          &quot;symbol&quot;: &quot;BMP4&quot;,
+          &quot;overall_score&quot;: 0.0413
+        },
+        {
+          &quot;symbol&quot;: &quot;EDAR&quot;,
+          &quot;overall_score&quot;: 0.0412
+        },
+        {
+          &quot;symbol&quot;: &quot;CXCL10&quot;,
+          &quot;overall_score&quot;: 0.0405
+        },
+        {
+          &quot;symbol&quot;: &quot;CXCL8&quot;,
+          &quot;overall_score&quot;: 0.0405
+        },
+        {
+          &quot;symbol&quot;: &quot;CCL22&quot;,
+          &quot;overall_score&quot;: 0.0396
+        },
+        {
+          &quot;symbol&quot;: &quot;OSMR&quot;,
+          &quot;overall_score&quot;: 0.0395
+        },
+        {
+          &quot;symbol&quot;: &quot;IL17RE&quot;,
+          &quot;overall_score&quot;: 0.0389
+        },
+        {
+          &quot;symbol&quot;: &quot;IL19&quot;,
+          &quot;overall_score&quot;: 0.0388
+        },
+        {
+          &quot;symbol&quot;: &quot;IL36A&quot;,
+          &quot;overall_score&quot;: 0.0372
+        },
+        {
+          &quot;symbol&quot;: &quot;INHBB&quot;,
+          &quot;overall_score&quot;: 0.0372
+        },
+        {
+          &quot;symbol&quot;: &quot;CD40&quot;,
+          &quot;overall_score&quot;: 0.0369
+        },
+        {
+          &quot;symbol&quot;: &quot;IL20RA&quot;,
+          &quot;overall_score&quot;: 0.0369
+        },
+        {
+          &quot;symbol&quot;: &quot;CCL24&quot;,
+          &quot;overall_score&quot;: 0.0357
+        },
+        {
+          &quot;symbol&quot;: &quot;CCL27&quot;,
+          &quot;overall_score&quot;: 0.0356
+        },
+        {
+          &quot;symbol&quot;: &quot;CXCR5&quot;,
+          &quot;overall_score&quot;: 0.0356
+        },
+        {
+          &quot;symbol&quot;: &quot;IL16&quot;,
+          &quot;overall_score&quot;: 0.0356
+        },
+        {
+          &quot;symbol&quot;: &quot;IL37&quot;,
+          &quot;overall_score&quot;: 0.0356
+        },
+        {
+          &quot;symbol&quot;: &quot;TNF&quot;,
+          &quot;overall_score&quot;: 0.0351
+        },
+        {
+          &quot;symbol&quot;: &quot;CCL20&quot;,
+          &quot;overall_score&quot;: 0.0347
+        },
+        {
+          &quot;symbol&quot;: &quot;TGFBR1&quot;,
+          &quot;overall_score&quot;: 0.0342
+        },
+        {
+          &quot;symbol&quot;: &quot;CCL5&quot;,
+          &quot;overall_score&quot;: 0.0327
+        },
+        {
+          &quot;symbol&quot;: &quot;LEP&quot;,
+          &quot;overall_score&quot;: 0.0317
+        },
+        {
+          &quot;symbol&quot;: &quot;CCL11&quot;,
+          &quot;overall_score&quot;: 0.0276
+        },
+        {
+          &quot;symbol&quot;: &quot;CCL18&quot;,
+          &quot;overall_score&quot;: 0.0271
+        },
+        {
+          &quot;symbol&quot;: &quot;CCL28&quot;,
+          &quot;overall_score&quot;: 0.0271
+        },
+        {
+          &quot;symbol&quot;: &quot;IL9&quot;,
+          &quot;overall_score&quot;: 0.0271
+        },
+        {
+          &quot;symbol&quot;: &quot;IL25&quot;,
+          &quot;overall_score&quot;: 0.0263
+        },
+        {
+          &quot;symbol&quot;: &quot;CXCL12&quot;,
+          &quot;overall_score&quot;: 0.0249
+        },
+        {
+          &quot;symbol&quot;: &quot;TNFSF13B&quot;,
+          &quot;overall_score&quot;: 0.0237
+        },
+        {
+          &quot;symbol&quot;: &quot;CXCR3&quot;,
+          &quot;overall_score&quot;: 0.0235
+        },
+        {
+          &quot;symbol&quot;: &quot;ACVR1C&quot;,
+          &quot;overall_score&quot;: 0.0233
+        },
+        {
+          &quot;symbol&quot;: &quot;PF4&quot;,
+          &quot;overall_score&quot;: 0.0229
+        },
+        {
+          &quot;symbol&quot;: &quot;GH1&quot;,
+          &quot;overall_score&quot;: 0.0219
+        },
+        {
+          &quot;symbol&quot;: &quot;TNFRSF12A&quot;,
+          &quot;overall_score&quot;: 0.0219
+        },
+        {
+          &quot;symbol&quot;: &quot;CCR2&quot;,
+          &quot;overall_score&quot;: 0.0214
+        },
+        {
+          &quot;symbol&quot;: &quot;CX3CL1&quot;,
+          &quot;overall_score&quot;: 0.0214
+        },
+        {
+          &quot;symbol&quot;: &quot;CD40LG&quot;,
+          &quot;overall_score&quot;: 0.0207
+        },
+        {
+          &quot;symbol&quot;: &quot;CCL2&quot;,
+          &quot;overall_score&quot;: 0.0202
+        },
+        {
+          &quot;symbol&quot;: &quot;CCR3&quot;,
+          &quot;overall_score&quot;: 0.0189
+        },
+        {
+          &quot;symbol&quot;: &quot;IL34&quot;,
+          &quot;overall_score&quot;: 0.0183
+        },
+        {
+          &quot;symbol&quot;: &quot;TNFSF14&quot;,
+          &quot;overall_score&quot;: 0.0182
+        },
+        {
+          &quot;symbol&quot;: &quot;CXCL9&quot;,
+          &quot;overall_score&quot;: 0.0177
+        },
+        {
+          &quot;symbol&quot;: &quot;IL10RA&quot;,
+          &quot;overall_score&quot;: 0.0177
+        },
+        {
+          &quot;symbol&quot;: &quot;CXCL13&quot;,
+          &quot;overall_score&quot;: 0.0175
+        },
+        {
+          &quot;symbol&quot;: &quot;CX3CR1&quot;,
+          &quot;overall_score&quot;: 0.0174
+        },
+        {
+          &quot;symbol&quot;: &quot;IL32&quot;,
+          &quot;overall_score&quot;: 0.017
+        },
+        {
+          &quot;symbol&quot;: &quot;TNFRSF18&quot;,
+          &quot;overall_score&quot;: 0.017
+        },
+        {
+          &quot;symbol&quot;: &quot;IFNA1&quot;,
+          &quot;overall_score&quot;: 0.0166
+        },
+        {
+          &quot;symbol&quot;: &quot;TNFSF8&quot;,
+          &quot;overall_score&quot;: 0.0165
+        },
+        {
+          &quot;symbol&quot;: &quot;IL9R&quot;,
+          &quot;overall_score&quot;: 0.0162
+        },
+        {
+          &quot;symbol&quot;: &quot;CCL21&quot;,
+          &quot;overall_score&quot;: 0.0161
+        },
+        {
+          &quot;symbol&quot;: &quot;IL17F&quot;,
+          &quot;overall_score&quot;: 0.0151
+        },
+        {
+          &quot;symbol&quot;: &quot;IL1F10&quot;,
+          &quot;overall_score&quot;: 0.015
+        },
+        {
+          &quot;symbol&quot;: &quot;TNFSF12&quot;,
+          &quot;overall_score&quot;: 0.0148
+        },
+        {
+          &quot;symbol&quot;: &quot;IL22RA1&quot;,
+          &quot;overall_score&quot;: 0.0142
+        },
+        {
+          &quot;symbol&quot;: &quot;IL7&quot;,
+          &quot;overall_score&quot;: 0.0136
+        },
+        {
+          &quot;symbol&quot;: &quot;FAS&quot;,
+          &quot;overall_score&quot;: 0.0134
+        },
+        {
+          &quot;symbol&quot;: &quot;NGFR&quot;,
+          &quot;overall_score&quot;: 0.0133
+        },
+        {
+          &quot;symbol&quot;: &quot;CCR5&quot;,
+          &quot;overall_score&quot;: 0.0129
+        },
+        {
+          &quot;symbol&quot;: &quot;TNFSF13&quot;,
+          &quot;overall_score&quot;: 0.0128
+        },
+        {
+          &quot;symbol&quot;: &quot;CCR8&quot;,
+          &quot;overall_score&quot;: 0.0126
+        },
+        {
+          &quot;symbol&quot;: &quot;OSM&quot;,
+          &quot;overall_score&quot;: 0.0126
+        },
+        {
+          &quot;symbol&quot;: &quot;TNFSF10&quot;,
+          &quot;overall_score&quot;: 0.0124
+        },
+        {
+          &quot;symbol&quot;: &quot;CCL1&quot;,
+          &quot;overall_score&quot;: 0.0121
+        },
+        {
+          &quot;symbol&quot;: &quot;TNFRSF9&quot;,
+          &quot;overall_score&quot;: 0.0118
+        },
+        {
+          &quot;symbol&quot;: &quot;IL24&quot;,
+          &quot;overall_score&quot;: 0.0115
+        },
+        {
+          &quot;symbol&quot;: &quot;IL13RA1&quot;,
+          &quot;overall_score&quot;: 0.011
+        },
+        {
+          &quot;symbol&quot;: &quot;TNFRSF1A&quot;,
+          &quot;overall_score&quot;: 0.011
+        },
+        {
+          &quot;symbol&quot;: &quot;IFNK&quot;,
+          &quot;overall_score&quot;: 0.0106
+        },
+        {
+          &quot;symbol&quot;: &quot;EPO&quot;,
+          &quot;overall_score&quot;: 0.0105
+        },
+        {
+          &quot;symbol&quot;: &quot;CXCL1&quot;,
+          &quot;overall_score&quot;: 0.0104
+        },
+        {
+          &quot;symbol&quot;: &quot;CCL13&quot;,
+          &quot;overall_score&quot;: 0.0103
+        },
+        {
+          &quot;symbol&quot;: &quot;CCR10&quot;,
+          &quot;overall_score&quot;: 0.0103
+        },
+        {
+          &quot;symbol&quot;: &quot;TNFRSF14&quot;,
+          &quot;overall_score&quot;: 0.01
+        },
+        {
+          &quot;symbol&quot;: &quot;IL27&quot;,
+          &quot;overall_score&quot;: 0.0098
+        },
+        {
+          &quot;symbol&quot;: &quot;LIF&quot;,
+          &quot;overall_score&quot;: 0.0097
+        },
+        {
+          &quot;symbol&quot;: &quot;CCL8&quot;,
+          &quot;overall_score&quot;: 0.0096
+        },
+        {
+          &quot;symbol&quot;: &quot;LTA&quot;,
+          &quot;overall_score&quot;: 0.0096
+        },
+        {
+          &quot;symbol&quot;: &quot;PPBP&quot;,
+          &quot;overall_score&quot;: 0.0096
+        },
+        {
+          &quot;symbol&quot;: &quot;IL20&quot;,
+          &quot;overall_score&quot;: 0.0092
+        },
+        {
+          &quot;symbol&quot;: &quot;CCL3&quot;,
+          &quot;overall_score&quot;: 0.0091
+        },
+        {
+          &quot;symbol&quot;: &quot;IFNA2&quot;,
+          &quot;overall_score&quot;: 0.009
+        },
+        {
+          &quot;symbol&quot;: &quot;CXCR2&quot;,
+          &quot;overall_score&quot;: 0.0084
+        },
+        {
+          &quot;symbol&quot;: &quot;CCR1&quot;,
+          &quot;overall_score&quot;: 0.0083
+        },
+        {
+          &quot;symbol&quot;: &quot;IFNAR1&quot;,
+          &quot;overall_score&quot;: 0.0083
+        },
+        {
+          &quot;symbol&quot;: &quot;CXCR1&quot;,
+          &quot;overall_score&quot;: 0.0082
+        },
+        {
+          &quot;symbol&quot;: &quot;CXCL14&quot;,
+          &quot;overall_score&quot;: 0.0081
+        },
+        {
+          &quot;symbol&quot;: &quot;LEPR&quot;,
+          &quot;overall_score&quot;: 0.0081
+        },
+        {
+          &quot;symbol&quot;: &quot;IL21R&quot;,
+          &quot;overall_score&quot;: 0.0079
+        },
+        {
+          &quot;symbol&quot;: &quot;IL12RB1&quot;,
+          &quot;overall_score&quot;: 0.0078
+        },
+        {
+          &quot;symbol&quot;: &quot;CCL25&quot;,
+          &quot;overall_score&quot;: 0.0074
+        },
+        {
+          &quot;symbol&quot;: &quot;CCL4L2&quot;,
+          &quot;overall_score&quot;: 0.0074
+        },
+        {
+          &quot;symbol&quot;: &quot;LTBR&quot;,
+          &quot;overall_score&quot;: 0.0074
+        },
+        {
+          &quot;symbol&quot;: &quot;TNFSF11&quot;,
+          &quot;overall_score&quot;: 0.0074
+        },
+        {
+          &quot;symbol&quot;: &quot;TNFRSF1B&quot;,
+          &quot;overall_score&quot;: 0.0073
+        },
+        {
+          &quot;symbol&quot;: &quot;CCL23&quot;,
+          &quot;overall_score&quot;: 0.007
+        },
+        {
+          &quot;symbol&quot;: &quot;IL17D&quot;,
+          &quot;overall_score&quot;: 0.0062
+        },
+        {
+          &quot;symbol&quot;: &quot;IFNL1&quot;,
+          &quot;overall_score&quot;: 0.0055
+        },
+        {
+          &quot;symbol&quot;: &quot;CCL7&quot;,
+          &quot;overall_score&quot;: 0.0052
+        },
+        {
+          &quot;symbol&quot;: &quot;CXCL11&quot;,
+          &quot;overall_score&quot;: 0.0052
+        },
+        {
+          &quot;symbol&quot;: &quot;IL2RG&quot;,
+          &quot;overall_score&quot;: 0.0052
+        },
+        {
+          &quot;symbol&quot;: &quot;CD27&quot;,
+          &quot;overall_score&quot;: 0.0051
+        },
+        {
+          &quot;symbol&quot;: &quot;CCL19&quot;,
+          &quot;overall_score&quot;: 0.005
+        },
+        {
+          &quot;symbol&quot;: &quot;CXCL2&quot;,
+          &quot;overall_score&quot;: 0.005
+        },
+        {
+          &quot;symbol&quot;: &quot;CXCL5&quot;,
+          &quot;overall_score&quot;: 0.0049
+        },
+        {
+          &quot;symbol&quot;: &quot;IL12RB2&quot;,
+          &quot;overall_score&quot;: 0.0048
+        },
+        {
+          &quot;symbol&quot;: &quot;CCR6&quot;,
+          &quot;overall_score&quot;: 0.0047
+        },
+        {
+          &quot;symbol&quot;: &quot;CXCL16&quot;,
+          &quot;overall_score&quot;: 0.0044
+        },
+        {
+          &quot;symbol&quot;: &quot;ACKR3&quot;,
+          &quot;overall_score&quot;: 0.0043
+        },
+        {
+          &quot;symbol&quot;: &quot;BMP2&quot;,
+          &quot;overall_score&quot;: 0.0043
+        },
+        {
+          &quot;symbol&quot;: &quot;IL11&quot;,
+          &quot;overall_score&quot;: 0.0038
+        },
+        {
+          &quot;symbol&quot;: &quot;LTB&quot;,
+          &quot;overall_score&quot;: 0.0037
+        },
+        {
+          &quot;symbol&quot;: &quot;TGFB3&quot;,
+          &quot;overall_score&quot;: 0.0037
+        },
+        {
+          &quot;symbol&quot;: &quot;TNFRSF13B&quot;,
+          &quot;overall_score&quot;: 0.0037
+        },
+        {
+          &quot;symbol&quot;: &quot;TNFSF15&quot;,
+          &quot;overall_score&quot;: 0.0035
+        },
+        {
+          &quot;symbol&quot;: &quot;IL13RA2&quot;,
+          &quot;overall_score&quot;: 0.0033
+        },
+        {
+          &quot;symbol&quot;: &quot;INHBE&quot;,
+          &quot;overall_score&quot;: 0.0033
+        },
+        {
+          &quot;symbol&quot;: &quot;IL27RA&quot;,
+          &quot;overall_score&quot;: 0.0032
+        },
+        {
+          &quot;symbol&quot;: &quot;TNFRSF25&quot;,
+          &quot;overall_score&quot;: 0.003
+        },
+        {
+          &quot;symbol&quot;: &quot;CCL4&quot;,
+          &quot;overall_score&quot;: 0.0029
+        },
+        {
+          &quot;symbol&quot;: &quot;CRLF2&quot;,
+          &quot;overall_score&quot;: 0.0028
+        },
+        {
+          &quot;symbol&quot;: &quot;CXCR6&quot;,
+          &quot;overall_score&quot;: 0.0028
+        },
+        {
+          &quot;symbol&quot;: &quot;GHR&quot;,
+          &quot;overall_score&quot;: 0.0027
+        },
+        {
+          &quot;symbol&quot;: &quot;CD70&quot;,
+          &quot;overall_score&quot;: 0.0026
+        },
+        {
+          &quot;symbol&quot;: &quot;CSF3&quot;,
+          &quot;overall_score&quot;: 0.0022
+        },
+        {
+          &quot;symbol&quot;: &quot;CXCL17&quot;,
+          &quot;overall_score&quot;: 0.0022
+        },
+        {
+          &quot;symbol&quot;: &quot;EPOR&quot;,
+          &quot;overall_score&quot;: 0.0022
+        },
+        {
+          &quot;symbol&quot;: &quot;GDF10&quot;,
+          &quot;overall_score&quot;: 0.0022
+        },
+        {
+          &quot;symbol&quot;: &quot;IL20RB&quot;,
+          &quot;overall_score&quot;: 0.0022
+        },
+        {
+          &quot;symbol&quot;: &quot;TNFRSF10C&quot;,
+          &quot;overall_score&quot;: 0.0022
+        },
+        {
+          &quot;symbol&quot;: &quot;CXCL6&quot;,
+          &quot;overall_score&quot;: 0.002
+        },
+        {
+          &quot;symbol&quot;: &quot;CCL3L3&quot;,
+          &quot;overall_score&quot;: 0.0015
+        },
+        {
+          &quot;symbol&quot;: &quot;CSF1&quot;,
+          &quot;overall_score&quot;: 0.0015
+        },
+        {
+          &quot;symbol&quot;: &quot;IL10RB&quot;,
+          &quot;overall_score&quot;: 0.0015
+        },
+        {
+          &quot;symbol&quot;: &quot;IL17RB&quot;,
+          &quot;overall_score&quot;: 0.0015
+        },
+        {
+          &quot;symbol&quot;: &quot;BMP7&quot;,
+          &quot;overall_score&quot;: 0.0013
+        }
+      ]
+    },
+    &quot;hsa04658&quot;: {
+      &quot;id&quot;: &quot;hsa04658&quot;,
+      &quot;name&quot;: &quot;Th1 and Th2 cell differentiation&quot;,
+      &quot;total_genes&quot;: 93,
+      &quot;ad_target_count&quot;: 62,
+      &quot;ad_target_coverage&quot;: 0.667,
+      &quot;ad_targets&quot;: [
+        {
+          &quot;symbol&quot;: &quot;IL13&quot;,
+          &quot;overall_score&quot;: 0.728
+        },
+        {
+          &quot;symbol&quot;: &quot;IL4R&quot;,
+          &quot;overall_score&quot;: 0.6101
+        },
+        {
+          &quot;symbol&quot;: &quot;JAK1&quot;,
+          &quot;overall_score&quot;: 0.5985
+        },
+        {
+          &quot;symbol&quot;: &quot;JAK2&quot;,
+          &quot;overall_score&quot;: 0.5845
+        },
+        {
+          &quot;symbol&quot;: &quot;TYK2&quot;,
+          &quot;overall_score&quot;: 0.5813
+        },
+        {
+          &quot;symbol&quot;: &quot;JAK3&quot;,
+          &quot;overall_score&quot;: 0.5782
+        },
+        {
+          &quot;symbol&quot;: &quot;PRKCQ&quot;,
+          &quot;overall_score&quot;: 0.49
+        },
+        {
+          &quot;symbol&quot;: &quot;IL2RA&quot;,
+          &quot;overall_score&quot;: 0.4121
+        },
+        {
+          &quot;symbol&quot;: &quot;RUNX3&quot;,
+          &quot;overall_score&quot;: 0.3826
+        },
+        {
+          &quot;symbol&quot;: &quot;IL2&quot;,
+          &quot;overall_score&quot;: 0.3503
+        },
+        {
+          &quot;symbol&quot;: &quot;GATA3&quot;,
+          &quot;overall_score&quot;: 0.3415
+        },
+        {
+          &quot;symbol&quot;: &quot;CD247&quot;,
+          &quot;overall_score&quot;: 0.2809
+        },
+        {
+          &quot;symbol&quot;: &quot;TBX21&quot;,
+          &quot;overall_score&quot;: 0.2804
+        },
+        {
+          &quot;symbol&quot;: &quot;IL4&quot;,
+          &quot;overall_score&quot;: 0.2718
+        },
+        {
+          &quot;symbol&quot;: &quot;NOTCH2&quot;,
+          &quot;overall_score&quot;: 0.2072
+        },
+        {
+          &quot;symbol&quot;: &quot;STAT6&quot;,
+          &quot;overall_score&quot;: 0.2029
+        },
+        {
+          &quot;symbol&quot;: &quot;NFKBIA&quot;,
+          &quot;overall_score&quot;: 0.1703
+        },
+        {
+          &quot;symbol&quot;: &quot;IL5&quot;,
+          &quot;overall_score&quot;: 0.1556
+        },
+        {
+          &quot;symbol&quot;: &quot;HLA-DRB5&quot;,
+          &quot;overall_score&quot;: 0.1431
+        },
+        {
+          &quot;symbol&quot;: &quot;IL12B&quot;,
+          &quot;overall_score&quot;: 0.105
+        },
+        {
+          &quot;symbol&quot;: &quot;IL12A&quot;,
+          &quot;overall_score&quot;: 0.0953
+        },
+        {
+          &quot;symbol&quot;: &quot;IFNG&quot;,
+          &quot;overall_score&quot;: 0.058
+        },
+        {
+          &quot;symbol&quot;: &quot;IKBKG&quot;,
+          &quot;overall_score&quot;: 0.0527
+        },
+        {
+          &quot;symbol&quot;: &quot;IFNGR1&quot;,
+          &quot;overall_score&quot;: 0.0461
+        },
+        {
+          &quot;symbol&quot;: &quot;CHUK&quot;,
+          &quot;overall_score&quot;: 0.045
+        },
+        {
+          &quot;symbol&quot;: &quot;CD4&quot;,
+          &quot;overall_score&quot;: 0.0431
+        },
+        {
+          &quot;symbol&quot;: &quot;NFKB1&quot;,
+          &quot;overall_score&quot;: 0.0247
+        },
+        {
+          &quot;symbol&quot;: &quot;JUN&quot;,
+          &quot;overall_score&quot;: 0.022
+        },
+        {
+          &quot;symbol&quot;: &quot;FOS&quot;,
+          &quot;overall_score&quot;: 0.0178
+        },
+        {
+          &quot;symbol&quot;: &quot;STAT1&quot;,
+          &quot;overall_score&quot;: 0.0155
+        },
+        {
+          &quot;symbol&quot;: &quot;HLA-DPA1&quot;,
+          &quot;overall_score&quot;: 0.0148
+        },
+        {
+          &quot;symbol&quot;: &quot;NFATC1&quot;,
+          &quot;overall_score&quot;: 0.0142
+        },
+        {
+          &quot;symbol&quot;: &quot;MAPK8&quot;,
+          &quot;overall_score&quot;: 0.0132
+        },
+        {
+          &quot;symbol&quot;: &quot;HLA-DRB1&quot;,
+          &quot;overall_score&quot;: 0.0127
+        },
+        {
+          &quot;symbol&quot;: &quot;LCK&quot;,
+          &quot;overall_score&quot;: 0.0108
+        },
+        {
+          &quot;symbol&quot;: &quot;MAPK3&quot;,
+          &quot;overall_score&quot;: 0.0105
+        },
+        {
+          &quot;symbol&quot;: &quot;RELA&quot;,
+          &quot;overall_score&quot;: 0.0104
+        },
+        {
+          &quot;symbol&quot;: &quot;IKBKB&quot;,
+          &quot;overall_score&quot;: 0.0103
+        },
+        {
+          &quot;symbol&quot;: &quot;STAT5A&quot;,
+          &quot;overall_score&quot;: 0.0095
+        },
+        {
+          &quot;symbol&quot;: &quot;IL12RB1&quot;,
+          &quot;overall_score&quot;: 0.0078
+        },
+        {
+          &quot;symbol&quot;: &quot;HLA-DPB1&quot;,
+          &quot;overall_score&quot;: 0.0074
+        },
+        {
+          &quot;symbol&quot;: &quot;NFATC2&quot;,
+          &quot;overall_score&quot;: 0.0074
+        },
+        {
+          &quot;symbol&quot;: &quot;PLCG1&quot;,
+          &quot;overall_score&quot;: 0.0074
+        },
+        {
+          &quot;symbol&quot;: &quot;MAPK1&quot;,
+          &quot;overall_score&quot;: 0.0072
+        },
+        {
+          &quot;symbol&quot;: &quot;HLA-DMA&quot;,
+          &quot;overall_score&quot;: 0.0067
+        },
+        {
+          &quot;symbol&quot;: &quot;STAT5B&quot;,
+          &quot;overall_score&quot;: 0.0065
+        },
+        {
+          &quot;symbol&quot;: &quot;HLA-DRA&quot;,
+          &quot;overall_score&quot;: 0.0056
+        },
+        {
+          &quot;symbol&quot;: &quot;IL2RG&quot;,
+          &quot;overall_score&quot;: 0.0052
+        },
+        {
+          &quot;symbol&quot;: &quot;IL12RB2&quot;,
+          &quot;overall_score&quot;: 0.0048
+        },
+        {
+          &quot;symbol&quot;: &quot;MAPK9&quot;,
+          &quot;overall_score&quot;: 0.0044
+        },
+        {
+          &quot;symbol&quot;: &quot;HLA-DQB2&quot;,
+          &quot;overall_score&quot;: 0.004
+        },
+        {
+          &quot;symbol&quot;: &quot;CD3G&quot;,
+          &quot;overall_score&quot;: 0.0037
+        },
+        {
+          &quot;symbol&quot;: &quot;HLA-DQA1&quot;,
+          &quot;overall_score&quot;: 0.0037
+        },
+        {
+          &quot;symbol&quot;: &quot;JAG1&quot;,
+          &quot;overall_score&quot;: 0.0037
+        },
+        {
+          &quot;symbol&quot;: &quot;HLA-DOA&quot;,
+          &quot;overall_score&quot;: 0.0028
+        },
+        {
+          &quot;symbol&quot;: &quot;ZAP70&quot;,
+          &quot;overall_score&quot;: 0.0028
+        },
+        {
+          &quot;symbol&quot;: &quot;MAPK14&quot;,
+          &quot;overall_score&quot;: 0.0026
+        },
+        {
+          &quot;symbol&quot;: &quot;CD3E&quot;,
+          &quot;overall_score&quot;: 0.0022
+        },
+        {
+          &quot;symbol&quot;: &quot;NOTCH1&quot;,
+          &quot;overall_score&quot;: 0.0022
+        },
+        {
+          &quot;symbol&quot;: &quot;RBPJ&quot;,
+          &quot;overall_score&quot;: 0.0022
+        },
+        {
+          &quot;symbol&quot;: &quot;STAT4&quot;,
+          &quot;overall_score&quot;: 0.0022
+        },
+        {
+          &quot;symbol&quot;: &quot;PPP3CA&quot;,
+          &quot;overall_score&quot;: 0.0015
+        }
+      ]
+    },
+    &quot;hsa04659&quot;: {
+      &quot;id&quot;: &quot;hsa04659&quot;,
+      &quot;name&quot;: &quot;Th17 cell differentiation&quot;,
+      &quot;total_genes&quot;: 109,
+      &quot;ad_target_count&quot;: 83,
+      &quot;ad_target_coverage&quot;: 0.761,
+      &quot;ad_targets&quot;: [
+        {
+          &quot;symbol&quot;: &quot;IL4R&quot;,
+          &quot;overall_score&quot;: 0.6101
+        },
+        {
+          &quot;symbol&quot;: &quot;JAK1&quot;,
+          &quot;overall_score&quot;: 0.5985
+        },
+        {
+          &quot;symbol&quot;: &quot;JAK2&quot;,
+          &quot;overall_score&quot;: 0.5845
+        },
+        {
+          &quot;symbol&quot;: &quot;TYK2&quot;,
+          &quot;overall_score&quot;: 0.5813
+        },
+        {
+          &quot;symbol&quot;: &quot;JAK3&quot;,
+          &quot;overall_score&quot;: 0.5782
+        },
+        {
+          &quot;symbol&quot;: &quot;IL6R&quot;,
+          &quot;overall_score&quot;: 0.5537
+        },
+        {
+          &quot;symbol&quot;: &quot;IL22&quot;,
+          &quot;overall_score&quot;: 0.5303
+        },
+        {
+          &quot;symbol&quot;: &quot;AHR&quot;,
+          &quot;overall_score&quot;: 0.5157
+        },
+        {
+          &quot;symbol&quot;: &quot;PRKCQ&quot;,
+          &quot;overall_score&quot;: 0.49
+        },
+        {
+          &quot;symbol&quot;: &quot;IL2RA&quot;,
+          &quot;overall_score&quot;: 0.4121
+        },
+        {
+          &quot;symbol&quot;: &quot;RXRA&quot;,
+          &quot;overall_score&quot;: 0.387
+        },
+        {
+          &quot;symbol&quot;: &quot;RXRB&quot;,
+          &quot;overall_score&quot;: 0.3762
+        },
+        {
+          &quot;symbol&quot;: &quot;RARA&quot;,
+          &quot;overall_score&quot;: 0.3757
+        },
+        {
+          &quot;symbol&quot;: &quot;RXRG&quot;,
+          &quot;overall_score&quot;: 0.3757
+        },
+        {
+          &quot;symbol&quot;: &quot;IL2&quot;,
+          &quot;overall_score&quot;: 0.3503
+        },
+        {
+          &quot;symbol&quot;: &quot;IRF4&quot;,
+          &quot;overall_score&quot;: 0.3445
+        },
+        {
+          &quot;symbol&quot;: &quot;GATA3&quot;,
+          &quot;overall_score&quot;: 0.3415
+        },
+        {
+          &quot;symbol&quot;: &quot;RORC&quot;,
+          &quot;overall_score&quot;: 0.3288
+        },
+        {
+          &quot;symbol&quot;: &quot;IL17A&quot;,
+          &quot;overall_score&quot;: 0.3002
+        },
+        {
+          &quot;symbol&quot;: &quot;CD247&quot;,
+          &quot;overall_score&quot;: 0.2809
+        },
+        {
+          &quot;symbol&quot;: &quot;TBX21&quot;,
+          &quot;overall_score&quot;: 0.2804
+        },
+        {
+          &quot;symbol&quot;: &quot;IL1R1&quot;,
+          &quot;overall_score&quot;: 0.2756
+        },
+        {
+          &quot;symbol&quot;: &quot;SMAD3&quot;,
+          &quot;overall_score&quot;: 0.2747
+        },
+        {
+          &quot;symbol&quot;: &quot;IL4&quot;,
+          &quot;overall_score&quot;: 0.2718
+        },
+        {
+          &quot;symbol&quot;: &quot;IL6&quot;,
+          &quot;overall_score&quot;: 0.2566
+        },
+        {
+          &quot;symbol&quot;: &quot;RORA&quot;,
+          &quot;overall_score&quot;: 0.2044
+        },
+        {
+          &quot;symbol&quot;: &quot;STAT6&quot;,
+          &quot;overall_score&quot;: 0.2029
+        },
+        {
+          &quot;symbol&quot;: &quot;NFKBIA&quot;,
+          &quot;overall_score&quot;: 0.1703
+        },
+        {
+          &quot;symbol&quot;: &quot;HLA-DRB5&quot;,
+          &quot;overall_score&quot;: 0.1431
+        },
+        {
+          &quot;symbol&quot;: &quot;STAT3&quot;,
+          &quot;overall_score&quot;: 0.1168
+        },
+        {
+          &quot;symbol&quot;: &quot;IL23A&quot;,
+          &quot;overall_score&quot;: 0.103
+        },
+        {
+          &quot;symbol&quot;: &quot;IL1RAP&quot;,
+          &quot;overall_score&quot;: 0.1006
+        },
+        {
+          &quot;symbol&quot;: &quot;IL1B&quot;,
+          &quot;overall_score&quot;: 0.0968
+        },
+        {
+          &quot;symbol&quot;: &quot;IL6ST&quot;,
+          &quot;overall_score&quot;: 0.0594
+        },
+        {
+          &quot;symbol&quot;: &quot;IFNG&quot;,
+          &quot;overall_score&quot;: 0.058
+        },
+        {
+          &quot;symbol&quot;: &quot;FOXP3&quot;,
+          &quot;overall_score&quot;: 0.0557
+        },
+        {
+          &quot;symbol&quot;: &quot;IKBKG&quot;,
+          &quot;overall_score&quot;: 0.0527
+        },
+        {
+          &quot;symbol&quot;: &quot;IL21&quot;,
+          &quot;overall_score&quot;: 0.048
+        },
+        {
+          &quot;symbol&quot;: &quot;IFNGR1&quot;,
+          &quot;overall_score&quot;: 0.0461
+        },
+        {
+          &quot;symbol&quot;: &quot;CHUK&quot;,
+          &quot;overall_score&quot;: 0.045
+        },
+        {
+          &quot;symbol&quot;: &quot;CD4&quot;,
+          &quot;overall_score&quot;: 0.0431
+        },
+        {
+          &quot;symbol&quot;: &quot;TGFB1&quot;,
+          &quot;overall_score&quot;: 0.0414
+        },
+        {
+          &quot;symbol&quot;: &quot;TGFBR1&quot;,
+          &quot;overall_score&quot;: 0.0342
+        },
+        {
+          &quot;symbol&quot;: &quot;HSP90AA1&quot;,
+          &quot;overall_score&quot;: 0.0302
+        },
+        {
+          &quot;symbol&quot;: &quot;NFKB1&quot;,
+          &quot;overall_score&quot;: 0.0247
+        },
+        {
+          &quot;symbol&quot;: &quot;JUN&quot;,
+          &quot;overall_score&quot;: 0.022
+        },
+        {
+          &quot;symbol&quot;: &quot;HIF1A&quot;,
+          &quot;overall_score&quot;: 0.0183
+        },
+        {
+          &quot;symbol&quot;: &quot;FOS&quot;,
+          &quot;overall_score&quot;: 0.0178
+        },
+        {
+          &quot;symbol&quot;: &quot;HSP90AB1&quot;,
+          &quot;overall_score&quot;: 0.0173
+        },
+        {
+          &quot;symbol&quot;: &quot;MTOR&quot;,
+          &quot;overall_score&quot;: 0.017
+        },
+        {
+          &quot;symbol&quot;: &quot;STAT1&quot;,
+          &quot;overall_score&quot;: 0.0155
+        },
+        {
+          &quot;symbol&quot;: &quot;IL17F&quot;,
+          &quot;overall_score&quot;: 0.0151
+        },
+        {
+          &quot;symbol&quot;: &quot;HLA-DPA1&quot;,
+          &quot;overall_score&quot;: 0.0148
+        },
+        {
+          &quot;symbol&quot;: &quot;NFATC1&quot;,
+          &quot;overall_score&quot;: 0.0142
+        },
+        {
+          &quot;symbol&quot;: &quot;MAPK8&quot;,
+          &quot;overall_score&quot;: 0.0132
+        },
+        {
+          &quot;symbol&quot;: &quot;HLA-DRB1&quot;,
+          &quot;overall_score&quot;: 0.0127
+        },
+        {
+          &quot;symbol&quot;: &quot;LCK&quot;,
+          &quot;overall_score&quot;: 0.0108
+        },
+        {
+          &quot;symbol&quot;: &quot;MAPK3&quot;,
+          &quot;overall_score&quot;: 0.0105
+        },
+        {
+          &quot;symbol&quot;: &quot;RELA&quot;,
+          &quot;overall_score&quot;: 0.0104
+        },
+        {
+          &quot;symbol&quot;: &quot;IKBKB&quot;,
+          &quot;overall_score&quot;: 0.0103
+        },
+        {
+          &quot;symbol&quot;: &quot;IL27&quot;,
+          &quot;overall_score&quot;: 0.0098
+        },
+        {
+          &quot;symbol&quot;: &quot;STAT5A&quot;,
+          &quot;overall_score&quot;: 0.0095
+        },
+        {
+          &quot;symbol&quot;: &quot;SMAD2&quot;,
+          &quot;overall_score&quot;: 0.0087
+        },
+        {
+          &quot;symbol&quot;: &quot;IL21R&quot;,
+          &quot;overall_score&quot;: 0.0079
+        },
+        {
+          &quot;symbol&quot;: &quot;IL12RB1&quot;,
+          &quot;overall_score&quot;: 0.0078
+        },
+        {
+          &quot;symbol&quot;: &quot;HLA-DPB1&quot;,
+          &quot;overall_score&quot;: 0.0074
+        },
+        {
+          &quot;symbol&quot;: &quot;NFATC2&quot;,
+          &quot;overall_score&quot;: 0.0074
+        },
+        {
+          &quot;symbol&quot;: &quot;PLCG1&quot;,
+          &quot;overall_score&quot;: 0.0074
+        },
+        {
+          &quot;symbol&quot;: &quot;MAPK1&quot;,
+          &quot;overall_score&quot;: 0.0072
+        },
+        {
+          &quot;symbol&quot;: &quot;HLA-DMA&quot;,
+          &quot;overall_score&quot;: 0.0067
+        },
+        {
+          &quot;symbol&quot;: &quot;STAT5B&quot;,
+          &quot;overall_score&quot;: 0.0065
+        },
+        {
+          &quot;symbol&quot;: &quot;HLA-DRA&quot;,
+          &quot;overall_score&quot;: 0.0056
+        },
+        {
+          &quot;symbol&quot;: &quot;IL2RG&quot;,
+          &quot;overall_score&quot;: 0.0052
+        },
+        {
+          &quot;symbol&quot;: &quot;MAPK9&quot;,
+          &quot;overall_score&quot;: 0.0044
+        },
+        {
+          &quot;symbol&quot;: &quot;HLA-DQB2&quot;,
+          &quot;overall_score&quot;: 0.004
+        },
+        {
+          &quot;symbol&quot;: &quot;CD3G&quot;,
+          &quot;overall_score&quot;: 0.0037
+        },
+        {
+          &quot;symbol&quot;: &quot;HLA-DQA1&quot;,
+          &quot;overall_score&quot;: 0.0037
+        },
+        {
+          &quot;symbol&quot;: &quot;IL27RA&quot;,
+          &quot;overall_score&quot;: 0.0032
+        },
+        {
+          &quot;symbol&quot;: &quot;HLA-DOA&quot;,
+          &quot;overall_score&quot;: 0.0028
+        },
+        {
+          &quot;symbol&quot;: &quot;ZAP70&quot;,
+          &quot;overall_score&quot;: 0.0028
+        },
+        {
+          &quot;symbol&quot;: &quot;MAPK14&quot;,
+          &quot;overall_score&quot;: 0.0026
+        },
+        {
+          &quot;symbol&quot;: &quot;CD3E&quot;,
+          &quot;overall_score&quot;: 0.0022
+        },
+        {
+          &quot;symbol&quot;: &quot;PPP3CA&quot;,
+          &quot;overall_score&quot;: 0.0015
+        }
+      ]
+    },
+    &quot;hsa04657&quot;: {
+      &quot;id&quot;: &quot;hsa04657&quot;,
+      &quot;name&quot;: &quot;IL-17 signaling pathway&quot;,
+      &quot;total_genes&quot;: 94,
+      &quot;ad_target_count&quot;: 69,
+      &quot;ad_target_coverage&quot;: 0.734,
+      &quot;ad_targets&quot;: [
+        {
+          &quot;symbol&quot;: &quot;IL13&quot;,
+          &quot;overall_score&quot;: 0.728
+        },
+        {
+          &quot;symbol&quot;: &quot;TRAF3&quot;,
+          &quot;overall_score&quot;: 0.4416
+        },
+        {
+          &quot;symbol&quot;: &quot;IL17A&quot;,
+          &quot;overall_score&quot;: 0.3002
+        },
+        {
+          &quot;symbol&quot;: &quot;IL4&quot;,
+          &quot;overall_score&quot;: 0.2718
+        },
+        {
+          &quot;symbol&quot;: &quot;IL6&quot;,
+          &quot;overall_score&quot;: 0.2566
+        },
+        {
+          &quot;symbol&quot;: &quot;CSF2&quot;,
+          &quot;overall_score&quot;: 0.2485
+        },
+        {
+          &quot;symbol&quot;: &quot;TNFAIP3&quot;,
+          &quot;overall_score&quot;: 0.186
+        },
+        {
+          &quot;symbol&quot;: &quot;NFKBIA&quot;,
+          &quot;overall_score&quot;: 0.1703
+        },
+        {
+          &quot;symbol&quot;: &quot;IL5&quot;,
+          &quot;overall_score&quot;: 0.1556
+        },
+        {
+          &quot;symbol&quot;: &quot;MMP3&quot;,
+          &quot;overall_score&quot;: 0.1521
+        },
+        {
+          &quot;symbol&quot;: &quot;IL1B&quot;,
+          &quot;overall_score&quot;: 0.0968
+        },
+        {
+          &quot;symbol&quot;: &quot;MMP1&quot;,
+          &quot;overall_score&quot;: 0.0962
+        },
+        {
+          &quot;symbol&quot;: &quot;MMP13&quot;,
+          &quot;overall_score&quot;: 0.0924
+        },
+        {
+          &quot;symbol&quot;: &quot;S100A7&quot;,
+          &quot;overall_score&quot;: 0.0847
+        },
+        {
+          &quot;symbol&quot;: &quot;TRAF6&quot;,
+          &quot;overall_score&quot;: 0.0629
+        },
+        {
+          &quot;symbol&quot;: &quot;IFNG&quot;,
+          &quot;overall_score&quot;: 0.058
+        },
+        {
+          &quot;symbol&quot;: &quot;IL17C&quot;,
+          &quot;overall_score&quot;: 0.0557
+        },
+        {
+          &quot;symbol&quot;: &quot;IKBKG&quot;,
+          &quot;overall_score&quot;: 0.0527
+        },
+        {
+          &quot;symbol&quot;: &quot;IL17RA&quot;,
+          &quot;overall_score&quot;: 0.0478
+        },
+        {
+          &quot;symbol&quot;: &quot;CHUK&quot;,
+          &quot;overall_score&quot;: 0.045
+        },
+        {
+          &quot;symbol&quot;: &quot;CCL17&quot;,
+          &quot;overall_score&quot;: 0.0449
+        },
+        {
+          &quot;symbol&quot;: &quot;S100A7A&quot;,
+          &quot;overall_score&quot;: 0.0414
+        },
+        {
+          &quot;symbol&quot;: &quot;CXCL10&quot;,
+          &quot;overall_score&quot;: 0.0405
+        },
+        {
+          &quot;symbol&quot;: &quot;CXCL8&quot;,
+          &quot;overall_score&quot;: 0.0405
+        },
+        {
+          &quot;symbol&quot;: &quot;IL17RE&quot;,
+          &quot;overall_score&quot;: 0.0389
+        },
+        {
+          &quot;symbol&quot;: &quot;TRAF3IP2&quot;,
+          &quot;overall_score&quot;: 0.0389
+        },
+        {
+          &quot;symbol&quot;: &quot;S100A8&quot;,
+          &quot;overall_score&quot;: 0.0364
+        },
+        {
+          &quot;symbol&quot;: &quot;MUC5AC&quot;,
+          &quot;overall_score&quot;: 0.0356
+        },
+        {
+          &quot;symbol&quot;: &quot;TNF&quot;,
+          &quot;overall_score&quot;: 0.0351
+        },
+        {
+          &quot;symbol&quot;: &quot;CCL20&quot;,
+          &quot;overall_score&quot;: 0.0347
+        },
+        {
+          &quot;symbol&quot;: &quot;CASP3&quot;,
+          &quot;overall_score&quot;: 0.032
+        },
+        {
+          &quot;symbol&quot;: &quot;HSP90AA1&quot;,
+          &quot;overall_score&quot;: 0.0302
+        },
+        {
+          &quot;symbol&quot;: &quot;CCL11&quot;,
+          &quot;overall_score&quot;: 0.0276
+        },
+        {
+          &quot;symbol&quot;: &quot;IL25&quot;,
+          &quot;overall_score&quot;: 0.0263
+        },
+        {
+          &quot;symbol&quot;: &quot;NFKB1&quot;,
+          &quot;overall_score&quot;: 0.0247
+        },
+        {
+          &quot;symbol&quot;: &quot;JUN&quot;,
+          &quot;overall_score&quot;: 0.022
+        },
+        {
+          &quot;symbol&quot;: &quot;S100A9&quot;,
+          &quot;overall_score&quot;: 0.0219
+        },
+        {
+          &quot;symbol&quot;: &quot;PTGS2&quot;,
+          &quot;overall_score&quot;: 0.0212
+        },
+        {
+          &quot;symbol&quot;: &quot;CCL2&quot;,
+          &quot;overall_score&quot;: 0.0202
+        },
+        {
+          &quot;symbol&quot;: &quot;FOS&quot;,
+          &quot;overall_score&quot;: 0.0178
+        },
+        {
+          &quot;symbol&quot;: &quot;HSP90AB1&quot;,
+          &quot;overall_score&quot;: 0.0173
+        },
+        {
+          &quot;symbol&quot;: &quot;IL17F&quot;,
+          &quot;overall_score&quot;: 0.0151
+        },
+        {
+          &quot;symbol&quot;: &quot;MMP9&quot;,
+          &quot;overall_score&quot;: 0.0151
+        },
+        {
+          &quot;symbol&quot;: &quot;MAPK8&quot;,
+          &quot;overall_score&quot;: 0.0132
+        },
+        {
+          &quot;symbol&quot;: &quot;CASP8&quot;,
+          &quot;overall_score&quot;: 0.0124
+        },
+        {
+          &quot;symbol&quot;: &quot;MAPK3&quot;,
+          &quot;overall_score&quot;: 0.0105
+        },
+        {
+          &quot;symbol&quot;: &quot;CXCL1&quot;,
+          &quot;overall_score&quot;: 0.0104
+        },
+        {
+          &quot;symbol&quot;: &quot;RELA&quot;,
+          &quot;overall_score&quot;: 0.0104
+        },
+        {
+          &quot;symbol&quot;: &quot;IKBKB&quot;,
+          &quot;overall_score&quot;: 0.0103
+        },
+        {
+          &quot;symbol&quot;: &quot;TRADD&quot;,
+          &quot;overall_score&quot;: 0.0092
+        },
+        {
+          &quot;symbol&quot;: &quot;TRAF2&quot;,
+          &quot;overall_score&quot;: 0.0092
+        },
+        {
+          &quot;symbol&quot;: &quot;CEBPB&quot;,
+          &quot;overall_score&quot;: 0.0079
+        },
+        {
+          &quot;symbol&quot;: &quot;JUND&quot;,
+          &quot;overall_score&quot;: 0.0074
+        },
+        {
+          &quot;symbol&quot;: &quot;MAPK1&quot;,
+          &quot;overall_score&quot;: 0.0072
+        },
+        {
+          &quot;symbol&quot;: &quot;IL17D&quot;,
+          &quot;overall_score&quot;: 0.0062
+        },
+        {
+          &quot;symbol&quot;: &quot;CCL7&quot;,
+          &quot;overall_score&quot;: 0.0052
+        },
+        {
+          &quot;symbol&quot;: &quot;LCN2&quot;,
+          &quot;overall_score&quot;: 0.0052
+        },
+        {
+          &quot;symbol&quot;: &quot;CXCL2&quot;,
+          &quot;overall_score&quot;: 0.005
+        },
+        {
+          &quot;symbol&quot;: &quot;CXCL5&quot;,
+          &quot;overall_score&quot;: 0.0049
+        },
+        {
+          &quot;symbol&quot;: &quot;MAPK9&quot;,
+          &quot;overall_score&quot;: 0.0044
+        },
+        {
+          &quot;symbol&quot;: &quot;FOSL1&quot;,
+          &quot;overall_score&quot;: 0.0043
+        },
+        {
+          &quot;symbol&quot;: &quot;DEFB4A&quot;,
+          &quot;overall_score&quot;: 0.0035
+        },
+        {
+          &quot;symbol&quot;: &quot;MAPK14&quot;,
+          &quot;overall_score&quot;: 0.0026
+        },
+        {
+          &quot;symbol&quot;: &quot;CSF3&quot;,
+          &quot;overall_score&quot;: 0.0022
+        },
+        {
+          &quot;symbol&quot;: &quot;CXCL6&quot;,
+          &quot;overall_score&quot;: 0.002
+        },
+        {
+          &quot;symbol&quot;: &quot;TBK1&quot;,
+          &quot;overall_score&quot;: 0.0018
+        },
+        {
+          &quot;symbol&quot;: &quot;DEFB4B&quot;,
+          &quot;overall_score&quot;: 0.0015
+        },
+        {
+          &quot;symbol&quot;: &quot;FOSB&quot;,
+          &quot;overall_score&quot;: 0.0015
+        },
+        {
+          &quot;symbol&quot;: &quot;IL17RB&quot;,
+          &quot;overall_score&quot;: 0.0015
+        }
+      ]
+    },
+    &quot;hsa04640&quot;: {
+      &quot;id&quot;: &quot;hsa04640&quot;,
+      &quot;name&quot;: &quot;Hematopoietic cell lineage&quot;,
+      &quot;total_genes&quot;: 99,
+      &quot;ad_target_count&quot;: 69,
+      &quot;ad_target_coverage&quot;: 0.697,
+      &quot;ad_targets&quot;: [
+        {
+          &quot;symbol&quot;: &quot;IL4R&quot;,
+          &quot;overall_score&quot;: 0.6101
+        },
+        {
+          &quot;symbol&quot;: &quot;IL6R&quot;,
+          &quot;overall_score&quot;: 0.5537
+        },
+        {
+          &quot;symbol&quot;: &quot;IL7R&quot;,
+          &quot;overall_score&quot;: 0.5526
+        },
+        {
+          &quot;symbol&quot;: &quot;IL2RA&quot;,
+          &quot;overall_score&quot;: 0.4121
+        },
+        {
+          &quot;symbol&quot;: &quot;IL3&quot;,
+          &quot;overall_score&quot;: 0.3376
+        },
+        {
+          &quot;symbol&quot;: &quot;IL1R1&quot;,
+          &quot;overall_score&quot;: 0.2756
+        },
+        {
+          &quot;symbol&quot;: &quot;IL4&quot;,
+          &quot;overall_score&quot;: 0.2718
+        },
+        {
+          &quot;symbol&quot;: &quot;IL6&quot;,
+          &quot;overall_score&quot;: 0.2566
+        },
+        {
+          &quot;symbol&quot;: &quot;CSF2&quot;,
+          &quot;overall_score&quot;: 0.2485
+        },
+        {
+          &quot;symbol&quot;: &quot;IL5&quot;,
+          &quot;overall_score&quot;: 0.1556
+        },
+        {
+          &quot;symbol&quot;: &quot;HLA-DRB5&quot;,
+          &quot;overall_score&quot;: 0.1431
+        },
+        {
+          &quot;symbol&quot;: &quot;IL1A&quot;,
+          &quot;overall_score&quot;: 0.1138
+        },
+        {
+          &quot;symbol&quot;: &quot;IL1B&quot;,
+          &quot;overall_score&quot;: 0.0968
+        },
+        {
+          &quot;symbol&quot;: &quot;IL5RA&quot;,
+          &quot;overall_score&quot;: 0.0861
+        },
+        {
+          &quot;symbol&quot;: &quot;FCER2&quot;,
+          &quot;overall_score&quot;: 0.0638
+        },
+        {
+          &quot;symbol&quot;: &quot;CD4&quot;,
+          &quot;overall_score&quot;: 0.0431
+        },
+        {
+          &quot;symbol&quot;: &quot;CD1A&quot;,
+          &quot;overall_score&quot;: 0.0354
+        },
+        {
+          &quot;symbol&quot;: &quot;TNF&quot;,
+          &quot;overall_score&quot;: 0.0351
+        },
+        {
+          &quot;symbol&quot;: &quot;CD8A&quot;,
+          &quot;overall_score&quot;: 0.0348
+        },
+        {
+          &quot;symbol&quot;: &quot;CD5&quot;,
+          &quot;overall_score&quot;: 0.0279
+        },
+        {
+          &quot;symbol&quot;: &quot;CD19&quot;,
+          &quot;overall_score&quot;: 0.0248
+        },
+        {
+          &quot;symbol&quot;: &quot;CD44&quot;,
+          &quot;overall_score&quot;: 0.0185
+        },
+        {
+          &quot;symbol&quot;: &quot;CD55&quot;,
+          &quot;overall_score&quot;: 0.0178
+        },
+        {
+          &quot;symbol&quot;: &quot;CD2&quot;,
+          &quot;overall_score&quot;: 0.0177
+        },
+        {
+          &quot;symbol&quot;: &quot;ITGAM&quot;,
+          &quot;overall_score&quot;: 0.0177
+        },
+        {
+          &quot;symbol&quot;: &quot;IL9R&quot;,
+          &quot;overall_score&quot;: 0.0162
+        },
+        {
+          &quot;symbol&quot;: &quot;CD38&quot;,
+          &quot;overall_score&quot;: 0.0154
+        },
+        {
+          &quot;symbol&quot;: &quot;HLA-DPA1&quot;,
+          &quot;overall_score&quot;: 0.0148
+        },
+        {
+          &quot;symbol&quot;: &quot;CD14&quot;,
+          &quot;overall_score&quot;: 0.0145
+        },
+        {
+          &quot;symbol&quot;: &quot;CD24&quot;,
+          &quot;overall_score&quot;: 0.014
+        },
+        {
+          &quot;symbol&quot;: &quot;MME&quot;,
+          &quot;overall_score&quot;: 0.0137
+        },
+        {
+          &quot;symbol&quot;: &quot;IL7&quot;,
+          &quot;overall_score&quot;: 0.0136
+        },
+        {
+          &quot;symbol&quot;: &quot;HLA-DRB1&quot;,
+          &quot;overall_score&quot;: 0.0127
+        },
+        {
+          &quot;symbol&quot;: &quot;CR1&quot;,
+          &quot;overall_score&quot;: 0.0119
+        },
+        {
+          &quot;symbol&quot;: &quot;CD34&quot;,
+          &quot;overall_score&quot;: 0.0117
+        },
+        {
+          &quot;symbol&quot;: &quot;CD36&quot;,
+          &quot;overall_score&quot;: 0.0106
+        },
+        {
+          &quot;symbol&quot;: &quot;EPO&quot;,
+          &quot;overall_score&quot;: 0.0105
+        },
+        {
+          &quot;symbol&quot;: &quot;KITLG&quot;,
+          &quot;overall_score&quot;: 0.0101
+        },
+        {
+          &quot;symbol&quot;: &quot;CD1C&quot;,
+          &quot;overall_score&quot;: 0.0099
+        },
+        {
+          &quot;symbol&quot;: &quot;ITGA6&quot;,
+          &quot;overall_score&quot;: 0.0096
+        },
+        {
+          &quot;symbol&quot;: &quot;KIT&quot;,
+          &quot;overall_score&quot;: 0.0091
+        },
+        {
+          &quot;symbol&quot;: &quot;CD1B&quot;,
+          &quot;overall_score&quot;: 0.0086
+        },
+        {
+          &quot;symbol&quot;: &quot;CD1D&quot;,
+          &quot;overall_score&quot;: 0.0082
+        },
+        {
+          &quot;symbol&quot;: &quot;CD9&quot;,
+          &quot;overall_score&quot;: 0.0081
+        },
+        {
+          &quot;symbol&quot;: &quot;CD59&quot;,
+          &quot;overall_score&quot;: 0.0074
+        },
+        {
+          &quot;symbol&quot;: &quot;HLA-DPB1&quot;,
+          &quot;overall_score&quot;: 0.0074
+        },
+        {
+          &quot;symbol&quot;: &quot;HLA-DMA&quot;,
+          &quot;overall_score&quot;: 0.0067
+        },
+        {
+          &quot;symbol&quot;: &quot;HLA-DRA&quot;,
+          &quot;overall_score&quot;: 0.0056
+        },
+        {
+          &quot;symbol&quot;: &quot;ANPEP&quot;,
+          &quot;overall_score&quot;: 0.0055
+        },
+        {
+          &quot;symbol&quot;: &quot;CD7&quot;,
+          &quot;overall_score&quot;: 0.005
+        },
+        {
+          &quot;symbol&quot;: &quot;FCGR1A&quot;,
+          &quot;overall_score&quot;: 0.0044
+        },
+        {
+          &quot;symbol&quot;: &quot;ITGA1&quot;,
+          &quot;overall_score&quot;: 0.0044
+        },
+        {
+          &quot;symbol&quot;: &quot;TFRC&quot;,
+          &quot;overall_score&quot;: 0.0044
+        },
+        {
+          &quot;symbol&quot;: &quot;ITGA4&quot;,
+          &quot;overall_score&quot;: 0.0043
+        },
+        {
+          &quot;symbol&quot;: &quot;HLA-DQB2&quot;,
+          &quot;overall_score&quot;: 0.004
+        },
+        {
+          &quot;symbol&quot;: &quot;IL11&quot;,
+          &quot;overall_score&quot;: 0.0038
+        },
+        {
+          &quot;symbol&quot;: &quot;CD3G&quot;,
+          &quot;overall_score&quot;: 0.0037
+        },
+        {
+          &quot;symbol&quot;: &quot;HLA-DQA1&quot;,
+          &quot;overall_score&quot;: 0.0037
+        },
+        {
+          &quot;symbol&quot;: &quot;MS4A1&quot;,
+          &quot;overall_score&quot;: 0.0037
+        },
+        {
+          &quot;symbol&quot;: &quot;ITGA5&quot;,
+          &quot;overall_score&quot;: 0.0035
+        },
+        {
+          &quot;symbol&quot;: &quot;DNTT&quot;,
+          &quot;overall_score&quot;: 0.0028
+        },
+        {
+          &quot;symbol&quot;: &quot;FLT3LG&quot;,
+          &quot;overall_score&quot;: 0.0028
+        },
+        {
+          &quot;symbol&quot;: &quot;HLA-DOA&quot;,
+          &quot;overall_score&quot;: 0.0028
+        },
+        {
+          &quot;symbol&quot;: &quot;CD37&quot;,
+          &quot;overall_score&quot;: 0.0026
+        },
+        {
+          &quot;symbol&quot;: &quot;CD3E&quot;,
+          &quot;overall_score&quot;: 0.0022
+        },
+        {
+          &quot;symbol&quot;: &quot;CSF3&quot;,
+          &quot;overall_score&quot;: 0.0022
+        },
+        {
+          &quot;symbol&quot;: &quot;EPOR&quot;,
+          &quot;overall_score&quot;: 0.0022
+        },
+        {
+          &quot;symbol&quot;: &quot;CSF1&quot;,
+          &quot;overall_score&quot;: 0.0015
+        },
+        {
+          &quot;symbol&quot;: &quot;ITGA2B&quot;,
+          &quot;overall_score&quot;: 0.0015
+        }
+      ]
+    },
+    &quot;hsa04664&quot;: {
+      &quot;id&quot;: &quot;hsa04664&quot;,
+      &quot;name&quot;: &quot;Fc epsilon RI signaling pathway&quot;,
+      &quot;total_genes&quot;: 68,
+      &quot;ad_target_count&quot;: 35,
+      &quot;ad_target_coverage&quot;: 0.515,
+      &quot;ad_targets&quot;: [
+        {
+          &quot;symbol&quot;: &quot;IL13&quot;,
+          &quot;overall_score&quot;: 0.728
+        },
+        {
+          &quot;symbol&quot;: &quot;INPP5D&quot;,
+          &quot;overall_score&quot;: 0.4189
+        },
+        {
+          &quot;symbol&quot;: &quot;IL3&quot;,
+          &quot;overall_score&quot;: 0.3376
+        },
+        {
+          &quot;symbol&quot;: &quot;IL4&quot;,
+          &quot;overall_score&quot;: 0.2718
+        },
+        {
+          &quot;symbol&quot;: &quot;CSF2&quot;,
+          &quot;overall_score&quot;: 0.2485
+        },
+        {
+          &quot;symbol&quot;: &quot;IL5&quot;,
+          &quot;overall_score&quot;: 0.1556
+        },
+        {
+          &quot;symbol&quot;: &quot;SYK&quot;,
+          &quot;overall_score&quot;: 0.111
+        },
+        {
+          &quot;symbol&quot;: &quot;BTK&quot;,
+          &quot;overall_score&quot;: 0.0933
+        },
+        {
+          &quot;symbol&quot;: &quot;TNF&quot;,
+          &quot;overall_score&quot;: 0.0351
+        },
+        {
+          &quot;symbol&quot;: &quot;AKT1&quot;,
+          &quot;overall_score&quot;: 0.0205
+        },
+        {
+          &quot;symbol&quot;: &quot;FCER1A&quot;,
+          &quot;overall_score&quot;: 0.017
+        },
+        {
+          &quot;symbol&quot;: &quot;PIK3CA&quot;,
+          &quot;overall_score&quot;: 0.0148
+        },
+        {
+          &quot;symbol&quot;: &quot;MAPK8&quot;,
+          &quot;overall_score&quot;: 0.0132
+        },
+        {
+          &quot;symbol&quot;: &quot;MS4A2&quot;,
+          &quot;overall_score&quot;: 0.0123
+        },
+        {
+          &quot;symbol&quot;: &quot;MAPK3&quot;,
+          &quot;overall_score&quot;: 0.0105
+        },
+        {
+          &quot;symbol&quot;: &quot;FYN&quot;,
+          &quot;overall_score&quot;: 0.0101
+        },
+        {
+          &quot;symbol&quot;: &quot;ALOX5&quot;,
+          &quot;overall_score&quot;: 0.0094
+        },
+        {
+          &quot;symbol&quot;: &quot;MAP2K3&quot;,
+          &quot;overall_score&quot;: 0.0093
+        },
+        {
+          &quot;symbol&quot;: &quot;MAP2K1&quot;,
+          &quot;overall_score&quot;: 0.008
+        },
+        {
+          &quot;symbol&quot;: &quot;LYN&quot;,
+          &quot;overall_score&quot;: 0.0079
+        },
+        {
+          &quot;symbol&quot;: &quot;FCER1G&quot;,
+          &quot;overall_score&quot;: 0.0076
+        },
+        {
+          &quot;symbol&quot;: &quot;HRAS&quot;,
+          &quot;overall_score&quot;: 0.0076
+        },
+        {
+          &quot;symbol&quot;: &quot;MAP2K2&quot;,
+          &quot;overall_score&quot;: 0.0074
+        },
+        {
+          &quot;symbol&quot;: &quot;MAP2K4&quot;,
+          &quot;overall_score&quot;: 0.0074
+        },
+        {
+          &quot;symbol&quot;: &quot;PLCG1&quot;,
+          &quot;overall_score&quot;: 0.0074
+        },
+        {
+          &quot;symbol&quot;: &quot;MAPK1&quot;,
+          &quot;overall_score&quot;: 0.0072
+        },
+        {
+          &quot;symbol&quot;: &quot;RAF1&quot;,
+          &quot;overall_score&quot;: 0.0068
+        },
+        {
+          &quot;symbol&quot;: &quot;PLA2G4A&quot;,
+          &quot;overall_score&quot;: 0.0055
+        },
+        {
+          &quot;symbol&quot;: &quot;PLA2G4B&quot;,
+          &quot;overall_score&quot;: 0.0052
+        },
+        {
+          &quot;symbol&quot;: &quot;MAPK9&quot;,
+          &quot;overall_score&quot;: 0.0044
+        },
+        {
+          &quot;symbol&quot;: &quot;PRKCA&quot;,
+          &quot;overall_score&quot;: 0.0044
+        },
+        {
+          &quot;symbol&quot;: &quot;PIK3CD&quot;,
+          &quot;overall_score&quot;: 0.0033
+        },
+        {
+          &quot;symbol&quot;: &quot;PIK3R1&quot;,
+          &quot;overall_score&quot;: 0.0033
+        },
+        {
+          &quot;symbol&quot;: &quot;MAPK14&quot;,
+          &quot;overall_score&quot;: 0.0026
+        },
+        {
+          &quot;symbol&quot;: &quot;PLA2G4D&quot;,
+          &quot;overall_score&quot;: 0.0022
+        }
+      ]
+    },
+    &quot;hsa04062&quot;: {
+      &quot;id&quot;: &quot;hsa04062&quot;,
+      &quot;name&quot;: &quot;Chemokine signaling pathway&quot;,
+      &quot;total_genes&quot;: 193,
+      &quot;ad_target_count&quot;: 94,
+      &quot;ad_target_coverage&quot;: 0.487,
+      &quot;ad_targets&quot;: [
+        {
+          &quot;symbol&quot;: &quot;JAK2&quot;,
+          &quot;overall_score&quot;: 0.5845
+        },
+        {
+          &quot;symbol&quot;: &quot;JAK3&quot;,
+          &quot;overall_score&quot;: 0.5782
+        },
+        {
+          &quot;symbol&quot;: &quot;CCR7&quot;,
+          &quot;overall_score&quot;: 0.1886
+        },
+        {
+          &quot;symbol&quot;: &quot;NFKBIA&quot;,
+          &quot;overall_score&quot;: 0.1703
+        },
+        {
+          &quot;symbol&quot;: &quot;CCR4&quot;,
+          &quot;overall_score&quot;: 0.1364
+        },
+        {
+          &quot;symbol&quot;: &quot;STAT3&quot;,
+          &quot;overall_score&quot;: 0.1168
+        },
+        {
+          &quot;symbol&quot;: &quot;CCL26&quot;,
+          &quot;overall_score&quot;: 0.0705
+        },
+        {
+          &quot;symbol&quot;: &quot;IKBKG&quot;,
+          &quot;overall_score&quot;: 0.0527
+        },
+        {
+          &quot;symbol&quot;: &quot;CXCR4&quot;,
+          &quot;overall_score&quot;: 0.0458
+        },
+        {
+          &quot;symbol&quot;: &quot;CHUK&quot;,
+          &quot;overall_score&quot;: 0.045
+        },
+        {
+          &quot;symbol&quot;: &quot;CCL17&quot;,
+          &quot;overall_score&quot;: 0.0449
+        },
+        {
+          &quot;symbol&quot;: &quot;ROCK1&quot;,
+          &quot;overall_score&quot;: 0.0445
+        },
+        {
+          &quot;symbol&quot;: &quot;CXCL10&quot;,
+          &quot;overall_score&quot;: 0.0405
+        },
+        {
+          &quot;symbol&quot;: &quot;CXCL8&quot;,
+          &quot;overall_score&quot;: 0.0405
+        },
+        {
+          &quot;symbol&quot;: &quot;NCF1&quot;,
+          &quot;overall_score&quot;: 0.0397
+        },
+        {
+          &quot;symbol&quot;: &quot;CCL22&quot;,
+          &quot;overall_score&quot;: 0.0396
+        },
+        {
+          &quot;symbol&quot;: &quot;CCL24&quot;,
+          &quot;overall_score&quot;: 0.0357
+        },
+        {
+          &quot;symbol&quot;: &quot;CCL27&quot;,
+          &quot;overall_score&quot;: 0.0356
+        },
+        {
+          &quot;symbol&quot;: &quot;CXCR5&quot;,
+          &quot;overall_score&quot;: 0.0356
+        },
+        {
+          &quot;symbol&quot;: &quot;CCL20&quot;,
+          &quot;overall_score&quot;: 0.0347
+        },
+        {
+          &quot;symbol&quot;: &quot;CCL5&quot;,
+          &quot;overall_score&quot;: 0.0327
+        },
+        {
+          &quot;symbol&quot;: &quot;GNG12&quot;,
+          &quot;overall_score&quot;: 0.0308
+        },
+        {
+          &quot;symbol&quot;: &quot;CCL11&quot;,
+          &quot;overall_score&quot;: 0.0276
+        },
+        {
+          &quot;symbol&quot;: &quot;CCL18&quot;,
+          &quot;overall_score&quot;: 0.0271
+        },
+        {
+          &quot;symbol&quot;: &quot;CCL28&quot;,
+          &quot;overall_score&quot;: 0.0271
+        },
+        {
+          &quot;symbol&quot;: &quot;STAT2&quot;,
+          &quot;overall_score&quot;: 0.0266
+        },
+        {
+          &quot;symbol&quot;: &quot;CDC42&quot;,
+          &quot;overall_score&quot;: 0.0251
+        },
+        {
+          &quot;symbol&quot;: &quot;CXCL12&quot;,
+          &quot;overall_score&quot;: 0.0249
+        },
+        {
+          &quot;symbol&quot;: &quot;NFKB1&quot;,
+          &quot;overall_score&quot;: 0.0247
+        },
+        {
+          &quot;symbol&quot;: &quot;CXCR3&quot;,
+          &quot;overall_score&quot;: 0.0235
+        },
+        {
+          &quot;symbol&quot;: &quot;PF4&quot;,
+          &quot;overall_score&quot;: 0.0229
+        },
+        {
+          &quot;symbol&quot;: &quot;CCR2&quot;,
+          &quot;overall_score&quot;: 0.0214
+        },
+        {
+          &quot;symbol&quot;: &quot;CX3CL1&quot;,
+          &quot;overall_score&quot;: 0.0214
+        },
+        {
+          &quot;symbol&quot;: &quot;AKT1&quot;,
+          &quot;overall_score&quot;: 0.0205
+        },
+        {
+          &quot;symbol&quot;: &quot;CCL2&quot;,
+          &quot;overall_score&quot;: 0.0202
+        },
+        {
+          &quot;symbol&quot;: &quot;CCR3&quot;,
+          &quot;overall_score&quot;: 0.0189
+        },
+        {
+          &quot;symbol&quot;: &quot;CXCL9&quot;,
+          &quot;overall_score&quot;: 0.0177
+        },
+        {
+          &quot;symbol&quot;: &quot;CXCL13&quot;,
+          &quot;overall_score&quot;: 0.0175
+        },
+        {
+          &quot;symbol&quot;: &quot;CX3CR1&quot;,
+          &quot;overall_score&quot;: 0.0174
+        },
+        {
+          &quot;symbol&quot;: &quot;CCL21&quot;,
+          &quot;overall_score&quot;: 0.0161
+        },
+        {
+          &quot;symbol&quot;: &quot;STAT1&quot;,
+          &quot;overall_score&quot;: 0.0155
+        },
+        {
+          &quot;symbol&quot;: &quot;PIK3CG&quot;,
+          &quot;overall_score&quot;: 0.0153
+        },
+        {
+          &quot;symbol&quot;: &quot;PIK3CA&quot;,
+          &quot;overall_score&quot;: 0.0148
+        },
+        {
+          &quot;symbol&quot;: &quot;ADCY1&quot;,
+          &quot;overall_score&quot;: 0.0134
+        },
+        {
+          &quot;symbol&quot;: &quot;CCR5&quot;,
+          &quot;overall_score&quot;: 0.0129
+        },
+        {
+          &quot;symbol&quot;: &quot;CCR8&quot;,
+          &quot;overall_score&quot;: 0.0126
+        },
+        {
+          &quot;symbol&quot;: &quot;ITK&quot;,
+          &quot;overall_score&quot;: 0.0126
+        },
+        {
+          &quot;symbol&quot;: &quot;CCL1&quot;,
+          &quot;overall_score&quot;: 0.0121
+        },
+        {
+          &quot;symbol&quot;: &quot;SRC&quot;,
+          &quot;overall_score&quot;: 0.0115
+        },
+        {
+          &quot;symbol&quot;: &quot;MAPK3&quot;,
+          &quot;overall_score&quot;: 0.0105
+        },
+        {
+          &quot;symbol&quot;: &quot;CXCL1&quot;,
+          &quot;overall_score&quot;: 0.0104
+        },
+        {
+          &quot;symbol&quot;: &quot;RELA&quot;,
+          &quot;overall_score&quot;: 0.0104
+        },
+        {
+          &quot;symbol&quot;: &quot;CCL13&quot;,
+          &quot;overall_score&quot;: 0.0103
+        },
+        {
+          &quot;symbol&quot;: &quot;CCR10&quot;,
+          &quot;overall_score&quot;: 0.0103
+        },
+        {
+          &quot;symbol&quot;: &quot;IKBKB&quot;,
+          &quot;overall_score&quot;: 0.0103
+        },
+        {
+          &quot;symbol&quot;: &quot;RHOA&quot;,
+          &quot;overall_score&quot;: 0.0102
+        },
+        {
+          &quot;symbol&quot;: &quot;CCL8&quot;,
+          &quot;overall_score&quot;: 0.0096
+        },
+        {
+          &quot;symbol&quot;: &quot;PPBP&quot;,
+          &quot;overall_score&quot;: 0.0096
+        },
+        {
+          &quot;symbol&quot;: &quot;ROCK2&quot;,
+          &quot;overall_score&quot;: 0.0092
+        },
+        {
+          &quot;symbol&quot;: &quot;CCL3&quot;,
+          &quot;overall_score&quot;: 0.0091
+        },
+        {
+          &quot;symbol&quot;: &quot;WAS&quot;,
+          &quot;overall_score&quot;: 0.0087
+        },
+        {
+          &quot;symbol&quot;: &quot;CXCR2&quot;,
+          &quot;overall_score&quot;: 0.0084
+        },
+        {
+          &quot;symbol&quot;: &quot;CCR1&quot;,
+          &quot;overall_score&quot;: 0.0083
+        },
+        {
+          &quot;symbol&quot;: &quot;CXCR1&quot;,
+          &quot;overall_score&quot;: 0.0082
+        },
+        {
+          &quot;symbol&quot;: &quot;CXCL14&quot;,
+          &quot;overall_score&quot;: 0.0081
+        },
+        {
+          &quot;symbol&quot;: &quot;MAP2K1&quot;,
+          &quot;overall_score&quot;: 0.008
+        },
+        {
+          &quot;symbol&quot;: &quot;LYN&quot;,
+          &quot;overall_score&quot;: 0.0079
+        },
+        {
+          &quot;symbol&quot;: &quot;HRAS&quot;,
+          &quot;overall_score&quot;: 0.0076
+        },
+        {
+          &quot;symbol&quot;: &quot;CCL25&quot;,
+          &quot;overall_score&quot;: 0.0074
+        },
+        {
+          &quot;symbol&quot;: &quot;CCL4L2&quot;,
+          &quot;overall_score&quot;: 0.0074
+        },
+        {
+          &quot;symbol&quot;: &quot;PLCG1&quot;,
+          &quot;overall_score&quot;: 0.0074
+        },
+        {
+          &quot;symbol&quot;: &quot;PTK2&quot;,
+          &quot;overall_score&quot;: 0.0074
+        },
+        {
+          &quot;symbol&quot;: &quot;MAPK1&quot;,
+          &quot;overall_score&quot;: 0.0072
+        },
+        {
+          &quot;symbol&quot;: &quot;CCL23&quot;,
+          &quot;overall_score&quot;: 0.007
+        },
+        {
+          &quot;symbol&quot;: &quot;RAF1&quot;,
+          &quot;overall_score&quot;: 0.0068
+        },
+        {
+          &quot;symbol&quot;: &quot;STAT5B&quot;,
+          &quot;overall_score&quot;: 0.0065
+        },
+        {
+          &quot;symbol&quot;: &quot;BRAF&quot;,
+          &quot;overall_score&quot;: 0.0058
+        },
+        {
+          &quot;symbol&quot;: &quot;CCL7&quot;,
+          &quot;overall_score&quot;: 0.0052
+        },
+        {
+          &quot;symbol&quot;: &quot;CXCL11&quot;,
+          &quot;overall_score&quot;: 0.0052
+        },
+        {
+          &quot;symbol&quot;: &quot;CCL19&quot;,
+          &quot;overall_score&quot;: 0.005
+        },
+        {
+          &quot;symbol&quot;: &quot;CXCL2&quot;,
+          &quot;overall_score&quot;: 0.005
+        },
+        {
+          &quot;symbol&quot;: &quot;CXCL5&quot;,
+          &quot;overall_score&quot;: 0.0049
+        },
+        {
+          &quot;symbol&quot;: &quot;CCR6&quot;,
+          &quot;overall_score&quot;: 0.0047
+        },
+        {
+          &quot;symbol&quot;: &quot;CXCL16&quot;,
+          &quot;overall_score&quot;: 0.0044
+        },
+        {
+          &quot;symbol&quot;: &quot;PIK3CD&quot;,
+          &quot;overall_score&quot;: 0.0033
+        },
+        {
+          &quot;symbol&quot;: &quot;PIK3R1&quot;,
+          &quot;overall_score&quot;: 0.0033
+        },
+        {
+          &quot;symbol&quot;: &quot;GNAI1&quot;,
+          &quot;overall_score&quot;: 0.003
+        },
+        {
+          &quot;symbol&quot;: &quot;RAP1B&quot;,
+          &quot;overall_score&quot;: 0.003
+        },
+        {
+          &quot;symbol&quot;: &quot;CCL4&quot;,
+          &quot;overall_score&quot;: 0.0029
+        },
+        {
+          &quot;symbol&quot;: &quot;CXCR6&quot;,
+          &quot;overall_score&quot;: 0.0028
+        },
+        {
+          &quot;symbol&quot;: &quot;CXCL6&quot;,
+          &quot;overall_score&quot;: 0.002
+        },
+        {
+          &quot;symbol&quot;: &quot;GRK2&quot;,
+          &quot;overall_score&quot;: 0.0018
+        },
+        {
+          &quot;symbol&quot;: &quot;PLCB3&quot;,
+          &quot;overall_score&quot;: 0.0018
+        },
+        {
+          &quot;symbol&quot;: &quot;CCL3L3&quot;,
+          &quot;overall_score&quot;: 0.0015
+        }
+      ]
+    },
+    &quot;hsa04915&quot;: {
+      &quot;id&quot;: &quot;hsa04915&quot;,
+      &quot;name&quot;: &quot;Estrogen signaling pathway&quot;,
+      &quot;total_genes&quot;: 138,
+      &quot;ad_target_count&quot;: 57,
+      &quot;ad_target_coverage&quot;: 0.413,
+      &quot;ad_targets&quot;: [
+        {
+          &quot;symbol&quot;: &quot;CREB5&quot;,
+          &quot;overall_score&quot;: 0.4604
+        },
+        {
+          &quot;symbol&quot;: &quot;RARA&quot;,
+          &quot;overall_score&quot;: 0.3757
+        },
+        {
+          &quot;symbol&quot;: &quot;KRT24&quot;,
+          &quot;overall_score&quot;: 0.161
+        },
+        {
+          &quot;symbol&quot;: &quot;OPRM1&quot;,
+          &quot;overall_score&quot;: 0.1014
+        },
+        {
+          &quot;symbol&quot;: &quot;TGFA&quot;,
+          &quot;overall_score&quot;: 0.0648
+        },
+        {
+          &quot;symbol&quot;: &quot;EGFR&quot;,
+          &quot;overall_score&quot;: 0.0626
+        },
+        {
+          &quot;symbol&quot;: &quot;KRT14&quot;,
+          &quot;overall_score&quot;: 0.0433
+        },
+        {
+          &quot;symbol&quot;: &quot;MMP2&quot;,
+          &quot;overall_score&quot;: 0.0433
+        },
+        {
+          &quot;symbol&quot;: &quot;CREB3L2&quot;,
+          &quot;overall_score&quot;: 0.0422
+        },
+        {
+          &quot;symbol&quot;: &quot;KRT9&quot;,
+          &quot;overall_score&quot;: 0.041
+        },
+        {
+          &quot;symbol&quot;: &quot;ITPR3&quot;,
+          &quot;overall_score&quot;: 0.0407
+        },
+        {
+          &quot;symbol&quot;: &quot;KRT10&quot;,
+          &quot;overall_score&quot;: 0.0355
+        },
+        {
+          &quot;symbol&quot;: &quot;HSP90AA1&quot;,
+          &quot;overall_score&quot;: 0.0302
+        },
+        {
+          &quot;symbol&quot;: &quot;POMC&quot;,
+          &quot;overall_score&quot;: 0.0227
+        },
+        {
+          &quot;symbol&quot;: &quot;JUN&quot;,
+          &quot;overall_score&quot;: 0.022
+        },
+        {
+          &quot;symbol&quot;: &quot;AKT1&quot;,
+          &quot;overall_score&quot;: 0.0205
+        },
+        {
+          &quot;symbol&quot;: &quot;ESR1&quot;,
+          &quot;overall_score&quot;: 0.0185
+        },
+        {
+          &quot;symbol&quot;: &quot;FOS&quot;,
+          &quot;overall_score&quot;: 0.0178
+        },
+        {
+          &quot;symbol&quot;: &quot;HSP90AB1&quot;,
+          &quot;overall_score&quot;: 0.0173
+        },
+        {
+          &quot;symbol&quot;: &quot;KRT16&quot;,
+          &quot;overall_score&quot;: 0.0156
+        },
+        {
+          &quot;symbol&quot;: &quot;NOS3&quot;,
+          &quot;overall_score&quot;: 0.0154
+        },
+        {
+          &quot;symbol&quot;: &quot;MMP9&quot;,
+          &quot;overall_score&quot;: 0.0151
+        },
+        {
+          &quot;symbol&quot;: &quot;PIK3CA&quot;,
+          &quot;overall_score&quot;: 0.0148
+        },
+        {
+          &quot;symbol&quot;: &quot;ADCY1&quot;,
+          &quot;overall_score&quot;: 0.0134
+        },
+        {
+          &quot;symbol&quot;: &quot;SRC&quot;,
+          &quot;overall_score&quot;: 0.0115
+        },
+        {
+          &quot;symbol&quot;: &quot;SP1&quot;,
+          &quot;overall_score&quot;: 0.0111
+        },
+        {
+          &quot;symbol&quot;: &quot;BCL2&quot;,
+          &quot;overall_score&quot;: 0.0109
+        },
+        {
+          &quot;symbol&quot;: &quot;MAPK3&quot;,
+          &quot;overall_score&quot;: 0.0105
+        },
+        {
+          &quot;symbol&quot;: &quot;KRT17&quot;,
+          &quot;overall_score&quot;: 0.0084
+        },
+        {
+          &quot;symbol&quot;: &quot;CALML5&quot;,
+          &quot;overall_score&quot;: 0.0082
+        },
+        {
+          &quot;symbol&quot;: &quot;MAP2K1&quot;,
+          &quot;overall_score&quot;: 0.008
+        },
+        {
+          &quot;symbol&quot;: &quot;HRAS&quot;,
+          &quot;overall_score&quot;: 0.0076
+        },
+        {
+          &quot;symbol&quot;: &quot;KRT19&quot;,
+          &quot;overall_score&quot;: 0.0074
+        },
+        {
+          &quot;symbol&quot;: &quot;MAP2K2&quot;,
+          &quot;overall_score&quot;: 0.0074
+        },
+        {
+          &quot;symbol&quot;: &quot;MAPK1&quot;,
+          &quot;overall_score&quot;: 0.0072
+        },
+        {
+          &quot;symbol&quot;: &quot;RAF1&quot;,
+          &quot;overall_score&quot;: 0.0068
+        },
+        {
+          &quot;symbol&quot;: &quot;KRT23&quot;,
+          &quot;overall_score&quot;: 0.0067
+        },
+        {
+          &quot;symbol&quot;: &quot;HSPA1A&quot;,
+          &quot;overall_score&quot;: 0.0062
+        },
+        {
+          &quot;symbol&quot;: &quot;CTSD&quot;,
+          &quot;overall_score&quot;: 0.0043
+        },
+        {
+          &quot;symbol&quot;: &quot;ATF6B&quot;,
+          &quot;overall_score&quot;: 0.0037
+        },
+        {
+          &quot;symbol&quot;: &quot;HSPA1L&quot;,
+          &quot;overall_score&quot;: 0.0037
+        },
+        {
+          &quot;symbol&quot;: &quot;PIK3CD&quot;,
+          &quot;overall_score&quot;: 0.0033
+        },
+        {
+          &quot;symbol&quot;: &quot;PIK3R1&quot;,
+          &quot;overall_score&quot;: 0.0033
+        },
+        {
+          &quot;symbol&quot;: &quot;GNAI1&quot;,
+          &quot;overall_score&quot;: 0.003
+        },
+        {
+          &quot;symbol&quot;: &quot;KRT15&quot;,
+          &quot;overall_score&quot;: 0.0027
+        },
+        {
+          &quot;symbol&quot;: &quot;KRT33A&quot;,
+          &quot;overall_score&quot;: 0.0025
+        },
+        {
+          &quot;symbol&quot;: &quot;KRT31&quot;,
+          &quot;overall_score&quot;: 0.0023
+        },
+        {
+          &quot;symbol&quot;: &quot;KRT34&quot;,
+          &quot;overall_score&quot;: 0.0023
+        },
+        {
+          &quot;symbol&quot;: &quot;ESR2&quot;,
+          &quot;overall_score&quot;: 0.0022
+        },
+        {
+          &quot;symbol&quot;: &quot;GPER1&quot;,
+          &quot;overall_score&quot;: 0.0022
+        },
+        {
+          &quot;symbol&quot;: &quot;HBEGF&quot;,
+          &quot;overall_score&quot;: 0.002
+        },
+        {
+          &quot;symbol&quot;: &quot;CREB1&quot;,
+          &quot;overall_score&quot;: 0.0018
+        },
+        {
+          &quot;symbol&quot;: &quot;PLCB3&quot;,
+          &quot;overall_score&quot;: 0.0018
+        },
+        {
+          &quot;symbol&quot;: &quot;ATF2&quot;,
+          &quot;overall_score&quot;: 0.0015
+        },
+        {
+          &quot;symbol&quot;: &quot;ATF4&quot;,
+          &quot;overall_score&quot;: 0.0015
+        },
+        {
+          &quot;symbol&quot;: &quot;HSPA6&quot;,
+          &quot;overall_score&quot;: 0.0015
+        },
+        {
+          &quot;symbol&quot;: &quot;KRT33B&quot;,
+          &quot;overall_score&quot;: 0.0011
+        }
+      ]
+    },
+    &quot;hsa04976&quot;: {
+      &quot;id&quot;: &quot;hsa04976&quot;,
+      &quot;name&quot;: &quot;Bile secretion&quot;,
+      &quot;total_genes&quot;: 90,
+      &quot;ad_target_count&quot;: 18,
+      &quot;ad_target_coverage&quot;: 0.2,
+      &quot;ad_targets&quot;: [
+        {
+          &quot;symbol&quot;: &quot;RXRA&quot;,
+          &quot;overall_score&quot;: 0.387
+        },
+        {
+          &quot;symbol&quot;: &quot;ATP1B1&quot;,
+          &quot;overall_score&quot;: 0.0424
+        },
+        {
+          &quot;symbol&quot;: &quot;SLC10A1&quot;,
+          &quot;overall_score&quot;: 0.036
+        },
+        {
+          &quot;symbol&quot;: &quot;CA2&quot;,
+          &quot;overall_score&quot;: 0.0212
+        },
+        {
+          &quot;symbol&quot;: &quot;ADCY1&quot;,
+          &quot;overall_score&quot;: 0.0134
+        },
+        {
+          &quot;symbol&quot;: &quot;AQP9&quot;,
+          &quot;overall_score&quot;: 0.0121
+        },
+        {
+          &quot;symbol&quot;: &quot;SLC2A1&quot;,
+          &quot;overall_score&quot;: 0.01
+        },
+        {
+          &quot;symbol&quot;: &quot;CFTR&quot;,
+          &quot;overall_score&quot;: 0.0087
+        },
+        {
+          &quot;symbol&quot;: &quot;UGT1A9&quot;,
+          &quot;overall_score&quot;: 0.0081
+        },
+        {
+          &quot;symbol&quot;: &quot;ABCB1&quot;,
+          &quot;overall_score&quot;: 0.0077
+        },
+        {
+          &quot;symbol&quot;: &quot;NR1H4&quot;,
+          &quot;overall_score&quot;: 0.0048
+        },
+        {
+          &quot;symbol&quot;: &quot;CYP3A4&quot;,
+          &quot;overall_score&quot;: 0.0039
+        },
+        {
+          &quot;symbol&quot;: &quot;ATP1A2&quot;,
+          &quot;overall_score&quot;: 0.0038
+        },
+        {
+          &quot;symbol&quot;: &quot;HMGCR&quot;,
+          &quot;overall_score&quot;: 0.003
+        },
+        {
+          &quot;symbol&quot;: &quot;ABCG2&quot;,
+          &quot;overall_score&quot;: 0.0022
+        },
+        {
+          &quot;symbol&quot;: &quot;AQP4&quot;,
+          &quot;overall_score&quot;: 0.0022
+        },
+        {
+          &quot;symbol&quot;: &quot;AQP8&quot;,
+          &quot;overall_score&quot;: 0.0022
+        },
+        {
+          &quot;symbol&quot;: &quot;SLC22A8&quot;,
+          &quot;overall_score&quot;: 0.0022
+        }
+      ]
+    },
+    &quot;hsa04080&quot;: {
+      &quot;id&quot;: &quot;hsa04080&quot;,
+      &quot;name&quot;: &quot;Neuroactive ligand-receptor interaction&quot;,
+      &quot;total_genes&quot;: 371,
+      &quot;ad_target_count&quot;: 139,
+      &quot;ad_target_coverage&quot;: 0.375,
+      &quot;ad_targets&quot;: [
+        {
+          &quot;symbol&quot;: &quot;NR3C1&quot;,
+          &quot;overall_score&quot;: 0.6104
+        },
+        {
+          &quot;symbol&quot;: &quot;HRH1&quot;,
+          &quot;overall_score&quot;: 0.5882
+        },
+        {
+          &quot;symbol&quot;: &quot;CHRM3&quot;,
+          &quot;overall_score&quot;: 0.3696
+        },
+        {
+          &quot;symbol&quot;: &quot;TACR1&quot;,
+          &quot;overall_score&quot;: 0.3605
+        },
+        {
+          &quot;symbol&quot;: &quot;TRPV1&quot;,
+          &quot;overall_score&quot;: 0.2994
+        },
+        {
+          &quot;symbol&quot;: &quot;CNR1&quot;,
+          &quot;overall_score&quot;: 0.293
+        },
+        {
+          &quot;symbol&quot;: &quot;HRH2&quot;,
+          &quot;overall_score&quot;: 0.2621
+        },
+        {
+          &quot;symbol&quot;: &quot;GRIK4&quot;,
+          &quot;overall_score&quot;: 0.1853
+        },
+        {
+          &quot;symbol&quot;: &quot;OPRK1&quot;,
+          &quot;overall_score&quot;: 0.165
+        },
+        {
+          &quot;symbol&quot;: &quot;S1PR1&quot;,
+          &quot;overall_score&quot;: 0.1178
+        },
+        {
+          &quot;symbol&quot;: &quot;S1PR4&quot;,
+          &quot;overall_score&quot;: 0.1109
+        },
+        {
+          &quot;symbol&quot;: &quot;S1PR5&quot;,
+          &quot;overall_score&quot;: 0.1109
+        },
+        {
+          &quot;symbol&quot;: &quot;HRH4&quot;,
+          &quot;overall_score&quot;: 0.1053
+        },
+        {
+          &quot;symbol&quot;: &quot;OPRM1&quot;,
+          &quot;overall_score&quot;: 0.1014
+        },
+        {
+          &quot;symbol&quot;: &quot;CNR2&quot;,
+          &quot;overall_score&quot;: 0.1012
+        },
+        {
+          &quot;symbol&quot;: &quot;KISS1R&quot;,
+          &quot;overall_score&quot;: 0.1003
+        },
+        {
+          &quot;symbol&quot;: &quot;OPRD1&quot;,
+          &quot;overall_score&quot;: 0.0965
+        },
+        {
+          &quot;symbol&quot;: &quot;P2RX3&quot;,
+          &quot;overall_score&quot;: 0.0758
+        },
+        {
+          &quot;symbol&quot;: &quot;TAAR8&quot;,
+          &quot;overall_score&quot;: 0.0527
+        },
+        {
+          &quot;symbol&quot;: &quot;F2RL1&quot;,
+          &quot;overall_score&quot;: 0.0511
+        },
+        {
+          &quot;symbol&quot;: &quot;PLG&quot;,
+          &quot;overall_score&quot;: 0.0434
+        },
+        {
+          &quot;symbol&quot;: &quot;PRL&quot;,
+          &quot;overall_score&quot;: 0.0426
+        },
+        {
+          &quot;symbol&quot;: &quot;OPRL1&quot;,
+          &quot;overall_score&quot;: 0.0386
+        },
+        {
+          &quot;symbol&quot;: &quot;ADRB1&quot;,
+          &quot;overall_score&quot;: 0.0381
+        },
+        {
+          &quot;symbol&quot;: &quot;ADORA2A&quot;,
+          &quot;overall_score&quot;: 0.0376
+        },
+        {
+          &quot;symbol&quot;: &quot;ADORA1&quot;,
+          &quot;overall_score&quot;: 0.037
+        },
+        {
+          &quot;symbol&quot;: &quot;ADORA2B&quot;,
+          &quot;overall_score&quot;: 0.037
+        },
+        {
+          &quot;symbol&quot;: &quot;ADORA3&quot;,
+          &quot;overall_score&quot;: 0.037
+        },
+        {
+          &quot;symbol&quot;: &quot;ADRA2A&quot;,
+          &quot;overall_score&quot;: 0.037
+        },
+        {
+          &quot;symbol&quot;: &quot;ADRA2B&quot;,
+          &quot;overall_score&quot;: 0.037
+        },
+        {
+          &quot;symbol&quot;: &quot;ADRA2C&quot;,
+          &quot;overall_score&quot;: 0.037
+        },
+        {
+          &quot;symbol&quot;: &quot;GABRA1&quot;,
+          &quot;overall_score&quot;: 0.037
+        },
+        {
+          &quot;symbol&quot;: &quot;GABRA2&quot;,
+          &quot;overall_score&quot;: 0.037
+        },
+        {
+          &quot;symbol&quot;: &quot;GABRA3&quot;,
+          &quot;overall_score&quot;: 0.037
+        },
+        {
+          &quot;symbol&quot;: &quot;GABRA4&quot;,
+          &quot;overall_score&quot;: 0.037
+        },
+        {
+          &quot;symbol&quot;: &quot;GABRA5&quot;,
+          &quot;overall_score&quot;: 0.037
+        },
+        {
+          &quot;symbol&quot;: &quot;GABRA6&quot;,
+          &quot;overall_score&quot;: 0.037
+        },
+        {
+          &quot;symbol&quot;: &quot;GABRB1&quot;,
+          &quot;overall_score&quot;: 0.037
+        },
+        {
+          &quot;symbol&quot;: &quot;GABRB2&quot;,
+          &quot;overall_score&quot;: 0.037
+        },
+        {
+          &quot;symbol&quot;: &quot;GABRB3&quot;,
+          &quot;overall_score&quot;: 0.037
+        },
+        {
+          &quot;symbol&quot;: &quot;GABRD&quot;,
+          &quot;overall_score&quot;: 0.037
+        },
+        {
+          &quot;symbol&quot;: &quot;GABRE&quot;,
+          &quot;overall_score&quot;: 0.037
+        },
+        {
+          &quot;symbol&quot;: &quot;GABRG1&quot;,
+          &quot;overall_score&quot;: 0.037
+        },
+        {
+          &quot;symbol&quot;: &quot;GABRG2&quot;,
+          &quot;overall_score&quot;: 0.037
+        },
+        {
+          &quot;symbol&quot;: &quot;GABRG3&quot;,
+          &quot;overall_score&quot;: 0.037
+        },
+        {
+          &quot;symbol&quot;: &quot;GABRP&quot;,
+          &quot;overall_score&quot;: 0.037
+        },
+        {
+          &quot;symbol&quot;: &quot;GABRQ&quot;,
+          &quot;overall_score&quot;: 0.037
+        },
+        {
+          &quot;symbol&quot;: &quot;VIP&quot;,
+          &quot;overall_score&quot;: 0.0366
+        },
+        {
+          &quot;symbol&quot;: &quot;GRM6&quot;,
+          &quot;overall_score&quot;: 0.0321
+        },
+        {
+          &quot;symbol&quot;: &quot;LEP&quot;,
+          &quot;overall_score&quot;: 0.0317
+        },
+        {
+          &quot;symbol&quot;: &quot;GRIK3&quot;,
+          &quot;overall_score&quot;: 0.0315
+        },
+        {
+          &quot;symbol&quot;: &quot;EDN1&quot;,
+          &quot;overall_score&quot;: 0.0245
+        },
+        {
+          &quot;symbol&quot;: &quot;POMC&quot;,
+          &quot;overall_score&quot;: 0.0227
+        },
+        {
+          &quot;symbol&quot;: &quot;ADM&quot;,
+          &quot;overall_score&quot;: 0.022
+        },
+        {
+          &quot;symbol&quot;: &quot;GH1&quot;,
+          &quot;overall_score&quot;: 0.0219
+        },
+        {
+          &quot;symbol&quot;: &quot;MC1R&quot;,
+          &quot;overall_score&quot;: 0.0188
+        },
+        {
+          &quot;symbol&quot;: &quot;MTNR1A&quot;,
+          &quot;overall_score&quot;: 0.0185
+        },
+        {
+          &quot;symbol&quot;: &quot;MTNR1B&quot;,
+          &quot;overall_score&quot;: 0.0185
+        },
+        {
+          &quot;symbol&quot;: &quot;CRH&quot;,
+          &quot;overall_score&quot;: 0.0183
+        },
+        {
+          &quot;symbol&quot;: &quot;TAC1&quot;,
+          &quot;overall_score&quot;: 0.0182
+        },
+        {
+          &quot;symbol&quot;: &quot;GLP1R&quot;,
+          &quot;overall_score&quot;: 0.0174
+        },
+        {
+          &quot;symbol&quot;: &quot;AVP&quot;,
+          &quot;overall_score&quot;: 0.0172
+        },
+        {
+          &quot;symbol&quot;: &quot;TSPO&quot;,
+          &quot;overall_score&quot;: 0.017
+        },
+        {
+          &quot;symbol&quot;: &quot;LTB4R&quot;,
+          &quot;overall_score&quot;: 0.0168
+        },
+        {
+          &quot;symbol&quot;: &quot;S1PR2&quot;,
+          &quot;overall_score&quot;: 0.0167
+        },
+        {
+          &quot;symbol&quot;: &quot;CYSLTR1&quot;,
+          &quot;overall_score&quot;: 0.0136
+        },
+        {
+          &quot;symbol&quot;: &quot;NMB&quot;,
+          &quot;overall_score&quot;: 0.0131
+        },
+        {
+          &quot;symbol&quot;: &quot;APLN&quot;,
+          &quot;overall_score&quot;: 0.0129
+        },
+        {
+          &quot;symbol&quot;: &quot;AGTR1&quot;,
+          &quot;overall_score&quot;: 0.0114
+        },
+        {
+          &quot;symbol&quot;: &quot;GHRL&quot;,
+          &quot;overall_score&quot;: 0.011
+        },
+        {
+          &quot;symbol&quot;: &quot;GRPR&quot;,
+          &quot;overall_score&quot;: 0.0109
+        },
+        {
+          &quot;symbol&quot;: &quot;ADRB2&quot;,
+          &quot;overall_score&quot;: 0.0108
+        },
+        {
+          &quot;symbol&quot;: &quot;ADCYAP1&quot;,
+          &quot;overall_score&quot;: 0.0107
+        },
+        {
+          &quot;symbol&quot;: &quot;FPR2&quot;,
+          &quot;overall_score&quot;: 0.0107
+        },
+        {
+          &quot;symbol&quot;: &quot;KNG1&quot;,
+          &quot;overall_score&quot;: 0.0104
+        },
+        {
+          &quot;symbol&quot;: &quot;NPS&quot;,
+          &quot;overall_score&quot;: 0.0102
+        },
+        {
+          &quot;symbol&quot;: &quot;NPSR1&quot;,
+          &quot;overall_score&quot;: 0.01
+        },
+        {
+          &quot;symbol&quot;: &quot;PRSS3&quot;,
+          &quot;overall_score&quot;: 0.01
+        },
+        {
+          &quot;symbol&quot;: &quot;OXT&quot;,
+          &quot;overall_score&quot;: 0.0096
+        },
+        {
+          &quot;symbol&quot;: &quot;PDYN&quot;,
+          &quot;overall_score&quot;: 0.0093
+        },
+        {
+          &quot;symbol&quot;: &quot;C3&quot;,
+          &quot;overall_score&quot;: 0.0092
+        },
+        {
+          &quot;symbol&quot;: &quot;BDKRB1&quot;,
+          &quot;overall_score&quot;: 0.0089
+        },
+        {
+          &quot;symbol&quot;: &quot;GAL&quot;,
+          &quot;overall_score&quot;: 0.0087
+        },
+        {
+          &quot;symbol&quot;: &quot;SLURP1&quot;,
+          &quot;overall_score&quot;: 0.0084
+        },
+        {
+          &quot;symbol&quot;: &quot;C3AR1&quot;,
+          &quot;overall_score&quot;: 0.0083
+        },
+        {
+          &quot;symbol&quot;: &quot;DRD2&quot;,
+          &quot;overall_score&quot;: 0.0083
+        },
+        {
+          &quot;symbol&quot;: &quot;FPR1&quot;,
+          &quot;overall_score&quot;: 0.0083
+        },
+        {
+          &quot;symbol&quot;: &quot;GCG&quot;,
+          &quot;overall_score&quot;: 0.0083
+        },
+        {
+          &quot;symbol&quot;: &quot;NPY&quot;,
+          &quot;overall_score&quot;: 0.0083
+        },
+        {
+          &quot;symbol&quot;: &quot;PTGDR&quot;,
+          &quot;overall_score&quot;: 0.0082
+        },
+        {
+          &quot;symbol&quot;: &quot;LEPR&quot;,
+          &quot;overall_score&quot;: 0.0081
+        },
+        {
+          &quot;symbol&quot;: &quot;CTSG&quot;,
+          &quot;overall_score&quot;: 0.008
+        },
+        {
+          &quot;symbol&quot;: &quot;SST&quot;,
+          &quot;overall_score&quot;: 0.0078
+        },
+        {
+          &quot;symbol&quot;: &quot;CALCRL&quot;,
+          &quot;overall_score&quot;: 0.0076
+        },
+        {
+          &quot;symbol&quot;: &quot;CALCR&quot;,
+          &quot;overall_score&quot;: 0.0074
+        },
+        {
+          &quot;symbol&quot;: &quot;HTR1A&quot;,
+          &quot;overall_score&quot;: 0.0074
+        },
+        {
+          &quot;symbol&quot;: &quot;SPX&quot;,
+          &quot;overall_score&quot;: 0.0074
+        },
+        {
+          &quot;symbol&quot;: &quot;TACR2&quot;,
+          &quot;overall_score&quot;: 0.0074
+        },
+        {
+          &quot;symbol&quot;: &quot;PGRMC2&quot;,
+          &quot;overall_score&quot;: 0.0065
+        },
+        {
+          &quot;symbol&quot;: &quot;CALCA&quot;,
+          &quot;overall_score&quot;: 0.0063
+        },
+        {
+          &quot;symbol&quot;: &quot;GLRB&quot;,
+          &quot;overall_score&quot;: 0.0058
+        },
+        {
+          &quot;symbol&quot;: &quot;PTGER3&quot;,
+          &quot;overall_score&quot;: 0.0057
+        },
+        {
+          &quot;symbol&quot;: &quot;PTH&quot;,
+          &quot;overall_score&quot;: 0.0057
+        },
+        {
+          &quot;symbol&quot;: &quot;GRP&quot;,
+          &quot;overall_score&quot;: 0.0054
+        },
+        {
+          &quot;symbol&quot;: &quot;NTS&quot;,
+          &quot;overall_score&quot;: 0.0052
+        },
+        {
+          &quot;symbol&quot;: &quot;CHRNA7&quot;,
+          &quot;overall_score&quot;: 0.005
+        },
+        {
+          &quot;symbol&quot;: &quot;C5AR1&quot;,
+          &quot;overall_score&quot;: 0.0046
+        },
+        {
+          &quot;symbol&quot;: &quot;HRH3&quot;,
+          &quot;overall_score&quot;: 0.0045
+        },
+        {
+          &quot;symbol&quot;: &quot;CYSLTR2&quot;,
+          &quot;overall_score&quot;: 0.0044
+        },
+        {
+          &quot;symbol&quot;: &quot;HTR5A&quot;,
+          &quot;overall_score&quot;: 0.0044
+        },
+        {
+          &quot;symbol&quot;: &quot;PTGFR&quot;,
+          &quot;overall_score&quot;: 0.0044
+        },
+        {
+          &quot;symbol&quot;: &quot;C5&quot;,
+          &quot;overall_score&quot;: 0.0043
+        },
+        {
+          &quot;symbol&quot;: &quot;GRIN2B&quot;,
+          &quot;overall_score&quot;: 0.0043
+        },
+        {
+          &quot;symbol&quot;: &quot;P2RX7&quot;,
+          &quot;overall_score&quot;: 0.004
+        },
+        {
+          &quot;symbol&quot;: &quot;HTR7&quot;,
+          &quot;overall_score&quot;: 0.0038
+        },
+        {
+          &quot;symbol&quot;: &quot;GNRH1&quot;,
+          &quot;overall_score&quot;: 0.0037
+        },
+        {
+          &quot;symbol&quot;: &quot;HTR2A&quot;,
+          &quot;overall_score&quot;: 0.0037
+        },
+        {
+          &quot;symbol&quot;: &quot;AGT&quot;,
+          &quot;overall_score&quot;: 0.0031
+        },
+        {
+          &quot;symbol&quot;: &quot;GRIA4&quot;,
+          &quot;overall_score&quot;: 0.003
+        },
+        {
+          &quot;symbol&quot;: &quot;LPAR1&quot;,
+          &quot;overall_score&quot;: 0.0028
+        },
+        {
+          &quot;symbol&quot;: &quot;GHR&quot;,
+          &quot;overall_score&quot;: 0.0027
+        },
+        {
+          &quot;symbol&quot;: &quot;TBXA2R&quot;,
+          &quot;overall_score&quot;: 0.0026
+        },
+        {
+          &quot;symbol&quot;: &quot;CRHR1&quot;,
+          &quot;overall_score&quot;: 0.0022
+        },
+        {
+          &quot;symbol&quot;: &quot;EDNRA&quot;,
+          &quot;overall_score&quot;: 0.0022
+        },
+        {
+          &quot;symbol&quot;: &quot;P2RY1&quot;,
+          &quot;overall_score&quot;: 0.0022
+        },
+        {
+          &quot;symbol&quot;: &quot;PTAFR&quot;,
+          &quot;overall_score&quot;: 0.0022
+        },
+        {
+          &quot;symbol&quot;: &quot;PTH2&quot;,
+          &quot;overall_score&quot;: 0.0022
+        },
+        {
+          &quot;symbol&quot;: &quot;SSTR1&quot;,
+          &quot;overall_score&quot;: 0.0022
+        },
+        {
+          &quot;symbol&quot;: &quot;SSTR4&quot;,
+          &quot;overall_score&quot;: 0.0022
+        },
+        {
+          &quot;symbol&quot;: &quot;UCN&quot;,
+          &quot;overall_score&quot;: 0.0022
+        },
+        {
+          &quot;symbol&quot;: &quot;PTGER4&quot;,
+          &quot;overall_score&quot;: 0.0018
+        },
+        {
+          &quot;symbol&quot;: &quot;CGA&quot;,
+          &quot;overall_score&quot;: 0.0015
+        },
+        {
+          &quot;symbol&quot;: &quot;EDNRB&quot;,
+          &quot;overall_score&quot;: 0.0015
+        },
+        {
+          &quot;symbol&quot;: &quot;GIP&quot;,
+          &quot;overall_score&quot;: 0.0015
+        },
+        {
+          &quot;symbol&quot;: &quot;GRIK2&quot;,
+          &quot;overall_score&quot;: 0.0015
+        },
+        {
+          &quot;symbol&quot;: &quot;GRIK5&quot;,
+          &quot;overall_score&quot;: 0.0015
+        },
+        {
+          &quot;symbol&quot;: &quot;HCRT&quot;,
+          &quot;overall_score&quot;: 0.0015
+        },
+        {
+          &quot;symbol&quot;: &quot;NMBR&quot;,
+          &quot;overall_score&quot;: 0.0015
+        },
+        {
+          &quot;symbol&quot;: &quot;CHRNA9&quot;,
+          &quot;overall_score&quot;: 0.0014
+        }
+      ]
+    },
+    &quot;hsa04750&quot;: {
+      &quot;id&quot;: &quot;hsa04750&quot;,
+      &quot;name&quot;: &quot;Inflammatory mediator regulation of TRP channels&quot;,
+      &quot;total_genes&quot;: 99,
+      &quot;ad_target_count&quot;: 40,
+      &quot;ad_target_coverage&quot;: 0.404,
+      &quot;ad_targets&quot;: [
+        {
+          &quot;symbol&quot;: &quot;HRH1&quot;,
+          &quot;overall_score&quot;: 0.5882
+        },
+        {
+          &quot;symbol&quot;: &quot;PRKCQ&quot;,
+          &quot;overall_score&quot;: 0.49
+        },
+        {
+          &quot;symbol&quot;: &quot;TRPV1&quot;,
+          &quot;overall_score&quot;: 0.2994
+        },
+        {
+          &quot;symbol&quot;: &quot;IL1R1&quot;,
+          &quot;overall_score&quot;: 0.2756
+        },
+        {
+          &quot;symbol&quot;: &quot;IL1RAP&quot;,
+          &quot;overall_score&quot;: 0.1006
+        },
+        {
+          &quot;symbol&quot;: &quot;NTRK1&quot;,
+          &quot;overall_score&quot;: 0.0995
+        },
+        {
+          &quot;symbol&quot;: &quot;IL1B&quot;,
+          &quot;overall_score&quot;: 0.0968
+        },
+        {
+          &quot;symbol&quot;: &quot;TRPV3&quot;,
+          &quot;overall_score&quot;: 0.0596
+        },
+        {
+          &quot;symbol&quot;: &quot;NGF&quot;,
+          &quot;overall_score&quot;: 0.0592
+        },
+        {
+          &quot;symbol&quot;: &quot;F2RL1&quot;,
+          &quot;overall_score&quot;: 0.0511
+        },
+        {
+          &quot;symbol&quot;: &quot;ITPR3&quot;,
+          &quot;overall_score&quot;: 0.0407
+        },
+        {
+          &quot;symbol&quot;: &quot;TRPA1&quot;,
+          &quot;overall_score&quot;: 0.0253
+        },
+        {
+          &quot;symbol&quot;: &quot;TRPV4&quot;,
+          &quot;overall_score&quot;: 0.0228
+        },
+        {
+          &quot;symbol&quot;: &quot;ASIC3&quot;,
+          &quot;overall_score&quot;: 0.0203
+        },
+        {
+          &quot;symbol&quot;: &quot;PIK3CA&quot;,
+          &quot;overall_score&quot;: 0.0148
+        },
+        {
+          &quot;symbol&quot;: &quot;ADCY1&quot;,
+          &quot;overall_score&quot;: 0.0134
+        },
+        {
+          &quot;symbol&quot;: &quot;MAPK8&quot;,
+          &quot;overall_score&quot;: 0.0132
+        },
+        {
+          &quot;symbol&quot;: &quot;SRC&quot;,
+          &quot;overall_score&quot;: 0.0115
+        },
+        {
+          &quot;symbol&quot;: &quot;IGF1&quot;,
+          &quot;overall_score&quot;: 0.0112
+        },
+        {
+          &quot;symbol&quot;: &quot;KNG1&quot;,
+          &quot;overall_score&quot;: 0.0104
+        },
+        {
+          &quot;symbol&quot;: &quot;TRPM8&quot;,
+          &quot;overall_score&quot;: 0.0096
+        },
+        {
+          &quot;symbol&quot;: &quot;MAP2K3&quot;,
+          &quot;overall_score&quot;: 0.0093
+        },
+        {
+          &quot;symbol&quot;: &quot;BDKRB1&quot;,
+          &quot;overall_score&quot;: 0.0089
+        },
+        {
+          &quot;symbol&quot;: &quot;ALOX12&quot;,
+          &quot;overall_score&quot;: 0.0083
+        },
+        {
+          &quot;symbol&quot;: &quot;CALML5&quot;,
+          &quot;overall_score&quot;: 0.0082
+        },
+        {
+          &quot;symbol&quot;: &quot;CAMK2G&quot;,
+          &quot;overall_score&quot;: 0.0078
+        },
+        {
+          &quot;symbol&quot;: &quot;PLCG1&quot;,
+          &quot;overall_score&quot;: 0.0074
+        },
+        {
+          &quot;symbol&quot;: &quot;PLA2G4A&quot;,
+          &quot;overall_score&quot;: 0.0055
+        },
+        {
+          &quot;symbol&quot;: &quot;PLA2G4B&quot;,
+          &quot;overall_score&quot;: 0.0052
+        },
+        {
+          &quot;symbol&quot;: &quot;CYP2J2&quot;,
+          &quot;overall_score&quot;: 0.0051
+        },
+        {
+          &quot;symbol&quot;: &quot;MAPK9&quot;,
+          &quot;overall_score&quot;: 0.0044
+        },
+        {
+          &quot;symbol&quot;: &quot;PRKCA&quot;,
+          &quot;overall_score&quot;: 0.0044
+        },
+        {
+          &quot;symbol&quot;: &quot;HTR2A&quot;,
+          &quot;overall_score&quot;: 0.0037
+        },
+        {
+          &quot;symbol&quot;: &quot;PIK3CD&quot;,
+          &quot;overall_score&quot;: 0.0033
+        },
+        {
+          &quot;symbol&quot;: &quot;PIK3R1&quot;,
+          &quot;overall_score&quot;: 0.0033
+        },
+        {
+          &quot;symbol&quot;: &quot;MAPK14&quot;,
+          &quot;overall_score&quot;: 0.0026
+        },
+        {
+          &quot;symbol&quot;: &quot;PLA2G4D&quot;,
+          &quot;overall_score&quot;: 0.0022
+        },
+        {
+          &quot;symbol&quot;: &quot;PLCB3&quot;,
+          &quot;overall_score&quot;: 0.0018
+        },
+        {
+          &quot;symbol&quot;: &quot;PTGER4&quot;,
+          &quot;overall_score&quot;: 0.0018
+        },
+        {
+          &quot;symbol&quot;: &quot;PLA2G6&quot;,
+          &quot;overall_score&quot;: 0.0015
+        }
+      ]
+    },
+    &quot;hsa04613&quot;: {
+      &quot;id&quot;: &quot;hsa04613&quot;,
+      &quot;name&quot;: &quot;Neutrophil extracellular trap formation&quot;,
+      &quot;total_genes&quot;: 193,
+      &quot;ad_target_count&quot;: 75,
+      &quot;ad_target_coverage&quot;: 0.389,
+      &quot;ad_targets&quot;: [
+        {
+          &quot;symbol&quot;: &quot;NCF4&quot;,
+          &quot;overall_score&quot;: 0.2923
+        },
+        {
+          &quot;symbol&quot;: &quot;H3-7&quot;,
+          &quot;overall_score&quot;: 0.1838
+        },
+        {
+          &quot;symbol&quot;: &quot;SYK&quot;,
+          &quot;overall_score&quot;: 0.111
+        },
+        {
+          &quot;symbol&quot;: &quot;ITGB2&quot;,
+          &quot;overall_score&quot;: 0.102
+        },
+        {
+          &quot;symbol&quot;: &quot;ITGAL&quot;,
+          &quot;overall_score&quot;: 0.0837
+        },
+        {
+          &quot;symbol&quot;: &quot;SELP&quot;,
+          &quot;overall_score&quot;: 0.0771
+        },
+        {
+          &quot;symbol&quot;: &quot;TLR2&quot;,
+          &quot;overall_score&quot;: 0.0465
+        },
+        {
+          &quot;symbol&quot;: &quot;H4C1&quot;,
+          &quot;overall_score&quot;: 0.0419
+        },
+        {
+          &quot;symbol&quot;: &quot;H4C11&quot;,
+          &quot;overall_score&quot;: 0.0419
+        },
+        {
+          &quot;symbol&quot;: &quot;H4C12&quot;,
+          &quot;overall_score&quot;: 0.0419
+        },
+        {
+          &quot;symbol&quot;: &quot;H4C13&quot;,
+          &quot;overall_score&quot;: 0.0419
+        },
+        {
+          &quot;symbol&quot;: &quot;H4C14&quot;,
+          &quot;overall_score&quot;: 0.0419
+        },
+        {
+          &quot;symbol&quot;: &quot;H4C15&quot;,
+          &quot;overall_score&quot;: 0.0419
+        },
+        {
+          &quot;symbol&quot;: &quot;H4C16&quot;,
+          &quot;overall_score&quot;: 0.0419
+        },
+        {
+          &quot;symbol&quot;: &quot;H4C2&quot;,
+          &quot;overall_score&quot;: 0.0419
+        },
+        {
+          &quot;symbol&quot;: &quot;H4C3&quot;,
+          &quot;overall_score&quot;: 0.0419
+        },
+        {
+          &quot;symbol&quot;: &quot;H4C4&quot;,
+          &quot;overall_score&quot;: 0.0419
+        },
+        {
+          &quot;symbol&quot;: &quot;H4C5&quot;,
+          &quot;overall_score&quot;: 0.0419
+        },
+        {
+          &quot;symbol&quot;: &quot;H4C6&quot;,
+          &quot;overall_score&quot;: 0.0419
+        },
+        {
+          &quot;symbol&quot;: &quot;H4C8&quot;,
+          &quot;overall_score&quot;: 0.0419
+        },
+        {
+          &quot;symbol&quot;: &quot;H4C9&quot;,
+          &quot;overall_score&quot;: 0.0419
+        },
+        {
+          &quot;symbol&quot;: &quot;NCF1&quot;,
+          &quot;overall_score&quot;: 0.0397
+        },
+        {
+          &quot;symbol&quot;: &quot;SELPLG&quot;,
+          &quot;overall_score&quot;: 0.0377
+        },
+        {
+          &quot;symbol&quot;: &quot;HMGB1&quot;,
+          &quot;overall_score&quot;: 0.0374
+        },
+        {
+          &quot;symbol&quot;: &quot;AGER&quot;,
+          &quot;overall_score&quot;: 0.0312
+        },
+        {
+          &quot;symbol&quot;: &quot;TLR4&quot;,
+          &quot;overall_score&quot;: 0.0265
+        },
+        {
+          &quot;symbol&quot;: &quot;NFKB1&quot;,
+          &quot;overall_score&quot;: 0.0247
+        },
+        {
+          &quot;symbol&quot;: &quot;HDAC3&quot;,
+          &quot;overall_score&quot;: 0.0234
+        },
+        {
+          &quot;symbol&quot;: &quot;AKT1&quot;,
+          &quot;overall_score&quot;: 0.0205
+        },
+        {
+          &quot;symbol&quot;: &quot;CAMP&quot;,
+          &quot;overall_score&quot;: 0.0204
+        },
+        {
+          &quot;symbol&quot;: &quot;HDAC6&quot;,
+          &quot;overall_score&quot;: 0.0201
+        },
+        {
+          &quot;symbol&quot;: &quot;CASP1&quot;,
+          &quot;overall_score&quot;: 0.018
+        },
+        {
+          &quot;symbol&quot;: &quot;GSDMD&quot;,
+          &quot;overall_score&quot;: 0.0179
+        },
+        {
+          &quot;symbol&quot;: &quot;ITGAM&quot;,
+          &quot;overall_score&quot;: 0.0177
+        },
+        {
+          &quot;symbol&quot;: &quot;MTOR&quot;,
+          &quot;overall_score&quot;: 0.017
+        },
+        {
+          &quot;symbol&quot;: &quot;MPO&quot;,
+          &quot;overall_score&quot;: 0.0168
+        },
+        {
+          &quot;symbol&quot;: &quot;PIK3CA&quot;,
+          &quot;overall_score&quot;: 0.0148
+        },
+        {
+          &quot;symbol&quot;: &quot;AQP9&quot;,
+          &quot;overall_score&quot;: 0.0121
+        },
+        {
+          &quot;symbol&quot;: &quot;CR1&quot;,
+          &quot;overall_score&quot;: 0.0119
+        },
+        {
+          &quot;symbol&quot;: &quot;TLR8&quot;,
+          &quot;overall_score&quot;: 0.0116
+        },
+        {
+          &quot;symbol&quot;: &quot;SRC&quot;,
+          &quot;overall_score&quot;: 0.0115
+        },
+        {
+          &quot;symbol&quot;: &quot;CLEC7A&quot;,
+          &quot;overall_score&quot;: 0.0109
+        },
+        {
+          &quot;symbol&quot;: &quot;FPR2&quot;,
+          &quot;overall_score&quot;: 0.0107
+        },
+        {
+          &quot;symbol&quot;: &quot;MAPK3&quot;,
+          &quot;overall_score&quot;: 0.0105
+        },
+        {
+          &quot;symbol&quot;: &quot;RELA&quot;,
+          &quot;overall_score&quot;: 0.0104
+        },
+        {
+          &quot;symbol&quot;: &quot;H2AX&quot;,
+          &quot;overall_score&quot;: 0.0096
+        },
+        {
+          &quot;symbol&quot;: &quot;FCGR2A&quot;,
+          &quot;overall_score&quot;: 0.0095
+        },
+        {
+          &quot;symbol&quot;: &quot;C3&quot;,
+          &quot;overall_score&quot;: 0.0092
+        },
+        {
+          &quot;symbol&quot;: &quot;FPR1&quot;,
+          &quot;overall_score&quot;: 0.0083
+        },
+        {
+          &quot;symbol&quot;: &quot;CTSG&quot;,
+          &quot;overall_score&quot;: 0.008
+        },
+        {
+          &quot;symbol&quot;: &quot;MAP2K1&quot;,
+          &quot;overall_score&quot;: 0.008
+        },
+        {
+          &quot;symbol&quot;: &quot;HDAC1&quot;,
+          &quot;overall_score&quot;: 0.0074
+        },
+        {
+          &quot;symbol&quot;: &quot;MAP2K2&quot;,
+          &quot;overall_score&quot;: 0.0074
+        },
+        {
+          &quot;symbol&quot;: &quot;PLCG1&quot;,
+          &quot;overall_score&quot;: 0.0074
+        },
+        {
+          &quot;symbol&quot;: &quot;MAPK1&quot;,
+          &quot;overall_score&quot;: 0.0072
+        },
+        {
+          &quot;symbol&quot;: &quot;ELANE&quot;,
+          &quot;overall_score&quot;: 0.0069
+        },
+        {
+          &quot;symbol&quot;: &quot;RAF1&quot;,
+          &quot;overall_score&quot;: 0.0068
+        },
+        {
+          &quot;symbol&quot;: &quot;FCGR3B&quot;,
+          &quot;overall_score&quot;: 0.0067
+        },
+        {
+          &quot;symbol&quot;: &quot;TLR7&quot;,
+          &quot;overall_score&quot;: 0.006
+        },
+        {
+          &quot;symbol&quot;: &quot;C5AR1&quot;,
+          &quot;overall_score&quot;: 0.0046
+        },
+        {
+          &quot;symbol&quot;: &quot;FCGR1A&quot;,
+          &quot;overall_score&quot;: 0.0044
+        },
+        {
+          &quot;symbol&quot;: &quot;PRKCA&quot;,
+          &quot;overall_score&quot;: 0.0044
+        },
+        {
+          &quot;symbol&quot;: &quot;C5&quot;,
+          &quot;overall_score&quot;: 0.0043
+        },
+        {
+          &quot;symbol&quot;: &quot;H2AZ1&quot;,
+          &quot;overall_score&quot;: 0.0037
+        },
+        {
+          &quot;symbol&quot;: &quot;H2AZ2&quot;,
+          &quot;overall_score&quot;: 0.0037
+        },
+        {
+          &quot;symbol&quot;: &quot;PIK3CD&quot;,
+          &quot;overall_score&quot;: 0.0033
+        },
+        {
+          &quot;symbol&quot;: &quot;PIK3R1&quot;,
+          &quot;overall_score&quot;: 0.0033
+        },
+        {
+          &quot;symbol&quot;: &quot;MAPK14&quot;,
+          &quot;overall_score&quot;: 0.0026
+        },
+        {
+          &quot;symbol&quot;: &quot;CYBA&quot;,
+          &quot;overall_score&quot;: 0.0023
+        },
+        {
+          &quot;symbol&quot;: &quot;ACTB&quot;,
+          &quot;overall_score&quot;: 0.0022
+        },
+        {
+          &quot;symbol&quot;: &quot;FCGR3A&quot;,
+          &quot;overall_score&quot;: 0.0022
+        },
+        {
+          &quot;symbol&quot;: &quot;CYBB&quot;,
+          &quot;overall_score&quot;: 0.0018
+        },
+        {
+          &quot;symbol&quot;: &quot;HDAC9&quot;,
+          &quot;overall_score&quot;: 0.0018
+        },
+        {
+          &quot;symbol&quot;: &quot;PLCB3&quot;,
+          &quot;overall_score&quot;: 0.0018
+        },
+        {
+          &quot;symbol&quot;: &quot;ITGA2B&quot;,
+          &quot;overall_score&quot;: 0.0015
+        }
+      ]
+    }
+  },
+  &quot;reactome_pathways&quot;: {
+    &quot;R-HSA-6809371&quot;: {
+      &quot;id&quot;: &quot;R-HSA-6809371&quot;,
+      &quot;name&quot;: &quot;Formation of the cornified envelope&quot;,
+      &quot;total_genes&quot;: 129,
+      &quot;ad_target_count&quot;: 78,
+      &quot;ad_target_coverage&quot;: 0.605,
+      &quot;ad_targets&quot;: [
+        {
+          &quot;symbol&quot;: &quot;FLG&quot;,
+          &quot;overall_score&quot;: 0.8149
+        },
+        {
+          &quot;symbol&quot;: &quot;DSC1&quot;,
+          &quot;overall_score&quot;: 0.3673
+        },
+        {
+          &quot;symbol&quot;: &quot;LCE5A&quot;,
+          &quot;overall_score&quot;: 0.2562
+        },
+        {
+          &quot;symbol&quot;: &quot;KRT24&quot;,
+          &quot;overall_score&quot;: 0.161
+        },
+        {
+          &quot;symbol&quot;: &quot;SPRR2D&quot;,
+          &quot;overall_score&quot;: 0.1293
+        },
+        {
+          &quot;symbol&quot;: &quot;LCE3A&quot;,
+          &quot;overall_score&quot;: 0.1045
+        },
+        {
+          &quot;symbol&quot;: &quot;SPRR1B&quot;,
+          &quot;overall_score&quot;: 0.0987
+        },
+        {
+          &quot;symbol&quot;: &quot;DSP&quot;,
+          &quot;overall_score&quot;: 0.0929
+        },
+        {
+          &quot;symbol&quot;: &quot;IVL&quot;,
+          &quot;overall_score&quot;: 0.0861
+        },
+        {
+          &quot;symbol&quot;: &quot;RPTN&quot;,
+          &quot;overall_score&quot;: 0.0837
+        },
+        {
+          &quot;symbol&quot;: &quot;LELP1&quot;,
+          &quot;overall_score&quot;: 0.0803
+        },
+        {
+          &quot;symbol&quot;: &quot;LORICRIN&quot;,
+          &quot;overall_score&quot;: 0.0606
+        },
+        {
+          &quot;symbol&quot;: &quot;DSC3&quot;,
+          &quot;overall_score&quot;: 0.0565
+        },
+        {
+          &quot;symbol&quot;: &quot;KRT2&quot;,
+          &quot;overall_score&quot;: 0.0558
+        },
+        {
+          &quot;symbol&quot;: &quot;DSG4&quot;,
+          &quot;overall_score&quot;: 0.053
+        },
+        {
+          &quot;symbol&quot;: &quot;SPRR2G&quot;,
+          &quot;overall_score&quot;: 0.0501
+        },
+        {
+          &quot;symbol&quot;: &quot;CDSN&quot;,
+          &quot;overall_score&quot;: 0.0497
+        },
+        {
+          &quot;symbol&quot;: &quot;LCE1C&quot;,
+          &quot;overall_score&quot;: 0.0487
+        },
+        {
+          &quot;symbol&quot;: &quot;SPINK5&quot;,
+          &quot;overall_score&quot;: 0.0474
+        },
+        {
+          &quot;symbol&quot;: &quot;DSG3&quot;,
+          &quot;overall_score&quot;: 0.0469
+        },
+        {
+          &quot;symbol&quot;: &quot;PKP3&quot;,
+          &quot;overall_score&quot;: 0.0434
+        },
+        {
+          &quot;symbol&quot;: &quot;KRT14&quot;,
+          &quot;overall_score&quot;: 0.0433
+        },
+        {
+          &quot;symbol&quot;: &quot;KRT4&quot;,
+          &quot;overall_score&quot;: 0.0425
+        },
+        {
+          &quot;symbol&quot;: &quot;DSG1&quot;,
+          &quot;overall_score&quot;: 0.0424
+        },
+        {
+          &quot;symbol&quot;: &quot;SPRR2B&quot;,
+          &quot;overall_score&quot;: 0.0419
+        },
+        {
+          &quot;symbol&quot;: &quot;KRT76&quot;,
+          &quot;overall_score&quot;: 0.0415
+        },
+        {
+          &quot;symbol&quot;: &quot;KRT9&quot;,
+          &quot;overall_score&quot;: 0.041
+        },
+        {
+          &quot;symbol&quot;: &quot;DSC2&quot;,
+          &quot;overall_score&quot;: 0.04
+        },
+        {
+          &quot;symbol&quot;: &quot;LCE3E&quot;,
+          &quot;overall_score&quot;: 0.0381
+        },
+        {
+          &quot;symbol&quot;: &quot;LCE1D&quot;,
+          &quot;overall_score&quot;: 0.0378
+        },
+        {
+          &quot;symbol&quot;: &quot;LCE1A&quot;,
+          &quot;overall_score&quot;: 0.0373
+        },
+        {
+          &quot;symbol&quot;: &quot;KRT10&quot;,
+          &quot;overall_score&quot;: 0.0355
+        },
+        {
+          &quot;symbol&quot;: &quot;LCE1B&quot;,
+          &quot;overall_score&quot;: 0.0326
+        },
+        {
+          &quot;symbol&quot;: &quot;SPRR2A&quot;,
+          &quot;overall_score&quot;: 0.0318
+        },
+        {
+          &quot;symbol&quot;: &quot;LCE3B&quot;,
+          &quot;overall_score&quot;: 0.0275
+        },
+        {
+          &quot;symbol&quot;: &quot;LCE4A&quot;,
+          &quot;overall_score&quot;: 0.0269
+        },
+        {
+          &quot;symbol&quot;: &quot;SPRR3&quot;,
+          &quot;overall_score&quot;: 0.0257
+        },
+        {
+          &quot;symbol&quot;: &quot;LCE1E&quot;,
+          &quot;overall_score&quot;: 0.0255
+        },
+        {
+          &quot;symbol&quot;: &quot;LCE3D&quot;,
+          &quot;overall_score&quot;: 0.0233
+        },
+        {
+          &quot;symbol&quot;: &quot;CSTA&quot;,
+          &quot;overall_score&quot;: 0.0196
+        },
+        {
+          &quot;symbol&quot;: &quot;LCE2B&quot;,
+          &quot;overall_score&quot;: 0.0187
+        },
+        {
+          &quot;symbol&quot;: &quot;KRT16&quot;,
+          &quot;overall_score&quot;: 0.0156
+        },
+        {
+          &quot;symbol&quot;: &quot;KLK5&quot;,
+          &quot;overall_score&quot;: 0.0154
+        },
+        {
+          &quot;symbol&quot;: &quot;PI3&quot;,
+          &quot;overall_score&quot;: 0.0154
+        },
+        {
+          &quot;symbol&quot;: &quot;CASP14&quot;,
+          &quot;overall_score&quot;: 0.0133
+        },
+        {
+          &quot;symbol&quot;: &quot;KRT6A&quot;,
+          &quot;overall_score&quot;: 0.0095
+        },
+        {
+          &quot;symbol&quot;: &quot;KRT1&quot;,
+          &quot;overall_score&quot;: 0.0094
+        },
+        {
+          &quot;symbol&quot;: &quot;KLK12&quot;,
+          &quot;overall_score&quot;: 0.0092
+        },
+        {
+          &quot;symbol&quot;: &quot;KRT17&quot;,
+          &quot;overall_score&quot;: 0.0084
+        },
+        {
+          &quot;symbol&quot;: &quot;PKP2&quot;,
+          &quot;overall_score&quot;: 0.0084
+        },
+        {
+          &quot;symbol&quot;: &quot;TGM1&quot;,
+          &quot;overall_score&quot;: 0.0084
+        },
+        {
+          &quot;symbol&quot;: &quot;KRT19&quot;,
+          &quot;overall_score&quot;: 0.0074
+        },
+        {
+          &quot;symbol&quot;: &quot;LCE3C&quot;,
+          &quot;overall_score&quot;: 0.0074
+        },
+        {
+          &quot;symbol&quot;: &quot;TCHH&quot;,
+          &quot;overall_score&quot;: 0.0074
+        },
+        {
+          &quot;symbol&quot;: &quot;KRT23&quot;,
+          &quot;overall_score&quot;: 0.0067
+        },
+        {
+          &quot;symbol&quot;: &quot;KRT77&quot;,
+          &quot;overall_score&quot;: 0.0064
+        },
+        {
+          &quot;symbol&quot;: &quot;KLK14&quot;,
+          &quot;overall_score&quot;: 0.0052
+        },
+        {
+          &quot;symbol&quot;: &quot;FURIN&quot;,
+          &quot;overall_score&quot;: 0.0046
+        },
+        {
+          &quot;symbol&quot;: &quot;KRT75&quot;,
+          &quot;overall_score&quot;: 0.0044
+        },
+        {
+          &quot;symbol&quot;: &quot;PRSS8&quot;,
+          &quot;overall_score&quot;: 0.0043
+        },
+        {
+          &quot;symbol&quot;: &quot;KRT5&quot;,
+          &quot;overall_score&quot;: 0.0039
+        },
+        {
+          &quot;symbol&quot;: &quot;KRT80&quot;,
+          &quot;overall_score&quot;: 0.0036
+        },
+        {
+          &quot;symbol&quot;: &quot;CAPN1&quot;,
+          &quot;overall_score&quot;: 0.0034
+        },
+        {
+          &quot;symbol&quot;: &quot;EVPL&quot;,
+          &quot;overall_score&quot;: 0.003
+        },
+        {
+          &quot;symbol&quot;: &quot;KRT79&quot;,
+          &quot;overall_score&quot;: 0.0029
+        },
+        {
+          &quot;symbol&quot;: &quot;KLK13&quot;,
+          &quot;overall_score&quot;: 0.0028
+        },
+        {
+          &quot;symbol&quot;: &quot;KLK8&quot;,
+          &quot;overall_score&quot;: 0.0028
+        },
+        {
+          &quot;symbol&quot;: &quot;SPINK6&quot;,
+          &quot;overall_score&quot;: 0.0028
+        },
+        {
+          &quot;symbol&quot;: &quot;KRT15&quot;,
+          &quot;overall_score&quot;: 0.0027
+        },
+        {
+          &quot;symbol&quot;: &quot;KRT33A&quot;,
+          &quot;overall_score&quot;: 0.0025
+        },
+        {
+          &quot;symbol&quot;: &quot;KRT31&quot;,
+          &quot;overall_score&quot;: 0.0023
+        },
+        {
+          &quot;symbol&quot;: &quot;KRT34&quot;,
+          &quot;overall_score&quot;: 0.0023
+        },
+        {
+          &quot;symbol&quot;: &quot;ST14&quot;,
+          &quot;overall_score&quot;: 0.0022
+        },
+        {
+          &quot;symbol&quot;: &quot;KRT72&quot;,
+          &quot;overall_score&quot;: 0.0015
+        },
+        {
+          &quot;symbol&quot;: &quot;PPL&quot;,
+          &quot;overall_score&quot;: 0.0015
+        },
+        {
+          &quot;symbol&quot;: &quot;SPINK9&quot;,
+          &quot;overall_score&quot;: 0.0015
+        },
+        {
+          &quot;symbol&quot;: &quot;KRT86&quot;,
+          &quot;overall_score&quot;: 0.0013
+        },
+        {
+          &quot;symbol&quot;: &quot;KRT33B&quot;,
+          &quot;overall_score&quot;: 0.0011
+        }
+      ],
+      &quot;all_genes&quot;: [
+        &quot;CAPN1&quot;,
+        &quot;CAPNS1&quot;,
+        &quot;CASP14&quot;,
+        &quot;CDSN&quot;,
+        &quot;CELA2A&quot;,
+        &quot;CSTA&quot;,
+        &quot;DSC1&quot;,
+        &quot;DSC2&quot;,
+        &quot;DSC3&quot;,
+        &quot;DSG1&quot;,
+        &quot;DSG2&quot;,
+        &quot;DSG3&quot;,
+        &quot;DSG4&quot;,
+        &quot;DSP&quot;,
+        &quot;EVPL&quot;,
+        &quot;FLG&quot;,
+        &quot;FURIN&quot;,
+        &quot;IVL&quot;,
+        &quot;JUP&quot;,
+        &quot;KAZN&quot;,
+        &quot;KLK12&quot;,
+        &quot;KLK13&quot;,
+        &quot;KLK14&quot;,
+        &quot;KLK5&quot;,
+        &quot;KLK8&quot;,
+        &quot;KRT1&quot;,
+        &quot;KRT10&quot;,
+        &quot;KRT12&quot;,
+        &quot;KRT13&quot;,
+        &quot;KRT14&quot;,
+        &quot;KRT15&quot;,
+        &quot;KRT16&quot;,
+        &quot;KRT17&quot;,
+        &quot;KRT18&quot;,
+        &quot;KRT19&quot;,
+        &quot;KRT2&quot;,
+        &quot;KRT20&quot;,
+        &quot;KRT23&quot;,
+        &quot;KRT24&quot;,
+        &quot;KRT25&quot;,
+        &quot;KRT26&quot;,
+        &quot;KRT27&quot;,
+        &quot;KRT28&quot;,
+        &quot;KRT3&quot;,
+        &quot;KRT31&quot;,
+        &quot;KRT32&quot;,
+        &quot;KRT33A&quot;,
+        &quot;KRT33B&quot;,
+        &quot;KRT34&quot;,
+        &quot;KRT35&quot;,
+        &quot;KRT36&quot;,
+        &quot;KRT37&quot;,
+        &quot;KRT38&quot;,
+        &quot;KRT39&quot;,
+        &quot;KRT4&quot;,
+        &quot;KRT40&quot;,
+        &quot;KRT5&quot;,
+        &quot;KRT6A&quot;,
+        &quot;KRT6B&quot;,
+        &quot;KRT6C&quot;,
+        &quot;KRT7&quot;,
+        &quot;KRT71&quot;,
+        &quot;KRT72&quot;,
+        &quot;KRT73&quot;,
+        &quot;KRT74&quot;,
+        &quot;KRT75&quot;,
+        &quot;KRT76&quot;,
+        &quot;KRT77&quot;,
+        &quot;KRT78&quot;,
+        &quot;KRT79&quot;,
+        &quot;KRT8&quot;,
+        &quot;KRT80&quot;,
+        &quot;KRT81&quot;,
+        &quot;KRT82&quot;,
+        &quot;KRT83&quot;,
+        &quot;KRT84&quot;,
+        &quot;KRT85&quot;,
+        &quot;KRT86&quot;,
+        &quot;KRT9&quot;,
+        &quot;LCE1A&quot;,
+        &quot;LCE1B&quot;,
+        &quot;LCE1C&quot;,
+        &quot;LCE1D&quot;,
+        &quot;LCE1E&quot;,
+        &quot;LCE1F&quot;,
+        &quot;LCE2A&quot;,
+        &quot;LCE2B&quot;,
+        &quot;LCE2C&quot;,
+        &quot;LCE2D&quot;,
+        &quot;LCE3A&quot;,
+        &quot;LCE3B&quot;,
+        &quot;LCE3C&quot;,
+        &quot;LCE3D&quot;,
+        &quot;LCE3E&quot;,
+        &quot;LCE4A&quot;,
+        &quot;LCE5A&quot;,
+        &quot;LCE6A&quot;,
+        &quot;LELP1&quot;,
+        &quot;LIPJ&quot;,
+        &quot;LIPK&quot;,
+        &quot;LIPM&quot;,
+        &quot;LIPN&quot;,
+        &quot;LORICRIN&quot;,
+        &quot;PCSK6&quot;,
+        &quot;PERP&quot;,
+        &quot;PI3&quot;,
+        &quot;PKP1&quot;,
+        &quot;PKP2&quot;,
+        &quot;PKP3&quot;,
+        &quot;PKP4&quot;,
+        &quot;PPL&quot;,
+        &quot;PRSS8&quot;,
+        &quot;RPTN&quot;,
+        &quot;SPINK5&quot;,
+        &quot;SPINK6&quot;,
+        &quot;SPINK9&quot;,
+        &quot;SPRR1A&quot;,
+        &quot;SPRR1B&quot;,
+        &quot;SPRR2A&quot;,
+        &quot;SPRR2B&quot;,
+        &quot;SPRR2D&quot;,
+        &quot;SPRR2E&quot;,
+        &quot;SPRR2F&quot;,
+        &quot;SPRR2G&quot;,
+        &quot;SPRR3&quot;,
+        &quot;ST14&quot;,
+        &quot;TCHH&quot;,
+        &quot;TGM1&quot;,
+        &quot;TGM5&quot;
+      ]
+    }
+  }
+}</pre></main>
+
+</body>
+</html>

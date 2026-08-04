@@ -1,0 +1,2194 @@
+{
+  "白朮": {
+    "queries": [
+      {
+        "query": "\"Atractylodes macrocephala\" AND (atractylenolide OR constituent OR \"active compound\")",
+        "count": 158,
+        "retrieved": 40
+      },
+      {
+        "query": "\"Atractylodes macrocephala\" AND (anti-inflammatory OR pharmacology) AND (compound OR atractylenolide)",
+        "count": 161,
+        "retrieved": 40
+      }
+    ],
+    "pmids": {
+      "42409589": {
+        "title": "Atractylenolide I Alleviates Lipotoxicity in Hepatocytes and Protects NAFLD in Mice Through SIRT1-Dependent IRE1α-XBP1 Pathway.",
+        "year": "2026",
+        "journal": "Phytother Res"
+      },
+      "42360284": {
+        "title": "Collective Asymmetric Synthesis of Eudesmane-Type Sesquiterpenoids from (+)-Verbenone: Production of Atractylenolides, Lactam Analogs, and Dimeric Congeners.",
+        "year": "2026",
+        "journal": "J Org Chem"
+      },
+      "42302942": {
+        "title": "Enhancing the efficacy of ulcerative colitis treatment by inhibiting LCN2-mediated pyroptosis through traditional processing techniques: With the rhizome of Atractylodes macrocephala Koidz. as an example.",
+        "year": "2026",
+        "journal": "J Ethnopharmacol"
+      },
+      "42292848": {
+        "title": "Atractylenolide III for central nervous system disorders: a review of multi-target mechanisms and therapeutic potential.",
+        "year": "2026",
+        "journal": "Front Pharmacol"
+      },
+      "42138273": {
+        "title": "Atractylenolide I Blocks Lung Metastasis of Triple-Negative Breast Cancer by Inhibiting SPP1-Mediated Extracellular Matrix Signaling Pathway.",
+        "year": "2026",
+        "journal": "Phytother Res"
+      },
+      "41992343": {
+        "title": "Atractylenolide II alleviates LPS-induced acute lung injury in A549 cells via the TNIP2/NF-κB pathway.",
+        "year": "2026",
+        "journal": "J Cardiothorac Surg"
+      },
+      "41976119": {
+        "title": "Differential Analysis of Sesquiterpenoids of Atractylodes macrocephalus from Different Origins Based on Transcriptomics.",
+        "year": "2026",
+        "journal": "Molecules"
+      },
+      "41910730": {
+        "title": "Atractylenolide III improves ovarian dysfunction and endometrial receptivity in a PCOS rat model by regulating Cybb-mediated oxidative stress.",
+        "year": "2026",
+        "journal": "Naunyn Schmiedebergs Arch Pharmacol"
+      },
+      "41828868": {
+        "title": "A Novel Strategy for Rapid Quantification of Multiple Quality Indicators and Grade Discrimination of Atractylodis macrocephalae Rhizoma Based on Electronic Nose, Electronic Tongue and Machine-Learning Algorithms.",
+        "year": "2026",
+        "journal": "Molecules"
+      },
+      "41812529": {
+        "title": "Atractylenolide I ameliorates acute-on-chronic liver failure (ACLF) by promoting autophagy and preserving mitochondrial function through mTOR inhibition.",
+        "year": "2026",
+        "journal": "Biochim Biophys Acta Mol Basis Dis"
+      },
+      "41791618": {
+        "title": "Atractylenolide I alleviates bleomycin-induced idiopathic pulmonary fibrosis via regulating HIF-1α to suppress oxidative stress and endoplasmic reticulum stress.",
+        "year": "2026",
+        "journal": "J Ethnopharmacol"
+      },
+      "41599296": {
+        "title": "Anticancer Potential of Atractylenolides I-III: Efficacy, Mechanisms, Pharmacokinetics, and Safety.",
+        "year": "2026",
+        "journal": "Molecules"
+      },
+      "41557057": {
+        "title": "Atractylenolide III Attenuated Neurotoxicity in Alzheimer's Disease via AMPK/GSK3β/Nrf2/HO-1 Signaling Pathway.",
+        "year": "2026",
+        "journal": "Mol Neurobiol"
+      },
+      "41469708": {
+        "title": "Atractylenolide III mitigates polycystic ovary syndrome by activating FDX1-mediated proliferation of ovarian granulocyte cells via PI3K/AKT/mTOR.",
+        "year": "2025",
+        "journal": "J Ovarian Res"
+      },
+      "41423160": {
+        "title": "Atractylodes macrocephala Koidz. water extract alleviates exercise-induced fatigue by activating mitochondrial biogenesis via the PGC-1α/NRF1/TFAM axis.",
+        "year": "2026",
+        "journal": "J Ethnopharmacol"
+      },
+      "41275747": {
+        "title": "Atractylenolide I activates the DNA damage-apoptosis axis in colorectal cancer patient-derived organoids by dual-targeting XRCC5 and CLTC.",
+        "year": "2025",
+        "journal": "Phytomedicine"
+      },
+      "41265581": {
+        "title": "Structural modification of atractylenolides: synthesis and evaluation of derivatives with potent anti-Aβ aggregation and neuroprotective activities against Alzheimer's disease.",
+        "year": "2026",
+        "journal": "Bioorg Med Chem Lett"
+      },
+      "41251394": {
+        "title": "Atractylenolide III Ameliorates Ulcerative Colitis By Targeting IL-17RA to Suppress Macrophage M1 Polarization.",
+        "year": "2025",
+        "journal": "J Agric Food Chem"
+      },
+      "41106565": {
+        "title": "Multi-target neuroprotection of Atractylodes macrocephala ethyl acetate extract against Alzheimer's disease: from bioactivity-guided screening to mechanistic validation.",
+        "year": "2026",
+        "journal": "J Ethnopharmacol"
+      },
+      "41073487": {
+        "title": "Atractylodes macrocephala compounds attenuate pediatric epilepsy neuroinflammation through multitarget regulation of the NF-κB pathway.",
+        "year": "2025",
+        "journal": "Sci Rep"
+      },
+      "41046484": {
+        "title": "Interactions between turnover rate and bioactivity of atractylenolide III in Atractylodes macrocephala rhizome in the theory of crude drugs' pairs and prescriptions in traditional Chinese and Japanese Kampo medicine.",
+        "year": "2025",
+        "journal": "J Nat Med"
+      },
+      "41005470": {
+        "title": "Atractylenolide III alleviates inflammation in cerebral ischemia/reperfusion injury by modulating the PI3K/Akt/NF-κB signaling pathway.",
+        "year": "2026",
+        "journal": "J Ethnopharmacol"
+      },
+      "40997982": {
+        "title": "Differential toxic phenotypes and liver injury induced by Atractylenolides (I, II, and III): Insights from zebrafish (Danio rerio) models and network toxicology.",
+        "year": "2026",
+        "journal": "Comp Biochem Physiol C Toxicol Pharmacol"
+      },
+      "40832968": {
+        "title": "Atractylenolide III Mitigates Alzheimer's Disease by Enhancing Autophagy via the YY1-TFEB Pathway.",
+        "year": "2025",
+        "journal": "Phytother Res"
+      },
+      "40807315": {
+        "title": "Anti-Helicobacter pylori and Anti-Inflammatory Sesquiterpenoids from the Rhizoma of Atractylodes macrocephala.",
+        "year": "2025",
+        "journal": "Molecules"
+      },
+      "40783104": {
+        "title": "Atractylenolide III attenuates acute kidney injury through phosphorylation of PIK3CA: Functional activation and molecular interaction analysis.",
+        "year": "2025",
+        "journal": "J Ethnopharmacol"
+      },
+      "40683423": {
+        "title": "Injinoryeong-San attenuates metabolic dysfunction-associated steatohepatitis via regulation of YAP/TAZ-signaling pathway.",
+        "year": "2025",
+        "journal": "J Ethnopharmacol"
+      },
+      "40494097": {
+        "title": "Stir-frying modulates chemical transformation in atractylodes macrocephala essential oil: Mechanistic insights into volatile component dynamics.",
+        "year": "2025",
+        "journal": "J Chromatogr A"
+      },
+      "40470974": {
+        "title": "Discovery of Atractylenolide Derivatives as Novel LSD1 Inhibitors for the Treatment of Alzheimer's Disease.",
+        "year": "2025",
+        "journal": "J Agric Food Chem"
+      },
+      "40395074": {
+        "title": "Optimization of Natural Deep Eutectic Solvents' Extraction Process From Atractylodes macrocephala-Astragali Radix Using the Dual Mathematical Model and Its Activity Evaluation.",
+        "year": "2025",
+        "journal": "Biomed Chromatogr"
+      },
+      "40283975": {
+        "title": "Identification of Active Markers of Chinese Formula Yupingfeng San by Network Pharmacology and HPLC-Q-TOF-MS/MS Analysis in Experimental Allergic Rhinitis Models of Mice and Isolated Basophilic Leukemia Cell Line RBL-2H3.",
+        "year": "2025",
+        "journal": "Pharmaceuticals (Basel)"
+      },
+      "40268108": {
+        "title": "A research method of compatibility mechanism of traditional Chinese medicine prescription-taking Yupingfeng San as an example.",
+        "year": "2025",
+        "journal": "J Ethnopharmacol"
+      },
+      "40196359": {
+        "title": "Atractylenolide-I restore intestinal barrier function by targeting the S100A9/AMPK/mTOR signaling pathway.",
+        "year": "2025",
+        "journal": "Front Pharmacol"
+      },
+      "40144663": {
+        "title": "Effect of Bojanggunbi-tang and its primary constituent herbs on the gastrointestinal tract: a scoping review.",
+        "year": "2025",
+        "journal": "Front Pharmacol"
+      },
+      "40087774": {
+        "title": "Atractylenolide I ameliorated the growth and enzalutamide resistance of castration-resistant prostate cancer by targeting KIF15.",
+        "year": "2025",
+        "journal": "Chin Med"
+      },
+      "40060149": {
+        "title": "Mechanism of Atractylenolide Ⅲ alleviating pyrotinib-induced diarrhea by regulating AMPK/CFTR pathway through metabolite of gut microbiota.",
+        "year": "2025",
+        "journal": "J Tradit Complement Med"
+      },
+      "39929325": {
+        "title": "Anti-fibrosis effect and its mechanism of atractylenolide III on post-traumatic extending knee joint contracture in rats.",
+        "year": "2025",
+        "journal": "Exp Gerontol"
+      },
+      "39893238": {
+        "title": "Atractylenolide I prevents acute liver failure in mouse by regulating M1 macrophage polarization.",
+        "year": "2025",
+        "journal": "Sci Rep"
+      },
+      "39729003": {
+        "title": "A Transcriptome Approach Evaluating the Effects of Atractylenolide I on the Secretion of Estradiol and Progesterone in Feline Ovarian Granulosa Cells.",
+        "year": "2024",
+        "journal": "Vet Sci"
+      },
+      "39477683": {
+        "title": "Atractylenolide I inhibits angiogenesis and reverses sunitinib resistance in clear cell renal cell carcinoma through ATP6V0D2-mediated autophagic degradation of EPAS1/HIF2α.",
+        "year": "2025",
+        "journal": "Autophagy"
+      },
+      "42184908": {
+        "title": "Herbal pairs containing Paeoniae Radix Alba: A review of pharmacological activities, clinical applications, and data mining analysis of compatibility patterns.",
+        "year": "2026",
+        "journal": "J Ethnopharmacol"
+      },
+      "41858333": {
+        "title": "Combining network Pharmacology, molecular Simulation, and animal experiments to explore the molecular mechanisms of Tongxie Yaofang in the treatment of Diarrhea-Characterized irritable bowel syndrome comorbid with type 2 diabetes mellitus.",
+        "year": "2026",
+        "journal": "In Silico Pharmacol"
+      },
+      "41571362": {
+        "title": "Atramacronins A-P, eudesmane-type sesquiterpenoid dimers from Atractylodes macrocephala with anti-hepatocellular carcinoma activities.",
+        "year": "2026",
+        "journal": "Chin J Nat Med"
+      },
+      "41475736": {
+        "title": "A novel fructan from Atractylodes macrocephala ameliorates ulcerative colitis through gut microbiota-mediated PI3K/Akt signaling.",
+        "year": "2026",
+        "journal": "Carbohydr Polym"
+      },
+      "41453672": {
+        "title": "Atractymacronoids A-L, sesquiterpenoids from the rhizomes of Atractylodes macrocephala and their anti-inflammatory activities.",
+        "year": "2026",
+        "journal": "Phytochemistry"
+      },
+      "41435590": {
+        "title": "Atractylodimers A-D, unprecedented sesquiterpenoid dimers with cage-like skeletons from Atractylodes macrocephala and their neuroprotective activities.",
+        "year": "2025",
+        "journal": "Chin J Nat Med"
+      },
+      "41155558": {
+        "title": "Effectiveness and Bioinformatics Analysis of Yiqi and Blood-Activating Therapy Combined with Chemotherapy in the Treatment of Non-Small Cell Lung Cancer.",
+        "year": "2025",
+        "journal": "Pharmaceuticals (Basel)"
+      },
+      "41151544": {
+        "title": "Biatractylonoids A-E, Five Eudesmane-Type Sesquiterpenoid Dimers from the Rhizomes of Atractylodes macrocephala with Anti-inflammatory Activity.",
+        "year": "2025",
+        "journal": "J Org Chem"
+      },
+      "41114481": {
+        "title": "Jianpi Yiwei Granules for Chemotherapy-Induced Gastrointestinal Reactions: A Randomized Double-Blind Placebo-Controlled Trial.",
+        "year": "2026",
+        "journal": "Anticancer Agents Med Chem"
+      },
+      "41110732": {
+        "title": "The mechanisms and therapeutic potential of Atractylodes macrocephala Koidz in chronic liver disease management.",
+        "year": "2026",
+        "journal": "J Ethnopharmacol"
+      },
+      "41104244": {
+        "title": "Integrating Network Pharmacology and Experimental Validation to Identifying Key Herbal Components and Targets for Liver Cancer.",
+        "year": "2025",
+        "journal": "Iran J Pharm Res"
+      },
+      "41011216": {
+        "title": "Effect and Mechanism of Qihua Tongtiao Formula (QHTTF) on Improving Glucose and Lipid Metabolism Disorders in ZDF Rats by Integrating Network Pharmacology, Metabolomics, and Biological Validation.",
+        "year": "2025",
+        "journal": "Pharmaceuticals (Basel)"
+      },
+      "40873363": {
+        "title": "Exploring Compound Kushen Injection's Anticancer Properties in Hepatocellular Carcinoma: An Integrated Approach of Network Pharmacology, Bioinformatics, and Experimental Validation.",
+        "year": "2025",
+        "journal": "Curr Drug Res Rev"
+      },
+      "40744713": {
+        "title": "Research Progress on Traditional Uses, Chemical Composition, Pharmacological Actions, and Clinical Applications of Ginseng-Containing Sijunzi Decoction.",
+        "year": "2025",
+        "journal": "Am J Chin Med"
+      },
+      "40489804": {
+        "title": "Network pharmacology and molecular docking-based characterization of the mechanisms through which Astragali Radix-Atractylodes macrocephala Koidz herb pair can treat membranous nephropathy.",
+        "year": "2025",
+        "journal": "Medicine (Baltimore)"
+      }
+    }
+  },
+  "白芨": {
+    "queries": [
+      {
+        "query": "\"Bletilla striata\" AND (phenanthrene OR bibenzyl OR militarine OR constituent)",
+        "count": 74,
+        "retrieved": 40
+      },
+      {
+        "query": "\"Bletilla striata\" AND (anti-inflammatory OR pharmacology OR bioactivity)",
+        "count": 294,
+        "retrieved": 40
+      }
+    ],
+    "pmids": {
+      "42276389": {
+        "title": "Lusianthridin alleviates inflammatory responses and enhances protective autophagy via downregulation of c-Myc to ameliorate acute lung injury.",
+        "year": "2026",
+        "journal": "J Ethnopharmacol"
+      },
+      "42235856": {
+        "title": "MALDI-MSI spatial mapping of phenanthrenes in Bletilla striata leaves uncovers BsLAC1 as the first laccase catalysing phenanthrene dimerisation.",
+        "year": "2026",
+        "journal": "Fitoterapia"
+      },
+      "42055377": {
+        "title": "A novel tyrosinase immobilization strategy based on hydrophilic multivariate mesoporous metal-organic frameworks for ligand fishing of tyrosinase inhibitors from herbal medicines.",
+        "year": "2026",
+        "journal": "Int J Biol Macromol"
+      },
+      "41965993": {
+        "title": "An enhanced chemical profiling characterization strategy integrating off-line two-dimensional counter-current chromatography × UHPLC-MS/MS and feature-based molecular networking: Comprehensive characterization of the fibrous root of Bletilla striata as a case study.",
+        "year": "2026",
+        "journal": "J Chromatogr B Analyt Technol Biomed Life Sci"
+      },
+      "41396845": {
+        "title": "An Herbal Enema Formula Alleviates Ulcerative Colitis by Inhibiting Enteric Glial Activation via the S100β/RAGE/NF-κB Pathway.",
+        "year": "2025",
+        "journal": "J Vis Exp"
+      },
+      "41387993": {
+        "title": "Network pharmacology and molecular dynamics simulation elucidate the potential mechanism of Batatasin-III in Bletilla striata against ulcerative colitis.",
+        "year": "2025",
+        "journal": "Sci Rep"
+      },
+      "41341759": {
+        "title": "Comprehensive review of Bletilla striata polysaccharides: from fundamental studies to innovative biomaterials.",
+        "year": "2025",
+        "journal": "RSC Adv"
+      },
+      "41110688": {
+        "title": "Coelonin, an active component extract from Bletilla striata (Thunb.) Reichb.f., alleviates lipopolysaccharide-induced acute lung injury by increasing the expression of non-coding RNA Gm27505 and inhibiting the M1 polarization of macrophages caused by inflammatory responses.",
+        "year": "2025",
+        "journal": "Int J Biochem Cell Biol"
+      },
+      "41046732": {
+        "title": "An integrated strategy for quality control of Bletillae Rhizoma based on Q-marker.",
+        "year": "2026",
+        "journal": "J Pharm Biomed Anal"
+      },
+      "40904885": {
+        "title": "Clinical efficacy and mechanism of Bletilla striata and Chinese herbal compounds in treatment of peptic ulcer.",
+        "year": "2025",
+        "journal": "World J Gastroenterol"
+      },
+      "40663501": {
+        "title": "Bletistrosides M-X, Anti-Alzheimer's Disease Compounds from the Tubers of Bletilla striata.",
+        "year": "2025",
+        "journal": "J Nat Prod"
+      },
+      "40335962": {
+        "title": "Soil microorganism colonization influenced the growth and secondary metabolite accumulation of Bletilla striata (Thunb.) Rchb. F.",
+        "year": "2025",
+        "journal": "BMC Microbiol"
+      },
+      "40220420": {
+        "title": "Integrating thermal proteome profiling and virtual screening to reveal the mechanism of Bletilla striata against osteoclast-driven osteoporosis.",
+        "year": "2025",
+        "journal": "Phytomedicine"
+      },
+      "40219120": {
+        "title": "Transcriptome Analysis of the CML Gene Family in Bletilla striata and Regulation of Militarine Synthesis Under Sodium Acetate and Salicylic Acid Treatments.",
+        "year": "2025",
+        "journal": "Plants (Basel)"
+      },
+      "39883253": {
+        "title": "Integrated transcriptomics and metabolomics provide insights into the biosynthesis of militarine in the cell suspension culture system of Bletilla striata.",
+        "year": "2024",
+        "journal": "Adv Biotechnol (Singap)"
+      },
+      "39716505": {
+        "title": "Identification and comparative genomic analysis of endophytic fungi in Bletilla striata and its potential for promoting militarine bioaccumulation.",
+        "year": "2025",
+        "journal": "Fitoterapia"
+      },
+      "39684901": {
+        "title": "Unveiling the Role of β-Glucosidase Genes in Bletilla striata's Secondary Metabolism: A Genome-Wide Analysis.",
+        "year": "2024",
+        "journal": "Int J Mol Sci"
+      },
+      "39527603": {
+        "title": "The appearance, active components, antioxidant activities, and their markers in fibrous roots of Bletilla striata.",
+        "year": "2024",
+        "journal": "PLoS One"
+      },
+      "39396087": {
+        "title": "Using widely targeted metabolomics profiling to explore differences in constituents of three Bletilla species.",
+        "year": "2024",
+        "journal": "Sci Rep"
+      },
+      "38930851": {
+        "title": "Optimization of an Ultrasound-Assisted Extraction Technique and the Effectiveness of the Sunscreen Components Isolated from Bletilla striata.",
+        "year": "2024",
+        "journal": "Molecules"
+      },
+      "38796217": {
+        "title": "Novel phenanthrene/bibenzyl trimers from the tubers of Bletilla striata attenuate neuroinflammation via inhibition of NF-κB signaling pathway.",
+        "year": "2024",
+        "journal": "Chin J Nat Med"
+      },
+      "38760736": {
+        "title": "The rhizosphere microbiome and its influence on the accumulation of metabolites in Bletilla striata (Thunb.) Reichb. f.",
+        "year": "2024",
+        "journal": "BMC Plant Biol"
+      },
+      "38575089": {
+        "title": "Harzianic acids and oxazolidinone from the endophytic fungus Ilyonectria sp. and their cytotoxicity activity.",
+        "year": "2024",
+        "journal": "Fitoterapia"
+      },
+      "38387272": {
+        "title": "Effect fraction of Bletilla striata (Thunb.) Reichb.f. alleviates LPS-induced acute lung injury by inhibiting p47(phox)/NOX2 and promoting the Nrf2/HO-1 signaling pathway.",
+        "year": "2024",
+        "journal": "Phytomedicine"
+      },
+      "37740591": {
+        "title": "Bioactive phytochemicals from the tubers of Bletilla striata Rchb.f.",
+        "year": "2024",
+        "journal": "Nat Prod Res"
+      },
+      "37544834": {
+        "title": "Baicalin, silver titanate, Bletilla striata polysaccharide and carboxymethyl chitosan in a porous sponge dressing for burn wound healing.",
+        "year": "2023",
+        "journal": "J Integr Med"
+      },
+      "37526625": {
+        "title": "New stilbene metabolites isolated from the tuber of Bletilla striata and their biological assessment.",
+        "year": "2024",
+        "journal": "Nat Prod Res"
+      },
+      "36875434": {
+        "title": "Lung protective effects of dietary malate esters derivatives from Bletilla striata against SiO(2) nanoparticles through activation of Nrf2 pathway.",
+        "year": "2023",
+        "journal": "Chin Herb Med"
+      },
+      "35953511": {
+        "title": "Biological evaluation, molecular modeling and dynamics simulation of phenanthrenes isolated from Bletilla striata as butyrylcholinesterase inhibitors.",
+        "year": "2022",
+        "journal": "Sci Rep"
+      },
+      "35783981": {
+        "title": "Genome-Wide Identification of Genes Related to Biosynthesis of Phenolic Acid Derivatives in Bletilla striata at Different Suspension Culture Stages.",
+        "year": "2022",
+        "journal": "Front Plant Sci"
+      },
+      "35755263": {
+        "title": "Bioactive Bibenzyl Enantiomers From the Tubers of Bletilla striata.",
+        "year": "2022",
+        "journal": "Front Chem"
+      },
+      "35733964": {
+        "title": "Soil Microbial Communities Affect the Growth and Secondary Metabolite Accumulation in Bletilla striata (Thunb.) Rchb. f.",
+        "year": "2022",
+        "journal": "Front Microbiol"
+      },
+      "35684456": {
+        "title": "Antiproliferative and Proapoptotic Effects of Phenanthrene Derivatives Isolated from Bletilla striata on A549 Lung Cancer Cells.",
+        "year": "2022",
+        "journal": "Molecules"
+      },
+      "35612380": {
+        "title": "Atropisomeric 9,10-dihydrophenanthrene/bibenzyl trimers with anti-inflammatory and PTP1B inhibitory activities from Bletilla striata.",
+        "year": "2022",
+        "journal": "Org Biomol Chem"
+      },
+      "35476398": {
+        "title": "Metabolic Activation of Militarine In Vitro and In Vivo.",
+        "year": "2022",
+        "journal": "Chem Res Toxicol"
+      },
+      "35397464": {
+        "title": "Effect of light quality on the growth and main chemical composition of Bletilla striata.",
+        "year": "2022",
+        "journal": "J Plant Physiol"
+      },
+      "34996448": {
+        "title": "Discovery and identification of potential anti-melanogenic active constituents of Bletilla striata by zebrafish model and molecular docking.",
+        "year": "2022",
+        "journal": "BMC Complement Med Ther"
+      },
+      "34736136": {
+        "title": "Discovery of bletillain, an unusual benzyl polymer with significant autophagy-inducing effects in A549 lung cancer cells through the Akt/GSK-3β/β-catenin signaling pathway.",
+        "year": "2021",
+        "journal": "Bioorg Chem"
+      },
+      "34144194": {
+        "title": "The medicinal uses of the genus Bletilla in traditional Chinese medicine: A phytochemical and pharmacological review.",
+        "year": "2021",
+        "journal": "J Ethnopharmacol"
+      },
+      "33984433": {
+        "title": "Dimeric 9,10-dihydrophenanthrene derivatives from Bletilla striata and their atropisomeric nature.",
+        "year": "2021",
+        "journal": "Fitoterapia"
+      },
+      "42511268": {
+        "title": "The Effect of Adding Exogenous Bletilla Striata Polysaccharide on Kiwifruit Wine Quality.",
+        "year": "2026",
+        "journal": "Foods"
+      },
+      "42488218": {
+        "title": "Bletilla striata oligosaccharides alleviate high-fat diet-induced metabolic associated fatty liver in mice through modulation of gut microbiota and host metabolism.",
+        "year": "2026",
+        "journal": "Front Nutr"
+      },
+      "42349584": {
+        "title": "Photothermal self-healing hydrogel based on Bletilla striata polysaccharide/humic acid for promoting wound healing in diabetic infections.",
+        "year": "2026",
+        "journal": "Int J Biol Macromol"
+      },
+      "42345066": {
+        "title": "Bletilla striata Polysaccharide-Based Interpenetrating Network Hydrogel as an Active Barrier to Prevent Postoperative Primary and Recurrent Adhesions.",
+        "year": "2026",
+        "journal": "ACS Appl Mater Interfaces"
+      },
+      "42341717": {
+        "title": "Riboflavin-loaded Bletilla striata polysaccharide photodynamic hydrogel with synergistic antibacterial and anti-inflammatory effects for accelerating infected diabetic wound healing.",
+        "year": "2026",
+        "journal": "Biomater Adv"
+      },
+      "42334779": {
+        "title": "Structural characterization, rheological properties, and skin bioactivities of a glucomannan from Bletilla striata.",
+        "year": "2026",
+        "journal": "Nat Prod Bioprospect"
+      },
+      "42272127": {
+        "title": "An Injectable and Self-Adhesive Hydrogel Dressing Synergizing Natural Polysaccharide and Antioxidant for Promoting Healing of Chronic Wounds.",
+        "year": "2026",
+        "journal": "Adv Healthc Mater"
+      },
+      "42264546": {
+        "title": "Development and evaluation of a sequential-release hydrogel loaded emodin and shikonin for chronic refractory wound therapy.",
+        "year": "2026",
+        "journal": "J Pharm Pharmacol"
+      },
+      "42235198": {
+        "title": "Multifunctional self-assembled nanoparticles loaded into immunomodulatory microneedles for synergistic therapy of psoriasis.",
+        "year": "2026",
+        "journal": "Colloids Surf B Biointerfaces"
+      },
+      "42230770": {
+        "title": "Bletilla striata polysaccharide modified glass ionomer cement: enhanced mechanical and biological properties.",
+        "year": "2026",
+        "journal": "Sci Rep"
+      },
+      "42217707": {
+        "title": "Traditional Chinese medicine polysaccharides in wound repair: From bioactive therapeutics to functional delivery carriers.",
+        "year": "2026",
+        "journal": "Int J Biol Macromol"
+      },
+      "42214522": {
+        "title": "Biomimetic asymmetric Bletilla striata polysaccharide hydrogel with wet adhesion and antibacterial activity for active-passive treatment of infected wound.",
+        "year": "2026",
+        "journal": "Int J Biol Macromol"
+      },
+      "42197196": {
+        "title": "Bletilla striata Polysaccharide: Structural Characteristics, Chemical Modification Strategies, and Dual-Field Application Progress in Biomedicine and the Food Industry.",
+        "year": "2026",
+        "journal": "Molecules"
+      },
+      "42184844": {
+        "title": "Polysaccharide-based microneedles loaded with botanical formulation for dual-pathway neuroimmune modulation in chemotherapy-induced nausea and vomiting.",
+        "year": "2026",
+        "journal": "Int J Biol Macromol"
+      },
+      "42151957": {
+        "title": "Microneedle-mediated transdermal delivery of siRNA-loaded nanoparticles for atopic dermatitis therapy by disrupting cuproptosis-pyroptosis crosstalk.",
+        "year": "2026",
+        "journal": "J Nanobiotechnology"
+      },
+      "42151423": {
+        "title": "Bletilla striata polysaccharides promote the proliferation and migration of human gingival fibroblasts on titanium surfaces via the PI3K/AKT pathway: a preliminary in vitro study.",
+        "year": "2026",
+        "journal": "Sci Rep"
+      },
+      "42120042": {
+        "title": "Mucoadhesive and pH-responsive berberine-Bletilla striata polysaccharide core-shell microspheres for colon-targeted synergistic therapy of ulcerative colitis.",
+        "year": "2026",
+        "journal": "J Drug Target"
+      },
+      "42103129": {
+        "title": "ZnO-integrated konjac glucomannan/Bletilla striata hydrogel with antibacterial, anti-inflammatory, and pro-angiogenic properties for accelerated infected wound healing.",
+        "year": "2026",
+        "journal": "Int J Biol Macromol"
+      },
+      "42067324": {
+        "title": "Bletilla striata polysaccharide as a dual-hit biologic: Orchestrating pyroptosis inhibition and trained immunity for chronic wound resolution.",
+        "year": "2026",
+        "journal": "Carbohydr Polym"
+      },
+      "42050536": {
+        "title": "Tower-shaped super-adhesive microneedles loaded with vitamin A-containing Bletilla striata vesicles: temporally regulated Inflammation resolution and ECM remodeling for scarless wound healing.",
+        "year": "2026",
+        "journal": "J Nanobiotechnology"
+      },
+      "41999810": {
+        "title": "Herbal polysaccharide incorporated injectable hydrogel for irregular hemorrhage control and tissue regeneration.",
+        "year": "2026",
+        "journal": "Int J Biol Macromol"
+      },
+      "41954229": {
+        "title": "Extraction, isolation, structural characterization, antioxidant activity and cardiomyocyte protective activity of polysaccharide from Bletilla striata leaves.",
+        "year": "2026",
+        "journal": "J Sci Food Agric"
+      },
+      "41833674": {
+        "title": "Bletilla striata polysaccharide alleviates obesity by remodeling the gut microbiota-metabolite-liver axis and suppressing the hepatic AMPK-SREBP2/SQLE signaling pathway.",
+        "year": "2026",
+        "journal": "Int J Biol Macromol"
+      },
+      "41831968": {
+        "title": "Precise structural characterization and therapeutic potential of a glucomannan polysaccharide from dried rhizome of plant Bletilla striata against ulcerative colitis.",
+        "year": "2026",
+        "journal": "Carbohydr Polym"
+      },
+      "41825665": {
+        "title": "The repairing effects and mechanism of selenium-modified Bletilla striata polysaccharides on UVB-damaged skin: Based on animal experiments and biochemical analyses.",
+        "year": "2026",
+        "journal": "Int J Biol Macromol"
+      },
+      "41811932": {
+        "title": "Bletilla striata Polysaccharide-Functionalized Selenium Nanoparticles: A Treatment Strategy for Gastric Ulcers Based on Nano Biocomposites.",
+        "year": "2026",
+        "journal": "ACS Appl Mater Interfaces"
+      },
+      "41685332": {
+        "title": "Extraction, purification, structural elucidation, and immunomodulatory activity of Bletilla striata polysaccharides via the NF-κB signaling pathway.",
+        "year": "2026",
+        "journal": "Front Immunol"
+      },
+      "41613340": {
+        "title": "Targeting Oxidative Stress and Apoptosis via PI3K/Akt/Nrf2 Pathway: The Therapeutic Role of Bletilla striata Polysaccharide in Diabetic Wound Repair.",
+        "year": "2026",
+        "journal": "J Diabetes Res"
+      },
+      "41611033": {
+        "title": "Bletilla striata polysaccharide alleviates Alzheimer's disease in Caenorhabditis elegans by modulating autophagy via the insulin/AMPK pathway.",
+        "year": "2026",
+        "journal": "Free Radic Biol Med"
+      },
+      "41574999": {
+        "title": "A dual-network Bletilla striata polysaccharide hydrogel for PPAR-mediated macrophage polarization and accelerated diabetic wound healing.",
+        "year": "2026",
+        "journal": "Biomater Sci"
+      },
+      "41528408": {
+        "title": "Danshen/Huanglian-loaded gelatin/Bletilla striata gum dressings accelerate wound healing in anal fistula by promoting angiogenesis through TGF-β/Smad pathway activation.",
+        "year": "2026",
+        "journal": "J Mol Histol"
+      },
+      "41519340": {
+        "title": "Bletilla striata polysaccharide (BSP) promotes hair growth and suppresses oxidative stress and senescence of dermal papilla cells by inhibiting prostaglandin-endoperoxide synthase 2 (PTGS2).",
+        "year": "2026",
+        "journal": "Int J Biol Macromol"
+      },
+      "41425503": {
+        "title": "D-Mannose Attenuates Ethanol-Induced Gastric Ulcers via Antioxidant Activity Through the HSP90/Nrf2/HO-1 Pathway.",
+        "year": "2025",
+        "journal": "Drug Des Devel Ther"
+      },
+      "41423048": {
+        "title": "Gymconopin C exhibits anti-non-small cell lung cancer effect by regulating miR-6777-5p/ADRB2 pathway to promote mitophagy.",
+        "year": "2025",
+        "journal": "J Adv Res"
+      },
+      "41418947": {
+        "title": "A bilayer dissolving microneedle for Co-delivery of Bletilla striata polysaccharide and resveratrol to promote synergistic wound healing.",
+        "year": "2026",
+        "journal": "Int J Biol Macromol"
+      },
+      "41390035": {
+        "title": "Indocyanine green (ICG)-loaded Ti(3)C(2)T(x) MXene/Bletilla striata polysaccharide nanocomposite hydrogel for synergistic photothermal-photodynamic antibacterial therapy and wound healing.",
+        "year": "2026",
+        "journal": "Int J Biol Macromol"
+      }
+    }
+  },
+  "白蘞": {
+    "queries": [
+      {
+        "query": "\"Ampelopsis japonica\" AND (constituent OR compound OR phenolic OR flavonoid)",
+        "count": 13,
+        "retrieved": 13
+      },
+      {
+        "query": "\"Ampelopsis japonica\" AND (anti-inflammatory OR pharmacology OR bioactivity)",
+        "count": 20,
+        "retrieved": 20
+      }
+    ],
+    "pmids": {
+      "41351313": {
+        "title": "Network Pharmacology Approach to Explore the Skin-Lightening Compounds and Potential Mechanisms of Chinese Herbal Medicines.",
+        "year": "2025",
+        "journal": "J Cosmet Dermatol"
+      },
+      "41176139": {
+        "title": "Bridging traditional knowledge and modern science: A systematic review of Ampelopsis japonica with emphasis on novel anti-cancer compounds, polypharmacology and clinical translation potential.",
+        "year": "2026",
+        "journal": "J Ethnopharmacol"
+      },
+      "38635344": {
+        "title": "Xanthine oxidase inhibitory constituents from the roots of Ampelopsis japonica.",
+        "year": "2025",
+        "journal": "Nat Prod Res"
+      },
+      "38261262": {
+        "title": "Evaluation of the potential of endophytic Trichoderma sp. isolated from medicinal plant Ampelopsis japonica against MRSA and bioassay-guided separation of the anti-MRSA compound.",
+        "year": "2024",
+        "journal": "Braz J Microbiol"
+      },
+      "35883719": {
+        "title": "Bioactive Components from Ampelopsis japonica with Antioxidant, Anti-α-Glucosidase, and Antiacetylcholinesterase Activities.",
+        "year": "2022",
+        "journal": "Antioxidants (Basel)"
+      },
+      "35121050": {
+        "title": "Network pharmacology integrated with experimental validation reveals the regulatory mechanism of action of Hehuan Yin decoction in polycystic ovary syndrome with insulin resistance.",
+        "year": "2022",
+        "journal": "J Ethnopharmacol"
+      },
+      "34923233": {
+        "title": "Attenuation of in vitro and in vivo melanin synthesis using a Chinese herbal medicine through the inhibition of tyrosinase activity.",
+        "year": "2022",
+        "journal": "Phytomedicine"
+      },
+      "34603597": {
+        "title": "Identification of Sitogluside as a Potential Skin-Pigmentation-Reducing Agent through Network Pharmacology.",
+        "year": "2021",
+        "journal": "Oxid Med Cell Longev"
+      },
+      "34278895": {
+        "title": "Characterization of chemical constituents with their antioxidant and anti-melanogenesis activities from the roots of Ampelopsis japonica.",
+        "year": "2022",
+        "journal": "Nat Prod Res"
+      },
+      "24817899": {
+        "title": "Irritant contact dermatitis risk of common topical traditional chinese medicines used for skin-lightening: a pilot clinical trial with 30 volunteers.",
+        "year": "2014",
+        "journal": "Evid Based Complement Alternat Med"
+      },
+      "23156992": {
+        "title": "In silico prediction of the cosmetic whitening effects of naturally occurring lead compounds.",
+        "year": "2012",
+        "journal": "Nat Prod Commun"
+      },
+      "20430091": {
+        "title": "Screening of Chinese herbal medicines for antityrosinase activity in a cell free system and B16 cells.",
+        "year": "2010",
+        "journal": "J Ethnopharmacol"
+      },
+      "12168888": {
+        "title": "Induction of apoptosis by momordin I in promyelocytic leukemia (HL-60) cells.",
+        "year": "2002",
+        "journal": "Anticancer Res"
+      },
+      "41009565": {
+        "title": "Ampelopsis japonica Extract Exhibited Significant Uric Acid-Lowering Effect by Downregulating URAT1/GLUT9 and Alleviates Inflammation Through TLR4/NF-κB Pathway.",
+        "year": "2025",
+        "journal": "Int J Mol Sci"
+      },
+      "39630250": {
+        "title": "Ampelopsis japonica enhances the effect of radiotherapy in non-small cell lung cancer.",
+        "year": "2025",
+        "journal": "Strahlenther Onkol"
+      },
+      "38159378": {
+        "title": "Ampelopsis japonica aqueous extract improves ovulatory dysfunction in PCOS by modulating lipid metabolism.",
+        "year": "2024",
+        "journal": "Biomed Pharmacother"
+      },
+      "37913878": {
+        "title": "Extraction of Ampelopsis japonica polysaccharides using p-toluenesulfonic acid assisted n-butanol three-phase partitioning: Physicochemical, rheological characterization and antioxidant activity.",
+        "year": "2024",
+        "journal": "Int J Biol Macromol"
+      },
+      "35907172": {
+        "title": "Anti-inflammatory Effects of Ampelopsis Japonica Root on Contact Dermatitis in Mice.",
+        "year": "2022",
+        "journal": "Chin J Integr Med"
+      },
+      "34916932": {
+        "title": "Ethnobotanical Survey on Skin Whitening Prescriptions of Traditional Chinese Medicine in Taiwan.",
+        "year": "2021",
+        "journal": "Front Pharmacol"
+      },
+      "33314651": {
+        "title": "Seven traditional Chinese herbal extracts fermented by Lactobacillus rhamnosus provide anti-pigmentation effects by regulating the CREB/MITF/tyrosinase pathway.",
+        "year": "2021",
+        "journal": "Environ Toxicol"
+      },
+      "26152211": {
+        "title": "Effect of Ampelopsis Radix on wound healing in scalded rats.",
+        "year": "2015",
+        "journal": "BMC Complement Altern Med"
+      },
+      "25586508": {
+        "title": "Ampelopsis japonica ethanol extract suppresses migration and invasion in human MDA‑MB‑231 breast cancer cells.",
+        "year": "2015",
+        "journal": "Mol Med Rep"
+      }
+    }
+  },
+  "白茯苓": {
+    "queries": [
+      {
+        "query": "(\"Poria cocos\" OR \"Wolfiporia extensa\" OR \"Wolfiporia cocos\") AND (triterpene OR pachymic OR constituent)",
+        "count": 247,
+        "retrieved": 40
+      },
+      {
+        "query": "(\"Poria cocos\" OR \"Wolfiporia extensa\") AND (anti-inflammatory OR pharmacology OR bioactivity)",
+        "count": 498,
+        "retrieved": 40
+      }
+    ],
+    "pmids": {
+      "42468874": {
+        "title": "Therapeutic potential of pachymic acid in glioma: a comprehensive approach combining experimental validation, network pharmacology, and machine learning.",
+        "year": "2026",
+        "journal": "Brain Res"
+      },
+      "42392745": {
+        "title": "[Investigation of antidepressant active components and mechanisms of total triterpenoids of Wolfiporia cocos based on serum pharmacochemistry combined with network pharmacology and experimental validation].",
+        "year": "2026",
+        "journal": "Zhongguo Zhong Yao Za Zhi"
+      },
+      "42220209": {
+        "title": "Unraveling the Antimelanogenic Potential of Poria cocos: Component Characterization, Spatial Distribution, and Inhibitory Mechanisms.",
+        "year": "2026",
+        "journal": "J Agric Food Chem"
+      },
+      "42146259": {
+        "title": "Therapeutic Effects of Active Compounds from Poria Cocos on Pulmonary Hypertension.",
+        "year": "2026",
+        "journal": "ACS Omega"
+      },
+      "42135821": {
+        "title": "Multi-omics-guided discovery of CYP5035 enables heterologous production and engineering of pachymic acid in yeast.",
+        "year": "2026",
+        "journal": "J Biol Eng"
+      },
+      "41751971": {
+        "title": "Poricoic Acid A Attenuates Osteoarthritis Progression by Stabilizing PTEN and Suppressing PI3K/AKT Signaling.",
+        "year": "2026",
+        "journal": "Int J Mol Sci"
+      },
+      "41707960": {
+        "title": "Pachymic acid targets PDIA6 to delay mesenchymal stem cell senescence through the G6PD/STAT3 signaling axis and prevent senile osteoporosis.",
+        "year": "2026",
+        "journal": "J Adv Res"
+      },
+      "41696636": {
+        "title": "Comparative study of triterpene compounds in different processed Poria cocos (Schw.) Wolf: a SIRIUS-MCnebula method.",
+        "year": "2026",
+        "journal": "Food Chem X"
+      },
+      "41693937": {
+        "title": "Research progress on the pharmacological effects of Poria cocos: a narrative update.",
+        "year": "2026",
+        "journal": "Front Nutr"
+      },
+      "41689208": {
+        "title": "Pachymic Acid Targets PI3K/Akt Signaling Pathway to Attenuate tPA-Induced Hemorrhagic Transformation After Ischemic Stroke.",
+        "year": "2026",
+        "journal": "CNS Neurosci Ther"
+      },
+      "41435605": {
+        "title": "Differential and complementary effects of Baizhu and Fuling on spleen deficiency syndrome by regulating microbiota-gut-metabolite axis.",
+        "year": "2026",
+        "journal": "Phytomedicine"
+      },
+      "41390134": {
+        "title": "Pachymic acid suppresses proliferation and invasion in colon cancer by inhibiting glycolysis via PPARγ/ENO1 pathway.",
+        "year": "2026",
+        "journal": "Chem Biol Interact"
+      },
+      "41352568": {
+        "title": "The mechanistic role of Poria cocos in cancer treatment: Antitumor activity and adjuvant potential in chemotherapy.",
+        "year": "2026",
+        "journal": "Fitoterapia"
+      },
+      "41323135": {
+        "title": "Integrating network pharmacology, transcriptomics, molecular docking and in vitro experiments to investigate the material basis and mechanism of Liuwei Dihuang Pills for treating diabetic nephropathy.",
+        "year": "2025",
+        "journal": "Food Nutr Res"
+      },
+      "41261616": {
+        "title": "Exploring the mechanism of Poria cocos in treating allergic rhinitis based on network pharmacology and molecular docking.",
+        "year": "2025",
+        "journal": "Medicine (Baltimore)"
+      },
+      "41195389": {
+        "title": "Unraveling the mysteries of the gut-kidney axis: the protective role of traditional Chinese medicine in chronic kidney disease.",
+        "year": "2025",
+        "journal": "Front Microbiol"
+      },
+      "41122827": {
+        "title": "Revealing the Formula Pattern of Congming Decoction by Ultra-High-Performance Liquid Chromatography Coupled With Quadrupole-Orbitrap Mass Spectrometry From the Perspective of Chemical Constituents, In Vitro, and In Vivo Properties.",
+        "year": "2025",
+        "journal": "J Sep Sci"
+      },
+      "41106788": {
+        "title": "Five new lanostane-type triterpenoids from Poria cocos and their in vitro anti-asthmatic activity.",
+        "year": "2025",
+        "journal": "Fitoterapia"
+      },
+      "41040874": {
+        "title": "Insights into microbiome-triterpenoid correlation in Poria cocos via comparative analysis of sclerotial and soil microenvironments.",
+        "year": "2025",
+        "journal": "Front Microbiol"
+      },
+      "40863177": {
+        "title": "Tentative Identification of Chemical Constituents in Liuwei Dihuang Pills Based on UPLC-Orbitrap-MS.",
+        "year": "2025",
+        "journal": "Metabolites"
+      },
+      "40864644": {
+        "title": "Pachymic Acid Ameliorates Fructose-Driven Hyperuricemic Nephropathy in Mice by Suppressing Ferroptosis via Activating Nrf2/GPX-4 Pathway.",
+        "year": "2025",
+        "journal": "J Agric Food Chem"
+      },
+      "40737846": {
+        "title": "Dehydrotumulosic acid: a potential glucocorticoid receptor agonist with anti-coxsackievirus activity.",
+        "year": "2025",
+        "journal": "Phytomedicine"
+      },
+      "40735137": {
+        "title": "Spatial metabolic heterogeneity in Poria cocos (Schw.) Wolf (Fushen): Insights from quantitative analysis and widely targeted metabolomics.",
+        "year": "2025",
+        "journal": "Food Chem X"
+      },
+      "40683423": {
+        "title": "Injinoryeong-San attenuates metabolic dysfunction-associated steatohepatitis via regulation of YAP/TAZ-signaling pathway.",
+        "year": "2025",
+        "journal": "J Ethnopharmacol"
+      },
+      "40661687": {
+        "title": "Antioxidant activity and metabolic profile changes in Poria cocos fermented by breast-milk-derived Limosilactobacillus reuteri HM-R28.",
+        "year": "2025",
+        "journal": "Front Nutr"
+      },
+      "40580744": {
+        "title": "Pachymic acid alleviates secondary lymphedema through the modulation of EETs level and the inhibition of lymphatic fibrosis.",
+        "year": "2025",
+        "journal": "Int Immunopharmacol"
+      },
+      "40445525": {
+        "title": "Yinling Qushi Granule as a therapeutic agent for metabolic syndrome: pharmacological, molecular targets, and pharmacokinetic insights.",
+        "year": "2025",
+        "journal": "Adv Biotechnol (Singap)"
+      },
+      "40395733": {
+        "title": "Pachymic acid alleviates metabolic dysfunction-associated steatotic liver disease by inhibiting ferroptosis through PPARα.",
+        "year": "2025",
+        "journal": "Front Pharmacol"
+      },
+      "40377065": {
+        "title": "Pachymic acid ameliorates polycystic ovary syndrome via inactivating Akt/ERK signaling.",
+        "year": "2026",
+        "journal": "Histol Histopathol"
+      },
+      "40329004": {
+        "title": "Dehydrotrametenolic acid methyl ester, a triterpenoid of Poria cocos, alleviates non-alcoholic steatohepatitis by suppressing NLRP3 inflammasome activation via targeting Caspase-1 in mice.",
+        "year": "2025",
+        "journal": "Acta Pharmacol Sin"
+      },
+      "40299114": {
+        "title": "Poricoic Acid A Protects Against High-Salt-Diet Induced Renal Fibrosis by Modulating Gut Microbiota and SCFA Metabolism.",
+        "year": "2025",
+        "journal": "Plant Foods Hum Nutr"
+      },
+      "40280371": {
+        "title": "A multidimensional perspective on Poria cocos, an ancient fungal traditional Chinese medicine.",
+        "year": "2025",
+        "journal": "J Ethnopharmacol"
+      },
+      "40253122": {
+        "title": "Multi-omics joint analysis: Pachymic acid ameliorated non-alcoholic fatty liver disease by regulating gut microbiota.",
+        "year": "2025",
+        "journal": "Food Res Int"
+      },
+      "40141970": {
+        "title": "The Role of Wolfiporia cocos (F. A. Wolf) Ryvarden and Gilb. Polysaccharides in Regulating the Gut Microbiota and Its Health Benefits.",
+        "year": "2025",
+        "journal": "Molecules"
+      },
+      "40122688": {
+        "title": "Lanostane-Type Triterpenes From Poria cocos Peels and Their α-Glucosidase Inhibitory Activity.",
+        "year": "2025",
+        "journal": "Chem Biodivers"
+      },
+      "39852500": {
+        "title": "A Chromosome-Scale Genome of Trametes versicolor and Transcriptome-Based Screening for Light-Induced Genes That Promote Triterpene Biosynthesis.",
+        "year": "2025",
+        "journal": "J Fungi (Basel)"
+      },
+      "39531001": {
+        "title": "The effects of different processing treatments to active ingredients, nutrients, volatile components and antioxidant activity in Poria cocos wolf.",
+        "year": "2026",
+        "journal": "Nat Prod Res"
+      },
+      "39512319": {
+        "title": "Pachymic acid promotes ferroptosis and inhibits gastric cancer progression by suppressing the PDGFRB-mediated PI3K/Akt pathway.",
+        "year": "2024",
+        "journal": "Heliyon"
+      },
+      "39482471": {
+        "title": "Poria cocos: traditional uses, triterpenoid components and their renoprotective pharmacology.",
+        "year": "2025",
+        "journal": "Acta Pharmacol Sin"
+      },
+      "39407705": {
+        "title": "Changes in the Volatile Flavor Substances, the Non-Volatile Components, and the Antioxidant Activity of Poria cocos during Different Drying Processes.",
+        "year": "2024",
+        "journal": "Molecules"
+      },
+      "42492703": {
+        "title": "Jiajian Shuyu Pills ameliorates cerebral ischemia-reperfusion injury by regulation hippo signaling and the lipid metabolism-ferroptosis axis.",
+        "year": "2026",
+        "journal": "J Ethnopharmacol"
+      },
+      "42377998": {
+        "title": "Regulatory Effects of Functional Food Biscuits on Mouse Brain Function and Gut Microbiota.",
+        "year": "2026",
+        "journal": "Mol Nutr Food Res"
+      },
+      "42354175": {
+        "title": "Decoding the Multi-Component Synergy of Fu Ling Yin Zi for Anti-Oxidative Stress Applications: Formulation Optimization, Molecular Docking, Cell-Based Validation, and 3D-Printed Dysphagia-Friendly Diets.",
+        "year": "2026",
+        "journal": "Foods"
+      },
+      "42312878": {
+        "title": "Poria cocos Polysaccharides Protect Against Contrast-Induced Renal Injury Through Activating CaMKK2/AMPK/PGC-1α Signaling Pathway.",
+        "year": "2026",
+        "journal": "Phytother Res"
+      },
+      "42195826": {
+        "title": "Poria cocos Solid-State Fermentation for Bioprocessing Tartary Buckwheat: Nutritional Enhancement, Antioxidant Activity, and Application in Steamed Bread.",
+        "year": "2026",
+        "journal": "Foods"
+      },
+      "42148962": {
+        "title": "Poria cocos polysaccharide alleviates multidrug-resistant Klebsiella pneumoniae-induced acute lung injury by modulating the gut-lung axis via gut microbiota remodeling.",
+        "year": "2026",
+        "journal": "Food Funct"
+      },
+      "42142777": {
+        "title": "Injectable polysaccharide-based hydrogel delivering Poria cocos extracellular vesicles promotes hair regeneration in androgenetic alopecia via Wnt/β-catenin signaling.",
+        "year": "2026",
+        "journal": "Int J Biol Macromol"
+      },
+      "42133550": {
+        "title": "Poria cocos and Poria cocos polysaccharide chewable tablets: formulation development, quality evaluation and in vivo effects on hyperuricemic nephropathy.",
+        "year": "2026",
+        "journal": "J Asian Nat Prod Res"
+      },
+      "42128077": {
+        "title": "Poria cocos polysaccharides alleviate colitis via the tryptophan metabolism-AhR-redox axis.",
+        "year": "2026",
+        "journal": "J Ethnopharmacol"
+      },
+      "42106047": {
+        "title": "Glycoside hydrolase-mediated utilization of Poria cocos polysaccharide enriches Lactobacillus gasseri and activates the AhR-IL-22 axis to attenuate DSS-induced colitis.",
+        "year": "2026",
+        "journal": "Int J Biol Macromol"
+      },
+      "42073173": {
+        "title": "Preparation and Characterization of Double-Network Composite Hydrogels with Carboxymethyl Pachymaran in Promoting Wound Healing.",
+        "year": "2026",
+        "journal": "Foods"
+      },
+      "42057258": {
+        "title": "Natural Products for Alzheimer's Disease: A New Twist Impacting Ferroptosis.",
+        "year": "2026",
+        "journal": "Am J Chin Med"
+      },
+      "41994219": {
+        "title": "Comparative analysis of volatile organic compounds in different parts of Poria cocos.",
+        "year": "2026",
+        "journal": "Front Chem"
+      },
+      "41944782": {
+        "title": "Pachyman Relieved the BPPV Progression in Slc26a4 loop/loop Mutant Mice Through Regulating the TLR2-mediated NF-κB Pathway.",
+        "year": "2026",
+        "journal": "Otol Neurotol"
+      },
+      "41897695": {
+        "title": "A Polygonatum-Based Functional Formula Improves Stress-Induced Depressive-like Behaviors via Modulation of Neuroinflammation and Tryptophan Metabolism.",
+        "year": "2026",
+        "journal": "Foods"
+      },
+      "41814762": {
+        "title": "[Asthma-alleviating effects of Poria cocos based on network pharmacology and gut microbiota].",
+        "year": "2026",
+        "journal": "Zhongguo Zhong Yao Za Zhi"
+      },
+      "41763617": {
+        "title": "Efficacy and safety of medicine-food homology Shenqi paste in older adults with diabetic sarcopenia: A randomized, double-blind, placebo-controlled trial.",
+        "year": "2026",
+        "journal": "J Ethnopharmacol"
+      },
+      "41762585": {
+        "title": "Poria cocos polysaccharide-honeycomb manganese oxide nanoparticles adjuvant enhanced immune responses to PCV2 vaccine via TLR4-mediated NF-κB activation enhanced STING pathway.",
+        "year": "2026",
+        "journal": "Biomater Adv"
+      },
+      "41687295": {
+        "title": "From biosensing to herbal discovery: A nanozyme cascade platform for acetylcholinesterase monitoring and inhibitor screening in synthetic and natural sources.",
+        "year": "2026",
+        "journal": "Talanta"
+      },
+      "41683825": {
+        "title": "Poria cocos Attenuates LPS/D-Galactosamine-Induced Acute Liver Failure in Rats: An Integrative Exploratory Study Combining Network Pharmacology and In Vivo Validation.",
+        "year": "2026",
+        "journal": "Int J Mol Sci"
+      },
+      "41650815": {
+        "title": "An adjuvant codelivery nanosystem using Poria cocos polysaccharide for strengthened antitumor immunophototherapy.",
+        "year": "2026",
+        "journal": "Colloids Surf B Biointerfaces"
+      },
+      "41590121": {
+        "title": "Annealing-Fabricated Poria cocos Glucan-Tannic Acid Composite Hydrogels: Integrated Multifunctionality for Accelerated Wound Healing.",
+        "year": "2026",
+        "journal": "Gels"
+      },
+      "41565411": {
+        "title": "Protective effects of compound Gastrodia elata formula on the cognitive impairment induced by simulated weightlessness in mice.",
+        "year": "2026",
+        "journal": "Life Sci Space Res (Amst)"
+      },
+      "41540689": {
+        "title": "[Poria cocos polysaccharide alleviates cyclophosphamide-induced intestinal barrier dysfunction and inflammation in mice by modulating gut flora].",
+        "year": "2026",
+        "journal": "Nan Fang Yi Ke Da Xue Xue Bao"
+      },
+      "41403619": {
+        "title": "Gut microbiota and insomnia: Mendelian randomization and network pharmacology to predict potential intervention with traditional Chinese medicine.",
+        "year": "2025",
+        "journal": "Arch Med Sci"
+      },
+      "41374088": {
+        "title": "Modulation of Gut Microbes and Hepatic Metabolites by PCP Ameliorates NASH and Fatigue-like Performance in Mice.",
+        "year": "2025",
+        "journal": "Nutrients"
+      },
+      "41356531": {
+        "title": "Application of traditional Chinese medicine integrated therapy based on Tuina and herbal medicine in pediatric diarrhea.",
+        "year": "2025",
+        "journal": "World J Gastroenterol"
+      },
+      "41280414": {
+        "title": "Effects of dietary supplementation of Poria cocos polysaccharides on intestinal barrier, immune function, and growth of Hyla rabbits.",
+        "year": "2025",
+        "journal": "Front Vet Sci"
+      },
+      "41242572": {
+        "title": "Poria cocos polysaccharide inhibits Porcine Deltacoronavirus replication in vitro through regulating apoptosis by PI3K-Akt/NF-κB signaling pathway.",
+        "year": "2026",
+        "journal": "Microb Pathog"
+      }
+    }
+  },
+  "白芷": {
+    "queries": [
+      {
+        "query": "\"Angelica dahurica\" AND (coumarin OR furanocoumarin OR constituent OR imperatorin)",
+        "count": 210,
+        "retrieved": 40
+      },
+      {
+        "query": "\"Angelica dahurica\" AND (anti-inflammatory OR pharmacology OR bioactivity)",
+        "count": 198,
+        "retrieved": 40
+      }
+    ],
+    "pmids": {
+      "42320771": {
+        "title": "Angelica dahurica alleviates migraine via ameliorating neuroinflammation and oxidative stress.",
+        "year": "2026",
+        "journal": "J Ethnopharmacol"
+      },
+      "42219115": {
+        "title": "Therapeutic mechanism of imperatorin in allergic rhinitis via anti-inflammatory action and restoration of nasal epithelial barrier integrity.",
+        "year": "2026",
+        "journal": "Toxicol Appl Pharmacol"
+      },
+      "42215472": {
+        "title": "Imperatorin restores behavioral and recognition memory deficits induced by REM sleep deprivation in male rats.",
+        "year": "2026",
+        "journal": "Sci Rep"
+      },
+      "41903265": {
+        "title": "Geographical origin discrimination and quality testing of Angelica dahurica slices based on mid-infrared spectroscopy and machine learning.",
+        "year": "2026",
+        "journal": "Spectrochim Acta A Mol Biomol Spectrosc"
+      },
+      "41814692": {
+        "title": "[Functional identification and analysis of Ad4CL1 gene from Angelica dahurica var. formosana].",
+        "year": "2025",
+        "journal": "Zhongguo Zhong Yao Za Zhi"
+      },
+      "41687945": {
+        "title": "Bioactive compounds from A. dahurica attenuate LPS-induced inflammation via dual inhibition of MAPK and NF-κB signaling pathways.",
+        "year": "2026",
+        "journal": "J Ethnopharmacol"
+      },
+      "41504993": {
+        "title": "Byakangelicol Alleviates Ischemic Brain Injury by Inhibiting Microglial Activation and Oxidative Stress.",
+        "year": "2026",
+        "journal": "Mol Neurobiol"
+      },
+      "41468674": {
+        "title": "Rhizosphere metagenomics and metabolomes provide new insights into the relationship between rhizosphere microecology and early bolting of Angelica dahurica.",
+        "year": "2026",
+        "journal": "Microbiol Res"
+      },
+      "41344522": {
+        "title": "Prophylactic isoimperatorin protects against LPS-ALI via mTOR-dependent control of inflammation, oxidative stress and ferroptosis markers.",
+        "year": "2026",
+        "journal": "J Ethnopharmacol"
+      },
+      "41218478": {
+        "title": "Identification of byakangelicin metabolites in rats via the UHPLC-Q-exactive orbitrap mass spectrometer.",
+        "year": "2026",
+        "journal": "J Chromatogr B Analyt Technol Biomed Life Sci"
+      },
+      "41145164": {
+        "title": "Inhibitory Effects and Characteristics of Byakangelicol on the Activity of Multiple Cytochrome P450 Isoforms.",
+        "year": "2026",
+        "journal": "Int J Toxicol"
+      },
+      "41109433": {
+        "title": "Elucidation of the compatibility mechanism of Yuanhuzhitong prescription in view of CYP-mediated herbal inter-component interactions.",
+        "year": "2025",
+        "journal": "Fitoterapia"
+      },
+      "40840204": {
+        "title": "A multitemplate magnetic molecularly imprinted polymer used for highly selective separation and purification of coumarins from Angelica dahurica.",
+        "year": "2025",
+        "journal": "J Chromatogr A"
+      },
+      "40802895": {
+        "title": "Research Progress of Coumarins in the Genus Angelica.",
+        "year": "2025",
+        "journal": "Chem Biodivers"
+      },
+      "40697872": {
+        "title": "Integrating MaxEnt with chemometrics to evaluate the impact of environmental variables on the coumarin content and the distribution of Angelica dahurica.",
+        "year": "2025",
+        "journal": "Front Plant Sci"
+      },
+      "40694655": {
+        "title": "An Integrated Strategy for Expanding Annotation of Characteristic Coumarins in a Newly Bred Variety of Angelica dahurica (Fisch. ex Hoffm.) Benth.Et Hook.F. var. Formosana (Boiss.) Shan Et Yuan.",
+        "year": "2025",
+        "journal": "Chem Biodivers"
+      },
+      "40616331": {
+        "title": "Oxyimperatorin Suppresses the Pathologies of Rheumatoid Arthritis and the Growth of Synovial Organoids Through Targeting the PI3K/AKT Pathway.",
+        "year": "2025",
+        "journal": "Phytother Res"
+      },
+      "40597646": {
+        "title": "Combining metabolomics and transcriptomics to reveal the effect of β-glucosidase on scopolin in Angelica dahurica var. formosana.",
+        "year": "2025",
+        "journal": "BMC Plant Biol"
+      },
+      "40527112": {
+        "title": "Cloning and functional study of AdOPT1, a gene for synthesizing isoimperatorin from Angelica dahurica var. formosana.",
+        "year": "2025",
+        "journal": "J Plant Physiol"
+      },
+      "40350829": {
+        "title": "[A method for quality control of Angelicae Dahuricae Radix derived from different plants based on UPLC characteristic fingerprints, chemometrics, and QAMS].",
+        "year": "2025",
+        "journal": "Zhongguo Zhong Yao Za Zhi"
+      },
+      "40269101": {
+        "title": "Integrative multi-omics data provide insights into the biosynthesis of furanocoumarins and mechanisms regulating their accumulation in Angelica dahurica.",
+        "year": "2025",
+        "journal": "Commun Biol"
+      },
+      "39979439": {
+        "title": "Effect of IAA on coumarins synthesis in Angelica dahurica under soil compactness stress.",
+        "year": "2025",
+        "journal": "Sci Rep"
+      },
+      "39636461": {
+        "title": "Imperatorin promotes melanin degradation in keratinocytes through facilitating autophagy via the PI3K/Akt signaling pathway.",
+        "year": "2024",
+        "journal": "Arch Dermatol Res"
+      },
+      "39436583": {
+        "title": "Preventive effect of imperatorin against doxorubicin-induced cardiotoxicity through suppression of NLRP3 inflammasome activation.",
+        "year": "2025",
+        "journal": "J Nat Med"
+      },
+      "39400444": {
+        "title": "Involvement of Programmed Cell Death and Autophagy on Schizogenous Secretory Canal Formation in Angelica dahurica var. formosana Root.",
+        "year": "2025",
+        "journal": "Microsc Res Tech"
+      },
+      "39341130": {
+        "title": "Imperatorin ameliorates ferroptotic cell death, inflammation, and renal fibrosis in a unilateral ureteral obstruction mouse model.",
+        "year": "2024",
+        "journal": "Phytomedicine"
+      },
+      "39185311": {
+        "title": "Screening of anti-inflammatory activities components of Angelica dahurica root based on spectrum-effect relationship analysis and NF-κB pathway.",
+        "year": "2024",
+        "journal": "Front Pharmacol"
+      },
+      "39063240": {
+        "title": "AdNAC20 Regulates Lignin and Coumarin Biosynthesis in the Roots of Angelica dahurica var. Formosana.",
+        "year": "2024",
+        "journal": "Int J Mol Sci"
+      },
+      "38981285": {
+        "title": "Application of artificial intelligence combined with near infrared spectroscopy in the continuous counter-current extraction process of Angelica dahurica formula granules.",
+        "year": "2024",
+        "journal": "Spectrochim Acta A Mol Biomol Spectrosc"
+      },
+      "38794421": {
+        "title": "Two-Dimensional High-Performance Thin-Layer Chromatography with Bioautography for Distinguishing Angelicae Dahuricae Radix Varieties: Chemical Fingerprinting and Antioxidant Profiling.",
+        "year": "2024",
+        "journal": "Plants (Basel)"
+      },
+      "38580187": {
+        "title": "Pharmacological and phytochemical insights on the pancreatic β-cell modulation by Angelica L. roots.",
+        "year": "2024",
+        "journal": "J Ethnopharmacol"
+      },
+      "38525888": {
+        "title": "Plant Growth-Promoting Rhizobacteria Are Key to Promoting the Growth and Furanocoumarin Synthesis of Angelica dahurica var. formosana under Low-Nitrogen Conditions.",
+        "year": "2024",
+        "journal": "J Agric Food Chem"
+      },
+      "38509962": {
+        "title": "Chemical profiling and arginine kinase inhibitory activity of Angelica dahurica leaves.",
+        "year": "2024",
+        "journal": "Heliyon"
+      },
+      "38484571": {
+        "title": "Natural compound Byakangelicin suppresses breast tumor growth and motility by regulating SHP-1/JAK2/STAT3 signal pathway.",
+        "year": "2024",
+        "journal": "Biochem Biophys Res Commun"
+      },
+      "38334900": {
+        "title": "Angelica dahurica extract and its effective component bergapten alleviated hepatic fibrosis by activating FXR signaling pathway.",
+        "year": "2024",
+        "journal": "J Nat Med"
+      },
+      "38129016": {
+        "title": "Effect of Angelica dahurica, Angelica dahurica polysaccharides, and imperatorin on free and bound heterocyclic amine generation in roasted beef patties and release profiles of bound heterocyclic amines during in vitro digestion.",
+        "year": "2024",
+        "journal": "Food Res Int"
+      },
+      "38066026": {
+        "title": "Geographical distribution-based differentiation of cultivated Angelica dahurica, exploring the relationship between the secretory tract and the quality.",
+        "year": "2023",
+        "journal": "Sci Rep"
+      },
+      "37708916": {
+        "title": "Phellopterin attenuates ovarian cancer proliferation and chemoresistance by inhibiting the PU.1/CLEC5A/PI3K-AKT feedback loop.",
+        "year": "2023",
+        "journal": "Toxicol Appl Pharmacol"
+      },
+      "37661027": {
+        "title": "Transcriptome analysis provides insights into coumarin biosynthesis in the medicinal plant Angelica dahurica cv. Yubaizhi.",
+        "year": "2023",
+        "journal": "Gene"
+      },
+      "37538857": {
+        "title": "Seven new 3,4-dihydro-furanocoumarin derivatives from Angelica dahurica.",
+        "year": "2023",
+        "journal": "Chin Herb Med"
+      },
+      "42275876": {
+        "title": "Angelica dahurica alleviates peripheral nerve injury-induced muscle atrophy via the Phlpp2-Akt-FoxO3α axis independently of analgesia.",
+        "year": "2026",
+        "journal": "Phytomedicine"
+      },
+      "42159294": {
+        "title": "Protective effects of Angelica dahurica polysaccharide on oxidative stress and liver injury induced by ovariectomized/D-galactose in rats.",
+        "year": "2026",
+        "journal": "Redox Rep"
+      },
+      "42089234": {
+        "title": "Precise Synthesis of Highly Branched Angelica dahurica Polysaccharides up to 66 Units Reveals a Minimal Motif for Wound Repair.",
+        "year": "2026",
+        "journal": "Angew Chem Int Ed Engl"
+      },
+      "42050749": {
+        "title": "Untargeted and Targeted Metabolomics Reveal the Regulatory Mechanisms of the Chuanxiong-Baizhi Herb Pair in Treating Migraine.",
+        "year": "2026",
+        "journal": "Rapid Commun Mass Spectrom"
+      },
+      "41765273": {
+        "title": "Phellopterin from angelica dahurica is a natural antagonist of glucocorticoid receptors regulating lipid and cholesterol metabolism.",
+        "year": "2026",
+        "journal": "Eur J Pharmacol"
+      },
+      "41619552": {
+        "title": "Spatial metabolomics combined with MALDI-MSI unveils gut-brain axis mechanisms of angelica dahurica radix in migraine rats.",
+        "year": "2026",
+        "journal": "Phytomedicine"
+      },
+      "41351313": {
+        "title": "Network Pharmacology Approach to Explore the Skin-Lightening Compounds and Potential Mechanisms of Chinese Herbal Medicines.",
+        "year": "2025",
+        "journal": "J Cosmet Dermatol"
+      },
+      "41267865": {
+        "title": "A reverse network pharmacology and bioinformatics-based approach to exploring medication patterns for polycystic ovary syndrome-related infertility.",
+        "year": "2025",
+        "journal": "Front Med (Lausanne)"
+      },
+      "41132525": {
+        "title": "Multi-omics analysis reveals Angelica dahurica radix extract alleviates migraine in rats via gut microbiota-metabolome-gut-brain axis regulation.",
+        "year": "2025",
+        "journal": "Front Pharmacol"
+      },
+      "40839075": {
+        "title": "Teratogenic effect of unregistered traditional Chinese medicine containing Atractylodis lancea radix, Glycyrrhiza glabra radix, Rheum officinale rhizome, and Angelica dahurica radix on fetal morphology of BALB/c mice.",
+        "year": "2025",
+        "journal": "J Complement Integr Med"
+      },
+      "40581011": {
+        "title": "Extraction process, structural characterization, and digestive properties of type 3 resistant starch from Angelica Dahurica, and its impact on gut health in obese mice.",
+        "year": "2025",
+        "journal": "Int J Biol Macromol"
+      },
+      "40243462": {
+        "title": "Exploring the Toxicity and Therapeutic Potential of A. dahurica and A. pubescens in Zebrafish Larvae: Insights into Anxiety Treatment Mechanisms.",
+        "year": "2025",
+        "journal": "Int J Mol Sci"
+      },
+      "40123068": {
+        "title": "Characterization and Synthesis of Alkaloidal Butenolides with Seed Germination Stimulating Properties from Angelica dahurica.",
+        "year": "2025",
+        "journal": "J Agric Food Chem"
+      },
+      "40058769": {
+        "title": "Plant extracts as a source of antiviral agents against influenza A virus.",
+        "year": "2025",
+        "journal": "J Appl Microbiol"
+      },
+      "40045660": {
+        "title": "Angelica dahurica Polysaccharides Ameliorate Colitis by Reducing the Restriction of Gut Microbiota-Derived Imidazole Propionate on PPAR-γ Signaling Activation.",
+        "year": "2025",
+        "journal": "Phytother Res"
+      },
+      "39436755": {
+        "title": "Behavioral responses of Araecerus fasciculatus (Coleoptera: Anthribidae) to volatiles of selected stored Chinese medicinal plant products.",
+        "year": "2024",
+        "journal": "J Econ Entomol"
+      },
+      "38943694": {
+        "title": "Paeonol ameliorates hyperlipidemia and autophagy in mice by regulating Nrf2 and AMPK/mTOR pathways.",
+        "year": "2024",
+        "journal": "Phytomedicine"
+      },
+      "38281918": {
+        "title": "Cancer Pain Management with Traditional Chinese Medicine: Current Status and Future Perspectives.",
+        "year": "2024",
+        "journal": "Am J Chin Med"
+      },
+      "38102654": {
+        "title": "Ammidin ameliorates myocardial hypoxia/reoxygenation injury by inhibiting the ACSL4/AMPK/mTOR-mediated ferroptosis pathway.",
+        "year": "2023",
+        "journal": "BMC Complement Med Ther"
+      },
+      "38036317": {
+        "title": "Biotransformation-guided purification of a novel glycoside derived from the extracts of Chinese herb Baizhi.",
+        "year": "2024",
+        "journal": "J Biosci Bioeng"
+      }
+    }
+  },
+  "白附子": {
+    "queries": [
+      {
+        "query": "\"Typhonium giganteum\" AND (constituent OR compound OR phytochemical OR isolation)",
+        "count": 14,
+        "retrieved": 14
+      },
+      {
+        "query": "\"Typhonium giganteum\" AND (anti-inflammatory OR pharmacology OR bioactivity OR cytokine)",
+        "count": 18,
+        "retrieved": 18
+      },
+      {
+        "query": "\"Typhonii Rhizoma\"",
+        "count": 11,
+        "retrieved": 11
+      }
+    ],
+    "pmids": {
+      "40163911": {
+        "title": "Chemical structure and anti-inflammatory effects on intestinal epithelial cells of a novel mannogalactan purified from Typhonium giganteum Engl.",
+        "year": "2025",
+        "journal": "Carbohydr Res"
+      },
+      "39864322": {
+        "title": "Utilizing ultrasound for the extraction of polysaccharides from the tuber of Typhonium giganteum Engl.: Extraction conditions, structural characterization and bioactivities.",
+        "year": "2025",
+        "journal": "Ultrason Sonochem"
+      },
+      "37161606": {
+        "title": "Protective effects of Typhonii Rhizoma in rheumatoid arthritis rats revealed by integrated metabolomics and network pharmacology.",
+        "year": "2023",
+        "journal": "Biomed Chromatogr"
+      },
+      "36057891": {
+        "title": "The antifungal activity of a serine protease and the enzyme production of characteristics of Bacillus licheniformis TG116.",
+        "year": "2022",
+        "journal": "Arch Microbiol"
+      },
+      "28394604": {
+        "title": "Neuroprotective Activity of Cerebrosides from Typhonium giganteum by Regulating Caspase-3 and Bax/Bcl-2 Signaling Pathways in PC12 Cells.",
+        "year": "2017",
+        "journal": "J Nat Prod"
+      },
+      "30699661": {
+        "title": "First Report of Bacterial Soft Rot of Horn Lian (Typhonium giganteum) Caused by Pectobacterium carotovorum subsp. carotovorum in Jilin Province of China.",
+        "year": "2014",
+        "journal": "Plant Dis"
+      },
+      "21959296": {
+        "title": "SFE-CO2 extract from Typhonium giganteum Engl. tubers, induces apoptosis in human hepatoma SMMC-7721 cells involvement of a ROS-mediated mitochondrial pathway.",
+        "year": "2011",
+        "journal": "Molecules"
+      },
+      "21705443": {
+        "title": "Kribbella amoyensis sp. nov., isolated from rhizosphere soil of a pharmaceutical plant, Typhonium giganteum Engl.",
+        "year": "2012",
+        "journal": "Int J Syst Evol Microbiol"
+      },
+      "21190430": {
+        "title": "The effect of single cerebroside compounds on activation of BKCa channels.",
+        "year": "2011",
+        "journal": "Mol Membr Biol"
+      },
+      "20707072": {
+        "title": "[Comparisons of crystal form of raphides to toxicity raphides in four poisonous herbs of Araceae family].",
+        "year": "2010",
+        "journal": "Zhongguo Zhong Yao Za Zhi"
+      },
+      "17408986": {
+        "title": "Cerebrosides of baifuzi, a novel potential blocker of calcium-activated chloride channels in rat pulmonary artery smooth muscle cells.",
+        "year": "2007",
+        "journal": "Cell Biol Int"
+      },
+      "15631087": {
+        "title": "[Detection of differentially expressed genes in hepatocellularcarcinoma cells SMMC-7721 treated with Typhonium giganteum extract by mRNA differential display].",
+        "year": "2004",
+        "journal": "Zhongguo Zhong Yao Za Zhi"
+      },
+      "11783581": {
+        "title": "Chemical constituents of Typhonium giganteum Engl.",
+        "year": "2001",
+        "journal": "J Asian Nat Prod Res"
+      },
+      "10641043": {
+        "title": "Ethnomedicinally selected plants as sources of potential analgesic compounds: indication of in vitro biological activity in receptor binding assays.",
+        "year": "2000",
+        "journal": "Phytother Res"
+      },
+      "42180118": {
+        "title": "Integrating network pharmacology, molecular docking, and experimental validation, this study explores the mechanism of action of Typhonii Rhizoma in colon cancer.",
+        "year": "2026",
+        "journal": "Front Oncol"
+      },
+      "38311951": {
+        "title": "[A case of acute poisoning of typhonium giganteum engler].",
+        "year": "2024",
+        "journal": "Zhonghua Lao Dong Wei Sheng Zhi Ye Bing Za Zhi"
+      },
+      "32237386": {
+        "title": "[Effect of processing on toxic components lectin from four kinds of Araceae toxic medicines].",
+        "year": "2019",
+        "journal": "Zhongguo Zhong Yao Za Zhi"
+      },
+      "28880234": {
+        "title": "Typhonium giganteum Lectin Exerts A Pro-Inflammatory Effect on RAW 264.7 via ROS and The NF-κB Signaling Pathway.",
+        "year": "2017",
+        "journal": "Toxins (Basel)"
+      },
+      "26617695": {
+        "title": "Correlation between proinflammatory role of a lectin from Typhonium giganteum Engl. and macrophage.",
+        "year": "2015",
+        "journal": "Int J Clin Exp Pathol"
+      },
+      "6211277": {
+        "title": "[A preliminary comparison of pharmacological actions of Typhonium giganteum rhizome before and after processing (author's transl)].",
+        "year": "1981",
+        "journal": "Zhong Yao Tong Bao"
+      },
+      "14075918": {
+        "title": "[CHEMICAL INVESTIGATION OF THE RHIZOME OF TYPHONIUM GIGANTEUM ENGLER].",
+        "year": "1962",
+        "journal": "Yao Xue Xue Bao"
+      },
+      "39567133": {
+        "title": "A pectic polysaccharide from Typhonii Rhizoma: Characterization and antiproliferative activity in K562 cells through regulating mitochondrial function and energy metabolism.",
+        "year": "2025",
+        "journal": "Carbohydr Polym"
+      },
+      "36126407": {
+        "title": "Identification of Pinelliae Rhizoma and its counterfeit species based on enzymatic signature peptides from toxic proteins.",
+        "year": "2022",
+        "journal": "Phytomedicine"
+      },
+      "30759600": {
+        "title": "Heavy metal pollution and potential health risks of commercially available Chinese herbal medicines.",
+        "year": "2019",
+        "journal": "Sci Total Environ"
+      },
+      "30632509": {
+        "title": "Qian-Zheng-San promotes regeneration after sciatic nerve crush injury in rats.",
+        "year": "2019",
+        "journal": "Neural Regen Res"
+      },
+      "29459236": {
+        "title": "Toward rapid analysis, forecast and discovery of bioactive compounds from herbs by jointly using thin layer chromatography and ratiometric surface-enhanced Raman spectroscopy technique.",
+        "year": "2018",
+        "journal": "J Pharm Biomed Anal"
+      },
+      "30204379": {
+        "title": "[Pharmacological Effects of Different Prepared Typhonii Rhizoma].",
+        "year": "2016",
+        "journal": "Zhong Yao Cai"
+      },
+      "21837979": {
+        "title": "[GC-MS analysis of volatile oils from fresh and processed typhonii rhizoma].",
+        "year": "2011",
+        "journal": "Zhongguo Zhong Yao Za Zhi"
+      }
+    }
+  },
+  "細辛": {
+    "queries": [
+      {
+        "query": "(\"Asarum heterotropoides\" OR \"Asarum sieboldii\" OR \"Asari Radix\") AND (constituent OR compound OR \"essential oil\" OR lignan)",
+        "count": 85,
+        "retrieved": 40
+      },
+      {
+        "query": "(\"Asarum heterotropoides\" OR \"Asarum sieboldii\" OR asarone) AND (anti-inflammatory OR pharmacology OR mechanism)",
+        "count": 508,
+        "retrieved": 40
+      },
+      {
+        "query": "Asarum AND (\"aristolochic acid\" OR nephrotoxicity OR hepatotoxicity OR safety OR toxicity)",
+        "count": 111,
+        "retrieved": 40
+      }
+    ],
+    "pmids": {
+      "42069159": {
+        "title": "Asarinin alleviates hepatic fibrosis through TRα-STAT3 pathway: A new strategy by regulating liver microenvironment.",
+        "year": "2026",
+        "journal": "J Ethnopharmacol"
+      },
+      "41716139": {
+        "title": "Bisaspochalasin F: a tetrahydrofuran ring-fused cytochalasan homodimer from an endophytic Aspergillus flavipes as a Ca(v)3.2 inhibitor.",
+        "year": "2026",
+        "journal": "Org Biomol Chem"
+      },
+      "41392504": {
+        "title": "Volatile organic compounds and individual compounds of Asarum sieboldii roots exhibit fumigant activity against Meloidogyne incognita.",
+        "year": "2026",
+        "journal": "Pest Manag Sci"
+      },
+      "41351313": {
+        "title": "Network Pharmacology Approach to Explore the Skin-Lightening Compounds and Potential Mechanisms of Chinese Herbal Medicines.",
+        "year": "2025",
+        "journal": "J Cosmet Dermatol"
+      },
+      "41295338": {
+        "title": "Isolation and Characterization of Two Monoterpene Synthases and a Sesquiterpene Synthase from Asarum heterotropoides.",
+        "year": "2025",
+        "journal": "Metabolites"
+      },
+      "41251565": {
+        "title": "Analysis of Chemical Constituents in Asarum Heterotropoides Based on High Performance Liquid Chromatography Fingerprint and Ultra Performance Liquid Chromatography Quadrupole Exactive Mass Spectrometry.",
+        "year": "2025",
+        "journal": "J Chromatogr Sci"
+      },
+      "40920042": {
+        "title": "Point application therapy targeting Feishu, Pishu and Shenshu attenuates asthma by suppressing autophagy and the AMPK-mTOR signalling pathway.",
+        "year": "2026",
+        "journal": "J Asthma"
+      },
+      "40777200": {
+        "title": "Effectiveness of Inhalation of a New Essential Oil Formulation on Asthma Through Network Pharmacology and In Vivo Analysis.",
+        "year": "2025",
+        "journal": "Food Sci Nutr"
+      },
+      "40381817": {
+        "title": "Pharmacological effects and mechanisms of alkamides DDA-E and DDA-Z from Asari Radix et Rhizoma in migraine: Insights from serum pharmacochemistry, network pharmacology, and experimental validation.",
+        "year": "2025",
+        "journal": "J Ethnopharmacol"
+      },
+      "40365175": {
+        "title": "Discrimination of poisonous and medicinal plants with similar appearance (Asarum heterotropoides vs. Cynanchum paniculatum) via a fusion method of E-nose, E-tongue, LC-HR-Q-TOF-MS/MS, and electrochemical fingerprint spectra.",
+        "year": "2025",
+        "journal": "Front Chem"
+      },
+      "40345271": {
+        "title": "Asarum heterotropoides F. schmidt attenuates osteoarthritis via multi-target anti-inflammatory actions: A network pharmacology and experimental validation.",
+        "year": "2025",
+        "journal": "J Ethnopharmacol"
+      },
+      "40328202": {
+        "title": "Asarum sieboldii, a Potential Ethnomedicinal Herb in Dentistry and Oral Health.",
+        "year": "2025",
+        "journal": "Int Dent J"
+      },
+      "39521103": {
+        "title": "The essential oils from Asarum sieboldii Miq. Alleviate allergic rhinitis by regulating tight junction and inflammation; Network analysis and preclinical validation.",
+        "year": "2025",
+        "journal": "J Ethnopharmacol"
+      },
+      "39458942": {
+        "title": "Comparative Biochemical and Pharmacodynamic Analyses of Asarum heterotropoides Fr. Schmidt var. Mandshuricum (Maxim) Kitag and Asarum sieboldii Miq var. Seoulense Nakai Roots.",
+        "year": "2024",
+        "journal": "Pharmaceuticals (Basel)"
+      },
+      "39405788": {
+        "title": "Chemical profiling and comparative analysis of different parts of Asarum heterotropoides using SPME-GC-QTOF-MS and LC- Orbitrap -MS.",
+        "year": "2025",
+        "journal": "J Pharm Biomed Anal"
+      },
+      "38812168": {
+        "title": "[Isolation and functional characterization of (iso)eugenol O-methyltransferase (IEMT) gene in Asarum sieboldii].",
+        "year": "2024",
+        "journal": "Zhongguo Zhong Yao Za Zhi"
+      },
+      "38760854": {
+        "title": "The isolation strategy and chemical analysis of oil cells from Asari Radix et Rhizoma.",
+        "year": "2024",
+        "journal": "Plant Methods"
+      },
+      "38548118": {
+        "title": "Human UDP-glucuronosyltransferase 1As catalyze aristolochic acid D O-glucuronidation to form a lesser nephrotoxic glucuronide.",
+        "year": "2024",
+        "journal": "J Ethnopharmacol"
+      },
+      "38513720": {
+        "title": "Comprehensive HRMS Screening and Risk Assessments of Aristolochic Acid Analogues in Asari Radix et Rhizoma and Related Commercial Health Products.",
+        "year": "2024",
+        "journal": "J Agric Food Chem"
+      },
+      "38335913": {
+        "title": "(-)-Asarinin alleviates gastric precancerous lesions by promoting mitochondrial ROS accumulation and inhibiting the STAT3 signaling pathway.",
+        "year": "2024",
+        "journal": "Phytomedicine"
+      },
+      "37679587": {
+        "title": "Asarinin attenuates bleomycin-induced pulmonary fibrosis by activating PPARγ.",
+        "year": "2023",
+        "journal": "Sci Rep"
+      },
+      "37530146": {
+        "title": "Efficacy and safety of the compound Chinese herb medicine mouthwash on oral ulcer model in rats.",
+        "year": "2023",
+        "journal": "Pak J Pharm Sci"
+      },
+      "37433236": {
+        "title": "Caffeoyl-coenzyme A O-methyltransferase mediates regulation of carbon flux fluctuations during phenylpropenes and lignin biosynthesis in the vegetative organ roots of Asarum sieboldii Miq.",
+        "year": "2023",
+        "journal": "Plant Physiol Biochem"
+      },
+      "37355024": {
+        "title": "Phytochemical investigation of Asarum sieboldii var. seoulense and the phenotypic profiles of its constituents against a Parkinson's Disease olfactory cell line.",
+        "year": "2023",
+        "journal": "Bioorg Med Chem Lett"
+      },
+      "36124165": {
+        "title": "Rapid and Simultaneous Quantification of Six Aristolochic Acids and Two Lignans in Asari Radix et Rhizoma Using Ultra-Performance Liquid Chromatography-Triple Quadrupole Tandem Mass Spectrometry.",
+        "year": "2022",
+        "journal": "J Anal Methods Chem"
+      },
+      "35868550": {
+        "title": "The antinociceptive and anti-inflammatory potential and pharmacokinetic study of significant alkamides ingredients from Asarum Linn.",
+        "year": "2022",
+        "journal": "J Ethnopharmacol"
+      },
+      "35850825": {
+        "title": "[Risk assessment, safe medication and scientific supervision of traditional Chinese medicine containing aristolochic acids--toxicity is different among aristolochic acids, and detection and control of aristolochic acid Ⅰ/Ⅱ is critical].",
+        "year": "2022",
+        "journal": "Zhongguo Zhong Yao Za Zhi"
+      },
+      "35502747": {
+        "title": "Anti-Inflammatory Lignans from the Roots of Asarum heterotropoides var. mandshuricum and Their Mechanism of Action.",
+        "year": "2022",
+        "journal": "Chem Biodivers"
+      },
+      "35335934": {
+        "title": "Exploring the Potential Effects and Mechanisms of Asarum sieboldii Radix Essential Oil for Treatment of Asthma.",
+        "year": "2022",
+        "journal": "Pharmaceutics"
+      },
+      "35244949": {
+        "title": "Molecular cloning and characterization of Cinnamoyl-CoA reductase promoter gene from Asarum sieboldii Miq.",
+        "year": "2023",
+        "journal": "Biotechnol Appl Biochem"
+      },
+      "35161335": {
+        "title": "Higenamine in Plants as a Source of Unintentional Doping.",
+        "year": "2022",
+        "journal": "Plants (Basel)"
+      },
+      "34948197": {
+        "title": "Physiological, Biochemical and Transcriptomic Analysis of the Aerial Parts (Leaf-Blade and Petiole) of Asarum sieboldii Responding to Drought Stress.",
+        "year": "2021",
+        "journal": "Int J Mol Sci"
+      },
+      "34813299": {
+        "title": "Phenanthrene Derivatives from Asarum heterotropoides Showed Excellent Antibacterial Activity against Phytopathogenic Bacteria.",
+        "year": "2021",
+        "journal": "J Agric Food Chem"
+      },
+      "34537281": {
+        "title": "The genus Asarum: A review on phytochemistry, ethnopharmacology, toxicology and pharmacokinetics.",
+        "year": "2022",
+        "journal": "J Ethnopharmacol"
+      },
+      "34376019": {
+        "title": "A two-step strategy for quality control of Xin-Yu-Tie-Pian, an ointment patch.",
+        "year": "2021",
+        "journal": "Biomed Chromatogr"
+      },
+      "33645090": {
+        "title": "[Mechanism of Danggui Sini Decoction in treatment of primary dysmenorrhea based on network pharmacology and molecular docking].",
+        "year": "2021",
+        "journal": "Zhongguo Zhong Yao Za Zhi"
+      },
+      "33320770": {
+        "title": "Full-length transcriptome analysis and identification of genes involved in asarinin and aristolochic acid biosynthesis in medicinal plant Asarum sieboldii.",
+        "year": "2021",
+        "journal": "Genome"
+      },
+      "33306098": {
+        "title": "Fumigant Toxicity and Oviposition Deterrent Activity of Volatile Constituents from Asari Radix et Rhizoma against Phthorimaea operculella (Lepidoptera: Gelechiidae).",
+        "year": "2020",
+        "journal": "J Insect Sci"
+      },
+      "33169364": {
+        "title": "Simultaneous determination of asarinin, β-eudesmol, and wogonin in rats using ultraperformance liquid chromatography-tandem mass spectrometry and its application to pharmacokinetic studies following administration of standards and Gumiganghwal-tang.",
+        "year": "2021",
+        "journal": "Biomed Chromatogr"
+      },
+      "32992581": {
+        "title": "The Relative Content and Distribution of Absorbed Volatile Organic Compounds in Rats Administered Asari Radix et Rhizoma Are Different between Powder- and Decoction-Treated Groups.",
+        "year": "2020",
+        "journal": "Molecules"
+      },
+      "42171824": {
+        "title": "β-Asarone, Tenuifolin, and YuanZhi Decoction Restore Cognitive Function and Modulate GRIN2B-Associated Autophagy in Alzheimer's Disease.",
+        "year": "2026",
+        "journal": "Neurochem Res"
+      },
+      "42107445": {
+        "title": "Mahuang Fuzi Xixin decoction attenuates allergic rhinitis by suppressing MHC-II-mediated antigen presentation in ovalbumin induced murine model.",
+        "year": "2026",
+        "journal": "Phytomedicine"
+      },
+      "41939362": {
+        "title": "The Landscape of Anti-HBV Activity in Essential Oils: A Machine Learning-Based Virtual Screening Framework and Anti-HBV Activity of Acorus tatarinowii Schott.",
+        "year": "2026",
+        "journal": "ACS Omega"
+      },
+      "41886279": {
+        "title": "High- and low-field NMR in binary solvent gradients.",
+        "year": "2026",
+        "journal": "Analyst"
+      },
+      "41879392": {
+        "title": "Unveiling AKT1 as a key target of β-asarone in Alzheimer's disease through network pharmacology and molecular dynamics simulations.",
+        "year": "2026",
+        "journal": "Pak J Pharm Sci"
+      },
+      "41859174": {
+        "title": "Marked effect of topical application of Chinese medicine combined with moxibustion in a case of refractory malignant ascites in diffuse liver cancer.",
+        "year": "2026",
+        "journal": "Front Med (Lausanne)"
+      },
+      "41814822": {
+        "title": "[Antidepressant active substance basis of ethanol extract from Nardostachyos Radix et Rhizoma based on spectrum-effect relationships and blood-entering component verification].",
+        "year": "2026",
+        "journal": "Zhongguo Zhong Yao Za Zhi"
+      },
+      "41794256": {
+        "title": "Tibetan medicine Bawei Chenxiang Wan attenuates chronic mountain sickness by targeting the AKT/FOXO3a/CAT axis to inhibit oxidative stress.",
+        "year": "2026",
+        "journal": "J Ethnopharmacol"
+      },
+      "41786062": {
+        "title": "α-asaronol alleviates seizures, neuroinflammation and cognitive deficits in a mice model of lithium-pilocarpine-induced seizures.",
+        "year": "2026",
+        "journal": "J Ethnopharmacol"
+      },
+      "41763619": {
+        "title": "Exploring the intervention mechanism of Acori Tatarinowii Rhizoma-Polygalae Radix herb pair on post-stroke depression based on multi-omics analysis.",
+        "year": "2026",
+        "journal": "J Ethnopharmacol"
+      },
+      "41731279": {
+        "title": "β-Asarone Mediates the Alleviation of Neuroinflammation in Alzheimer's Disease Via Modulation of the TREM2/PI3K/AKT Signaling Pathway.",
+        "year": "2026",
+        "journal": "Inflammation"
+      },
+      "41716040": {
+        "title": "The Aromatherapeutic Effects of Herbal Compounds in Inhibiting Metal-Induced Structural Changes in Tau Protein Fibrillar Aggregates.",
+        "year": "2026",
+        "journal": "ACS Chem Neurosci"
+      },
+      "41702872": {
+        "title": "Establishment of an Efficient High-yield Sporulation Protocol for Mycocentrospora acerina causing Leaf Blight of Asarum heterotropoides Fr. Schmidt var. mandshuricum (Maxim.) Kitag.",
+        "year": "2026",
+        "journal": "Plant Dis"
+      },
+      "41678904": {
+        "title": "A natural toolbox for brain delivery: Optimizing magnesium phosphate nanoparticles with \"orifice-opening\" compounds.",
+        "year": "2026",
+        "journal": "Colloids Surf B Biointerfaces"
+      },
+      "41635250": {
+        "title": "β-Asarone Attenuates Neuroinflammation of Alzheimer's Disease by Activating Autophagy and Suppressing NLRP3 Inflammasome Assembly.",
+        "year": "2026",
+        "journal": "CNS Neurosci Ther"
+      },
+      "41622999": {
+        "title": "Phytochemical, Pharmacological, and Therapeutic Benefit of Acorus Calamus (Vacha): A Comprehensive Scientific Review.",
+        "year": "2026",
+        "journal": "Mini Rev Med Chem"
+      },
+      "41519184": {
+        "title": "β-Asarone-induced vasorelaxation in isolated rat mesenteric artery: An efficacy vs toxicity paradox of Acorus calamus.",
+        "year": "2026",
+        "journal": "J Ethnopharmacol"
+      },
+      "41515467": {
+        "title": "Screening of Bioactive Microalgae from Freshwaters, Collected in Hue, Vietnam: Cytotoxic Constituents from Dolichospermum smithii HU04.",
+        "year": "2026",
+        "journal": "Molecules"
+      },
+      "41508257": {
+        "title": "[Improvement of oxidative stability of volatile oil components of Acorus tatarinowii based on supramolecular structure Pickering emulsion].",
+        "year": "2025",
+        "journal": "Zhongguo Zhong Yao Za Zhi"
+      },
+      "41508169": {
+        "title": "[Progress in pharmacological effects and mechanisms of α-asarone against epilepsy].",
+        "year": "2025",
+        "journal": "Zhongguo Zhong Yao Za Zhi"
+      },
+      "41272400": {
+        "title": "Pharmacological Regulation of Mitophagy by Natural Plant Products as a Therapeutic Target for Alzheimer's Disease.",
+        "year": "2026",
+        "journal": "Phytother Res"
+      },
+      "41154564": {
+        "title": "α-Asarone Maintains Protein Homeostasis Through SKN-1-Mediated Proteasome and Autophagy Pathways to Mitigate Aβ-Associated Toxicity in Caenorhabditis elegans.",
+        "year": "2025",
+        "journal": "Antioxidants (Basel)"
+      },
+      "41138762": {
+        "title": "α-Asaronol, a low-toxicity α-asarone metabolite, suppresses seizures in zebrafish Dravet syndrome via positive modulation of GABA(A) receptors and LDH inhibition.",
+        "year": "2026",
+        "journal": "Neuropharmacology"
+      },
+      "40910503": {
+        "title": "β-Asaronol, the Neuroactive Component of Acorus tatarinowii: Mitigating Seizures with Minimal Developmental Risk in Dravet Syndrome.",
+        "year": "2025",
+        "journal": "ACS Chem Neurosci"
+      },
+      "40844059": {
+        "title": "Reporting negative Ames test results for Indian Acorus calamus L., rhizome, extracts, and beta asarone.",
+        "year": "2025",
+        "journal": "Indian J Pharmacol"
+      },
+      "40629189": {
+        "title": "A simplified LC-MS-based method for sensitive analysis of DNA adducts utilizing accessible in vitro metabolism models.",
+        "year": "2025",
+        "journal": "Arch Toxicol"
+      },
+      "40578036": {
+        "title": "Therapeutic mechanisms of Acorus tatarinowii and its bioactive compounds in cardiovascular diseases: A comprehensive review.",
+        "year": "2025",
+        "journal": "Phytomedicine"
+      },
+      "40514518": {
+        "title": "Alpha-asarone relieves nasal inflammation, epithelial barrier damage, and mitochondrial damage in allergic rhinitis by inhibiting mitochondrial ROS via the SIRT1/PGC-1α pathway.",
+        "year": "2025",
+        "journal": "Naunyn Schmiedebergs Arch Pharmacol"
+      },
+      "40511788": {
+        "title": "α-Asarone attenuates tumor-associated macrophages-induced gemcitabine resistance in pancreatic carcinoma via the transforming growth factor-beta 1/growth factor independent 1 axis.",
+        "year": "2025",
+        "journal": "Anticancer Drugs"
+      },
+      "40490171": {
+        "title": "Beta-asarone alleviated cerebral ischemia/reperfusion injury by targeting PINK1/Parkin-dependent mitophagy.",
+        "year": "2025",
+        "journal": "Eur J Pharmacol"
+      },
+      "40488746": {
+        "title": "α-Asarone Promotes Tendon-Bone Healing Through Regulating Dmp1 Transcription via Targeting Transcription Factor PPARG in BMSCs.",
+        "year": "2025",
+        "journal": "FASEB J"
+      },
+      "40474512": {
+        "title": "Alpha-asarone protects against rotenone-induced neurotoxicity in a rat model of Parkinson's disease.",
+        "year": "2025",
+        "journal": "Neurol Res"
+      },
+      "40461186": {
+        "title": "[Research progress on pharmacological effects and mechanism of α-asarone and β-asarone in Acori Tatarinowii Rhizoma].",
+        "year": "2025",
+        "journal": "Zhongguo Zhong Yao Za Zhi"
+      },
+      "40454452": {
+        "title": "Bioactive insights into the essential oil composition and enzyme inhibitory effects of leaves of Piper ridleyi C.DC. (Piperaceae).",
+        "year": "2025",
+        "journal": "Nat Prod Res"
+      },
+      "42264770": {
+        "title": "A novel endophytic Penicillium sp. JL76001 and its metabolite sclerotiorin: A multi-target and sustainable strategy for biocontrol of tomato Fusarium wilt.",
+        "year": "2026",
+        "journal": "Pestic Biochem Physiol"
+      },
+      "41121754": {
+        "title": "Simultaneous Determination of Aristoloxazines, Aristolochic Acids, and Aristolactams Using HPLC-Fluorescence Detection with a Post-column Microreactor: Application in Identifying New Aristoloxazines.",
+        "year": "2025",
+        "journal": "J Agric Food Chem"
+      },
+      "40839988": {
+        "title": "Identification of Asari Radix et Rhizoma derived from three close Asarum species using the complete chloroplast genome.",
+        "year": "2025",
+        "journal": "Phytomedicine"
+      },
+      "40187211": {
+        "title": "Maternal exposure to Aristolochic Acid I affects meiotic I progression by impairing DNA damage repair in fetal oocytes.",
+        "year": "2025",
+        "journal": "Ecotoxicol Environ Saf"
+      },
+      "39663883": {
+        "title": "Aristolochic Acids and Aristoloxazines Are Widespread in the Soil of Aristolochiaceae Herb Cultivation Fields.",
+        "year": "2024",
+        "journal": "Environ Sci Technol"
+      },
+      "39637614": {
+        "title": "Two-dimensional liquid chromatography based on different modulations for the determination of Aristolochic Acid Ⅰ in Asari Radix et Rhizoma.",
+        "year": "2025",
+        "journal": "J Chromatogr A"
+      },
+      "38812158": {
+        "title": "[Discussion on hepatic damage mechanism of Asari Radix et Rhizoma based on network pharmacology and untargeted metabolomics].",
+        "year": "2024",
+        "journal": "Zhongguo Zhong Yao Za Zhi"
+      },
+      "38740107": {
+        "title": "Long-term oral administration of Kelisha capsule does not cause hepatorenal toxicity in rats.",
+        "year": "2024",
+        "journal": "J Ethnopharmacol"
+      },
+      "38674636": {
+        "title": "The Bacterial and Fungal Compositions in the Rhizosphere of Asarum heterotropoides Fr. Schmidt var. mandshuricum (Maxim.) Kitag. in a Typical Planting Region.",
+        "year": "2024",
+        "journal": "Microorganisms"
+      },
+      "38246480": {
+        "title": "Evaluating the toxicity of the roots of Asarum heterotropoides var. mandshuricum extracted using the decoction method: Genotoxicity, single-dose toxicity, and 13-week repeated-dose toxicity studies.",
+        "year": "2024",
+        "journal": "J Ethnopharmacol"
+      },
+      "38091825": {
+        "title": "Clinical efficacy of Kuanxiong aerosol for patients with prehospital chest pain: A randomized controlled trial.",
+        "year": "2024",
+        "journal": "Phytomedicine"
+      },
+      "37804820": {
+        "title": "Investigation of the applicability of the zebrafish model for the evaluation of aristolochic acid-related nephrotoxicity.",
+        "year": "2023",
+        "journal": "Phytomedicine"
+      },
+      "37565718": {
+        "title": "Fabrication of a Simple and Efficient HPLC Reduction Column for Online Conversion of Aristolochic Acids to Aristolactams Prior to Sensitive Fluorescence Detection.",
+        "year": "2023",
+        "journal": "Anal Chem"
+      },
+      "37409615": {
+        "title": "MoS(2) nanosheets grown on bowl-shaped hollow carbon spheres as an efficient electrochemical sensor for ultrasensitive determination of nephrotoxic aristolochic acids in Chinese traditional herbs.",
+        "year": "2023",
+        "journal": "Anal Methods"
+      },
+      "37284321": {
+        "title": "Effect of molecular distillation on the anti-inflammatory activity and neurotoxicity of Asarum essential oil.",
+        "year": "2023",
+        "journal": "Front Pharmacol"
+      },
+      "37254191": {
+        "title": "Diversity and traditional knowledge of medicinal plants used by Shui people in Southwest China.",
+        "year": "2023",
+        "journal": "J Ethnobiol Ethnomed"
+      },
+      "37230722": {
+        "title": "Generation of a high-affinity DNA aptamer for on-site screening of toxic aristolochic acid I in herbal medicines and botanical products.",
+        "year": "2023",
+        "journal": "Anal Chim Acta"
+      },
+      "37216764": {
+        "title": "Rapid simultaneous determination of thirteen aristolochic acids analogs in Aristolochiaceae plants by Ultra-High-Performance liquid Chromatography- tandem mass spectrometry in dynamic multiple reaction monitoring mode.",
+        "year": "2023",
+        "journal": "J Chromatogr B Analyt Technol Biomed Life Sci"
+      },
+      "37201634": {
+        "title": "Aristolochic acid I exposure triggers ovarian dysfunction by activating NLRP3 inflammasome and affecting mitochondrial homeostasis.",
+        "year": "2023",
+        "journal": "Free Radic Biol Med"
+      },
+      "37062136": {
+        "title": "Differences in p38-STAT3-S100A11 signaling after the administration of aristolochic acid I and IVa may account for the disparity in their nephrotoxicity.",
+        "year": "2023",
+        "journal": "Phytomedicine"
+      },
+      "36708883": {
+        "title": "Long-term oral administration of Asarum heterotropoides f. mandshuricum (Maxim.) Kitag. decoction and its aristolochic acid analogs do not cause renal toxicity in mice.",
+        "year": "2023",
+        "journal": "J Ethnopharmacol"
+      },
+      "36567041": {
+        "title": "Evaluation of genotoxicity and 13-week subchronic toxicity of root of Asarum heterotropoides var. seoulense (Nakai) Kitag.",
+        "year": "2023",
+        "journal": "J Ethnopharmacol"
+      },
+      "36349141": {
+        "title": "Dissection of cellular and molecular mechanisms of aristolochic acid-induced hepatotoxicity via single-cell transcriptomics.",
+        "year": "2022",
+        "journal": "Precis Clin Med"
+      },
+      "36036003": {
+        "title": "Aristolochic acid I exposure decreases oocyte quality.",
+        "year": "2022",
+        "journal": "Front Cell Dev Biol"
+      },
+      "35935204": {
+        "title": "Microbial degradation of aristolochic acid I by endophytic fungus A.h-Fs-1 of Asarum heterotropoides.",
+        "year": "2022",
+        "journal": "Front Microbiol"
+      },
+      "35531633": {
+        "title": "The recognition of aristolochic acid I based on fluorescence quenching of bovine serum albumin-stabilized gold nanoclusters.",
+        "year": "2022",
+        "journal": "Anal Methods"
+      },
+      "35342337": {
+        "title": "Dissection of Targeting Molecular Mechanisms of Aristolochic Acid-induced Nephrotoxicity via a Combined Deconvolution Strategy of Chemoproteomics and Metabolomics.",
+        "year": "2022",
+        "journal": "Int J Biol Sci"
+      },
+      "35237430": {
+        "title": "Exposure to aristolochic acid I is associated with poor prognosis of liver cancer patients.",
+        "year": "2022",
+        "journal": "Toxicol Res (Camb)"
+      },
+      "34899315": {
+        "title": "Quantitative Determination and Toxicity Evaluation of Aristolochic Acid Analogues in Asarum heterotropoides F. Schmidt (Xixin) and Traditional Chinese Patent Medicines.",
+        "year": "2021",
+        "journal": "Front Pharmacol"
+      },
+      "34693016": {
+        "title": "The complete chloroplast genome of Asarum pulchellum Hemsl. (Aristolochiaceae: Asarum L.).",
+        "year": "2021",
+        "journal": "Mitochondrial DNA B Resour"
+      }
+    }
+  }
+}

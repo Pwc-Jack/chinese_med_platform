@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>compounds.json</title>
+<style>:root{--brand:#d04a02;--bg:#f5f4f2;--surface:#fff;--surface-2:#faf9f8;--border:#e8e6e3;
+  --border-strong:#d1cecb;--neutral-bg:#f0efed;--text:#2d2d2d;--text-2:#545454;--text-3:#8c8c8c;
+  --mono:"SF Mono","JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);line-height:1.6;
+  font-family:"Inter","PingFang TC","Microsoft JhengHei","Noto Sans TC",system-ui,sans-serif}
+header{background:var(--surface);border-bottom:1px solid var(--border);padding:14px 24px;
+  display:flex;align-items:center;gap:16px;flex-wrap:wrap;position:sticky;top:0;z-index:5}
+.tag{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--text-3)}
+h1.fname{margin:2px 0 0;font-size:17px;font-weight:650;word-break:break-all}
+.path{font-size:12px;color:var(--text-3);word-break:break-all;margin-top:3px}
+.spacer{margin-left:auto}
+a.btn,button.btn{display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:7px;
+  background:var(--brand);color:#fff;text-decoration:none;font-size:13px;font-weight:550;
+  white-space:nowrap;border:none;cursor:pointer;font-family:inherit}
+.seg{display:flex;border:1px solid var(--border-strong);border-radius:7px;overflow:hidden}
+.seg button{background:var(--surface);color:var(--text-2);border:none;padding:7px 14px;
+  font-size:13px;font-family:inherit;cursor:pointer}
+.seg button+button{border-left:1px solid var(--border)}
+.seg button.on{background:var(--brand);color:#fff}
+main{padding:28px 24px 64px;max-width:960px;margin:0 auto}
+.note{background:#fdf2e0;border:1px solid #f3d9a8;color:#8a5a00;border-radius:8px;
+  padding:11px 15px;font-size:13px;margin-bottom:18px}
+
+/* 原始碼檢視 */
+pre.raw{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:20px;
+  overflow-x:auto;font-size:12.5px;line-height:1.65;white-space:pre-wrap;word-break:break-word;
+  font-family:var(--mono)}
+
+/* 閱讀檢視（比照 app 的 .md-body） */
+.md-body{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:32px 36px}
+.md-body>:first-child{margin-top:0}
+.md-body h1{font-size:23px;margin:22px 0 10px}
+.md-body h2{font-size:18px;margin:22px 0 8px;padding-bottom:6px;border-bottom:1px solid var(--border)}
+.md-body h3{font-size:15.5px;margin:18px 0 6px}
+.md-body h4,.md-body h5,.md-body h6{font-size:14px;margin:14px 0 4px}
+.md-body p{margin:0 0 11px;color:var(--text-2)}
+.md-body ul,.md-body ol{margin:8px 0 12px;padding-left:24px;color:var(--text-2)}
+.md-body li{margin:4px 0}
+.md-body blockquote{border-left:3px solid var(--border-strong);margin:12px 0;padding:8px 16px;
+  color:var(--text-3);background:var(--surface-2);border-radius:0 8px 8px 0}
+.md-body hr{border:none;border-top:1px solid var(--border);margin:22px 0}
+.md-body a{color:var(--brand);text-decoration:underline}
+.md-body code{font-family:var(--mono);font-size:.88em;background:var(--neutral-bg);
+  padding:1px 5px;border-radius:4px}
+.md-body pre.code-block{background:#0f1729;color:#e6edf7;padding:14px 16px;border-radius:8px;
+  overflow:auto;font-family:var(--mono);font-size:12px;margin:12px 0;line-height:1.6}
+.md-body pre.code-block code{background:none;padding:0;color:inherit}
+.md-body .table-wrap{overflow-x:auto;margin:12px 0}
+.md-body table.tbl{width:100%;border-collapse:collapse;font-size:13px}
+.md-body table.tbl th,.md-body table.tbl td{border:1px solid var(--border);padding:7px 11px;
+  text-align:left;vertical-align:top}
+.md-body table.tbl th{background:var(--surface-2);font-weight:600;white-space:nowrap}
+.md-body table.tbl tr:nth-child(even) td{background:#fcfcfb}
+
+/* 兩種檢視切換 */
+body:not(.raw-mode) #raw{display:none}
+body.raw-mode #read{display:none}
+
+ul.files{list-style:none;padding:0;margin:0;background:var(--surface);
+  border:1px solid var(--border);border-radius:10px;overflow:hidden}
+ul.files li{border-bottom:1px solid var(--border)}
+ul.files li:last-child{border-bottom:none}
+ul.files a{display:flex;gap:12px;padding:11px 18px;text-decoration:none;color:var(--text);font-size:13.5px}
+ul.files a:hover{background:var(--bg)}
+ul.files .sz{margin-left:auto;color:var(--text-3);font-size:12px}</style>
+</head>
+<body>
+<header><div>
+      <div class="tag">來源檔案 · 11.6 KB</div>
+      <h1 class="fname">compounds.json</h1>
+      <div class="path">Research/20260709_chinese_medicine_demo/20260729_qibaisan-indication-expansion/data</div>
+    </div><div class="spacer"></div><a class="btn" href="compounds.json" download>下載原始檔</a></header>
+<main><pre class="raw">{
+  &quot;compounds&quot;: [
+    {
+      &quot;herb_zh&quot;: &quot;白朮&quot;,
+      &quot;name&quot;: &quot;Atractylenolide III&quot;,
+      &quot;inclusion_route&quot;: &quot;C3_inherited&quot;,
+      &quot;evidence_pmid&quot;: &quot;35114907&quot;,
+      &quot;notes&quot;: &quot;母 session 已建&quot;,
+      &quot;pubchem_cid&quot;: 155948,
+      &quot;chembl_id&quot;: &quot;CHEMBL486961&quot;,
+      &quot;chembl_activity_count&quot;: 39,
+      &quot;status&quot;: &quot;included&quot;
+    },
+    {
+      &quot;herb_zh&quot;: &quot;白朮&quot;,
+      &quot;name&quot;: &quot;Atractylenolide I&quot;,
+      &quot;inclusion_route&quot;: &quot;C1&quot;,
+      &quot;evidence_pmid&quot;: &quot;42409589;41599296&quot;,
+      &quot;notes&quot;: &quot;SIRT1/NAFLD;抗癌綜述&quot;,
+      &quot;pubchem_cid&quot;: 5321018,
+      &quot;chembl_id&quot;: &quot;CHEMBL449520&quot;,
+      &quot;chembl_activity_count&quot;: 39,
+      &quot;status&quot;: &quot;included&quot;
+    },
+    {
+      &quot;herb_zh&quot;: &quot;白朮&quot;,
+      &quot;name&quot;: &quot;Atractylenolide II&quot;,
+      &quot;inclusion_route&quot;: &quot;C1&quot;,
+      &quot;evidence_pmid&quot;: &quot;41992343&quot;,
+      &quot;notes&quot;: &quot;TNIP2/NF-kB 急性肺損傷&quot;,
+      &quot;pubchem_cid&quot;: 14448070,
+      &quot;chembl_id&quot;: &quot;CHEMBL485805&quot;,
+      &quot;chembl_activity_count&quot;: 12,
+      &quot;status&quot;: &quot;included&quot;
+    },
+    {
+      &quot;herb_zh&quot;: &quot;白朮&quot;,
+      &quot;name&quot;: &quot;Atractylodin&quot;,
+      &quot;inclusion_route&quot;: &quot;C1&quot;,
+      &quot;evidence_pmid&quot;: &quot;40807315&quot;,
+      &quot;notes&quot;: &quot;抗 H.pylori 倍半萜&quot;,
+      &quot;pubchem_cid&quot;: 5321047,
+      &quot;chembl_id&quot;: &quot;CHEMBL5564895&quot;,
+      &quot;chembl_activity_count&quot;: 2,
+      &quot;status&quot;: &quot;included&quot;
+    },
+    {
+      &quot;herb_zh&quot;: &quot;白朮&quot;,
+      &quot;name&quot;: &quot;Biatractylolide&quot;,
+      &quot;inclusion_route&quot;: &quot;C1&quot;,
+      &quot;evidence_pmid&quot;: &quot;41151544&quot;,
+      &quot;notes&quot;: &quot;二聚體&quot;,
+      &quot;pubchem_cid&quot;: 11225032,
+      &quot;chembl_id&quot;: null,
+      &quot;chembl_activity_count&quot;: null,
+      &quot;status&quot;: &quot;included&quot;
+    },
+    {
+      &quot;herb_zh&quot;: &quot;白芨&quot;,
+      &quot;name&quot;: &quot;Coelonin&quot;,
+      &quot;inclusion_route&quot;: &quot;C3_inherited&quot;,
+      &quot;evidence_pmid&quot;: &quot;31500401&quot;,
+      &quot;notes&quot;: &quot;母 session 已建&quot;,
+      &quot;pubchem_cid&quot;: 11390848,
+      &quot;chembl_id&quot;: &quot;CHEMBL254600&quot;,
+      &quot;chembl_activity_count&quot;: 10,
+      &quot;status&quot;: &quot;included&quot;
+    },
+    {
+      &quot;herb_zh&quot;: &quot;白芨&quot;,
+      &quot;name&quot;: &quot;Militarine&quot;,
+      &quot;inclusion_route&quot;: &quot;C3_inherited&quot;,
+      &quot;evidence_pmid&quot;: &quot;38293334&quot;,
+      &quot;notes&quot;: &quot;母 session 已建&quot;,
+      &quot;pubchem_cid&quot;: 171638,
+      &quot;chembl_id&quot;: &quot;CHEMBL3902831&quot;,
+      &quot;chembl_activity_count&quot;: 4,
+      &quot;status&quot;: &quot;included&quot;
+    },
+    {
+      &quot;herb_zh&quot;: &quot;白芨&quot;,
+      &quot;name&quot;: &quot;Batatasin III&quot;,
+      &quot;inclusion_route&quot;: &quot;C1&quot;,
+      &quot;evidence_pmid&quot;: &quot;&quot;,
+      &quot;notes&quot;: &quot;Bletilla 二氫菲類代表&quot;,
+      &quot;pubchem_cid&quot;: 10466989,
+      &quot;chembl_id&quot;: &quot;CHEMBL450788&quot;,
+      &quot;chembl_activity_count&quot;: 93,
+      &quot;status&quot;: &quot;included&quot;
+    },
+    {
+      &quot;herb_zh&quot;: &quot;白芨&quot;,
+      &quot;name&quot;: &quot;Dactylorhin A&quot;,
+      &quot;inclusion_route&quot;: &quot;C1&quot;,
+      &quot;evidence_pmid&quot;: &quot;&quot;,
+      &quot;notes&quot;: &quot;Bletilla 糖苷&quot;,
+      &quot;pubchem_cid&quot;: 10819499,
+      &quot;chembl_id&quot;: &quot;CHEMBL4869805&quot;,
+      &quot;chembl_activity_count&quot;: 2,
+      &quot;status&quot;: &quot;included&quot;
+    },
+    {
+      &quot;herb_zh&quot;: &quot;白芨&quot;,
+      &quot;name&quot;: &quot;Gymnoside&quot;,
+      &quot;inclusion_route&quot;: &quot;C1&quot;,
+      &quot;evidence_pmid&quot;: &quot;&quot;,
+      &quot;notes&quot;: &quot;Bletilla 苷類&quot;,
+      &quot;pubchem_cid&quot;: 11641120,
+      &quot;chembl_id&quot;: &quot;CHEMBL4853629&quot;,
+      &quot;chembl_activity_count&quot;: 2,
+      &quot;status&quot;: &quot;included&quot;
+    },
+    {
+      &quot;herb_zh&quot;: &quot;白蘞&quot;,
+      &quot;name&quot;: &quot;Gallic acid&quot;,
+      &quot;inclusion_route&quot;: &quot;C3_inherited&quot;,
+      &quot;evidence_pmid&quot;: &quot;33212373&quot;,
+      &quot;notes&quot;: &quot;母 session 已建&quot;,
+      &quot;pubchem_cid&quot;: 370,
+      &quot;chembl_id&quot;: &quot;CHEMBL288114&quot;,
+      &quot;chembl_activity_count&quot;: 632,
+      &quot;status&quot;: &quot;included&quot;
+    },
+    {
+      &quot;herb_zh&quot;: &quot;白蘞&quot;,
+      &quot;name&quot;: &quot;Sitogluside&quot;,
+      &quot;inclusion_route&quot;: &quot;C1&quot;,
+      &quot;evidence_pmid&quot;: &quot;34603597&quot;,
+      &quot;notes&quot;: &quot;網藥鑑定為美白活性成分&quot;,
+      &quot;pubchem_cid&quot;: 5742590,
+      &quot;chembl_id&quot;: &quot;CHEMBL506678&quot;,
+      &quot;chembl_activity_count&quot;: 109,
+      &quot;status&quot;: &quot;included&quot;
+    },
+    {
+      &quot;herb_zh&quot;: &quot;白蘞&quot;,
+      &quot;name&quot;: &quot;Momordin I&quot;,
+      &quot;inclusion_route&quot;: &quot;C1&quot;,
+      &quot;evidence_pmid&quot;: &quot;12168888&quot;,
+      &quot;notes&quot;: &quot;誘導 HL-60 凋亡&quot;,
+      &quot;pubchem_cid&quot;: 14162549,
+      &quot;chembl_id&quot;: &quot;CHEMBL1608255&quot;,
+      &quot;chembl_activity_count&quot;: 41,
+      &quot;status&quot;: &quot;included&quot;
+    },
+    {
+      &quot;herb_zh&quot;: &quot;白蘞&quot;,
+      &quot;name&quot;: &quot;Resveratrol&quot;,
+      &quot;inclusion_route&quot;: &quot;C1&quot;,
+      &quot;evidence_pmid&quot;: &quot;34278895&quot;,
+      &quot;notes&quot;: &quot;Ampelopsis 酚類&quot;,
+      &quot;pubchem_cid&quot;: 445154,
+      &quot;chembl_id&quot;: &quot;CHEMBL165&quot;,
+      &quot;chembl_activity_count&quot;: 2932,
+      &quot;status&quot;: &quot;included&quot;
+    },
+    {
+      &quot;herb_zh&quot;: &quot;白蘞&quot;,
+      &quot;name&quot;: &quot;Quercetin&quot;,
+      &quot;inclusion_route&quot;: &quot;C1&quot;,
+      &quot;evidence_pmid&quot;: &quot;35883719&quot;,
+      &quot;notes&quot;: &quot;抗氧化/抗醣苷酶&quot;,
+      &quot;pubchem_cid&quot;: 5280343,
+      &quot;chembl_id&quot;: &quot;CHEMBL50&quot;,
+      &quot;chembl_activity_count&quot;: 2978,
+      &quot;status&quot;: &quot;included&quot;
+    },
+    {
+      &quot;herb_zh&quot;: &quot;白茯苓&quot;,
+      &quot;name&quot;: &quot;Pachymic acid&quot;,
+      &quot;inclusion_route&quot;: &quot;C3_inherited&quot;,
+      &quot;evidence_pmid&quot;: &quot;&quot;,
+      &quot;notes&quot;: &quot;母 session 已建&quot;,
+      &quot;pubchem_cid&quot;: 5484385,
+      &quot;chembl_id&quot;: &quot;CHEMBL468034&quot;,
+      &quot;chembl_activity_count&quot;: 7,
+      &quot;status&quot;: &quot;included&quot;
+    },
+    {
+      &quot;herb_zh&quot;: &quot;白茯苓&quot;,
+      &quot;name&quot;: &quot;Dehydropachymic acid&quot;,
+      &quot;inclusion_route&quot;: &quot;C1&quot;,
+      &quot;evidence_pmid&quot;: &quot;&quot;,
+      &quot;notes&quot;: &quot;羊毛甾烷三萜&quot;,
+      &quot;pubchem_cid&quot;: 12133289,
+      &quot;chembl_id&quot;: &quot;CHEMBL226527&quot;,
+      &quot;chembl_activity_count&quot;: 5,
+      &quot;status&quot;: &quot;included&quot;
+    },
+    {
+      &quot;herb_zh&quot;: &quot;白茯苓&quot;,
+      &quot;name&quot;: &quot;Poricoic acid A&quot;,
+      &quot;inclusion_route&quot;: &quot;C1&quot;,
+      &quot;evidence_pmid&quot;: &quot;&quot;,
+      &quot;notes&quot;: &quot;三萜,腎相關文獻多&quot;,
+      &quot;pubchem_cid&quot;: 5471851,
+      &quot;chembl_id&quot;: &quot;CHEMBL461483&quot;,
+      &quot;chembl_activity_count&quot;: 79,
+      &quot;status&quot;: &quot;included&quot;
+    },
+    {
+      &quot;herb_zh&quot;: &quot;白茯苓&quot;,
+      &quot;name&quot;: &quot;Dehydrotumulosic acid&quot;,
+      &quot;inclusion_route&quot;: &quot;C1&quot;,
+      &quot;evidence_pmid&quot;: &quot;&quot;,
+      &quot;notes&quot;: &quot;三萜&quot;,
+      &quot;pubchem_cid&quot;: 15225964,
+      &quot;chembl_id&quot;: &quot;CHEMBL517584&quot;,
+      &quot;chembl_activity_count&quot;: 11,
+      &quot;status&quot;: &quot;included&quot;
+    },
+    {
+      &quot;herb_zh&quot;: &quot;白茯苓&quot;,
+      &quot;name&quot;: &quot;Ergosterol peroxide&quot;,
+      &quot;inclusion_route&quot;: &quot;C1&quot;,
+      &quot;evidence_pmid&quot;: &quot;&quot;,
+      &quot;notes&quot;: &quot;Poria 甾醇&quot;,
+      &quot;pubchem_cid&quot;: 5351516,
+      &quot;chembl_id&quot;: &quot;CHEMBL434750&quot;,
+      &quot;chembl_activity_count&quot;: 67,
+      &quot;status&quot;: &quot;included&quot;
+    },
+    {
+      &quot;herb_zh&quot;: &quot;白芷&quot;,
+      &quot;name&quot;: &quot;Phellopterin&quot;,
+      &quot;inclusion_route&quot;: &quot;C3_inherited&quot;,
+      &quot;evidence_pmid&quot;: &quot;36179418&quot;,
+      &quot;notes&quot;: &quot;母 session POC 核心&quot;,
+      &quot;pubchem_cid&quot;: 98608,
+      &quot;chembl_id&quot;: &quot;CHEMBL452751&quot;,
+      &quot;chembl_activity_count&quot;: 59,
+      &quot;status&quot;: &quot;included&quot;
+    },
+    {
+      &quot;herb_zh&quot;: &quot;白芷&quot;,
+      &quot;name&quot;: &quot;Imperatorin&quot;,
+      &quot;inclusion_route&quot;: &quot;C3_inherited&quot;,
+      &quot;evidence_pmid&quot;: &quot;&quot;,
+      &quot;notes&quot;: &quot;母 session 已建&quot;,
+      &quot;pubchem_cid&quot;: 10212,
+      &quot;chembl_id&quot;: &quot;CHEMBL453805&quot;,
+      &quot;chembl_activity_count&quot;: 160,
+      &quot;status&quot;: &quot;included&quot;
+    },
+    {
+      &quot;herb_zh&quot;: &quot;白芷&quot;,
+      &quot;name&quot;: &quot;Isoimperatorin&quot;,
+      &quot;inclusion_route&quot;: &quot;C1&quot;,
+      &quot;evidence_pmid&quot;: &quot;&quot;,
+      &quot;notes&quot;: &quot;呋喃香豆素&quot;,
+      &quot;pubchem_cid&quot;: 68081,
+      &quot;chembl_id&quot;: &quot;CHEMBL448060&quot;,
+      &quot;chembl_activity_count&quot;: 53,
+      &quot;status&quot;: &quot;included&quot;
+    },
+    {
+      &quot;herb_zh&quot;: &quot;白芷&quot;,
+      &quot;name&quot;: &quot;Byakangelicin&quot;,
+      &quot;inclusion_route&quot;: &quot;C1&quot;,
+      &quot;evidence_pmid&quot;: &quot;&quot;,
+      &quot;notes&quot;: &quot;白芷特徵香豆素&quot;,
+      &quot;pubchem_cid&quot;: 10211,
+      &quot;chembl_id&quot;: &quot;CHEMBL508648&quot;,
+      &quot;chembl_activity_count&quot;: 17,
+      &quot;status&quot;: &quot;included&quot;
+    },
+    {
+      &quot;herb_zh&quot;: &quot;白芷&quot;,
+      &quot;name&quot;: &quot;Oxypeucedanin&quot;,
+      &quot;inclusion_route&quot;: &quot;C1&quot;,
+      &quot;evidence_pmid&quot;: &quot;&quot;,
+      &quot;notes&quot;: &quot;呋喃香豆素&quot;,
+      &quot;pubchem_cid&quot;: 33306,
+      &quot;chembl_id&quot;: &quot;CHEMBL510120&quot;,
+      &quot;chembl_activity_count&quot;: 17,
+      &quot;status&quot;: &quot;included&quot;
+    },
+    {
+      &quot;herb_zh&quot;: &quot;白芷&quot;,
+      &quot;name&quot;: &quot;Xanthotoxin&quot;,
+      &quot;inclusion_route&quot;: &quot;C1&quot;,
+      &quot;evidence_pmid&quot;: &quot;&quot;,
+      &quot;notes&quot;: &quot;= methoxsalen,已知光化療藥&quot;,
+      &quot;pubchem_cid&quot;: 4114,
+      &quot;chembl_id&quot;: &quot;CHEMBL416&quot;,
+      &quot;chembl_activity_count&quot;: 967,
+      &quot;status&quot;: &quot;included&quot;
+    },
+    {
+      &quot;herb_zh&quot;: &quot;白芷&quot;,
+      &quot;name&quot;: &quot;Bergapten&quot;,
+      &quot;inclusion_route&quot;: &quot;C1&quot;,
+      &quot;evidence_pmid&quot;: &quot;&quot;,
+      &quot;notes&quot;: &quot;= 5-MOP,光敏&quot;,
+      &quot;pubchem_cid&quot;: 2355,
+      &quot;chembl_id&quot;: &quot;CHEMBL24171&quot;,
+      &quot;chembl_activity_count&quot;: 235,
+      &quot;status&quot;: &quot;included&quot;
+    },
+    {
+      &quot;herb_zh&quot;: &quot;白附子&quot;,
+      &quot;name&quot;: &quot;Cerebroside B&quot;,
+      &quot;inclusion_route&quot;: &quot;C1&quot;,
+      &quot;evidence_pmid&quot;: &quot;28394604;21190430&quot;,
+      &quot;notes&quot;: &quot;神經保護 Caspase-3/Bax-Bcl-2;BKCa 通道&quot;,
+      &quot;pubchem_cid&quot;: 11498616,
+      &quot;chembl_id&quot;: &quot;CHEMBL4212166&quot;,
+      &quot;chembl_activity_count&quot;: 3,
+      &quot;status&quot;: &quot;included&quot;
+    },
+    {
+      &quot;herb_zh&quot;: &quot;白附子&quot;,
+      &quot;name&quot;: &quot;beta-Sitosterol&quot;,
+      &quot;inclusion_route&quot;: &quot;C1&quot;,
+      &quot;evidence_pmid&quot;: &quot;11783581&quot;,
+      &quot;notes&quot;: &quot;2001 成分研究&quot;,
+      &quot;pubchem_cid&quot;: 222284,
+      &quot;chembl_id&quot;: &quot;CHEMBL221542&quot;,
+      &quot;chembl_activity_count&quot;: 335,
+      &quot;status&quot;: &quot;included&quot;
+    },
+    {
+      &quot;herb_zh&quot;: &quot;白附子&quot;,
+      &quot;name&quot;: &quot;Typhonium giganteum lectin&quot;,
+      &quot;inclusion_route&quot;: &quot;not_single_entity&quot;,
+      &quot;evidence_pmid&quot;: &quot;28880234;26617695&quot;,
+      &quot;notes&quot;: &quot;促發炎凝集素,非小分子&quot;,
+      &quot;pubchem_cid&quot;: null,
+      &quot;chembl_id&quot;: null,
+      &quot;chembl_activity_count&quot;: null,
+      &quot;status&quot;: &quot;not_single_entity&quot;
+    },
+    {
+      &quot;herb_zh&quot;: &quot;白附子&quot;,
+      &quot;name&quot;: &quot;Typhonium mannogalactan&quot;,
+      &quot;inclusion_route&quot;: &quot;not_single_entity&quot;,
+      &quot;evidence_pmid&quot;: &quot;40163911&quot;,
+      &quot;notes&quot;: &quot;多醣,抗發炎&quot;,
+      &quot;pubchem_cid&quot;: null,
+      &quot;chembl_id&quot;: null,
+      &quot;chembl_activity_count&quot;: null,
+      &quot;status&quot;: &quot;not_single_entity&quot;
+    },
+    {
+      &quot;herb_zh&quot;: &quot;細辛&quot;,
+      &quot;name&quot;: &quot;Asarinin&quot;,
+      &quot;inclusion_route&quot;: &quot;C1&quot;,
+      &quot;evidence_pmid&quot;: &quot;42069159;37679587;38335913&quot;,
+      &quot;notes&quot;: &quot;肝纖維化 TRa-STAT3;肺纖維化 PPARg&quot;,
+      &quot;pubchem_cid&quot;: 101612,
+      &quot;chembl_id&quot;: &quot;CHEMBL1572261&quot;,
+      &quot;chembl_activity_count&quot;: 7,
+      &quot;status&quot;: &quot;included&quot;
+    },
+    {
+      &quot;herb_zh&quot;: &quot;細辛&quot;,
+      &quot;name&quot;: &quot;Methyleugenol&quot;,
+      &quot;inclusion_route&quot;: &quot;C1&quot;,
+      &quot;evidence_pmid&quot;: &quot;34537281&quot;,
+      &quot;notes&quot;: &quot;Asarum 揮發油主成分&quot;,
+      &quot;pubchem_cid&quot;: 7127,
+      &quot;chembl_id&quot;: &quot;CHEMBL108861&quot;,
+      &quot;chembl_activity_count&quot;: 91,
+      &quot;status&quot;: &quot;included&quot;
+    },
+    {
+      &quot;herb_zh&quot;: &quot;細辛&quot;,
+      &quot;name&quot;: &quot;Safrole&quot;,
+      &quot;inclusion_route&quot;: &quot;C1&quot;,
+      &quot;evidence_pmid&quot;: &quot;34537281&quot;,
+      &quot;notes&quot;: &quot;Asarum 揮發油&quot;,
+      &quot;pubchem_cid&quot;: 5144,
+      &quot;chembl_id&quot;: &quot;CHEMBL242273&quot;,
+      &quot;chembl_activity_count&quot;: 598,
+      &quot;status&quot;: &quot;included&quot;
+    },
+    {
+      &quot;herb_zh&quot;: &quot;細辛&quot;,
+      &quot;name&quot;: &quot;Higenamine&quot;,
+      &quot;inclusion_route&quot;: &quot;C1&quot;,
+      &quot;evidence_pmid&quot;: &quot;35161335&quot;,
+      &quot;notes&quot;: &quot;Asarum 含,運動禁藥 b2 致效&quot;,
+      &quot;pubchem_cid&quot;: 114840,
+      &quot;chembl_id&quot;: &quot;CHEMBL19344&quot;,
+      &quot;chembl_activity_count&quot;: 14,
+      &quot;status&quot;: &quot;included&quot;
+    },
+    {
+      &quot;herb_zh&quot;: &quot;細辛&quot;,
+      &quot;name&quot;: &quot;beta-Eudesmol&quot;,
+      &quot;inclusion_route&quot;: &quot;C1&quot;,
+      &quot;evidence_pmid&quot;: &quot;33169364&quot;,
+      &quot;notes&quot;: &quot;Asarum 藥動學共測&quot;,
+      &quot;pubchem_cid&quot;: 91457,
+      &quot;chembl_id&quot;: &quot;CHEMBL88244&quot;,
+      &quot;chembl_activity_count&quot;: 33,
+      &quot;status&quot;: &quot;included&quot;
+    },
+    {
+      &quot;herb_zh&quot;: &quot;細辛&quot;,
+      &quot;name&quot;: &quot;Aristolochic acid I&quot;,
+      &quot;inclusion_route&quot;: &quot;C1_SAFETY&quot;,
+      &quot;evidence_pmid&quot;: &quot;38513720;35342337&quot;,
+      &quot;notes&quot;: &quot;⚠️ 毒性成分,非療效&quot;,
+      &quot;pubchem_cid&quot;: 2236,
+      &quot;chembl_id&quot;: &quot;CHEMBL93353&quot;,
+      &quot;chembl_activity_count&quot;: 122,
+      &quot;status&quot;: &quot;included&quot;
+    },
+    {
+      &quot;herb_zh&quot;: &quot;細辛&quot;,
+      &quot;name&quot;: &quot;Asarum essential oil&quot;,
+      &quot;inclusion_route&quot;: &quot;not_single_entity&quot;,
+      &quot;evidence_pmid&quot;: &quot;37284321&quot;,
+      &quot;notes&quot;: &quot;揮發油總成分&quot;,
+      &quot;pubchem_cid&quot;: null,
+      &quot;chembl_id&quot;: null,
+      &quot;chembl_activity_count&quot;: null,
+      &quot;status&quot;: &quot;not_single_entity&quot;
+    }
+  ],
+  &quot;excluded_contamination&quot;: {
+    &quot;alpha-Asarone&quot;: &quot;Acorus tatarinowii(石菖蒲)成分;本次 query 用 'asarone' 誤引入,非 Asarum 細辛核心成分&quot;,
+    &quot;beta-Asarone&quot;: &quot;同上 —— 文獻多為 Acorus 神經藥理,不可歸給細辛&quot;
+  }
+}</pre></main>
+
+</body>
+</html>

@@ -1,0 +1,52 @@
+{
+  "session_id": "20260714_taskB_herbs_moa",
+  "topic": "BHLA-18 remaining 6 herbs: full-depth MoA reconstruction (upgrade from 2026-07-08 abstract-level pass to full search->screen->export->fulltext->sota pipeline, matching the 白芷 POC depth)",
+  "topic_original": "承 2026-07-08 Task B(重建 Word §2 五味藥材分子機制),白芷已完成完整 pipeline;白朮/白芨/白蘞/白茯苓 當時只做到摘要層;白附子/細辛 當時被標記為純賦形劑未跑。2026-07-14 重新查證確認白附子/細辛皆有真實藥理文獻,故本次補做完整 pipeline 給全部 6 味藥。",
+  "date": "2026-07-14",
+  "status": "in_progress",
+  "current_batch": 0,
+  "naming_convention": "檔名格式已由原本沿用 20260708_baizhi-phellopterin-moa 的 step0-step7,統一改為與 20260714_ad-pathogenesis-batch / 20260714_ad-moa-batch 一致的 batch0-batch7 命名(2026-07-15 補記時同步更名);內容仍是獨立的六味藥文獻回顧管線(標準 /research 9 步 pipeline 子集),與該二 session 給前端 pathway-landscape human-in-the-loop 用的交付物性質不同、彼此無關,僅檔名前綴一致。",
+  "project_context": {
+    "role": "Task B 完整化(接續 2026-07-08 階段三)",
+    "ground_truth": "Mechanism of chronic inflammatory skin diseases.docx §2",
+    "parent_plan": "../PLAN_taskAB_execution.md",
+    "prior_work": {
+      "baizhi_poc": "../20260708_baizhi-phellopterin-moa/ (完整 pipeline,44%/78% recall,已完成不重跑)",
+      "remaining4_abstract_level": "../TASK_B_remaining4_moa_and_recall.md (白朮/白芨/白蘞/白茯苓,僅摘要層,75% recall,本次要升級到全文深度)",
+      "baifuzi_xixin_original_decision": "../PLAN_taskAB_execution.md 原始決定:白附子/細辛僅作賦形劑(私有配方決策 C3)不跑 session"
+    }
+  },
+  "baifuzi_xixin_reverification_2026_07_14": {
+    "verdict": "「純賦形劑無藥理活性」的說法站不住腳——兩者皆有真實已發表抗發炎機制文獻",
+    "baifuzi": {
+      "plant_identity_note": "中藥典正式標準為禹白附(Typhonium giganteum);历史上关白附(Aconitum coreanum)亦稱白附子但已非現行藥典標準品種,本次兩者皆查證",
+      "findings": "Typhonium giganteum 有一般性抗發炎/鎮痛藥理學證據(PMID 30204379),但其凝集素成分在 RAW264.7 巨噬細胞中反而透過 NF-κB 呈現促發炎效果(PMC5618208)——發炎方向並非單純;若指关白附(Aconitum coreanum),其多醣 KMPS-2E 有明確抗發炎機制(PMID 24927178,抑制 LPS 誘導 TNF-α/IL-1β/IL-6/iNOS,經 NF-κB/TLR4)。兩者皆無 AD/keratinocyte/皮膚特異性文獻。",
+      "toxicity_caveat": "無論哪個品種,毒性成分明確(Typhonium 凝集素刺激性毒性需炮製;Aconitum coreanum 含烏頭鹼類二萜生物鹼,心臟/神經毒性)——傳統低劑量使用可能是毒性考量而非藥效考量,此但書需保留在最終報告"
+    },
+    "xixin": {
+      "findings": "有真實 AD 相關文獻:細辛(Asarum sieboldii)與桔梗、肉桂複方外用萃取物顯著降低 AD 動物模型的皮膚炎評分、肥大細胞浸潤、IgE、IL-4、IL-17、TSLP(PMC11117881, Antioxidants 2024, doi 10.3390/antiox13050563)——但這是複方證據,非細辛單獨。另有 HPLC 研究鑑定細辛本身 6 個可定量抗過敏成分(Jang et al. 2020)。",
+      "toxicity_caveat": "含 safrole(已知肝毒性/致癌性,PMID 19657200)與 methyleugenol,傳統劑量上限「不過錢」(約 3g)即為此毒性考量;部分批次亦檢出馬兜鈴酸類似物(腎毒性/致癌性顧慮,PMC8662950)"
+    },
+    "decision": "兩味藥納入本次完整 pipeline,但輸出報告需明確保留「可能因毒性考量低劑量使用,非藥效導向」的但書,不可只呈現正面機制而隱藏安全性疑慮"
+  },
+  "herbs": [
+    {"herb": "白朮", "herb_pinyin": "Baizhu", "latin": "Atractylodes macrocephala", "compound_intervention": "Atractylenolide III", "prior_depth": "abstract-level (2026-07-08)", "gt_claims_source": "TASK_B doc: 抑 NO/TNF-α/IL-6/PGE2 (MAPK/NF-κB); 下調 pSTAT6/MDM2 抑 TSLP 誘導肥大細胞"},
+    {"herb": "白芨", "herb_pinyin": "Baiji", "latin": "Bletilla striata", "compound_intervention": "coelonin / militarine", "prior_depth": "abstract-level (2026-07-08)", "gt_claims_source": "TASK_B doc: coelonin 抑 LPS 誘導 IL-1β/IL-6/TNF-α; militarine 抗發炎多靶點"},
+    {"herb": "白蘞", "herb_pinyin": "Bailian", "latin": "Ampelopsis japonica", "compound_intervention": "gallic acid / catechin / Ampelopsis extract (EEAJ)", "prior_depth": "abstract-level (2026-07-08)", "gt_claims_source": "TASK_B doc: gallic acid 降 TNF-α/IL-6; EEAJ 接觸性皮膚炎降 TNF-α/IL-6/MCP-1，抑表皮增生+免疫細胞浸潤"},
+    {"herb": "白茯苓", "herb_pinyin": "Baifuling", "latin": "Poria cocos", "compound_intervention": "Pachymic acid", "prior_depth": "abstract-level (2026-07-08)", "gt_claims_source": "TASK_B doc: 抑 leukotriene B4; 降 LPS 誘導 IL-1/IL-6/TNF-α (ERK1/2, p38)"},
+    {"herb": "白附子", "herb_pinyin": "Baifuzi", "latin": "Typhonium giganteum (藥典標準) / Aconitum coreanum (歷史異名)", "compound_intervention": "待查(廣泛搜尋,無 AD 特異已知化合物)", "prior_depth": "not run — 2026-07-08 誤判為純賦形劑", "gt_claims_source": "Word §2 未列(不在原始 GT 範圍內，本次為 ➕新增探索）"},
+    {"herb": "細辛", "herb_pinyin": "Xixin", "latin": "Asarum sieboldii / heterotropoides", "compound_intervention": "待查(methyleugenol 等已知成分 + 複方 AD 證據)", "prior_depth": "not run — 2026-07-08 誤判為純賦形劑", "gt_claims_source": "Word §2 未列(不在原始 GT 範圍內，本次為 ➕新增探索）"}
+  ],
+  "pico_template": {
+    "population": "Keratinocytes, mast cells, murine AD/inflammatory skin models",
+    "intervention": "{herb}'s named active compound(s), NOT the herb name itself — per Task B's established methodology, compound-name-as-Intervention is critical for hitting molecular mechanism papers",
+    "comparison": "Vehicle / untreated control",
+    "outcome": "Molecular target + direction (inhibit/activate) + downstream pathway + cytokines affected",
+    "setting": "In-vitro + in-vivo (mouse)",
+    "timeframe": "2010-2026"
+  },
+  "layer2_database_crosscheck": {
+    "method": "ChEMBL + PubChem compound-target activity lookup per PLAN_taskAB_execution.md's '第2層資料庫交叉' — independently verify literature MoA claims against structured bioactivity data where available",
+    "status": "planned for batch6"
+  }
+}

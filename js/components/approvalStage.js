@@ -11,7 +11,7 @@ import { stageByStore } from '../config/pipelineStages.js';
 import { renderDocView, renderDocEditor } from './docEditor.js';
 import { isDocEditing } from './docStage.js';
 import { entriesFor } from './auditUI.js';
-import { renderMarkdown } from '../lib/markdown.js';
+import { renderDocMd } from '../lib/docLinks.js';
 import { advanceBtn } from './hitlStage.js';
 import { openModal, closeModal } from './modal.js';
 import { toast } from './toast.js';
@@ -180,7 +180,7 @@ function openVersionModal(pid, idx, n, store) {
   if (!v) return;
   const docs = p.docs[store] || {};
   const blocks = Object.entries(v.snapshot).map(([k, md]) =>
-    `<div class="result-block"><div class="result-block__head">${esc((docs[k] || {}).title || k)}</div><div class="result-block__body"><div class="doc md-body">${renderMarkdown(md)}</div></div></div>`).join('');
+    `<div class="result-block"><div class="result-block__head">${esc((docs[k] || {}).title || k)}</div><div class="result-block__body"><div class="doc md-body">${renderDocMd(md, undefined, store)}</div></div></div>`).join('');
   openModal({
     title: `版本 v${n} 快照`,
     size: 'lg',

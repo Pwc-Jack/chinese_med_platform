@@ -1,0 +1,643 @@
+{
+  "FLG": {
+    "symbol": "FLG",
+    "name": "filaggrin",
+    "direction": "unknown",
+    "source": "no drug — 待實驗/MR",
+    "biology_hint": "屏障結構蛋白:方向是『恢復/補充』非抑制,非傳統 agonist/antagonist"
+  },
+  "IL13": {
+    "symbol": "IL13",
+    "name": "interleukin 13",
+    "direction": "inhibit",
+    "source": "ChEMBL action_type",
+    "action_types": {
+      "INHIBITOR": 8
+    }
+  },
+  "NR3C1": {
+    "symbol": "NR3C1",
+    "name": "nuclear receptor subfamily 3 group C member 1",
+    "direction": "mixed",
+    "source": "ChEMBL action_type",
+    "action_types": {
+      "AGONIST": 65,
+      "ANTAGONIST": 5,
+      "MODULATOR": 5
+    }
+  },
+  "IL4R": {
+    "symbol": "IL4R",
+    "name": "interleukin 4 receptor",
+    "direction": "inhibit",
+    "source": "ChEMBL action_type",
+    "action_types": {
+      "ANTAGONIST": 1
+    }
+  },
+  "FKBP1A": {
+    "symbol": "FKBP1A",
+    "name": "FKBP prolyl isomerase 1A",
+    "direction": "inhibit",
+    "source": "ChEMBL action_type",
+    "action_types": {
+      "INHIBITOR": 7
+    }
+  },
+  "PDE4D": {
+    "symbol": "PDE4D",
+    "name": "phosphodiesterase 4D",
+    "direction": "inhibit",
+    "source": "ChEMBL action_type",
+    "action_types": {
+      "INHIBITOR": 1
+    }
+  },
+  "PDE4A": {
+    "symbol": "PDE4A",
+    "name": "phosphodiesterase 4A",
+    "direction": "unknown",
+    "source": "no drug — 待實驗/MR",
+    "biology_hint": "無藥可參照 → 方向待實驗/孟德爾隨機化確認"
+  },
+  "JAK1": {
+    "symbol": "JAK1",
+    "name": "Janus kinase 1",
+    "direction": "inhibit",
+    "source": "ChEMBL action_type",
+    "action_types": {
+      "INHIBITOR": 17
+    }
+  },
+  "PDE4B": {
+    "symbol": "PDE4B",
+    "name": "phosphodiesterase 4B",
+    "direction": "unknown",
+    "source": "no drug — 待實驗/MR",
+    "biology_hint": "無藥可參照 → 方向待實驗/孟德爾隨機化確認"
+  },
+  "PDE4C": {
+    "symbol": "PDE4C",
+    "name": "phosphodiesterase 4C",
+    "direction": "unknown",
+    "source": "no drug — 待實驗/MR",
+    "biology_hint": "無藥可參照 → 方向待實驗/孟德爾隨機化確認"
+  },
+  "HRH1": {
+    "symbol": "HRH1",
+    "name": "histamine receptor H1",
+    "direction": "mixed",
+    "source": "ChEMBL action_type",
+    "action_types": {
+      "ANTAGONIST": 67,
+      "AGONIST": 3,
+      "INVERSE AGONIST": 2
+    }
+  },
+  "JAK2": {
+    "symbol": "JAK2",
+    "name": "Janus kinase 2",
+    "direction": "inhibit",
+    "source": "ChEMBL action_type",
+    "action_types": {
+      "INHIBITOR": 25
+    }
+  },
+  "TYK2": {
+    "symbol": "TYK2",
+    "name": "tyrosine kinase 2",
+    "direction": "inhibit",
+    "source": "ChEMBL action_type",
+    "action_types": {
+      "INHIBITOR": 7,
+      "NEGATIVE ALLOSTERIC MODULATOR": 1
+    }
+  },
+  "JAK3": {
+    "symbol": "JAK3",
+    "name": "Janus kinase 3",
+    "direction": "inhibit",
+    "source": "ChEMBL action_type",
+    "action_types": {
+      "INHIBITOR": 13
+    }
+  },
+  "IL6R": {
+    "symbol": "IL6R",
+    "name": "interleukin 6 receptor",
+    "direction": "inhibit",
+    "source": "ChEMBL action_type",
+    "action_types": {
+      "INHIBITOR": 3,
+      "ANTAGONIST": 1
+    }
+  },
+  "IL7R": {
+    "symbol": "IL7R",
+    "name": "interleukin 7 receptor",
+    "direction": "unknown",
+    "source": "no drug — 待實驗/MR",
+    "biology_hint": "受體:AD 多為過度發炎 → 通常需 antagonize/block(待確認)"
+  },
+  "IL31RA": {
+    "symbol": "IL31RA",
+    "name": "interleukin 31 receptor A",
+    "direction": "inhibit",
+    "source": "ChEMBL action_type",
+    "action_types": {
+      "INHIBITOR": 1
+    }
+  },
+  "IL22": {
+    "symbol": "IL22",
+    "name": "interleukin 22",
+    "direction": "inhibit",
+    "source": "ChEMBL action_type",
+    "action_types": {
+      "INHIBITOR": 1
+    }
+  },
+  "CYP24A1": {
+    "symbol": "CYP24A1",
+    "name": "cytochrome P450 family 24 subfamily A member 1",
+    "direction": "unknown",
+    "source": "no drug — 待實驗/MR",
+    "biology_hint": "無藥可參照 → 方向待實驗/孟德爾隨機化確認"
+  },
+  "TNFSF4": {
+    "symbol": "TNFSF4",
+    "name": "TNF superfamily member 4",
+    "direction": "inhibit",
+    "source": "ChEMBL action_type",
+    "action_types": {
+      "INHIBITOR": 2
+    }
+  },
+  "AHR": {
+    "symbol": "AHR",
+    "name": "aryl hydrocarbon receptor",
+    "direction": "activate",
+    "source": "ChEMBL action_type",
+    "action_types": {
+      "AGONIST": 1
+    }
+  },
+  "TESPA1": {
+    "symbol": "TESPA1",
+    "name": "thymocyte expressed, positive selection associated 1",
+    "direction": "unknown",
+    "source": "no drug — 待實驗/MR",
+    "biology_hint": "無藥可參照 → 方向待實驗/孟德爾隨機化確認"
+  },
+  "DOK2": {
+    "symbol": "DOK2",
+    "name": "docking protein 2",
+    "direction": "unknown",
+    "source": "no drug — 待實驗/MR",
+    "biology_hint": "無藥可參照 → 方向待實驗/孟德爾隨機化確認"
+  },
+  "NLRP10": {
+    "symbol": "NLRP10",
+    "name": "NLR family pyrin domain containing 10",
+    "direction": "unknown",
+    "source": "no drug — 待實驗/MR",
+    "biology_hint": "無藥可參照 → 方向待實驗/孟德爾隨機化確認"
+  },
+  "PRKCQ": {
+    "symbol": "PRKCQ",
+    "name": "protein kinase C theta",
+    "direction": "unknown",
+    "source": "no drug — 待實驗/MR",
+    "biology_hint": "激酶:通常 inhibit(待確認)"
+  },
+  "SERPINB7": {
+    "symbol": "SERPINB7",
+    "name": "serpin family B member 7",
+    "direction": "unknown",
+    "source": "no drug — 待實驗/MR",
+    "biology_hint": "無藥可參照 → 方向待實驗/孟德爾隨機化確認"
+  },
+  "SATB1": {
+    "symbol": "SATB1",
+    "name": "SATB homeobox 1",
+    "direction": "unknown",
+    "source": "no drug — 待實驗/MR",
+    "biology_hint": "無藥可參照 → 方向待實驗/孟德爾隨機化確認"
+  },
+  "BACH2": {
+    "symbol": "BACH2",
+    "name": "BACH transcriptional regulator 2",
+    "direction": "unknown",
+    "source": "no drug — 待實驗/MR",
+    "biology_hint": "無藥可參照 → 方向待實驗/孟德爾隨機化確認"
+  },
+  "SLC6A2": {
+    "symbol": "SLC6A2",
+    "name": "solute carrier family 6 member 2",
+    "direction": "inhibit",
+    "source": "ChEMBL action_type",
+    "action_types": {
+      "RELEASING AGENT": 18,
+      "SUBSTRATE": 5,
+      "INHIBITOR": 42
+    }
+  },
+  "CREB5": {
+    "symbol": "CREB5",
+    "name": "cAMP responsive element binding protein 5",
+    "direction": "unknown",
+    "source": "no drug — 待實驗/MR",
+    "biology_hint": "無藥可參照 → 方向待實驗/孟德爾隨機化確認"
+  },
+  "TAGAP": {
+    "symbol": "TAGAP",
+    "name": "T cell activation RhoGTPase activating protein",
+    "direction": "unknown",
+    "source": "no drug — 待實驗/MR",
+    "biology_hint": "無藥可參照 → 方向待實驗/孟德爾隨機化確認"
+  },
+  "MMP12": {
+    "symbol": "MMP12",
+    "name": "matrix metallopeptidase 12",
+    "direction": "inhibit",
+    "source": "ChEMBL action_type",
+    "action_types": {
+      "INHIBITOR": 3
+    }
+  },
+  "FOXP1": {
+    "symbol": "FOXP1",
+    "name": "forkhead box P1",
+    "direction": "unknown",
+    "source": "no drug — 待實驗/MR",
+    "biology_hint": "無藥可參照 → 方向待實驗/孟德爾隨機化確認"
+  },
+  "PRR5L": {
+    "symbol": "PRR5L",
+    "name": "proline rich 5 like",
+    "direction": "unknown",
+    "source": "no drug — 待實驗/MR",
+    "biology_hint": "無藥可參照 → 方向待實驗/孟德爾隨機化確認"
+  },
+  "ZNF652": {
+    "symbol": "ZNF652",
+    "name": "zinc finger protein 652",
+    "direction": "unknown",
+    "source": "no drug — 待實驗/MR",
+    "biology_hint": "無藥可參照 → 方向待實驗/孟德爾隨機化確認"
+  },
+  "TRAF3": {
+    "symbol": "TRAF3",
+    "name": "TNF receptor associated factor 3",
+    "direction": "inhibit",
+    "source": "ChEMBL action_type",
+    "action_types": {
+      "INHIBITOR": 1
+    }
+  },
+  "ZNF217": {
+    "symbol": "ZNF217",
+    "name": "zinc finger protein 217",
+    "direction": "unknown",
+    "source": "no drug — 待實驗/MR",
+    "biology_hint": "無藥可參照 → 方向待實驗/孟德爾隨機化確認"
+  },
+  "IL18RAP": {
+    "symbol": "IL18RAP",
+    "name": "interleukin 18 receptor accessory protein",
+    "direction": "activate",
+    "source": "ChEMBL action_type",
+    "action_types": {
+      "AGONIST": 1
+    }
+  },
+  "BLTP1": {
+    "symbol": "BLTP1",
+    "name": "bridge-like lipid transfer protein family member 1",
+    "direction": "unknown",
+    "source": "no drug — 待實驗/MR",
+    "biology_hint": "無藥可參照 → 方向待實驗/孟德爾隨機化確認"
+  },
+  "CCDC80": {
+    "symbol": "CCDC80",
+    "name": "coiled-coil domain containing 80",
+    "direction": "unknown",
+    "source": "no drug — 待實驗/MR",
+    "biology_hint": "無藥可參照 → 方向待實驗/孟德爾隨機化確認"
+  },
+  "D2HGDH": {
+    "symbol": "D2HGDH",
+    "name": "D-2-hydroxyglutarate dehydrogenase",
+    "direction": "unknown",
+    "source": "no drug — 待實驗/MR",
+    "biology_hint": "無藥可參照 → 方向待實驗/孟德爾隨機化確認"
+  },
+  "ADO": {
+    "symbol": "ADO",
+    "name": "2-aminoethanethiol dioxygenase",
+    "direction": "unknown",
+    "source": "no drug — 待實驗/MR",
+    "biology_hint": "無藥可參照 → 方向待實驗/孟德爾隨機化確認"
+  },
+  "ETS1": {
+    "symbol": "ETS1",
+    "name": "ETS proto-oncogene 1, transcription factor",
+    "direction": "unknown",
+    "source": "no drug — 待實驗/MR",
+    "biology_hint": "無藥可參照 → 方向待實驗/孟德爾隨機化確認"
+  },
+  "IL1RL1": {
+    "symbol": "IL1RL1",
+    "name": "interleukin 1 receptor like 1",
+    "direction": "inhibit",
+    "source": "ChEMBL action_type",
+    "action_types": {
+      "INHIBITOR": 1
+    }
+  },
+  "ACOXL": {
+    "symbol": "ACOXL",
+    "name": "acyl-CoA oxidase like",
+    "direction": "unknown",
+    "source": "no drug — 待實驗/MR",
+    "biology_hint": "無藥可參照 → 方向待實驗/孟德爾隨機化確認"
+  },
+  "IL18R1": {
+    "symbol": "IL18R1",
+    "name": "interleukin 18 receptor 1",
+    "direction": "activate",
+    "source": "ChEMBL action_type",
+    "action_types": {
+      "AGONIST": 1
+    }
+  },
+  "INPP5D": {
+    "symbol": "INPP5D",
+    "name": "inositol polyphosphate-5-phosphatase D",
+    "direction": "activate",
+    "source": "ChEMBL action_type",
+    "action_types": {
+      "ACTIVATOR": 1
+    }
+  },
+  "BHLHE40": {
+    "symbol": "BHLHE40",
+    "name": "basic helix-loop-helix family member e40",
+    "direction": "unknown",
+    "source": "no drug — 待實驗/MR",
+    "biology_hint": "無藥可參照 → 方向待實驗/孟德爾隨機化確認"
+  },
+  "NFILZ": {
+    "symbol": "NFILZ",
+    "name": "NFIL3 like basic leucine zipper",
+    "direction": "unknown",
+    "source": "no drug — 待實驗/MR",
+    "biology_hint": "無藥可參照 → 方向待實驗/孟德爾隨機化確認"
+  },
+  "AGO2": {
+    "symbol": "AGO2",
+    "name": "argonaute RISC catalytic component 2",
+    "direction": "unknown",
+    "source": "no drug — 待實驗/MR",
+    "biology_hint": "無藥可參照 → 方向待實驗/孟德爾隨機化確認"
+  },
+  "IL2RA": {
+    "symbol": "IL2RA",
+    "name": "interleukin 2 receptor subunit alpha",
+    "direction": "inhibit",
+    "source": "ChEMBL action_type",
+    "action_types": {
+      "ANTAGONIST": 1,
+      "BINDING AGENT": 3
+    }
+  },
+  "CSF2RB": {
+    "symbol": "CSF2RB",
+    "name": "colony stimulating factor 2 receptor subunit beta",
+    "direction": "activate",
+    "source": "ChEMBL action_type",
+    "action_types": {
+      "AGONIST": 1
+    }
+  },
+  "GLB1": {
+    "symbol": "GLB1",
+    "name": "galactosidase beta 1",
+    "direction": "unknown",
+    "source": "no drug — 待實驗/MR",
+    "biology_hint": "無藥可參照 → 方向待實驗/孟德爾隨機化確認"
+  },
+  "TNFRSF4": {
+    "symbol": "TNFRSF4",
+    "name": "TNF receptor superfamily member 4",
+    "direction": "mixed",
+    "source": "ChEMBL action_type",
+    "action_types": {
+      "AGONIST": 3,
+      "ANTAGONIST": 2
+    }
+  },
+  "TNFSF18": {
+    "symbol": "TNFSF18",
+    "name": "TNF superfamily member 18",
+    "direction": "unknown",
+    "source": "no drug — 待實驗/MR",
+    "biology_hint": "無藥可參照 → 方向待實驗/孟德爾隨機化確認"
+  },
+  "CD200R1": {
+    "symbol": "CD200R1",
+    "name": "CD200 receptor 1",
+    "direction": "unknown",
+    "source": "no drug — 待實驗/MR",
+    "biology_hint": "受體:AD 多為過度發炎 → 通常需 antagonize/block(待確認)"
+  },
+  "FOSL2": {
+    "symbol": "FOSL2",
+    "name": "FOS like 2, AP-1 transcription factor subunit",
+    "direction": "unknown",
+    "source": "no drug — 待實驗/MR",
+    "biology_hint": "無藥可參照 → 方向待實驗/孟德爾隨機化確認"
+  },
+  "ARRDC1": {
+    "symbol": "ARRDC1",
+    "name": "arrestin domain containing 1",
+    "direction": "unknown",
+    "source": "no drug — 待實驗/MR",
+    "biology_hint": "無藥可參照 → 方向待實驗/孟德爾隨機化確認"
+  },
+  "PLXNC1": {
+    "symbol": "PLXNC1",
+    "name": "plexin C1",
+    "direction": "unknown",
+    "source": "no drug — 待實驗/MR",
+    "biology_hint": "無藥可參照 → 方向待實驗/孟德爾隨機化確認"
+  },
+  "KDELR2": {
+    "symbol": "KDELR2",
+    "name": "KDEL endoplasmic reticulum protein retention receptor 2",
+    "direction": "unknown",
+    "source": "no drug — 待實驗/MR",
+    "biology_hint": "受體:AD 多為過度發炎 → 通常需 antagonize/block(待確認)"
+  },
+  "TNFRSF6B": {
+    "symbol": "TNFRSF6B",
+    "name": "TNF receptor superfamily member 6b",
+    "direction": "unknown",
+    "source": "no drug — 待實驗/MR",
+    "biology_hint": "受體:AD 多為過度發炎 → 通常需 antagonize/block(待確認)"
+  },
+  "SLC7A10": {
+    "symbol": "SLC7A10",
+    "name": "solute carrier family 7 member 10",
+    "direction": "unknown",
+    "source": "no drug — 待實驗/MR",
+    "biology_hint": "無藥可參照 → 方向待實驗/孟德爾隨機化確認"
+  },
+  "RXRA": {
+    "symbol": "RXRA",
+    "name": "retinoid X receptor alpha",
+    "direction": "inhibit",
+    "source": "ChEMBL action_type",
+    "action_types": {
+      "MODULATOR": 1,
+      "ANTAGONIST": 1
+    }
+  },
+  "RUNX3": {
+    "symbol": "RUNX3",
+    "name": "RUNX family transcription factor 3",
+    "direction": "unknown",
+    "source": "no drug — 待實驗/MR",
+    "biology_hint": "無藥可參照 → 方向待實驗/孟德爾隨機化確認"
+  },
+  "AFF1": {
+    "symbol": "AFF1",
+    "name": "ALF transcription elongation factor 1",
+    "direction": "unknown",
+    "source": "no drug — 待實驗/MR",
+    "biology_hint": "無藥可參照 → 方向待實驗/孟德爾隨機化確認"
+  },
+  "RXRB": {
+    "symbol": "RXRB",
+    "name": "retinoid X receptor beta",
+    "direction": "unknown",
+    "source": "no drug — 待實驗/MR",
+    "biology_hint": "受體:AD 多為過度發炎 → 通常需 antagonize/block(待確認)"
+  },
+  "RARA": {
+    "symbol": "RARA",
+    "name": "retinoic acid receptor alpha",
+    "direction": "activate",
+    "source": "ChEMBL action_type",
+    "action_types": {
+      "AGONIST": 2
+    }
+  },
+  "RARG": {
+    "symbol": "RARG",
+    "name": "retinoic acid receptor gamma",
+    "direction": "activate",
+    "source": "ChEMBL action_type",
+    "action_types": {
+      "AGONIST": 2
+    }
+  },
+  "RXRG": {
+    "symbol": "RXRG",
+    "name": "retinoid X receptor gamma",
+    "direction": "unknown",
+    "source": "no drug — 待實驗/MR",
+    "biology_hint": "受體:AD 多為過度發炎 → 通常需 antagonize/block(待確認)"
+  },
+  "RARB": {
+    "symbol": "RARB",
+    "name": "retinoic acid receptor beta",
+    "direction": "activate",
+    "source": "ChEMBL action_type",
+    "action_types": {
+      "AGONIST": 1
+    }
+  },
+  "ACTL9": {
+    "symbol": "ACTL9",
+    "name": "actin like 9",
+    "direction": "unknown",
+    "source": "no drug — 待實驗/MR",
+    "biology_hint": "無藥可參照 → 方向待實驗/孟德爾隨機化確認"
+  },
+  "HRNR": {
+    "symbol": "HRNR",
+    "name": "hornerin",
+    "direction": "unknown",
+    "source": "no drug — 待實驗/MR",
+    "biology_hint": "無藥可參照 → 方向待實驗/孟德爾隨機化確認"
+  },
+  "CHRM3": {
+    "symbol": "CHRM3",
+    "name": "cholinergic receptor muscarinic 3",
+    "direction": "mixed",
+    "source": "ChEMBL action_type",
+    "action_types": {
+      "ANTAGONIST": 37,
+      "AGONIST": 7,
+      "PARTIAL AGONIST": 1
+    }
+  },
+  "DSC1": {
+    "symbol": "DSC1",
+    "name": "desmocollin 1",
+    "direction": "unknown",
+    "source": "no drug — 待實驗/MR",
+    "biology_hint": "無藥可參照 → 方向待實驗/孟德爾隨機化確認"
+  },
+  "TNFRSF11A": {
+    "symbol": "TNFRSF11A",
+    "name": "TNF receptor superfamily member 11a",
+    "direction": "unknown",
+    "source": "no drug — 待實驗/MR",
+    "biology_hint": "受體:AD 多為過度發炎 → 通常需 antagonize/block(待確認)"
+  },
+  "PPIA": {
+    "symbol": "PPIA",
+    "name": "peptidylprolyl isomerase A",
+    "direction": "inhibit",
+    "source": "ChEMBL action_type",
+    "action_types": {
+      "MODULATOR": 1,
+      "INHIBITOR": 2
+    }
+  },
+  "PDCD1": {
+    "symbol": "PDCD1",
+    "name": "programmed cell death 1",
+    "direction": "inhibit",
+    "source": "ChEMBL action_type",
+    "action_types": {
+      "INHIBITOR": 17,
+      "ANTAGONIST": 9
+    }
+  },
+  "CARD11": {
+    "symbol": "CARD11",
+    "name": "caspase recruitment domain family member 11",
+    "direction": "unknown",
+    "source": "no drug — 待實驗/MR",
+    "biology_hint": "無藥可參照 → 方向待實驗/孟德爾隨機化確認"
+  },
+  "TACR1": {
+    "symbol": "TACR1",
+    "name": "tachykinin receptor 1",
+    "direction": "inhibit",
+    "source": "ChEMBL action_type",
+    "action_types": {
+      "ANTAGONIST": 16
+    }
+  },
+  "AHI1": {
+    "symbol": "AHI1",
+    "name": "Abelson helper integration site 1",
+    "direction": "unknown",
+    "source": "no drug — 待實驗/MR",
+    "biology_hint": "無藥可參照 → 方向待實驗/孟德爾隨機化確認"
+  }
+}

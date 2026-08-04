@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BernaEtAl2020.md</title>
+<style>:root{--brand:#d04a02;--bg:#f5f4f2;--surface:#fff;--surface-2:#faf9f8;--border:#e8e6e3;
+  --border-strong:#d1cecb;--neutral-bg:#f0efed;--text:#2d2d2d;--text-2:#545454;--text-3:#8c8c8c;
+  --mono:"SF Mono","JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);line-height:1.6;
+  font-family:"Inter","PingFang TC","Microsoft JhengHei","Noto Sans TC",system-ui,sans-serif}
+header{background:var(--surface);border-bottom:1px solid var(--border);padding:14px 24px;
+  display:flex;align-items:center;gap:16px;flex-wrap:wrap;position:sticky;top:0;z-index:5}
+.tag{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--text-3)}
+h1.fname{margin:2px 0 0;font-size:17px;font-weight:650;word-break:break-all}
+.path{font-size:12px;color:var(--text-3);word-break:break-all;margin-top:3px}
+.spacer{margin-left:auto}
+a.btn,button.btn{display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:7px;
+  background:var(--brand);color:#fff;text-decoration:none;font-size:13px;font-weight:550;
+  white-space:nowrap;border:none;cursor:pointer;font-family:inherit}
+.seg{display:flex;border:1px solid var(--border-strong);border-radius:7px;overflow:hidden}
+.seg button{background:var(--surface);color:var(--text-2);border:none;padding:7px 14px;
+  font-size:13px;font-family:inherit;cursor:pointer}
+.seg button+button{border-left:1px solid var(--border)}
+.seg button.on{background:var(--brand);color:#fff}
+main{padding:28px 24px 64px;max-width:960px;margin:0 auto}
+.note{background:#fdf2e0;border:1px solid #f3d9a8;color:#8a5a00;border-radius:8px;
+  padding:11px 15px;font-size:13px;margin-bottom:18px}
+
+/* 原始碼檢視 */
+pre.raw{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:20px;
+  overflow-x:auto;font-size:12.5px;line-height:1.65;white-space:pre-wrap;word-break:break-word;
+  font-family:var(--mono)}
+
+/* 閱讀檢視（比照 app 的 .md-body） */
+.md-body{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:32px 36px}
+.md-body>:first-child{margin-top:0}
+.md-body h1{font-size:23px;margin:22px 0 10px}
+.md-body h2{font-size:18px;margin:22px 0 8px;padding-bottom:6px;border-bottom:1px solid var(--border)}
+.md-body h3{font-size:15.5px;margin:18px 0 6px}
+.md-body h4,.md-body h5,.md-body h6{font-size:14px;margin:14px 0 4px}
+.md-body p{margin:0 0 11px;color:var(--text-2)}
+.md-body ul,.md-body ol{margin:8px 0 12px;padding-left:24px;color:var(--text-2)}
+.md-body li{margin:4px 0}
+.md-body blockquote{border-left:3px solid var(--border-strong);margin:12px 0;padding:8px 16px;
+  color:var(--text-3);background:var(--surface-2);border-radius:0 8px 8px 0}
+.md-body hr{border:none;border-top:1px solid var(--border);margin:22px 0}
+.md-body a{color:var(--brand);text-decoration:underline}
+.md-body code{font-family:var(--mono);font-size:.88em;background:var(--neutral-bg);
+  padding:1px 5px;border-radius:4px}
+.md-body pre.code-block{background:#0f1729;color:#e6edf7;padding:14px 16px;border-radius:8px;
+  overflow:auto;font-family:var(--mono);font-size:12px;margin:12px 0;line-height:1.6}
+.md-body pre.code-block code{background:none;padding:0;color:inherit}
+.md-body .table-wrap{overflow-x:auto;margin:12px 0}
+.md-body table.tbl{width:100%;border-collapse:collapse;font-size:13px}
+.md-body table.tbl th,.md-body table.tbl td{border:1px solid var(--border);padding:7px 11px;
+  text-align:left;vertical-align:top}
+.md-body table.tbl th{background:var(--surface-2);font-weight:600;white-space:nowrap}
+.md-body table.tbl tr:nth-child(even) td{background:#fcfcfb}
+
+/* 兩種檢視切換 */
+body:not(.raw-mode) #raw{display:none}
+body.raw-mode #read{display:none}
+
+ul.files{list-style:none;padding:0;margin:0;background:var(--surface);
+  border:1px solid var(--border);border-radius:10px;overflow:hidden}
+ul.files li{border-bottom:1px solid var(--border)}
+ul.files li:last-child{border-bottom:none}
+ul.files a{display:flex;gap:12px;padding:11px 18px;text-decoration:none;color:var(--text);font-size:13.5px}
+ul.files a:hover{background:var(--bg)}
+ul.files .sz{margin-left:auto;color:var(--text-3);font-size:12px}</style>
+</head>
+<body>
+<header><div>
+      <div class="tag">來源檔案 · 6.9 KB</div>
+      <h1 class="fname">BernaEtAl2020.md</h1>
+      <div class="path">Research/20260709_chinese_medicine_demo/20260714_ad-pathogenesis-batch/batch6_full_text</div>
+    </div><div class="spacer"></div><div class="seg">
+      <button id="t-read" class="on" type="button">閱讀</button>
+      <button id="t-raw" type="button">原始碼</button>
+    </div><a class="btn" href="BernaEtAl2020.md" download>下載原始檔</a></header>
+<main>
+<div id="read" class="md-body"><hr><p>citation_key: "BernaEtAl2020"<br>title: "Thymic Stromal Lymphopoietin and IL7R Variants are Associated with Persistent Atopic Dermatitis"<br>authors: "Berna R, Mitra N, Lou C, Wan J, Hoffstad O, Wubbenhorst B, Nathanson KL, Margolis DJ"<br>year: 2020<br>doi: "10.1016/j.jid.2020.05.119"<br>source: "PubMed Central NIHPA Author Manuscript (PMC7855148); Journal of Investigative Dermatology"<br>access_level: "full-text-html"<br>retrieved_date: "2026-07-14"</p><hr><h1>Thymic Stromal Lymphopoietin and IL7R Variants are Associated with Persistent Atopic Dermatitis</h1><blockquote>Note on this note: this file is a structured research summary (not a verbatim reproduction) of the publicly-available NIH Public Access (NIHPA) author manuscript hosted on PubMed Central, organized to preserve the paper's key findings, statistics, and gene variants for downstream synthesis. This is a short "Letter to the Editor"-format research report rather than a full IMRaD article. Consult the original article (DOI above) via institutional access for exact wording of the published version.</blockquote><h2>Abstract / Summary</h2><p>This letter reports a next-generation sequencing (NGS) study of the full <em>TSLP</em> and <em>IL7R</em> genes in a large longitudinal cohort (Pediatric Eczema Elective Registry, PEER) of white and African American children with atopic dermatitis (AD), aiming to identify variants associated with AD <strong>persistence</strong> (rather than just presence/absence). Prior work had linked TSLP — a cytokine promoting Th2 differentiation, acting via a heterodimeric IL-7Rα/TSLPR receptor — to AD via the tag SNP rs1898671, but had not fully sequenced the genes. This study identifies new TSLP variants (rs10073816, rs61423440, rs60340825) and one IL7R variant (rs11567725) significantly associated with AD persistence.</p><h2>Background</h2><p>AD is a common inflammatory skin disease presenting as itchy, red patches early in life. TSLP promotes Th2 differentiation and signals through a receptor complex of IL-7Rα (encoded by <em>IL7R</em>) and TSLPR (encoded by <em>CRLF2</em>). Prior studies of TSLP/IL7R and AD were limited to tagging SNPs rather than full gene sequencing. This study fully sequenced <em>TSLP</em> and <em>IL7R</em> in PEER, a longitudinal cohort of children with mild-to-moderate AD whose disease control was self-reported every 6 months for up to 10 years; "persistent" disease was defined as not reporting complete disease control and not using prescription cream over the prior 6 months.</p><h2>Methods (summary)</h2><p>NGS of <em>TSLP</em> and <em>IL7R</em> was performed on 739 PEER individuals (703 analyzed as self-identified white [n=379] or African American [n=324]). Associations between individual SNPs and the longitudinal persistence outcome were evaluated using generalized estimating equations, with multiple-testing correction. The study was IRB-approved (University of Pennsylvania) with written informed consent from all enrolled children/guardians. Full statistical methods were detailed in the paper's supplement (not included in this summary).</p><h2>Results</h2><p>161 distinct SNPs were identified in <em>TSLP</em> (30 with MAF≥1%); 428 distinct SNPs in <em>IL7R</em> (144 with MAF≥1%).</p><p><strong>TSLP variants associated with persistence (full cohort, after multiple-testing correction):</strong></p><ul><li>rs10073816 (TSLP:g.110413489G&gt;A) — p=0.001; MAF=50.1%; associated with a ~1.4-fold increase in AD persistence.</li><li>rs61423440 (TSLP:g.110408482G&gt;C) — p=0.001; MAF&lt;5%; associated with a ~4-fold increase in AD persistence.</li><li>rs60340825 (TSLP:g.110408483T&gt;A) — p=0.001; MAF&lt;5%; associated with a ~4-fold increase in AD persistence.</li></ul><p><strong>IL7R variant associated with persistence:</strong></p><ul><li>rs11567725 (IL7R:g.35865962A&gt;G) — p=0.0003 (full cohort); MAF~1%; associated with increased AD persistence.</li></ul><p>rs10073816 was not in strong LD (R²&gt;0.6) with other common TSLP SNPs, except rs2289277 (R²=0.61, itself not associated with persistence). GTEx eQTL data showed rs10073816 negatively associated with <em>TSLP</em> mRNA expression in sun-exposed skin, non-sun-exposed skin, and cultured fibroblasts (p=8.6×10⁻³⁹, 1.1×10⁻³⁵, 5.3×10⁻¹⁸ respectively). The rs10073816–persistence association strengthened when controlling for rs11567725, in both the full cohort (OR=0.646, 95% CI 0.525–0.796, p=3.961×10⁻⁵) and the African American subgroup (OR=0.609, 95% CI 0.409–0.908, p=0.0148) — suggesting an <em>IL7R</em>-<em>TSLP</em> interaction effect. The rs10073816 association was observed only in the full (combined) cohort, likely reflecting greater statistical power than either race-stratified subgroup alone.</p><h2>Discussion</h2><p>The identified variants (rs10073816, rs61423440, rs60340825) had not, to the authors' knowledge, been previously reported in AD association studies, despite prior TSLP analyses (Gao et al. 2012; Lou et al. 2019; Margolis et al. 2014a; Ziegler 2012) — the authors attribute this to their use of full-gene NGS rather than tag-SNP genotyping. All identified TSLP variants are non-coding, suggesting an effect on transcript quantity rather than protein structure. Since TSLP is transcribed into a pro-inflammatory long isoform and an anti-inflammatory short isoform, and rs10073816 is associated with <em>decreased</em> overall TSLP mRNA yet <em>increased</em> AD persistence, the authors reason this variant likely specifically reduces the anti-inflammatory short isoform, and — because it is not in strong LD with other AD-associated variants — its effect may be causal rather than merely correlative.</p><p>For <em>IL7R</em>, only one common variant (rs11567725) was associated with persistence, suggesting further <em>IL7R</em> sequencing is unlikely to reveal additional clinically-relevant common variants, though the existing association supports IL-7Rα as a plausible therapeutic target.</p><p><strong>Limitations:</strong> SNPs with MAF&lt;1% were excluded from analysis due to limited statistical power despite the relatively large sample (&gt;700 individuals); these rare variants may still be relevant to genetically distinct AD subtypes but were outside this study's primary goal of identifying clinically-actionable (i.e., sufficiently common) variants.</p><p><strong>Conclusion:</strong> NGS of <em>TSLP</em> and <em>IL7R</em> identified three TSLP variants (rs10073816, rs61423440, rs60340825) and one IL7R variant (rs11567725) associated with AD persistence. rs10073816 is common, associated with reduced TSLP mRNA production, and appears to have an independent (non-LD-mediated) effect; its association with persistence was strengthened after controlling for the IL7R variant, suggesting IL7R may modulate the effect of TSLP variants. The authors argue this supports further investigation of the TSLP pathway, therapeutics targeting TSLP/IL7R, and inclusion of TSLP in AD genetic risk models.</p><h2>Funding / Data availability</h2><p>Funded by NIAMS (R01-AR060962, R01-AR070873, PI: David Margolis); PEER cohort funded by Valeant Pharmaceuticals. Datasets deposited at Mendeley, DOI: 10.17632/sgnkksb36x.1. David Margolis discloses consulting relationships with Pfizer, Leo, and Sanofi (AD-related) and an advisory-board role with the National Eczema Association; Joy Wan discloses unrelated Pfizer research funding.</p></div>
+<pre id="raw" class="raw">---
+citation_key: &quot;BernaEtAl2020&quot;
+title: &quot;Thymic Stromal Lymphopoietin and IL7R Variants are Associated with Persistent Atopic Dermatitis&quot;
+authors: &quot;Berna R, Mitra N, Lou C, Wan J, Hoffstad O, Wubbenhorst B, Nathanson KL, Margolis DJ&quot;
+year: 2020
+doi: &quot;10.1016/j.jid.2020.05.119&quot;
+source: &quot;PubMed Central NIHPA Author Manuscript (PMC7855148); Journal of Investigative Dermatology&quot;
+access_level: &quot;full-text-html&quot;
+retrieved_date: &quot;2026-07-14&quot;
+---
+
+# Thymic Stromal Lymphopoietin and IL7R Variants are Associated with Persistent Atopic Dermatitis
+
+&gt; Note on this note: this file is a structured research summary (not a verbatim reproduction) of the publicly-available NIH Public Access (NIHPA) author manuscript hosted on PubMed Central, organized to preserve the paper's key findings, statistics, and gene variants for downstream synthesis. This is a short &quot;Letter to the Editor&quot;-format research report rather than a full IMRaD article. Consult the original article (DOI above) via institutional access for exact wording of the published version.
+
+## Abstract / Summary
+
+This letter reports a next-generation sequencing (NGS) study of the full *TSLP* and *IL7R* genes in a large longitudinal cohort (Pediatric Eczema Elective Registry, PEER) of white and African American children with atopic dermatitis (AD), aiming to identify variants associated with AD **persistence** (rather than just presence/absence). Prior work had linked TSLP — a cytokine promoting Th2 differentiation, acting via a heterodimeric IL-7Rα/TSLPR receptor — to AD via the tag SNP rs1898671, but had not fully sequenced the genes. This study identifies new TSLP variants (rs10073816, rs61423440, rs60340825) and one IL7R variant (rs11567725) significantly associated with AD persistence.
+
+## Background
+
+AD is a common inflammatory skin disease presenting as itchy, red patches early in life. TSLP promotes Th2 differentiation and signals through a receptor complex of IL-7Rα (encoded by *IL7R*) and TSLPR (encoded by *CRLF2*). Prior studies of TSLP/IL7R and AD were limited to tagging SNPs rather than full gene sequencing. This study fully sequenced *TSLP* and *IL7R* in PEER, a longitudinal cohort of children with mild-to-moderate AD whose disease control was self-reported every 6 months for up to 10 years; &quot;persistent&quot; disease was defined as not reporting complete disease control and not using prescription cream over the prior 6 months.
+
+## Methods (summary)
+
+NGS of *TSLP* and *IL7R* was performed on 739 PEER individuals (703 analyzed as self-identified white [n=379] or African American [n=324]). Associations between individual SNPs and the longitudinal persistence outcome were evaluated using generalized estimating equations, with multiple-testing correction. The study was IRB-approved (University of Pennsylvania) with written informed consent from all enrolled children/guardians. Full statistical methods were detailed in the paper's supplement (not included in this summary).
+
+## Results
+
+161 distinct SNPs were identified in *TSLP* (30 with MAF≥1%); 428 distinct SNPs in *IL7R* (144 with MAF≥1%).
+
+**TSLP variants associated with persistence (full cohort, after multiple-testing correction):**
+- rs10073816 (TSLP:g.110413489G&gt;A) — p=0.001; MAF=50.1%; associated with a ~1.4-fold increase in AD persistence.
+- rs61423440 (TSLP:g.110408482G&gt;C) — p=0.001; MAF&lt;5%; associated with a ~4-fold increase in AD persistence.
+- rs60340825 (TSLP:g.110408483T&gt;A) — p=0.001; MAF&lt;5%; associated with a ~4-fold increase in AD persistence.
+
+**IL7R variant associated with persistence:**
+- rs11567725 (IL7R:g.35865962A&gt;G) — p=0.0003 (full cohort); MAF~1%; associated with increased AD persistence.
+
+rs10073816 was not in strong LD (R²&gt;0.6) with other common TSLP SNPs, except rs2289277 (R²=0.61, itself not associated with persistence). GTEx eQTL data showed rs10073816 negatively associated with *TSLP* mRNA expression in sun-exposed skin, non-sun-exposed skin, and cultured fibroblasts (p=8.6×10⁻³⁹, 1.1×10⁻³⁵, 5.3×10⁻¹⁸ respectively). The rs10073816–persistence association strengthened when controlling for rs11567725, in both the full cohort (OR=0.646, 95% CI 0.525–0.796, p=3.961×10⁻⁵) and the African American subgroup (OR=0.609, 95% CI 0.409–0.908, p=0.0148) — suggesting an *IL7R*-*TSLP* interaction effect. The rs10073816 association was observed only in the full (combined) cohort, likely reflecting greater statistical power than either race-stratified subgroup alone.
+
+## Discussion
+
+The identified variants (rs10073816, rs61423440, rs60340825) had not, to the authors' knowledge, been previously reported in AD association studies, despite prior TSLP analyses (Gao et al. 2012; Lou et al. 2019; Margolis et al. 2014a; Ziegler 2012) — the authors attribute this to their use of full-gene NGS rather than tag-SNP genotyping. All identified TSLP variants are non-coding, suggesting an effect on transcript quantity rather than protein structure. Since TSLP is transcribed into a pro-inflammatory long isoform and an anti-inflammatory short isoform, and rs10073816 is associated with *decreased* overall TSLP mRNA yet *increased* AD persistence, the authors reason this variant likely specifically reduces the anti-inflammatory short isoform, and — because it is not in strong LD with other AD-associated variants — its effect may be causal rather than merely correlative.
+
+For *IL7R*, only one common variant (rs11567725) was associated with persistence, suggesting further *IL7R* sequencing is unlikely to reveal additional clinically-relevant common variants, though the existing association supports IL-7Rα as a plausible therapeutic target.
+
+**Limitations:** SNPs with MAF&lt;1% were excluded from analysis due to limited statistical power despite the relatively large sample (&gt;700 individuals); these rare variants may still be relevant to genetically distinct AD subtypes but were outside this study's primary goal of identifying clinically-actionable (i.e., sufficiently common) variants.
+
+**Conclusion:** NGS of *TSLP* and *IL7R* identified three TSLP variants (rs10073816, rs61423440, rs60340825) and one IL7R variant (rs11567725) associated with AD persistence. rs10073816 is common, associated with reduced TSLP mRNA production, and appears to have an independent (non-LD-mediated) effect; its association with persistence was strengthened after controlling for the IL7R variant, suggesting IL7R may modulate the effect of TSLP variants. The authors argue this supports further investigation of the TSLP pathway, therapeutics targeting TSLP/IL7R, and inclusion of TSLP in AD genetic risk models.
+
+## Funding / Data availability
+Funded by NIAMS (R01-AR060962, R01-AR070873, PI: David Margolis); PEER cohort funded by Valeant Pharmaceuticals. Datasets deposited at Mendeley, DOI: 10.17632/sgnkksb36x.1. David Margolis discloses consulting relationships with Pfizer, Leo, and Sanofi (AD-related) and an advisory-board role with the National Eczema Association; Joy Wan discloses unrelated Pfizer research funding.
+</pre></main>
+<script>(function(){
+  var b=document.body, r=document.getElementById('t-raw'), d=document.getElementById('t-read');
+  if(!r||!d) return;
+  function set(raw){ b.classList.toggle('raw-mode',raw); r.classList.toggle('on',raw); d.classList.toggle('on',!raw); }
+  r.onclick=function(){set(true)}; d.onclick=function(){set(false)};
+})();</script>
+</body>
+</html>

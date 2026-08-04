@@ -1,0 +1,901 @@
+{
+  "batch": 1,
+  "run": "A",
+  "session_id": "20260714_ad-pathogenesis-batch",
+  "date": "2026-07-14",
+  "source": "Open Targets Platform GraphQL API v4",
+  "disease_id": "MONDO_0004980",
+  "disease_name": "atopic eczema",
+  "total_associated_targets": 3207,
+  "top_30": [
+    {
+      "ensembl_id": "ENSG00000143631",
+      "symbol": "FLG",
+      "name": "filaggrin",
+      "biotype": "protein_coding",
+      "overall_score": 0.8149,
+      "datatype_scores": {
+        "rna_expression": 0.039,
+        "genetic_literature": 0.7295,
+        "literature": 0.8058,
+        "genetic_association": 0.9252,
+        "animal_model": 0.4153
+      },
+      "tractability": {
+        "AB": [
+          "GO CC high conf"
+        ]
+      },
+      "rank": 1,
+      "zone": "barrier"
+    },
+    {
+      "ensembl_id": "ENSG00000169194",
+      "symbol": "IL13",
+      "name": "interleukin 13",
+      "biotype": "protein_coding",
+      "overall_score": 0.728,
+      "datatype_scores": {
+        "literature": 0.407,
+        "genetic_association": 0.8672,
+        "clinical": 0.9716
+      },
+      "tractability": {
+        "SM": [
+          "High-Quality Pocket"
+        ],
+        "AB": [
+          "Approved Drug",
+          "GO CC high conf",
+          "UniProt loc med conf",
+          "UniProt SigP or TMHMM"
+        ]
+      },
+      "rank": 2,
+      "zone": "red_sea"
+    },
+    {
+      "ensembl_id": "ENSG00000113580",
+      "symbol": "NR3C1",
+      "name": "nuclear receptor subfamily 3 group C member 1",
+      "biotype": "protein_coding",
+      "overall_score": 0.6104,
+      "datatype_scores": {
+        "literature": 0.1509,
+        "clinical": 0.9965
+      },
+      "tractability": {
+        "SM": [
+          "Approved Drug",
+          "Structure with Ligand",
+          "High-Quality Ligand",
+          "High-Quality Pocket",
+          "Druggable Family"
+        ],
+        "PR": [
+          "UniProt Ubiquitination",
+          "Database Ubiquitination",
+          "Half-life Data",
+          "Small Molecule Binder"
+        ],
+        "OC": [
+          "Advanced Clinical"
+        ]
+      },
+      "rank": 3,
+      "zone": null
+    },
+    {
+      "ensembl_id": "ENSG00000077238",
+      "symbol": "IL4R",
+      "name": "interleukin 4 receptor",
+      "biotype": "protein_coding",
+      "overall_score": 0.6101,
+      "datatype_scores": {
+        "literature": 0.219,
+        "rna_expression": 0.0325,
+        "genetic_association": 0.0563,
+        "clinical": 0.9843
+      },
+      "tractability": {
+        "AB": [
+          "Approved Drug",
+          "GO CC high conf",
+          "UniProt loc med conf",
+          "UniProt SigP or TMHMM",
+          "Human Protein Atlas loc"
+        ],
+        "PR": [
+          "Database Ubiquitination"
+        ],
+        "OC": [
+          "Advanced Clinical"
+        ]
+      },
+      "rank": 4,
+      "zone": "red_sea"
+    },
+    {
+      "ensembl_id": "ENSG00000088832",
+      "symbol": "FKBP1A",
+      "name": "FKBP prolyl isomerase 1A",
+      "biotype": "protein_coding",
+      "overall_score": 0.6008,
+      "datatype_scores": {
+        "literature": 0.0213,
+        "clinical": 0.9872
+      },
+      "tractability": {
+        "SM": [
+          "Approved Drug",
+          "Structure with Ligand",
+          "High-Quality Ligand",
+          "High-Quality Pocket",
+          "Druggable Family"
+        ],
+        "AB": [
+          "UniProt loc med conf"
+        ],
+        "PR": [
+          "Literature",
+          "Database Ubiquitination",
+          "Half-life Data",
+          "Small Molecule Binder"
+        ]
+      },
+      "rank": 5,
+      "zone": null
+    },
+    {
+      "ensembl_id": "ENSG00000113448",
+      "symbol": "PDE4D",
+      "name": "phosphodiesterase 4D",
+      "biotype": "protein_coding",
+      "overall_score": 0.6007,
+      "datatype_scores": {
+        "literature": 0.213,
+        "clinical": 0.9775
+      },
+      "tractability": {
+        "SM": [
+          "Approved Drug",
+          "Structure with Ligand",
+          "High-Quality Ligand",
+          "High-Quality Pocket",
+          "Druggable Family"
+        ],
+        "AB": [
+          "UniProt loc high conf",
+          "GO CC high conf"
+        ],
+        "PR": [
+          "Literature",
+          "UniProt Ubiquitination",
+          "Database Ubiquitination",
+          "Half-life Data",
+          "Small Molecule Binder"
+        ]
+      },
+      "rank": 6,
+      "zone": null
+    },
+    {
+      "ensembl_id": "ENSG00000065989",
+      "symbol": "PDE4A",
+      "name": "phosphodiesterase 4A",
+      "biotype": "protein_coding",
+      "overall_score": 0.5994,
+      "datatype_scores": {
+        "literature": 0.1696,
+        "clinical": 0.9775
+      },
+      "tractability": {
+        "SM": [
+          "Approved Drug",
+          "Structure with Ligand",
+          "High-Quality Ligand",
+          "High-Quality Pocket",
+          "Druggable Family"
+        ],
+        "AB": [
+          "UniProt loc high conf",
+          "GO CC high conf",
+          "Human Protein Atlas loc"
+        ],
+        "PR": [
+          "Literature",
+          "UniProt Ubiquitination",
+          "Database Ubiquitination",
+          "Small Molecule Binder"
+        ]
+      },
+      "rank": 7,
+      "zone": null
+    },
+    {
+      "ensembl_id": "ENSG00000162434",
+      "symbol": "JAK1",
+      "name": "Janus kinase 1",
+      "biotype": "protein_coding",
+      "overall_score": 0.5985,
+      "datatype_scores": {
+        "literature": 0.2228,
+        "clinical": 0.9733
+      },
+      "tractability": {
+        "SM": [
+          "Approved Drug",
+          "Structure with Ligand",
+          "High-Quality Ligand",
+          "Druggable Family"
+        ],
+        "AB": [
+          "GO CC high conf",
+          "UniProt loc med conf"
+        ],
+        "PR": [
+          "Literature",
+          "UniProt Ubiquitination",
+          "Database Ubiquitination",
+          "Half-life Data",
+          "Small Molecule Binder"
+        ]
+      },
+      "rank": 8,
+      "zone": "red_sea"
+    },
+    {
+      "ensembl_id": "ENSG00000184588",
+      "symbol": "PDE4B",
+      "name": "phosphodiesterase 4B",
+      "biotype": "protein_coding",
+      "overall_score": 0.5978,
+      "datatype_scores": {
+        "literature": 0.1165,
+        "clinical": 0.9775
+      },
+      "tractability": {
+        "SM": [
+          "Approved Drug",
+          "Structure with Ligand",
+          "High-Quality Ligand",
+          "High-Quality Pocket",
+          "Druggable Family"
+        ],
+        "AB": [
+          "UniProt loc high conf",
+          "GO CC med conf"
+        ],
+        "PR": [
+          "Literature",
+          "Database Ubiquitination",
+          "Half-life Data",
+          "Small Molecule Binder"
+        ]
+      },
+      "rank": 9,
+      "zone": null
+    },
+    {
+      "ensembl_id": "ENSG00000105650",
+      "symbol": "PDE4C",
+      "name": "phosphodiesterase 4C",
+      "biotype": "protein_coding",
+      "overall_score": 0.5942,
+      "datatype_scores": {
+        "clinical": 0.9775
+      },
+      "tractability": {
+        "SM": [
+          "Approved Drug",
+          "High-Quality Ligand",
+          "Med-Quality Pocket",
+          "Druggable Family"
+        ],
+        "PR": [
+          "Literature",
+          "Small Molecule Binder"
+        ]
+      },
+      "rank": 10,
+      "zone": null
+    },
+    {
+      "ensembl_id": "ENSG00000196639",
+      "symbol": "HRH1",
+      "name": "histamine receptor H1",
+      "biotype": "protein_coding",
+      "overall_score": 0.5882,
+      "datatype_scores": {
+        "literature": 0.1717,
+        "clinical": 0.9589
+      },
+      "tractability": {
+        "SM": [
+          "Approved Drug",
+          "Structure with Ligand",
+          "High-Quality Ligand",
+          "Med-Quality Pocket",
+          "Druggable Family"
+        ],
+        "AB": [
+          "UniProt loc high conf",
+          "GO CC high conf",
+          "UniProt SigP or TMHMM",
+          "Human Protein Atlas loc"
+        ],
+        "PR": [
+          "Database Ubiquitination",
+          "Small Molecule Binder"
+        ]
+      },
+      "rank": 11,
+      "zone": null
+    },
+    {
+      "ensembl_id": "ENSG00000096968",
+      "symbol": "JAK2",
+      "name": "Janus kinase 2",
+      "biotype": "protein_coding",
+      "overall_score": 0.5845,
+      "datatype_scores": {
+        "literature": 0.0968,
+        "clinical": 0.9566
+      },
+      "tractability": {
+        "SM": [
+          "Approved Drug",
+          "Structure with Ligand",
+          "High-Quality Ligand",
+          "High-Quality Pocket",
+          "Druggable Family"
+        ],
+        "AB": [
+          "GO CC high conf",
+          "UniProt loc med conf"
+        ],
+        "PR": [
+          "Literature",
+          "UniProt Ubiquitination",
+          "Database Ubiquitination",
+          "Half-life Data",
+          "Small Molecule Binder"
+        ]
+      },
+      "rank": 12,
+      "zone": "red_sea"
+    },
+    {
+      "ensembl_id": "ENSG00000105397",
+      "symbol": "TYK2",
+      "name": "tyrosine kinase 2",
+      "biotype": "protein_coding",
+      "overall_score": 0.5813,
+      "datatype_scores": {
+        "literature": 0.1994,
+        "clinical": 0.9462
+      },
+      "tractability": {
+        "SM": [
+          "Approved Drug",
+          "Structure with Ligand",
+          "High-Quality Ligand",
+          "Med-Quality Pocket",
+          "Druggable Family"
+        ],
+        "AB": [
+          "GO CC high conf"
+        ],
+        "PR": [
+          "Literature",
+          "Database Ubiquitination",
+          "Half-life Data",
+          "Small Molecule Binder"
+        ]
+      },
+      "rank": 13,
+      "zone": "red_sea"
+    },
+    {
+      "ensembl_id": "ENSG00000105639",
+      "symbol": "JAK3",
+      "name": "Janus kinase 3",
+      "biotype": "protein_coding",
+      "overall_score": 0.5782,
+      "datatype_scores": {
+        "literature": 0.0891,
+        "rna_expression": 0.0219,
+        "clinical": 0.9461
+      },
+      "tractability": {
+        "SM": [
+          "Approved Drug",
+          "Structure with Ligand",
+          "High-Quality Ligand",
+          "High-Quality Pocket",
+          "Druggable Family"
+        ],
+        "AB": [
+          "GO CC high conf",
+          "UniProt loc med conf",
+          "Human Protein Atlas loc"
+        ],
+        "PR": [
+          "Literature",
+          "Database Ubiquitination",
+          "Half-life Data",
+          "Small Molecule Binder"
+        ]
+      },
+      "rank": 14,
+      "zone": null
+    },
+    {
+      "ensembl_id": "ENSG00000160712",
+      "symbol": "IL6R",
+      "name": "interleukin 6 receptor",
+      "biotype": "protein_coding",
+      "overall_score": 0.5537,
+      "datatype_scores": {
+        "literature": 0.086,
+        "genetic_association": 0.9065
+      },
+      "tractability": {
+        "SM": [
+          "Structure with Ligand"
+        ],
+        "AB": [
+          "Approved Drug",
+          "UniProt loc high conf",
+          "GO CC high conf",
+          "UniProt loc med conf",
+          "UniProt SigP or TMHMM"
+        ]
+      },
+      "rank": 15,
+      "zone": "whitespace"
+    },
+    {
+      "ensembl_id": "ENSG00000168685",
+      "symbol": "IL7R",
+      "name": "interleukin 7 receptor",
+      "biotype": "protein_coding",
+      "overall_score": 0.5526,
+      "datatype_scores": {
+        "literature": 0.0931,
+        "rna_expression": 0.0369,
+        "genetic_association": 0.9035
+      },
+      "tractability": {
+        "AB": [
+          "GO CC high conf",
+          "UniProt loc med conf",
+          "UniProt SigP or TMHMM",
+          "Human Protein Atlas loc"
+        ],
+        "PR": [
+          "UniProt Ubiquitination",
+          "Database Ubiquitination"
+        ]
+      },
+      "rank": 16,
+      "zone": "whitespace"
+    },
+    {
+      "ensembl_id": "ENSG00000164509",
+      "symbol": "IL31RA",
+      "name": "interleukin 31 receptor A",
+      "biotype": "protein_coding",
+      "overall_score": 0.5361,
+      "datatype_scores": {
+        "literature": 0.097,
+        "clinical": 0.877
+      },
+      "tractability": {
+        "AB": [
+          "Advanced Clinical",
+          "UniProt loc high conf",
+          "GO CC high conf",
+          "UniProt loc med conf",
+          "UniProt SigP or TMHMM",
+          "Human Protein Atlas loc"
+        ]
+      },
+      "rank": 17,
+      "zone": "red_sea"
+    },
+    {
+      "ensembl_id": "ENSG00000127318",
+      "symbol": "IL22",
+      "name": "interleukin 22",
+      "biotype": "protein_coding",
+      "overall_score": 0.5303,
+      "datatype_scores": {
+        "literature": 0.2254,
+        "genetic_association": 0.8369,
+        "clinical": 0.1216
+      },
+      "tractability": {
+        "SM": [
+          "Structure with Ligand"
+        ],
+        "AB": [
+          "Advanced Clinical",
+          "GO CC high conf",
+          "UniProt loc med conf",
+          "UniProt SigP or TMHMM"
+        ]
+      },
+      "rank": 18,
+      "zone": "emerging"
+    },
+    {
+      "ensembl_id": "ENSG00000019186",
+      "symbol": "CYP24A1",
+      "name": "cytochrome P450 family 24 subfamily A member 1",
+      "biotype": "protein_coding",
+      "overall_score": 0.5273,
+      "datatype_scores": {
+        "literature": 0.1455,
+        "genetic_association": 0.8602
+      },
+      "tractability": {
+        "SM": [
+          "High-Quality Ligand",
+          "Druggable Family"
+        ],
+        "PR": [
+          "Database Ubiquitination",
+          "Small Molecule Binder"
+        ]
+      },
+      "rank": 19,
+      "zone": "whitespace"
+    },
+    {
+      "ensembl_id": "ENSG00000117586",
+      "symbol": "TNFSF4",
+      "name": "TNF superfamily member 4",
+      "biotype": "protein_coding",
+      "overall_score": 0.5238,
+      "datatype_scores": {
+        "literature": 0.2005,
+        "genetic_association": 0.6976,
+        "clinical": 0.6384
+      },
+      "tractability": {
+        "AB": [
+          "Advanced Clinical",
+          "GO CC high conf",
+          "UniProt SigP or TMHMM"
+        ]
+      },
+      "rank": 20,
+      "zone": "emerging"
+    },
+    {
+      "ensembl_id": "ENSG00000106546",
+      "symbol": "AHR",
+      "name": "aryl hydrocarbon receptor",
+      "biotype": "protein_coding",
+      "overall_score": 0.5157,
+      "datatype_scores": {
+        "literature": 0.318,
+        "clinical": 0.8323
+      },
+      "tractability": {
+        "SM": [
+          "Approved Drug",
+          "Structure with Ligand",
+          "High-Quality Ligand",
+          "Druggable Family"
+        ],
+        "PR": [
+          "Literature",
+          "Database Ubiquitination",
+          "Half-life Data",
+          "Small Molecule Binder"
+        ]
+      },
+      "rank": 21,
+      "zone": null
+    },
+    {
+      "ensembl_id": "ENSG00000135426",
+      "symbol": "TESPA1",
+      "name": "thymocyte expressed, positive selection associated 1",
+      "biotype": "protein_coding",
+      "overall_score": 0.5119,
+      "datatype_scores": {
+        "literature": 0.0304,
+        "genetic_association": 0.8405
+      },
+      "tractability": {
+        "PR": [
+          "Database Ubiquitination"
+        ]
+      },
+      "rank": 22,
+      "zone": null
+    },
+    {
+      "ensembl_id": "ENSG00000147443",
+      "symbol": "DOK2",
+      "name": "docking protein 2",
+      "biotype": "protein_coding",
+      "overall_score": 0.5104,
+      "datatype_scores": {
+        "genetic_association": 0.8396
+      },
+      "tractability": {
+        "SM": [
+          "Med-Quality Pocket"
+        ],
+        "AB": [
+          "GO CC high conf",
+          "Human Protein Atlas loc"
+        ],
+        "PR": [
+          "Database Ubiquitination",
+          "Half-life Data"
+        ]
+      },
+      "rank": 23,
+      "zone": null
+    },
+    {
+      "ensembl_id": "ENSG00000182261",
+      "symbol": "NLRP10",
+      "name": "NLR family pyrin domain containing 10",
+      "biotype": "protein_coding",
+      "overall_score": 0.4959,
+      "datatype_scores": {
+        "literature": 0.0608,
+        "genetic_association": 0.8127
+      },
+      "tractability": {
+        "AB": [
+          "UniProt loc high conf",
+          "GO CC med conf"
+        ]
+      },
+      "rank": 24,
+      "zone": null
+    },
+    {
+      "ensembl_id": "ENSG00000065675",
+      "symbol": "PRKCQ",
+      "name": "protein kinase C theta",
+      "biotype": "protein_coding",
+      "overall_score": 0.49,
+      "datatype_scores": {
+        "literature": 0.0304,
+        "rna_expression": 0.0136,
+        "genetic_association": 0.8043
+      },
+      "tractability": {
+        "SM": [
+          "Approved Drug",
+          "Structure with Ligand",
+          "High-Quality Ligand",
+          "Med-Quality Pocket",
+          "Druggable Family"
+        ],
+        "AB": [
+          "GO CC high conf",
+          "UniProt loc med conf"
+        ],
+        "PR": [
+          "Database Ubiquitination",
+          "Half-life Data",
+          "Small Molecule Binder"
+        ]
+      },
+      "rank": 25,
+      "zone": null
+    },
+    {
+      "ensembl_id": "ENSG00000166396",
+      "symbol": "SERPINB7",
+      "name": "serpin family B member 7",
+      "biotype": "protein_coding",
+      "overall_score": 0.4679,
+      "datatype_scores": {
+        "literature": 0.0748,
+        "rna_expression": 0.0955,
+        "genetic_association": 0.7632
+      },
+      "tractability": {
+        "PR": [
+          "Database Ubiquitination"
+        ]
+      },
+      "rank": 26,
+      "zone": null
+    },
+    {
+      "ensembl_id": "ENSG00000182568",
+      "symbol": "SATB1",
+      "name": "SATB homeobox 1",
+      "biotype": "protein_coding",
+      "overall_score": 0.4654,
+      "datatype_scores": {
+        "literature": 0.0122,
+        "genetic_association": 0.765
+      },
+      "tractability": {
+        "PR": [
+          "UniProt Ubiquitination",
+          "Database Ubiquitination",
+          "Half-life Data"
+        ]
+      },
+      "rank": 27,
+      "zone": null
+    },
+    {
+      "ensembl_id": "ENSG00000112182",
+      "symbol": "BACH2",
+      "name": "BACH transcriptional regulator 2",
+      "biotype": "protein_coding",
+      "overall_score": 0.4628,
+      "datatype_scores": {
+        "literature": 0.0365,
+        "genetic_association": 0.7595
+      },
+      "tractability": {
+        "SM": [
+          "Med-Quality Pocket"
+        ],
+        "PR": [
+          "UniProt Ubiquitination",
+          "Database Ubiquitination",
+          "Half-life Data"
+        ]
+      },
+      "rank": 28,
+      "zone": null
+    },
+    {
+      "ensembl_id": "ENSG00000103546",
+      "symbol": "SLC6A2",
+      "name": "solute carrier family 6 member 2",
+      "biotype": "protein_coding",
+      "overall_score": 0.462,
+      "datatype_scores": {
+        "clinical": 0.7599
+      },
+      "tractability": {
+        "SM": [
+          "Approved Drug",
+          "Structure with Ligand",
+          "High-Quality Ligand",
+          "Druggable Family"
+        ],
+        "AB": [
+          "UniProt loc high conf",
+          "GO CC high conf",
+          "UniProt SigP or TMHMM"
+        ],
+        "PR": [
+          "Small Molecule Binder"
+        ]
+      },
+      "rank": 29,
+      "zone": null
+    },
+    {
+      "ensembl_id": "ENSG00000146592",
+      "symbol": "CREB5",
+      "name": "cAMP responsive element binding protein 5",
+      "biotype": "protein_coding",
+      "overall_score": 0.4604,
+      "datatype_scores": {
+        "rna_expression": 0.0141,
+        "genetic_association": 0.7567
+      },
+      "tractability": {
+        "AB": [
+          "Human Protein Atlas loc"
+        ],
+        "PR": [
+          "UniProt Ubiquitination",
+          "Database Ubiquitination"
+        ]
+      },
+      "rank": 30,
+      "zone": null
+    }
+  ],
+  "zone_detail": {
+    "red_sea": [
+      {
+        "symbol": "IL13",
+        "rank": 2,
+        "overall_score": 0.728
+      },
+      {
+        "symbol": "IL4R",
+        "rank": 4,
+        "overall_score": 0.6101
+      },
+      {
+        "symbol": "IL31RA",
+        "rank": 17,
+        "overall_score": 0.5361
+      },
+      {
+        "symbol": "JAK1",
+        "rank": 8,
+        "overall_score": 0.5985
+      },
+      {
+        "symbol": "JAK2",
+        "rank": 12,
+        "overall_score": 0.5845
+      },
+      {
+        "symbol": "TYK2",
+        "rank": 13,
+        "overall_score": 0.5813
+      }
+    ],
+    "emerging": [
+      {
+        "symbol": "TNFSF4",
+        "rank": 20,
+        "overall_score": 0.5238
+      },
+      {
+        "symbol": "IL1RL1",
+        "rank": 44,
+        "overall_score": 0.4272
+      },
+      {
+        "symbol": "INPP5D",
+        "rank": 47,
+        "overall_score": 0.4189
+      },
+      {
+        "symbol": "IL22",
+        "rank": 18,
+        "overall_score": 0.5303
+      }
+    ],
+    "whitespace": [
+      {
+        "symbol": "IL7R",
+        "rank": 16,
+        "overall_score": 0.5526
+      },
+      {
+        "symbol": "IL6R",
+        "rank": 15,
+        "overall_score": 0.5537
+      },
+      {
+        "symbol": "IL18R1",
+        "rank": 46,
+        "overall_score": 0.425
+      },
+      {
+        "symbol": "CYP24A1",
+        "rank": 19,
+        "overall_score": 0.5273
+      }
+    ],
+    "barrier": [
+      {
+        "symbol": "FLG",
+        "rank": 1,
+        "overall_score": 0.8149
+      },
+      {
+        "symbol": "OVOL1",
+        "rank": 174,
+        "overall_score": 0.2477
+      }
+    ]
+  },
+  "comparison_to_20260630_run": "total_associated_targets identical (3207); top ranks for FLG(#1)/IL13(#2)/IL4R(#4) consistent with prior run — Open Targets association scores are stable across the 2-week interval since the data source itself only updates on its own release cycle (not live per-query)."
+}

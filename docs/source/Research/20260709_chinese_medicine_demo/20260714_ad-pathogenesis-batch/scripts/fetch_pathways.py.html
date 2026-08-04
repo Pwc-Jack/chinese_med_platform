@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>fetch_pathways.py</title>
+<style>:root{--brand:#d04a02;--bg:#f5f4f2;--surface:#fff;--surface-2:#faf9f8;--border:#e8e6e3;
+  --border-strong:#d1cecb;--neutral-bg:#f0efed;--text:#2d2d2d;--text-2:#545454;--text-3:#8c8c8c;
+  --mono:"SF Mono","JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);line-height:1.6;
+  font-family:"Inter","PingFang TC","Microsoft JhengHei","Noto Sans TC",system-ui,sans-serif}
+header{background:var(--surface);border-bottom:1px solid var(--border);padding:14px 24px;
+  display:flex;align-items:center;gap:16px;flex-wrap:wrap;position:sticky;top:0;z-index:5}
+.tag{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--text-3)}
+h1.fname{margin:2px 0 0;font-size:17px;font-weight:650;word-break:break-all}
+.path{font-size:12px;color:var(--text-3);word-break:break-all;margin-top:3px}
+.spacer{margin-left:auto}
+a.btn,button.btn{display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:7px;
+  background:var(--brand);color:#fff;text-decoration:none;font-size:13px;font-weight:550;
+  white-space:nowrap;border:none;cursor:pointer;font-family:inherit}
+.seg{display:flex;border:1px solid var(--border-strong);border-radius:7px;overflow:hidden}
+.seg button{background:var(--surface);color:var(--text-2);border:none;padding:7px 14px;
+  font-size:13px;font-family:inherit;cursor:pointer}
+.seg button+button{border-left:1px solid var(--border)}
+.seg button.on{background:var(--brand);color:#fff}
+main{padding:28px 24px 64px;max-width:960px;margin:0 auto}
+.note{background:#fdf2e0;border:1px solid #f3d9a8;color:#8a5a00;border-radius:8px;
+  padding:11px 15px;font-size:13px;margin-bottom:18px}
+
+/* 原始碼檢視 */
+pre.raw{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:20px;
+  overflow-x:auto;font-size:12.5px;line-height:1.65;white-space:pre-wrap;word-break:break-word;
+  font-family:var(--mono)}
+
+/* 閱讀檢視（比照 app 的 .md-body） */
+.md-body{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:32px 36px}
+.md-body>:first-child{margin-top:0}
+.md-body h1{font-size:23px;margin:22px 0 10px}
+.md-body h2{font-size:18px;margin:22px 0 8px;padding-bottom:6px;border-bottom:1px solid var(--border)}
+.md-body h3{font-size:15.5px;margin:18px 0 6px}
+.md-body h4,.md-body h5,.md-body h6{font-size:14px;margin:14px 0 4px}
+.md-body p{margin:0 0 11px;color:var(--text-2)}
+.md-body ul,.md-body ol{margin:8px 0 12px;padding-left:24px;color:var(--text-2)}
+.md-body li{margin:4px 0}
+.md-body blockquote{border-left:3px solid var(--border-strong);margin:12px 0;padding:8px 16px;
+  color:var(--text-3);background:var(--surface-2);border-radius:0 8px 8px 0}
+.md-body hr{border:none;border-top:1px solid var(--border);margin:22px 0}
+.md-body a{color:var(--brand);text-decoration:underline}
+.md-body code{font-family:var(--mono);font-size:.88em;background:var(--neutral-bg);
+  padding:1px 5px;border-radius:4px}
+.md-body pre.code-block{background:#0f1729;color:#e6edf7;padding:14px 16px;border-radius:8px;
+  overflow:auto;font-family:var(--mono);font-size:12px;margin:12px 0;line-height:1.6}
+.md-body pre.code-block code{background:none;padding:0;color:inherit}
+.md-body .table-wrap{overflow-x:auto;margin:12px 0}
+.md-body table.tbl{width:100%;border-collapse:collapse;font-size:13px}
+.md-body table.tbl th,.md-body table.tbl td{border:1px solid var(--border);padding:7px 11px;
+  text-align:left;vertical-align:top}
+.md-body table.tbl th{background:var(--surface-2);font-weight:600;white-space:nowrap}
+.md-body table.tbl tr:nth-child(even) td{background:#fcfcfb}
+
+/* 兩種檢視切換 */
+body:not(.raw-mode) #raw{display:none}
+body.raw-mode #read{display:none}
+
+ul.files{list-style:none;padding:0;margin:0;background:var(--surface);
+  border:1px solid var(--border);border-radius:10px;overflow:hidden}
+ul.files li{border-bottom:1px solid var(--border)}
+ul.files li:last-child{border-bottom:none}
+ul.files a{display:flex;gap:12px;padding:11px 18px;text-decoration:none;color:var(--text);font-size:13.5px}
+ul.files a:hover{background:var(--bg)}
+ul.files .sz{margin-left:auto;color:var(--text-3);font-size:12px}</style>
+</head>
+<body>
+<header><div>
+      <div class="tag">來源檔案 · 4.6 KB</div>
+      <h1 class="fname">fetch_pathways.py</h1>
+      <div class="path">Research/20260709_chinese_medicine_demo/20260714_ad-pathogenesis-batch/scripts</div>
+    </div><div class="spacer"></div><a class="btn" href="fetch_pathways.py" download>下載原始檔</a></header>
+<main><pre class="raw">#!/usr/bin/env python3
+&quot;&quot;&quot;
+Batch 2 — Pathway 層 + 兩層歸類
+策略(基於 Batch 2 探測結果):
+  - KEGG 沒有 &quot;atopic dermatitis&quot; pathway;AD 是 disease 條目 H01358。
+    H01358 官方關聯 pathway: hsa04621(NOD-like), hsa04620(TLR), hsa04151(PI3K-Akt)。
+  - 但 AD 是多通路疾病,免疫學共識的核心通路遠不止這 3 條 → 補上 AD 公認核心通路。
+  - WikiPathways web API 已失效(回 404)→ 本批用 KEGG(主力,穩定)抓 pathway→gene。
+  - Reactome text search 雜訊大 → 用精準 stId 對應(可後續補)。
+做法:對每條核心 pathway 抓 KEGG human gene 清單 → 與 Open Targets 3207 靶點 join。
+可重跑:python3 fetch_pathways.py
+&quot;&quot;&quot;
+import requests, json, os, time, re
+
+KEGG = &quot;https://rest.kegg.jp&quot;
+OUT_DIR = os.path.join(os.path.dirname(__file__), &quot;..&quot;, &quot;data&quot;)
+
+# AD 核心 pathway 集合:H01358 官方 3 條 + AD 免疫學共識核心通路
+# (來源:KEGG H01358 PATHWAY 欄 + Kabashima 2013 barrier-allergy-pruritus trinity + AD 免疫共識)
+AD_PATHWAYS = {
+    # === H01358 官方關聯 ===
+    &quot;hsa04621&quot;: &quot;NOD-like receptor signaling pathway&quot;,
+    &quot;hsa04620&quot;: &quot;Toll-like receptor signaling pathway&quot;,
+    &quot;hsa04151&quot;: &quot;PI3K-Akt signaling pathway&quot;,
+    # === 免疫/發炎軸 (Th2-driven) ===
+    &quot;hsa04630&quot;: &quot;JAK-STAT signaling pathway&quot;,
+    &quot;hsa04060&quot;: &quot;Cytokine-cytokine receptor interaction&quot;,
+    &quot;hsa04658&quot;: &quot;Th1 and Th2 cell differentiation&quot;,
+    &quot;hsa04659&quot;: &quot;Th17 cell differentiation&quot;,
+    &quot;hsa04657&quot;: &quot;IL-17 signaling pathway&quot;,
+    &quot;hsa04640&quot;: &quot;Hematopoietic cell lineage&quot;,
+    &quot;hsa04664&quot;: &quot;Fc epsilon RI signaling pathway&quot;,   # IgE / mast cell
+    &quot;hsa04062&quot;: &quot;Chemokine signaling pathway&quot;,
+    # === 屏障 / 角質 / 上皮軸 ===
+    &quot;hsa04915&quot;: &quot;Estrogen signaling pathway&quot;,        # keratin 調控涉及
+    &quot;hsa04976&quot;: &quot;Bile secretion&quot;,                    # (低相關,保留供對照剔除)
+    # === 癢覺 / 神經軸 ===
+    &quot;hsa04080&quot;: &quot;Neuroactive ligand-receptor interaction&quot;,  # HRH1 等
+    &quot;hsa04750&quot;: &quot;Inflammatory mediator regulation of TRP channels&quot;,  # 癢覺 TRP
+    # === 微生物 / 屏障防禦 ===
+    &quot;hsa04613&quot;: &quot;Neutrophil extracellular trap formation&quot;,
+}
+
+def kegg_pathway_genes(pid):
+    &quot;&quot;&quot;抓 KEGG pathway 的 human gene symbols。&quot;&quot;&quot;
+    r = requests.get(f&quot;{KEGG}/get/{pid}&quot;, timeout=60)
+    r.raise_for_status()
+    text = r.text
+    genes, in_gene = [], False
+    for line in text.splitlines():
+        if line.startswith(&quot;GENE&quot;):
+            in_gene = True
+            line = line[len(&quot;GENE&quot;):]
+        elif in_gene and line[:1] not in (&quot; &quot;, &quot;\t&quot;):
+            in_gene = False
+        if in_gene:
+            # 格式: &quot;   2312  FLG; filaggrin [KO:K10384]&quot;
+            m = re.search(r&quot;\d+\s+([A-Za-z0-9\-]+);&quot;, line)
+            if m:
+                genes.append(m.group(1))
+    return sorted(set(genes))
+
+def main():
+    os.makedirs(OUT_DIR, exist_ok=True)
+    # 載入 Batch 1 的 Open Targets 靶點(全表)做 join
+    ot = json.load(open(os.path.join(OUT_DIR, &quot;opentargets_targets_full.json&quot;)))
+    ot_by_symbol = {t[&quot;symbol&quot;]: t for t in ot[&quot;targets&quot;]}
+    ot_symbols = set(ot_by_symbol)
+
+    pathways = {}
+    for pid, name in AD_PATHWAYS.items():
+        genes = kegg_pathway_genes(pid)
+        # 與 AD 靶點 join:這條 pathway 裡有多少基因是 AD 關聯靶點?
+        ad_genes = sorted(set(genes) &amp; ot_symbols)
+        ad_scored = sorted(
+            [{&quot;symbol&quot;: g, &quot;overall_score&quot;: ot_by_symbol[g][&quot;overall_score&quot;]} for g in ad_genes],
+            key=lambda x: -x[&quot;overall_score&quot;])
+        pathways[pid] = {
+            &quot;id&quot;: pid, &quot;name&quot;: name,
+            &quot;total_genes&quot;: len(genes),
+            &quot;ad_target_count&quot;: len(ad_genes),
+            &quot;ad_target_coverage&quot;: round(len(ad_genes)/max(len(genes),1), 3),
+            &quot;ad_targets&quot;: ad_scored,
+        }
+        print(f&quot;{pid} {name[:42]:42s} genes={len(genes):4d}  AD靶點={len(ad_genes):3d}&quot;)
+        time.sleep(0.34)  # KEGG rate limit
+
+    out = os.path.join(OUT_DIR, &quot;kegg_pathways.json&quot;)
+    with open(out, &quot;w&quot;) as f:
+        json.dump({&quot;source&quot;: &quot;KEGG&quot;, &quot;disease&quot;: &quot;H01358 atopic dermatitis&quot;,
+                   &quot;pathways&quot;: pathways}, f, indent=2, ensure_ascii=False)
+    print(f&quot;\nSaved → {out}&quot;)
+
+    # 反向:每個 top AD 靶點落在哪些 pathway(兩層結構的第二視角)
+    target_to_pw = {}
+    for pid, pw in pathways.items():
+        for t in pw[&quot;ad_targets&quot;]:
+            target_to_pw.setdefault(t[&quot;symbol&quot;], []).append(pid)
+    out2 = os.path.join(OUT_DIR, &quot;target_to_pathway.json&quot;)
+    with open(out2, &quot;w&quot;) as f:
+        json.dump(target_to_pw, f, indent=2, ensure_ascii=False)
+    print(f&quot;Saved target→pathway map → {out2}&quot;)
+
+if __name__ == &quot;__main__&quot;:
+    main()
+</pre></main>
+
+</body>
+</html>

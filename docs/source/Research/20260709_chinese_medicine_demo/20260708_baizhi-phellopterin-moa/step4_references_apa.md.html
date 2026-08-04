@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>step4_references_apa.md</title>
+<style>:root{--brand:#d04a02;--bg:#f5f4f2;--surface:#fff;--surface-2:#faf9f8;--border:#e8e6e3;
+  --border-strong:#d1cecb;--neutral-bg:#f0efed;--text:#2d2d2d;--text-2:#545454;--text-3:#8c8c8c;
+  --mono:"SF Mono","JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);line-height:1.6;
+  font-family:"Inter","PingFang TC","Microsoft JhengHei","Noto Sans TC",system-ui,sans-serif}
+header{background:var(--surface);border-bottom:1px solid var(--border);padding:14px 24px;
+  display:flex;align-items:center;gap:16px;flex-wrap:wrap;position:sticky;top:0;z-index:5}
+.tag{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--text-3)}
+h1.fname{margin:2px 0 0;font-size:17px;font-weight:650;word-break:break-all}
+.path{font-size:12px;color:var(--text-3);word-break:break-all;margin-top:3px}
+.spacer{margin-left:auto}
+a.btn,button.btn{display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:7px;
+  background:var(--brand);color:#fff;text-decoration:none;font-size:13px;font-weight:550;
+  white-space:nowrap;border:none;cursor:pointer;font-family:inherit}
+.seg{display:flex;border:1px solid var(--border-strong);border-radius:7px;overflow:hidden}
+.seg button{background:var(--surface);color:var(--text-2);border:none;padding:7px 14px;
+  font-size:13px;font-family:inherit;cursor:pointer}
+.seg button+button{border-left:1px solid var(--border)}
+.seg button.on{background:var(--brand);color:#fff}
+main{padding:28px 24px 64px;max-width:960px;margin:0 auto}
+.note{background:#fdf2e0;border:1px solid #f3d9a8;color:#8a5a00;border-radius:8px;
+  padding:11px 15px;font-size:13px;margin-bottom:18px}
+
+/* 原始碼檢視 */
+pre.raw{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:20px;
+  overflow-x:auto;font-size:12.5px;line-height:1.65;white-space:pre-wrap;word-break:break-word;
+  font-family:var(--mono)}
+
+/* 閱讀檢視（比照 app 的 .md-body） */
+.md-body{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:32px 36px}
+.md-body>:first-child{margin-top:0}
+.md-body h1{font-size:23px;margin:22px 0 10px}
+.md-body h2{font-size:18px;margin:22px 0 8px;padding-bottom:6px;border-bottom:1px solid var(--border)}
+.md-body h3{font-size:15.5px;margin:18px 0 6px}
+.md-body h4,.md-body h5,.md-body h6{font-size:14px;margin:14px 0 4px}
+.md-body p{margin:0 0 11px;color:var(--text-2)}
+.md-body ul,.md-body ol{margin:8px 0 12px;padding-left:24px;color:var(--text-2)}
+.md-body li{margin:4px 0}
+.md-body blockquote{border-left:3px solid var(--border-strong);margin:12px 0;padding:8px 16px;
+  color:var(--text-3);background:var(--surface-2);border-radius:0 8px 8px 0}
+.md-body hr{border:none;border-top:1px solid var(--border);margin:22px 0}
+.md-body a{color:var(--brand);text-decoration:underline}
+.md-body code{font-family:var(--mono);font-size:.88em;background:var(--neutral-bg);
+  padding:1px 5px;border-radius:4px}
+.md-body pre.code-block{background:#0f1729;color:#e6edf7;padding:14px 16px;border-radius:8px;
+  overflow:auto;font-family:var(--mono);font-size:12px;margin:12px 0;line-height:1.6}
+.md-body pre.code-block code{background:none;padding:0;color:inherit}
+.md-body .table-wrap{overflow-x:auto;margin:12px 0}
+.md-body table.tbl{width:100%;border-collapse:collapse;font-size:13px}
+.md-body table.tbl th,.md-body table.tbl td{border:1px solid var(--border);padding:7px 11px;
+  text-align:left;vertical-align:top}
+.md-body table.tbl th{background:var(--surface-2);font-weight:600;white-space:nowrap}
+.md-body table.tbl tr:nth-child(even) td{background:#fcfcfb}
+
+/* 兩種檢視切換 */
+body:not(.raw-mode) #raw{display:none}
+body.raw-mode #read{display:none}
+
+ul.files{list-style:none;padding:0;margin:0;background:var(--surface);
+  border:1px solid var(--border);border-radius:10px;overflow:hidden}
+ul.files li{border-bottom:1px solid var(--border)}
+ul.files li:last-child{border-bottom:none}
+ul.files a{display:flex;gap:12px;padding:11px 18px;text-decoration:none;color:var(--text);font-size:13.5px}
+ul.files a:hover{background:var(--bg)}
+ul.files .sz{margin-left:auto;color:var(--text-3);font-size:12px}</style>
+</head>
+<body>
+<header><div>
+      <div class="tag">來源檔案 · 5.2 KB</div>
+      <h1 class="fname">step4_references_apa.md</h1>
+      <div class="path">Research/20260709_chinese_medicine_demo/20260708_baizhi-phellopterin-moa</div>
+    </div><div class="spacer"></div><div class="seg">
+      <button id="t-read" class="on" type="button">閱讀</button>
+      <button id="t-raw" type="button">原始碼</button>
+    </div><a class="btn" href="step4_references_apa.md" download>下載原始檔</a></header>
+<main>
+<div id="read" class="md-body"><hr><p>session_id: "20260708"<br>topic: "白芷 MoA"<br>date: "2026-07-08"<br>step: 4<br>total_references: 16</p><hr><h1>References (APA 7th Edition) / 參考文獻</h1><blockquote>Total / 總數: 16</blockquote><hr><p>Chen, L., Xu, W., Yang, Q., Zhang, H., Wan, L., Xin, B., Zhang, J., &amp; Guo, C. (2020). Imperatorin alleviates cancer cachexia and prevents muscle wasting via directly inhibiting STAT3. <em>Pharmacological research</em>, <em>158</em>, 104871. https://doi.org/10.1016/j.phrs.2020.104871</p><p>Chen, X., Zhang, Y., Pei, J., Zeng, X., Yang, Y., Zhang, Y., Li, F., &amp; Deng, Y. (2022). Phellopterin alleviates atopic dermatitis-like inflammation and suppresses IL-4-induced STAT3 activation in keratinocytes. <em>International immunopharmacology</em>, <em>112</em>, 109270. https://doi.org/10.1016/j.intimp.2022.109270</p><p>Ge, J., Deng, S., Xue, Z., Liu, P., Yu, L., Li, J., Xia, S., Gu, Y., Bao, X., Lan, Z., Xu, Y., &amp; Zhu, X. (2022). Imperatorin inhibits mitogen-activated protein kinase and nuclear factor kappa-B signaling pathways and alleviates neuroinflammation in ischemic stroke. <em>CNS neuroscience &amp; therapeutics</em>, <em>28</em>(1), 116-125. https://doi.org/10.1111/cns.13748</p><p>Jiang, Y., Fang, H., Lin, S., Chen, Y., Fu, Y., Tu, Y., Li, Q., &amp; Hui, Z. (2023). Imperatorin inhibits LPS-induced bone marrow-derived macrophages activation by decreased NF-κB p65 phosphorylation. <em>Immunopharmacology and immunotoxicology</em>, <em>45</em>(5), 581-588. https://doi.org/10.1080/08923973.2023.2196603</p><p>Lee, M., Seo, C., Lee, J., Lee, N., Kim, J., Ha, H., Zheng, M., Son, J., &amp; Shin, H. (2011). Anti-asthmatic effects of Angelica dahurica against ovalbumin-induced airway inflammation via upregulation of heme oxygenase-1. <em>Food and chemical toxicology : an international journal published for the British Industrial Biological Research Association</em>, <em>49</em>(4), 829-37. https://doi.org/10.1016/j.fct.2010.12.004</p><p>Lee, H., Lee, J. K., Ha, H., Lee, M., Seo, C., &amp; Shin, H. K. (2012). Angelicae Dahuricae Radix Inhibits Dust Mite Extract-Induced Atopic Dermatitis-Like Skin Lesions in NC/Nga Mice. <em>Evidence-based complementary and alternative medicine : eCAM</em>, <em>2012</em>, 743075. https://doi.org/10.1155/2012/743075</p><p>Lim, J., Kim, J. Y., Lee, S., Choi, J. K., Kim, E., Choi, Y., Jang, Y. H., Jeong, G., &amp; Kim, S. (2020). Bakuchicin attenuates atopic skin inflammation. <em>Biomedicine &amp; pharmacotherapy = Biomedecine &amp; pharmacotherapie</em>, <em>129</em>, 110466. https://doi.org/10.1016/j.biopha.2020.110466</p><p>Park, G., Kang, T. K., Le, T. T., Jung, Y., Lee, G., Yoo, Y., Kim, M., Jung, S. H., &amp; Lee, W. (2026). Glehnia littoralis and imperatorin attenuate allergic airway inflammation via mast cell stabilization and transcriptome-defined suppression of FcεRI/TLR-MAPK/NF-κB signaling. <em>Journal of ethnopharmacology</em>, <em>370</em>, 121986. https://doi.org/10.1016/j.jep.2026.121986</p><p>Tsai, Y., Chen, C., Lin, I., Leu, Y., Yang, S., Syu, Y., Chen, P., &amp; Hwang, T. (2021). Imperatorin Alleviates Psoriasiform Dermatitis by Blocking Neutrophil Respiratory Burst, Adhesion, and Chemotaxis Through Selective Phosphodiesterase 4 Inhibition. <em>Antioxidants &amp; redox signaling</em>, <em>35</em>(11), 885-903. https://doi.org/10.1089/ars.2019.7835</p><p>Wang, C., Hou, Y., Ge, S., Lu, J., Wang, X., Lv, Y., Wang, N., &amp; He, H. (2022). Synthetic imperatorin derivatives alleviate allergic reactions via mast cells. <em>Biomedicine &amp; pharmacotherapy = Biomedecine &amp; pharmacotherapie</em>, <em>150</em>, 112982. https://doi.org/10.1016/j.biopha.2022.112982</p><p>Wang, D., Cui, Y., Gao, F., Zheng, W., Li, J., &amp; Xian, Z. (2023). Effects of imperatorin on airway remodeling in bronchial asthma through S1PR2/STAT3 signaling pathway. <em>Cellular and molecular biology (Noisy-le-Grand, France)</em>, <em>69</em>(15), 1-5. https://doi.org/10.14715/cmb/2023.69.15.1</p><p>Wang, X., &amp; Zhu, Z. (2026). Imperatorin Mitigates Rosacea-Like Inflammation by Modulating the Crosstalk Between JNK1 and STAT1. <em>FASEB journal : official publication of the Federation of American Societies for Experimental Biology</em>, <em>40</em>(5), e71641. https://doi.org/10.7759/cureus.82457</p><p>Xian, Z., Jin, G., Li, H., Jiang, J., Wang, C., Zhu, L., Jin, Z., Li, L., Piao, H., Zheng, M., &amp; Yan, G. (2019). Imperatorin Suppresses Anaphylactic Reaction and IgE-Mediated Allergic Responses by Inhibiting Multiple Steps of FceRI Signaling in Mast Cells: IMP Alleviates Allergic Responses in PCA. <em>BioMed research international</em>, <em>2019</em>, 7823761. https://doi.org/10.1038/aps.2017.143</p><p>Yang, W., Jia, X., Yang, W., Liao, Q., Li, Y., Shen, X., Zhang, X., &amp; Wang, C. (2026). Furanocoumarin derivatives inhibit MRGPRX2-mediated pseudo-allergy. <em>Bioorganic &amp; medicinal chemistry letters</em>, <em>135</em>, 130589. https://doi.org/10.1016/j.bmcl.2026.130589</p><p>Zhen, Y., Li, Q., Hu, X., Liu, X., Shao, Z., Xie, H. Q., Zhao, B., &amp; Xu, L. (2026). AHR/NRF2 Dual Agonist Prediction and Natural Compound Screening Based on Machine Learning: A New Strategy for the Treatment of Atopic Dermatitis. <em>International journal of molecular sciences</em>, <em>27</em>(8). https://doi.org/10.1093/nar/gkae1063</p><p>Zou, J., Duan, Y., Wang, Y., Liu, A., Chen, Y., Guo, D., Guo, W., Li, S., Su, Z., Wu, Y., Lu, H., Deng, Y., Zhu, J., &amp; Li, F. (2022). Phellopterin cream exerts an anti-inflammatory effect that facilitates diabetes-associated cutaneous wound healing via SIRT1. <em>Phytomedicine : international journal of phytotherapy and phytopharmacology</em>, <em>107</em>, 154447. https://doi.org/10.1016/j.phymed.2022.154447</p></div>
+<pre id="raw" class="raw">---
+session_id: &quot;20260708&quot;
+topic: &quot;白芷 MoA&quot;
+date: &quot;2026-07-08&quot;
+step: 4
+total_references: 16
+---
+
+# References (APA 7th Edition) / 參考文獻
+
+&gt; Total / 總數: 16
+
+---
+
+Chen, L., Xu, W., Yang, Q., Zhang, H., Wan, L., Xin, B., Zhang, J., &amp; Guo, C. (2020). Imperatorin alleviates cancer cachexia and prevents muscle wasting via directly inhibiting STAT3. *Pharmacological research*, *158*, 104871. https://doi.org/10.1016/j.phrs.2020.104871
+
+Chen, X., Zhang, Y., Pei, J., Zeng, X., Yang, Y., Zhang, Y., Li, F., &amp; Deng, Y. (2022). Phellopterin alleviates atopic dermatitis-like inflammation and suppresses IL-4-induced STAT3 activation in keratinocytes. *International immunopharmacology*, *112*, 109270. https://doi.org/10.1016/j.intimp.2022.109270
+
+Ge, J., Deng, S., Xue, Z., Liu, P., Yu, L., Li, J., Xia, S., Gu, Y., Bao, X., Lan, Z., Xu, Y., &amp; Zhu, X. (2022). Imperatorin inhibits mitogen-activated protein kinase and nuclear factor kappa-B signaling pathways and alleviates neuroinflammation in ischemic stroke. *CNS neuroscience &amp; therapeutics*, *28*(1), 116-125. https://doi.org/10.1111/cns.13748
+
+Jiang, Y., Fang, H., Lin, S., Chen, Y., Fu, Y., Tu, Y., Li, Q., &amp; Hui, Z. (2023). Imperatorin inhibits LPS-induced bone marrow-derived macrophages activation by decreased NF-κB p65 phosphorylation. *Immunopharmacology and immunotoxicology*, *45*(5), 581-588. https://doi.org/10.1080/08923973.2023.2196603
+
+Lee, M., Seo, C., Lee, J., Lee, N., Kim, J., Ha, H., Zheng, M., Son, J., &amp; Shin, H. (2011). Anti-asthmatic effects of Angelica dahurica against ovalbumin-induced airway inflammation via upregulation of heme oxygenase-1. *Food and chemical toxicology : an international journal published for the British Industrial Biological Research Association*, *49*(4), 829-37. https://doi.org/10.1016/j.fct.2010.12.004
+
+Lee, H., Lee, J. K., Ha, H., Lee, M., Seo, C., &amp; Shin, H. K. (2012). Angelicae Dahuricae Radix Inhibits Dust Mite Extract-Induced Atopic Dermatitis-Like Skin Lesions in NC/Nga Mice. *Evidence-based complementary and alternative medicine : eCAM*, *2012*, 743075. https://doi.org/10.1155/2012/743075
+
+Lim, J., Kim, J. Y., Lee, S., Choi, J. K., Kim, E., Choi, Y., Jang, Y. H., Jeong, G., &amp; Kim, S. (2020). Bakuchicin attenuates atopic skin inflammation. *Biomedicine &amp; pharmacotherapy = Biomedecine &amp; pharmacotherapie*, *129*, 110466. https://doi.org/10.1016/j.biopha.2020.110466
+
+Park, G., Kang, T. K., Le, T. T., Jung, Y., Lee, G., Yoo, Y., Kim, M., Jung, S. H., &amp; Lee, W. (2026). Glehnia littoralis and imperatorin attenuate allergic airway inflammation via mast cell stabilization and transcriptome-defined suppression of FcεRI/TLR-MAPK/NF-κB signaling. *Journal of ethnopharmacology*, *370*, 121986. https://doi.org/10.1016/j.jep.2026.121986
+
+Tsai, Y., Chen, C., Lin, I., Leu, Y., Yang, S., Syu, Y., Chen, P., &amp; Hwang, T. (2021). Imperatorin Alleviates Psoriasiform Dermatitis by Blocking Neutrophil Respiratory Burst, Adhesion, and Chemotaxis Through Selective Phosphodiesterase 4 Inhibition. *Antioxidants &amp; redox signaling*, *35*(11), 885-903. https://doi.org/10.1089/ars.2019.7835
+
+Wang, C., Hou, Y., Ge, S., Lu, J., Wang, X., Lv, Y., Wang, N., &amp; He, H. (2022). Synthetic imperatorin derivatives alleviate allergic reactions via mast cells. *Biomedicine &amp; pharmacotherapy = Biomedecine &amp; pharmacotherapie*, *150*, 112982. https://doi.org/10.1016/j.biopha.2022.112982
+
+Wang, D., Cui, Y., Gao, F., Zheng, W., Li, J., &amp; Xian, Z. (2023). Effects of imperatorin on airway remodeling in bronchial asthma through S1PR2/STAT3 signaling pathway. *Cellular and molecular biology (Noisy-le-Grand, France)*, *69*(15), 1-5. https://doi.org/10.14715/cmb/2023.69.15.1
+
+Wang, X., &amp; Zhu, Z. (2026). Imperatorin Mitigates Rosacea-Like Inflammation by Modulating the Crosstalk Between JNK1 and STAT1. *FASEB journal : official publication of the Federation of American Societies for Experimental Biology*, *40*(5), e71641. https://doi.org/10.7759/cureus.82457
+
+Xian, Z., Jin, G., Li, H., Jiang, J., Wang, C., Zhu, L., Jin, Z., Li, L., Piao, H., Zheng, M., &amp; Yan, G. (2019). Imperatorin Suppresses Anaphylactic Reaction and IgE-Mediated Allergic Responses by Inhibiting Multiple Steps of FceRI Signaling in Mast Cells: IMP Alleviates Allergic Responses in PCA. *BioMed research international*, *2019*, 7823761. https://doi.org/10.1038/aps.2017.143
+
+Yang, W., Jia, X., Yang, W., Liao, Q., Li, Y., Shen, X., Zhang, X., &amp; Wang, C. (2026). Furanocoumarin derivatives inhibit MRGPRX2-mediated pseudo-allergy. *Bioorganic &amp; medicinal chemistry letters*, *135*, 130589. https://doi.org/10.1016/j.bmcl.2026.130589
+
+Zhen, Y., Li, Q., Hu, X., Liu, X., Shao, Z., Xie, H. Q., Zhao, B., &amp; Xu, L. (2026). AHR/NRF2 Dual Agonist Prediction and Natural Compound Screening Based on Machine Learning: A New Strategy for the Treatment of Atopic Dermatitis. *International journal of molecular sciences*, *27*(8). https://doi.org/10.1093/nar/gkae1063
+
+Zou, J., Duan, Y., Wang, Y., Liu, A., Chen, Y., Guo, D., Guo, W., Li, S., Su, Z., Wu, Y., Lu, H., Deng, Y., Zhu, J., &amp; Li, F. (2022). Phellopterin cream exerts an anti-inflammatory effect that facilitates diabetes-associated cutaneous wound healing via SIRT1. *Phytomedicine : international journal of phytotherapy and phytopharmacology*, *107*, 154447. https://doi.org/10.1016/j.phymed.2022.154447
+
+</pre></main>
+<script>(function(){
+  var b=document.body, r=document.getElementById('t-raw'), d=document.getElementById('t-read');
+  if(!r||!d) return;
+  function set(raw){ b.classList.toggle('raw-mode',raw); r.classList.toggle('on',raw); d.classList.toggle('on',!raw); }
+  r.onclick=function(){set(true)}; d.onclick=function(){set(false)};
+})();</script>
+</body>
+</html>

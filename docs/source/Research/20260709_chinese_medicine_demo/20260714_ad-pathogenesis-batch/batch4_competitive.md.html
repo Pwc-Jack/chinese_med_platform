@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>batch4_competitive.md</title>
+<style>:root{--brand:#d04a02;--bg:#f5f4f2;--surface:#fff;--surface-2:#faf9f8;--border:#e8e6e3;
+  --border-strong:#d1cecb;--neutral-bg:#f0efed;--text:#2d2d2d;--text-2:#545454;--text-3:#8c8c8c;
+  --mono:"SF Mono","JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);line-height:1.6;
+  font-family:"Inter","PingFang TC","Microsoft JhengHei","Noto Sans TC",system-ui,sans-serif}
+header{background:var(--surface);border-bottom:1px solid var(--border);padding:14px 24px;
+  display:flex;align-items:center;gap:16px;flex-wrap:wrap;position:sticky;top:0;z-index:5}
+.tag{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--text-3)}
+h1.fname{margin:2px 0 0;font-size:17px;font-weight:650;word-break:break-all}
+.path{font-size:12px;color:var(--text-3);word-break:break-all;margin-top:3px}
+.spacer{margin-left:auto}
+a.btn,button.btn{display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:7px;
+  background:var(--brand);color:#fff;text-decoration:none;font-size:13px;font-weight:550;
+  white-space:nowrap;border:none;cursor:pointer;font-family:inherit}
+.seg{display:flex;border:1px solid var(--border-strong);border-radius:7px;overflow:hidden}
+.seg button{background:var(--surface);color:var(--text-2);border:none;padding:7px 14px;
+  font-size:13px;font-family:inherit;cursor:pointer}
+.seg button+button{border-left:1px solid var(--border)}
+.seg button.on{background:var(--brand);color:#fff}
+main{padding:28px 24px 64px;max-width:960px;margin:0 auto}
+.note{background:#fdf2e0;border:1px solid #f3d9a8;color:#8a5a00;border-radius:8px;
+  padding:11px 15px;font-size:13px;margin-bottom:18px}
+
+/* 原始碼檢視 */
+pre.raw{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:20px;
+  overflow-x:auto;font-size:12.5px;line-height:1.65;white-space:pre-wrap;word-break:break-word;
+  font-family:var(--mono)}
+
+/* 閱讀檢視（比照 app 的 .md-body） */
+.md-body{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:32px 36px}
+.md-body>:first-child{margin-top:0}
+.md-body h1{font-size:23px;margin:22px 0 10px}
+.md-body h2{font-size:18px;margin:22px 0 8px;padding-bottom:6px;border-bottom:1px solid var(--border)}
+.md-body h3{font-size:15.5px;margin:18px 0 6px}
+.md-body h4,.md-body h5,.md-body h6{font-size:14px;margin:14px 0 4px}
+.md-body p{margin:0 0 11px;color:var(--text-2)}
+.md-body ul,.md-body ol{margin:8px 0 12px;padding-left:24px;color:var(--text-2)}
+.md-body li{margin:4px 0}
+.md-body blockquote{border-left:3px solid var(--border-strong);margin:12px 0;padding:8px 16px;
+  color:var(--text-3);background:var(--surface-2);border-radius:0 8px 8px 0}
+.md-body hr{border:none;border-top:1px solid var(--border);margin:22px 0}
+.md-body a{color:var(--brand);text-decoration:underline}
+.md-body code{font-family:var(--mono);font-size:.88em;background:var(--neutral-bg);
+  padding:1px 5px;border-radius:4px}
+.md-body pre.code-block{background:#0f1729;color:#e6edf7;padding:14px 16px;border-radius:8px;
+  overflow:auto;font-family:var(--mono);font-size:12px;margin:12px 0;line-height:1.6}
+.md-body pre.code-block code{background:none;padding:0;color:inherit}
+.md-body .table-wrap{overflow-x:auto;margin:12px 0}
+.md-body table.tbl{width:100%;border-collapse:collapse;font-size:13px}
+.md-body table.tbl th,.md-body table.tbl td{border:1px solid var(--border);padding:7px 11px;
+  text-align:left;vertical-align:top}
+.md-body table.tbl th{background:var(--surface-2);font-weight:600;white-space:nowrap}
+.md-body table.tbl tr:nth-child(even) td{background:#fcfcfb}
+
+/* 兩種檢視切換 */
+body:not(.raw-mode) #raw{display:none}
+body.raw-mode #read{display:none}
+
+ul.files{list-style:none;padding:0;margin:0;background:var(--surface);
+  border:1px solid var(--border);border-radius:10px;overflow:hidden}
+ul.files li{border-bottom:1px solid var(--border)}
+ul.files li:last-child{border-bottom:none}
+ul.files a{display:flex;gap:12px;padding:11px 18px;text-decoration:none;color:var(--text);font-size:13.5px}
+ul.files a:hover{background:var(--bg)}
+ul.files .sz{margin-left:auto;color:var(--text-3);font-size:12px}</style>
+</head>
+<body>
+<header><div>
+      <div class="tag">來源檔案 · 3.5 KB</div>
+      <h1 class="fname">batch4_competitive.md</h1>
+      <div class="path">Research/20260709_chinese_medicine_demo/20260714_ad-pathogenesis-batch</div>
+    </div><div class="spacer"></div><div class="seg">
+      <button id="t-read" class="on" type="button">閱讀</button>
+      <button id="t-raw" type="button">原始碼</button>
+    </div><a class="btn" href="batch4_competitive.md" download>下載原始檔</a></header>
+<main>
+<div id="read" class="md-body"><hr><p>session_id: "20260714_ad-pathogenesis-batch"<br>run: "A"<br>batch: 4<br>date: "2026-07-14"<br>status: "complete"</p><hr><h1>Batch 4 — 競品層(L4:ChEMBL+專利+MoA 方向)</h1><blockquote>Run: <strong>A — 致病機轉 Pathogenesis</strong><br>前一步:<a href="batch3_evidence.md.html" target="_blank" rel="noreferrer">Batch 3 — 證據增補</a><br>下一步:Batch 5 — 6 維 ranking + 知識圖譜</blockquote><h2>這個 Batch 做了什麼</h2><p>即時呼叫 ChEMBL API,對 Open Targets top 80 靶點逐一查詢藥物開發階段(max_phase)、AD 適應症藥物數,並用藥物的 <code>action_type</code>(INHIBITOR/AGONIST/ANTAGONIST 等)推論每個靶點的作用方向(activate/inhibit/mixed/unknown)。專利維度嘗試 The Lens API,因環境無 token 而不可用,退回 ChEMBL max_phase 作為競品擁擠度代理——與上一輪(20260630)及 acne session 記錄的策略一致。</p><h2>資料來源狀態</h2>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>來源</th><th>狀態</th><th>說明</th></tr></thead><tbody><tr><td>ChEMBL</td><td>✅ 成功</td><td>199 個 AD/eczema 適應症藥物;top 80 靶點逐一查詢</td></tr><tr><td>The Lens(專利)</td><td>⚠️ 不可用</td><td>環境無 API token,與前兩輪一致</td></tr><tr><td>專利擁擠度代理</td><td>✅ 已套用</td><td>ChEMBL max_phase 作為 D6 競品擁擠度代理</td></tr></tbody></table></div>
+<h2>⚠️ 已知範圍限制</h2><p>ChEMBL 逐靶點查詢僅涵蓋 <strong>Open Targets top 80 靶點</strong>(而非全部 3,207 個),因為此步驟是逐一 API 呼叫、量大耗時。四象限標的中 <strong>OVOL1(Batch 1 排名第 174)不在 top 80 範圍內,本 Batch 無競品/方向資料</strong>——Batch 5 ranking 需誠實反映此缺口,不可假裝有資料。其餘四象限標的皆在 top 80 內,資料完整。</p><h2>四象限標的的競品狀態</h2>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>象限</th><th>標的</th><th>Max Phase</th><th>AD 藥物數</th><th>MoA 方向</th></tr></thead><tbody><tr><td>red_sea</td><td>IL13</td><td>4(已上市)</td><td>2</td><td>inhibit</td></tr><tr><td>red_sea</td><td>IL4R</td><td>4(已上市)</td><td>1</td><td>inhibit</td></tr><tr><td>red_sea</td><td>IL31RA</td><td>4(已上市)</td><td>1</td><td>inhibit</td></tr><tr><td>red_sea</td><td>JAK1</td><td>4(已上市)</td><td>4</td><td>inhibit</td></tr><tr><td>red_sea</td><td>JAK2</td><td>4(已上市)</td><td>2</td><td>inhibit</td></tr><tr><td>red_sea</td><td>TYK2</td><td>4(已上市)</td><td>1</td><td>inhibit</td></tr><tr><td>emerging</td><td>TNFSF4</td><td>3(臨床三期)</td><td>1</td><td>inhibit</td></tr><tr><td>emerging</td><td>IL1RL1</td><td>3(臨床三期)</td><td>1</td><td>inhibit</td></tr><tr><td>emerging</td><td>INPP5D</td><td>3(臨床三期)</td><td>1</td><td>activate</td></tr><tr><td>emerging</td><td>IL22</td><td>2(臨床二期)</td><td>1</td><td>inhibit</td></tr><tr><td>whitespace</td><td>IL6R</td><td>4(已上市,非AD適應症)</td><td>0</td><td>inhibit</td></tr><tr><td>whitespace</td><td>IL18R1</td><td>2(臨床二期,非AD適應症)</td><td>0</td><td>activate</td></tr><tr><td>whitespace</td><td>IL7R</td><td>0(無藥)</td><td>0</td><td>unknown — 受體,AD 過度發炎推測需 antagonize(待確認)</td></tr><tr><td>whitespace</td><td>CYP24A1</td><td>0(無藥)</td><td>0</td><td>unknown — 無藥可參照,待實驗/孟德爾隨機化確認</td></tr><tr><td>barrier</td><td>FLG</td><td>0(無藥)</td><td>0</td><td>unknown — 屏障結構蛋白,方向是「恢復/補充」非傳統 agonist/antagonist</td></tr><tr><td>barrier</td><td>OVOL1</td><td>—</td><td>—</td><td><strong>本 Batch 未涵蓋(rank 174,超出 top 80 查詢範圍)</strong></td></tr></tbody></table></div>
+<h2>觀察</h2><ul><li>red_sea 六個標的全部 max_phase=4(已上市),MoA 方向皆為 inhibit——與「Th2/JAK-STAT 軸需阻斷」的已知免疫學共識完全一致,交叉驗證了 ChEMBL 資料的可信度。</li><li>whitespace 的 IL6R/IL18R1 雖有藥物存在(其他適應症),但 <strong>AD 適應症藥物數為 0</strong>——這正是白地定義:有可成藥性證據,但尚無人在 AD 這個適應症上開發。</li><li>IL7R(whitespace)完全無藥、方向未知,對照 Batch 3 的 STRING 中心性(degree 15,全網第 3 高)與 GWAS 證據,構成「結構重要、遺傳證據強、但作用方向待驗證」的高風險高回報標的。</li></ul><h2>下一步</h2><p>Batch 5 — 用 Batch 1–4 的完整證據重新計算 6 維分數與最終排名。</p><hr><p>Files / 檔案: <code>batch4_competitive.md</code>, <code>batch4_competitive.json</code><br>Next / 下一步: Batch 5 — 6 維 ranking + 知識圖譜</p></div>
+<pre id="raw" class="raw">---
+session_id: &quot;20260714_ad-pathogenesis-batch&quot;
+run: &quot;A&quot;
+batch: 4
+date: &quot;2026-07-14&quot;
+status: &quot;complete&quot;
+---
+
+# Batch 4 — 競品層(L4:ChEMBL+專利+MoA 方向)
+
+&gt; Run: **A — 致病機轉 Pathogenesis**
+&gt; 前一步:[Batch 3 — 證據增補](./batch3_evidence.md)
+&gt; 下一步:Batch 5 — 6 維 ranking + 知識圖譜
+
+## 這個 Batch 做了什麼
+
+即時呼叫 ChEMBL API,對 Open Targets top 80 靶點逐一查詢藥物開發階段(max_phase)、AD 適應症藥物數,並用藥物的 `action_type`(INHIBITOR/AGONIST/ANTAGONIST 等)推論每個靶點的作用方向(activate/inhibit/mixed/unknown)。專利維度嘗試 The Lens API,因環境無 token 而不可用,退回 ChEMBL max_phase 作為競品擁擠度代理——與上一輪(20260630)及 acne session 記錄的策略一致。
+
+## 資料來源狀態
+
+| 來源 | 狀態 | 說明 |
+|---|---|---|
+| ChEMBL | ✅ 成功 | 199 個 AD/eczema 適應症藥物;top 80 靶點逐一查詢 |
+| The Lens(專利) | ⚠️ 不可用 | 環境無 API token,與前兩輪一致 |
+| 專利擁擠度代理 | ✅ 已套用 | ChEMBL max_phase 作為 D6 競品擁擠度代理 |
+
+## ⚠️ 已知範圍限制
+
+ChEMBL 逐靶點查詢僅涵蓋 **Open Targets top 80 靶點**(而非全部 3,207 個),因為此步驟是逐一 API 呼叫、量大耗時。四象限標的中 **OVOL1(Batch 1 排名第 174)不在 top 80 範圍內,本 Batch 無競品/方向資料**——Batch 5 ranking 需誠實反映此缺口,不可假裝有資料。其餘四象限標的皆在 top 80 內,資料完整。
+
+## 四象限標的的競品狀態
+
+| 象限 | 標的 | Max Phase | AD 藥物數 | MoA 方向 |
+|---|---|---|---|---|
+| red_sea | IL13 | 4(已上市) | 2 | inhibit |
+| red_sea | IL4R | 4(已上市) | 1 | inhibit |
+| red_sea | IL31RA | 4(已上市) | 1 | inhibit |
+| red_sea | JAK1 | 4(已上市) | 4 | inhibit |
+| red_sea | JAK2 | 4(已上市) | 2 | inhibit |
+| red_sea | TYK2 | 4(已上市) | 1 | inhibit |
+| emerging | TNFSF4 | 3(臨床三期) | 1 | inhibit |
+| emerging | IL1RL1 | 3(臨床三期) | 1 | inhibit |
+| emerging | INPP5D | 3(臨床三期) | 1 | activate |
+| emerging | IL22 | 2(臨床二期) | 1 | inhibit |
+| whitespace | IL6R | 4(已上市,非AD適應症) | 0 | inhibit |
+| whitespace | IL18R1 | 2(臨床二期,非AD適應症) | 0 | activate |
+| whitespace | IL7R | 0(無藥) | 0 | unknown — 受體,AD 過度發炎推測需 antagonize(待確認) |
+| whitespace | CYP24A1 | 0(無藥) | 0 | unknown — 無藥可參照,待實驗/孟德爾隨機化確認 |
+| barrier | FLG | 0(無藥) | 0 | unknown — 屏障結構蛋白,方向是「恢復/補充」非傳統 agonist/antagonist |
+| barrier | OVOL1 | — | — | **本 Batch 未涵蓋(rank 174,超出 top 80 查詢範圍)** |
+
+## 觀察
+
+- red_sea 六個標的全部 max_phase=4(已上市),MoA 方向皆為 inhibit——與「Th2/JAK-STAT 軸需阻斷」的已知免疫學共識完全一致,交叉驗證了 ChEMBL 資料的可信度。
+- whitespace 的 IL6R/IL18R1 雖有藥物存在(其他適應症),但 **AD 適應症藥物數為 0**——這正是白地定義:有可成藥性證據,但尚無人在 AD 這個適應症上開發。
+- IL7R(whitespace)完全無藥、方向未知,對照 Batch 3 的 STRING 中心性(degree 15,全網第 3 高)與 GWAS 證據,構成「結構重要、遺傳證據強、但作用方向待驗證」的高風險高回報標的。
+
+## 下一步
+
+Batch 5 — 用 Batch 1–4 的完整證據重新計算 6 維分數與最終排名。
+
+---
+
+Files / 檔案: `batch4_competitive.md`, `batch4_competitive.json`
+Next / 下一步: Batch 5 — 6 維 ranking + 知識圖譜
+</pre></main>
+<script>(function(){
+  var b=document.body, r=document.getElementById('t-raw'), d=document.getElementById('t-read');
+  if(!r||!d) return;
+  function set(raw){ b.classList.toggle('raw-mode',raw); r.classList.toggle('on',raw); d.classList.toggle('on',!raw); }
+  r.onclick=function(){set(true)}; d.onclick=function(){set(false)};
+})();</script>
+</body>
+</html>

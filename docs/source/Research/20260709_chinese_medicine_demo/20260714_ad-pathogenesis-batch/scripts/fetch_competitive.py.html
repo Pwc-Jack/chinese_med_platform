@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>fetch_competitive.py</title>
+<style>:root{--brand:#d04a02;--bg:#f5f4f2;--surface:#fff;--surface-2:#faf9f8;--border:#e8e6e3;
+  --border-strong:#d1cecb;--neutral-bg:#f0efed;--text:#2d2d2d;--text-2:#545454;--text-3:#8c8c8c;
+  --mono:"SF Mono","JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);line-height:1.6;
+  font-family:"Inter","PingFang TC","Microsoft JhengHei","Noto Sans TC",system-ui,sans-serif}
+header{background:var(--surface);border-bottom:1px solid var(--border);padding:14px 24px;
+  display:flex;align-items:center;gap:16px;flex-wrap:wrap;position:sticky;top:0;z-index:5}
+.tag{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--text-3)}
+h1.fname{margin:2px 0 0;font-size:17px;font-weight:650;word-break:break-all}
+.path{font-size:12px;color:var(--text-3);word-break:break-all;margin-top:3px}
+.spacer{margin-left:auto}
+a.btn,button.btn{display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:7px;
+  background:var(--brand);color:#fff;text-decoration:none;font-size:13px;font-weight:550;
+  white-space:nowrap;border:none;cursor:pointer;font-family:inherit}
+.seg{display:flex;border:1px solid var(--border-strong);border-radius:7px;overflow:hidden}
+.seg button{background:var(--surface);color:var(--text-2);border:none;padding:7px 14px;
+  font-size:13px;font-family:inherit;cursor:pointer}
+.seg button+button{border-left:1px solid var(--border)}
+.seg button.on{background:var(--brand);color:#fff}
+main{padding:28px 24px 64px;max-width:960px;margin:0 auto}
+.note{background:#fdf2e0;border:1px solid #f3d9a8;color:#8a5a00;border-radius:8px;
+  padding:11px 15px;font-size:13px;margin-bottom:18px}
+
+/* 原始碼檢視 */
+pre.raw{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:20px;
+  overflow-x:auto;font-size:12.5px;line-height:1.65;white-space:pre-wrap;word-break:break-word;
+  font-family:var(--mono)}
+
+/* 閱讀檢視（比照 app 的 .md-body） */
+.md-body{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:32px 36px}
+.md-body>:first-child{margin-top:0}
+.md-body h1{font-size:23px;margin:22px 0 10px}
+.md-body h2{font-size:18px;margin:22px 0 8px;padding-bottom:6px;border-bottom:1px solid var(--border)}
+.md-body h3{font-size:15.5px;margin:18px 0 6px}
+.md-body h4,.md-body h5,.md-body h6{font-size:14px;margin:14px 0 4px}
+.md-body p{margin:0 0 11px;color:var(--text-2)}
+.md-body ul,.md-body ol{margin:8px 0 12px;padding-left:24px;color:var(--text-2)}
+.md-body li{margin:4px 0}
+.md-body blockquote{border-left:3px solid var(--border-strong);margin:12px 0;padding:8px 16px;
+  color:var(--text-3);background:var(--surface-2);border-radius:0 8px 8px 0}
+.md-body hr{border:none;border-top:1px solid var(--border);margin:22px 0}
+.md-body a{color:var(--brand);text-decoration:underline}
+.md-body code{font-family:var(--mono);font-size:.88em;background:var(--neutral-bg);
+  padding:1px 5px;border-radius:4px}
+.md-body pre.code-block{background:#0f1729;color:#e6edf7;padding:14px 16px;border-radius:8px;
+  overflow:auto;font-family:var(--mono);font-size:12px;margin:12px 0;line-height:1.6}
+.md-body pre.code-block code{background:none;padding:0;color:inherit}
+.md-body .table-wrap{overflow-x:auto;margin:12px 0}
+.md-body table.tbl{width:100%;border-collapse:collapse;font-size:13px}
+.md-body table.tbl th,.md-body table.tbl td{border:1px solid var(--border);padding:7px 11px;
+  text-align:left;vertical-align:top}
+.md-body table.tbl th{background:var(--surface-2);font-weight:600;white-space:nowrap}
+.md-body table.tbl tr:nth-child(even) td{background:#fcfcfb}
+
+/* 兩種檢視切換 */
+body:not(.raw-mode) #raw{display:none}
+body.raw-mode #read{display:none}
+
+ul.files{list-style:none;padding:0;margin:0;background:var(--surface);
+  border:1px solid var(--border);border-radius:10px;overflow:hidden}
+ul.files li{border-bottom:1px solid var(--border)}
+ul.files li:last-child{border-bottom:none}
+ul.files a{display:flex;gap:12px;padding:11px 18px;text-decoration:none;color:var(--text);font-size:13.5px}
+ul.files a:hover{background:var(--bg)}
+ul.files .sz{margin-left:auto;color:var(--text-3);font-size:12px}</style>
+</head>
+<body>
+<header><div>
+      <div class="tag">來源檔案 · 5.4 KB</div>
+      <h1 class="fname">fetch_competitive.py</h1>
+      <div class="path">Research/20260709_chinese_medicine_demo/20260714_ad-pathogenesis-batch/scripts</div>
+    </div><div class="spacer"></div><a class="btn" href="fetch_competitive.py" download>下載原始檔</a></header>
+<main><pre class="raw">#!/usr/bin/env python3
+&quot;&quot;&quot;
+Batch 4 — 競品 + 安全(填 D3/D5/D6)
+  D6 競品: ChEMBL — 每靶點最高臨床階段(max_phase) + 是否有 AD 特異適應症藥物
+  D5 安全: Open Targets — safety liabilities 數 + tractability(D3 強化)
+專利擁擠度另以 WebFetch 半自動處理(見 step4 報告),本腳本不依賴專利 API token。
+可重跑:python3 fetch_competitive.py
+&quot;&quot;&quot;
+import requests, json, os, time
+from collections import defaultdict
+
+OUT_DIR = os.path.join(os.path.dirname(__file__), &quot;..&quot;, &quot;data&quot;)
+CHEMBL = &quot;https://www.ebi.ac.uk/chembl/api/data&quot;
+OT_URL = &quot;https://api.platform.opentargets.org/api/v4/graphql&quot;
+
+# AD 適應症的藥物 ChEMBL ID 集合(一次抓全,之後比對)
+def ad_indication_molecules():
+    mols = set()
+    for term in [&quot;dermatitis&quot;, &quot;eczema&quot;]:
+        offset = 0
+        while True:
+            r = requests.get(f&quot;{CHEMBL}/drug_indication&quot;,
+                params={&quot;format&quot;: &quot;json&quot;, &quot;efo_term__icontains&quot;: term, &quot;limit&quot;: 1000, &quot;offset&quot;: offset}, timeout=90)
+            r.raise_for_status()
+            d = r.json()
+            for x in d[&quot;drug_indications&quot;]:
+                mols.add(x[&quot;molecule_chembl_id&quot;])
+            if not d[&quot;page_meta&quot;][&quot;next&quot;]:
+                break
+            offset += 1000
+            time.sleep(0.2)
+    return mols
+
+def chembl_target_id(symbol):
+    r = requests.get(f&quot;{CHEMBL}/target/search&quot;,
+        params={&quot;q&quot;: symbol, &quot;format&quot;: &quot;json&quot;, &quot;limit&quot;: 10}, timeout=60)
+    r.raise_for_status()
+    for t in r.json().get(&quot;targets&quot;, []):
+        if t.get(&quot;organism&quot;) == &quot;Homo sapiens&quot; and t.get(&quot;target_type&quot;) == &quot;SINGLE PROTEIN&quot;:
+            return t[&quot;target_chembl_id&quot;]
+    # fallback: 第一個 human
+    for t in r.json().get(&quot;targets&quot;, []):
+        if t.get(&quot;organism&quot;) == &quot;Homo sapiens&quot;:
+            return t[&quot;target_chembl_id&quot;]
+    return None
+
+def target_competitive(tid, ad_mols):
+    &quot;&quot;&quot;回傳 (max_phase 全部, max_phase 限AD適應症, 藥物數, AD藥物數)&quot;&quot;&quot;
+    r = requests.get(f&quot;{CHEMBL}/mechanism&quot;,
+        params={&quot;target_chembl_id&quot;: tid, &quot;format&quot;: &quot;json&quot;, &quot;limit&quot;: 200}, timeout=90)
+    r.raise_for_status()
+    ms = r.json().get(&quot;mechanisms&quot;, [])
+    if not ms:
+        return 0, 0, 0, 0
+    max_all = max((m.get(&quot;max_phase&quot;) or 0) for m in ms)
+    ad_phases = [(m.get(&quot;max_phase&quot;) or 0) for m in ms if m[&quot;molecule_chembl_id&quot;] in ad_mols]
+    n_drugs = len({m[&quot;molecule_chembl_id&quot;] for m in ms})
+    n_ad = len({m[&quot;molecule_chembl_id&quot;] for m in ms if m[&quot;molecule_chembl_id&quot;] in ad_mols})
+    return max_all, (max(ad_phases) if ad_phases else 0), n_drugs, n_ad
+
+def ot_safety(ensembl_ids):
+    &quot;&quot;&quot;批次抓 OT safety liabilities 數 + tractability。&quot;&quot;&quot;
+    q = &quot;&quot;&quot;query($ids:[String!]!){
+      targets(ensemblIds:$ids){
+        id approvedSymbol
+        safetyLiabilities{ event }
+        tractability{ modality label value }
+      }
+    }&quot;&quot;&quot;
+    out = {}
+    for i in range(0, len(ensembl_ids), 100):
+        chunk = ensembl_ids[i:i+100]
+        r = requests.post(OT_URL, json={&quot;query&quot;: q, &quot;variables&quot;: {&quot;ids&quot;: chunk}}, timeout=90)
+        r.raise_for_status()
+        for t in r.json()[&quot;data&quot;][&quot;targets&quot;]:
+            sm = [tr[&quot;label&quot;] for tr in (t.get(&quot;tractability&quot;) or [])
+                  if tr[&quot;modality&quot;] == &quot;SM&quot; and tr[&quot;value&quot;]]
+            ab = [tr[&quot;label&quot;] for tr in (t.get(&quot;tractability&quot;) or [])
+                  if tr[&quot;modality&quot;] == &quot;AB&quot; and tr[&quot;value&quot;]]
+            out[t[&quot;approvedSymbol&quot;]] = {
+                &quot;n_safety&quot;: len(t.get(&quot;safetyLiabilities&quot;) or []),
+                &quot;sm_tractable&quot;: len(sm) &gt; 0,
+                &quot;ab_tractable&quot;: len(ab) &gt; 0,
+            }
+        time.sleep(0.2)
+    return out
+
+def main():
+    os.makedirs(OUT_DIR, exist_ok=True)
+    ot = json.load(open(os.path.join(OUT_DIR, &quot;opentargets_targets.json&quot;)))  # top 150
+    targets = ot[&quot;targets&quot;]
+
+    print(&quot;=== 抓 AD 適應症藥物清單 ===&quot;)
+    ad_mols = ad_indication_molecules()
+    print(f&quot;  AD/eczema 適應症藥物: {len(ad_mols)} 個&quot;)
+
+    print(&quot;\n=== ChEMBL 競品(top 80 靶點)===&quot;)
+    comp = {}
+    for i, t in enumerate(targets[:80]):
+        sym = t[&quot;symbol&quot;]
+        tid = chembl_target_id(sym)
+        if not tid:
+            comp[sym] = {&quot;chembl_id&quot;: None, &quot;max_phase&quot;: 0, &quot;max_phase_ad&quot;: 0, &quot;n_drugs&quot;: 0, &quot;n_ad_drugs&quot;: 0}
+        else:
+            mp, mp_ad, nd, nad = target_competitive(tid, ad_mols)
+            comp[sym] = {&quot;chembl_id&quot;: tid, &quot;max_phase&quot;: mp, &quot;max_phase_ad&quot;: mp_ad,
+                         &quot;n_drugs&quot;: nd, &quot;n_ad_drugs&quot;: nad}
+        if (i+1) % 20 == 0:
+            print(f&quot;  ...{i+1}/80&quot;)
+        time.sleep(0.15)
+
+    # 顯示有 AD 藥的靶點
+    ad_targets = {k: v for k, v in comp.items() if v[&quot;n_ad_drugs&quot;] &gt; 0}
+    print(f&quot;\n  有 AD 適應症藥物的靶點: {len(ad_targets)}&quot;)
+    for k, v in sorted(ad_targets.items(), key=lambda x: -x[1][&quot;max_phase_ad&quot;])[:15]:
+        print(f&quot;    {k:10s} AD最高階段=ph{v['max_phase_ad']:.0f}  AD藥數={v['n_ad_drugs']}  總藥數={v['n_drugs']}&quot;)
+
+    print(&quot;\n=== Open Targets 安全 + tractability(D5/D3)===&quot;)
+    safety = ot_safety([t[&quot;ensembl_id&quot;] for t in targets])
+    risky = sorted(safety.items(), key=lambda x: -x[1][&quot;n_safety&quot;])[:10]
+    print(&quot;  安全旗標最多:&quot;, &quot;, &quot;.join(f&quot;{k}({v['n_safety']})&quot; for k, v in risky))
+
+    out = {&quot;ad_indication_drug_count&quot;: len(ad_mols),
+           &quot;competitive&quot;: comp, &quot;safety_tractability&quot;: safety}
+    path = os.path.join(OUT_DIR, &quot;competitive_batch4.json&quot;)
+    with open(path, &quot;w&quot;) as f:
+        json.dump(out, f, indent=2, ensure_ascii=False)
+    print(f&quot;\nSaved → {path}&quot;)
+
+if __name__ == &quot;__main__&quot;:
+    main()
+</pre></main>
+
+</body>
+</html>

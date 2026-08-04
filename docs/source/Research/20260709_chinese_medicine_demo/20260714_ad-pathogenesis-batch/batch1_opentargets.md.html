@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>batch1_opentargets.md</title>
+<style>:root{--brand:#d04a02;--bg:#f5f4f2;--surface:#fff;--surface-2:#faf9f8;--border:#e8e6e3;
+  --border-strong:#d1cecb;--neutral-bg:#f0efed;--text:#2d2d2d;--text-2:#545454;--text-3:#8c8c8c;
+  --mono:"SF Mono","JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);line-height:1.6;
+  font-family:"Inter","PingFang TC","Microsoft JhengHei","Noto Sans TC",system-ui,sans-serif}
+header{background:var(--surface);border-bottom:1px solid var(--border);padding:14px 24px;
+  display:flex;align-items:center;gap:16px;flex-wrap:wrap;position:sticky;top:0;z-index:5}
+.tag{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--text-3)}
+h1.fname{margin:2px 0 0;font-size:17px;font-weight:650;word-break:break-all}
+.path{font-size:12px;color:var(--text-3);word-break:break-all;margin-top:3px}
+.spacer{margin-left:auto}
+a.btn,button.btn{display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:7px;
+  background:var(--brand);color:#fff;text-decoration:none;font-size:13px;font-weight:550;
+  white-space:nowrap;border:none;cursor:pointer;font-family:inherit}
+.seg{display:flex;border:1px solid var(--border-strong);border-radius:7px;overflow:hidden}
+.seg button{background:var(--surface);color:var(--text-2);border:none;padding:7px 14px;
+  font-size:13px;font-family:inherit;cursor:pointer}
+.seg button+button{border-left:1px solid var(--border)}
+.seg button.on{background:var(--brand);color:#fff}
+main{padding:28px 24px 64px;max-width:960px;margin:0 auto}
+.note{background:#fdf2e0;border:1px solid #f3d9a8;color:#8a5a00;border-radius:8px;
+  padding:11px 15px;font-size:13px;margin-bottom:18px}
+
+/* 原始碼檢視 */
+pre.raw{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:20px;
+  overflow-x:auto;font-size:12.5px;line-height:1.65;white-space:pre-wrap;word-break:break-word;
+  font-family:var(--mono)}
+
+/* 閱讀檢視（比照 app 的 .md-body） */
+.md-body{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:32px 36px}
+.md-body>:first-child{margin-top:0}
+.md-body h1{font-size:23px;margin:22px 0 10px}
+.md-body h2{font-size:18px;margin:22px 0 8px;padding-bottom:6px;border-bottom:1px solid var(--border)}
+.md-body h3{font-size:15.5px;margin:18px 0 6px}
+.md-body h4,.md-body h5,.md-body h6{font-size:14px;margin:14px 0 4px}
+.md-body p{margin:0 0 11px;color:var(--text-2)}
+.md-body ul,.md-body ol{margin:8px 0 12px;padding-left:24px;color:var(--text-2)}
+.md-body li{margin:4px 0}
+.md-body blockquote{border-left:3px solid var(--border-strong);margin:12px 0;padding:8px 16px;
+  color:var(--text-3);background:var(--surface-2);border-radius:0 8px 8px 0}
+.md-body hr{border:none;border-top:1px solid var(--border);margin:22px 0}
+.md-body a{color:var(--brand);text-decoration:underline}
+.md-body code{font-family:var(--mono);font-size:.88em;background:var(--neutral-bg);
+  padding:1px 5px;border-radius:4px}
+.md-body pre.code-block{background:#0f1729;color:#e6edf7;padding:14px 16px;border-radius:8px;
+  overflow:auto;font-family:var(--mono);font-size:12px;margin:12px 0;line-height:1.6}
+.md-body pre.code-block code{background:none;padding:0;color:inherit}
+.md-body .table-wrap{overflow-x:auto;margin:12px 0}
+.md-body table.tbl{width:100%;border-collapse:collapse;font-size:13px}
+.md-body table.tbl th,.md-body table.tbl td{border:1px solid var(--border);padding:7px 11px;
+  text-align:left;vertical-align:top}
+.md-body table.tbl th{background:var(--surface-2);font-weight:600;white-space:nowrap}
+.md-body table.tbl tr:nth-child(even) td{background:#fcfcfb}
+
+/* 兩種檢視切換 */
+body:not(.raw-mode) #raw{display:none}
+body.raw-mode #read{display:none}
+
+ul.files{list-style:none;padding:0;margin:0;background:var(--surface);
+  border:1px solid var(--border);border-radius:10px;overflow:hidden}
+ul.files li{border-bottom:1px solid var(--border)}
+ul.files li:last-child{border-bottom:none}
+ul.files a{display:flex;gap:12px;padding:11px 18px;text-decoration:none;color:var(--text);font-size:13.5px}
+ul.files a:hover{background:var(--bg)}
+ul.files .sz{margin-left:auto;color:var(--text-3);font-size:12px}</style>
+</head>
+<body>
+<header><div>
+      <div class="tag">來源檔案 · 3.5 KB</div>
+      <h1 class="fname">batch1_opentargets.md</h1>
+      <div class="path">Research/20260709_chinese_medicine_demo/20260714_ad-pathogenesis-batch</div>
+    </div><div class="spacer"></div><div class="seg">
+      <button id="t-read" class="on" type="button">閱讀</button>
+      <button id="t-raw" type="button">原始碼</button>
+    </div><a class="btn" href="batch1_opentargets.md" download>下載原始檔</a></header>
+<main>
+<div id="read" class="md-body"><hr><p>session_id: "20260714_ad-pathogenesis-batch"<br>run: "A"<br>batch: 1<br>date: "2026-07-14"<br>status: "complete"<br>source: "Open Targets Platform GraphQL API v4 (api.platform.opentargets.org/api/v4/graphql)"<br>disease_id: "MONDO_0004980"<br>total_associated_targets: 3207</p><hr><h1>Batch 1 — Open Targets 骨架(L0)</h1><blockquote>Run: <strong>A — 致病機轉 Pathogenesis</strong><br>前一步:<a href="batch0_config.md.html" target="_blank" rel="noreferrer">Batch 0 — Config/PICO</a><br>下一步:Batch 2 — Pathway 庫(KEGG+Reactome+WikiPathways)</blockquote><h2>這個 Batch 做了什麼</h2><p>即時呼叫 Open Targets GraphQL API,拉取 MONDO_0004980(atopic eczema)關聯的<strong>全部 3,207 個靶點</strong>及其 overallScore、datatypeScores、tractability(可成藥性)。這是整條 pipeline 的資料骨架——後續 Batch 2–5 都以此為基礎疊加 pathway、證據、競品、排名。</p><p>本次為 2026-07-14 即時重新拉取(非沿用 2026-06-30 或 2026-07-13 session 的既有資料)。</p><h2>Top 20 靶點(依 overallScore 排序)</h2>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>Rank</th><th>Symbol</th><th>Name</th><th>Overall Score</th><th>象限</th></tr></thead><tbody><tr><td>1</td><td>FLG</td><td>Filaggrin</td><td>0.8149</td><td>barrier</td></tr><tr><td>2</td><td>IL13</td><td>Interleukin 13</td><td>0.7280</td><td>red_sea</td></tr><tr><td>3</td><td>NR3C1</td><td>Glucocorticoid receptor</td><td>0.6104</td><td>—</td></tr><tr><td>4</td><td>IL4R</td><td>Interleukin 4 receptor</td><td>0.6101</td><td>red_sea</td></tr><tr><td>5</td><td>FKBP1A</td><td>FKBP prolyl isomerase 1A</td><td>0.6008</td><td>—</td></tr><tr><td>6</td><td>PDE4D</td><td>Phosphodiesterase 4D</td><td>0.6007</td><td>—</td></tr><tr><td>7</td><td>PDE4A</td><td>Phosphodiesterase 4A</td><td>0.5994</td><td>—</td></tr><tr><td>8</td><td>JAK1</td><td>Janus kinase 1</td><td>0.5985</td><td>red_sea</td></tr><tr><td>9</td><td>PDE4B</td><td>Phosphodiesterase 4B</td><td>0.5978</td><td>—</td></tr><tr><td>10</td><td>PDE4C</td><td>Phosphodiesterase 4C</td><td>0.5942</td><td>—</td></tr><tr><td>11</td><td>HRH1</td><td>Histamine receptor H1</td><td>0.5882</td><td>—</td></tr><tr><td>12</td><td>JAK2</td><td>Janus kinase 2</td><td>0.5845</td><td>red_sea</td></tr><tr><td>13</td><td>TYK2</td><td>Tyrosine kinase 2</td><td>0.5813</td><td>red_sea</td></tr><tr><td>14</td><td>JAK3</td><td>Janus kinase 3</td><td>0.5782</td><td>—</td></tr><tr><td>15</td><td>IL6R</td><td>Interleukin 6 receptor</td><td>0.5537</td><td>whitespace</td></tr><tr><td>16</td><td>IL7R</td><td>Interleukin 7 receptor</td><td>0.5526</td><td>whitespace</td></tr><tr><td>17</td><td>IL31RA</td><td>Interleukin 31 receptor A</td><td>0.5361</td><td>red_sea</td></tr><tr><td>18</td><td>IL22</td><td>Interleukin 22</td><td>0.5303</td><td>emerging</td></tr><tr><td>19</td><td>CYP24A1</td><td>Cytochrome P450 24A1</td><td>0.5273</td><td>whitespace</td></tr><tr><td>20</td><td>TNFSF4</td><td>TNF superfamily member 4 (OX40L)</td><td>0.5238</td><td>emerging</td></tr></tbody></table></div>
+<h2>四象限標的驗證(這次即時拉取的排名)</h2>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>象限</th><th>Symbol</th><th>Rank / 3207</th><th>Score</th></tr></thead><tbody><tr><td>red_sea</td><td>IL13</td><td>2</td><td>0.7280</td></tr><tr><td>red_sea</td><td>IL4R</td><td>4</td><td>0.6101</td></tr><tr><td>red_sea</td><td>JAK1</td><td>8</td><td>0.5985</td></tr><tr><td>red_sea</td><td>JAK2</td><td>12</td><td>0.5845</td></tr><tr><td>red_sea</td><td>TYK2</td><td>13</td><td>0.5813</td></tr><tr><td>red_sea</td><td>IL31RA</td><td>17</td><td>0.5361</td></tr><tr><td>emerging</td><td>TNFSF4</td><td>20</td><td>0.5238</td></tr><tr><td>emerging</td><td>IL22</td><td>18</td><td>0.5303</td></tr><tr><td>emerging</td><td>IL1RL1</td><td>44</td><td>0.4272</td></tr><tr><td>emerging</td><td>INPP5D</td><td>47</td><td>0.4189</td></tr><tr><td>whitespace</td><td>IL6R</td><td>15</td><td>0.5537</td></tr><tr><td>whitespace</td><td>IL7R</td><td>16</td><td>0.5526</td></tr><tr><td>whitespace</td><td>CYP24A1</td><td>19</td><td>0.5273</td></tr><tr><td>whitespace</td><td>IL18R1</td><td>46</td><td>0.4250</td></tr><tr><td>barrier</td><td>FLG</td><td>1</td><td>0.8149</td></tr><tr><td>barrier</td><td>OVOL1</td><td>174</td><td>0.2477</td></tr></tbody></table></div>
+<h2>與上一輪(2026-06-30)比對</h2><p>Total associated targets 相同(3,207),FLG #1 / IL13 #2 / IL4R #4 的排名與分數與上一輪一致。Open Targets 的關聯分數依其自身資料釋出週期更新,不是逐次查詢即時變動,因此 2 週內重新拉取結果穩定是預期中的結果,不代表本次拉取是複製舊資料——這是即時呼叫 API 得到的真實回應。</p><h2>資料檔案</h2><ul><li><code>batch1_opentargets.json</code> — 前端消費用結構化資料(top 30 + 四象限明細)</li><li><code>data/opentargets_targets_full.json</code> — 全部 3,207 個靶點完整原始資料</li><li><code>data/opentargets_targets.json</code> — top 150 靶點</li></ul><hr><p>Files / 檔案: <code>batch1_opentargets.md</code>, <code>batch1_opentargets.json</code><br>Next / 下一步: Batch 2 — Pathway 庫(KEGG+Reactome+WikiPathways)</p></div>
+<pre id="raw" class="raw">---
+session_id: &quot;20260714_ad-pathogenesis-batch&quot;
+run: &quot;A&quot;
+batch: 1
+date: &quot;2026-07-14&quot;
+status: &quot;complete&quot;
+source: &quot;Open Targets Platform GraphQL API v4 (api.platform.opentargets.org/api/v4/graphql)&quot;
+disease_id: &quot;MONDO_0004980&quot;
+total_associated_targets: 3207
+---
+
+# Batch 1 — Open Targets 骨架(L0)
+
+&gt; Run: **A — 致病機轉 Pathogenesis**
+&gt; 前一步:[Batch 0 — Config/PICO](./batch0_config.md)
+&gt; 下一步:Batch 2 — Pathway 庫(KEGG+Reactome+WikiPathways)
+
+## 這個 Batch 做了什麼
+
+即時呼叫 Open Targets GraphQL API,拉取 MONDO_0004980(atopic eczema)關聯的**全部 3,207 個靶點**及其 overallScore、datatypeScores、tractability(可成藥性)。這是整條 pipeline 的資料骨架——後續 Batch 2–5 都以此為基礎疊加 pathway、證據、競品、排名。
+
+本次為 2026-07-14 即時重新拉取(非沿用 2026-06-30 或 2026-07-13 session 的既有資料)。
+
+## Top 20 靶點(依 overallScore 排序)
+
+| Rank | Symbol | Name | Overall Score | 象限 |
+|---|---|---|---|---|
+| 1 | FLG | Filaggrin | 0.8149 | barrier |
+| 2 | IL13 | Interleukin 13 | 0.7280 | red_sea |
+| 3 | NR3C1 | Glucocorticoid receptor | 0.6104 | — |
+| 4 | IL4R | Interleukin 4 receptor | 0.6101 | red_sea |
+| 5 | FKBP1A | FKBP prolyl isomerase 1A | 0.6008 | — |
+| 6 | PDE4D | Phosphodiesterase 4D | 0.6007 | — |
+| 7 | PDE4A | Phosphodiesterase 4A | 0.5994 | — |
+| 8 | JAK1 | Janus kinase 1 | 0.5985 | red_sea |
+| 9 | PDE4B | Phosphodiesterase 4B | 0.5978 | — |
+| 10 | PDE4C | Phosphodiesterase 4C | 0.5942 | — |
+| 11 | HRH1 | Histamine receptor H1 | 0.5882 | — |
+| 12 | JAK2 | Janus kinase 2 | 0.5845 | red_sea |
+| 13 | TYK2 | Tyrosine kinase 2 | 0.5813 | red_sea |
+| 14 | JAK3 | Janus kinase 3 | 0.5782 | — |
+| 15 | IL6R | Interleukin 6 receptor | 0.5537 | whitespace |
+| 16 | IL7R | Interleukin 7 receptor | 0.5526 | whitespace |
+| 17 | IL31RA | Interleukin 31 receptor A | 0.5361 | red_sea |
+| 18 | IL22 | Interleukin 22 | 0.5303 | emerging |
+| 19 | CYP24A1 | Cytochrome P450 24A1 | 0.5273 | whitespace |
+| 20 | TNFSF4 | TNF superfamily member 4 (OX40L) | 0.5238 | emerging |
+
+## 四象限標的驗證(這次即時拉取的排名)
+
+| 象限 | Symbol | Rank / 3207 | Score |
+|---|---|---|---|
+| red_sea | IL13 | 2 | 0.7280 |
+| red_sea | IL4R | 4 | 0.6101 |
+| red_sea | JAK1 | 8 | 0.5985 |
+| red_sea | JAK2 | 12 | 0.5845 |
+| red_sea | TYK2 | 13 | 0.5813 |
+| red_sea | IL31RA | 17 | 0.5361 |
+| emerging | TNFSF4 | 20 | 0.5238 |
+| emerging | IL22 | 18 | 0.5303 |
+| emerging | IL1RL1 | 44 | 0.4272 |
+| emerging | INPP5D | 47 | 0.4189 |
+| whitespace | IL6R | 15 | 0.5537 |
+| whitespace | IL7R | 16 | 0.5526 |
+| whitespace | CYP24A1 | 19 | 0.5273 |
+| whitespace | IL18R1 | 46 | 0.4250 |
+| barrier | FLG | 1 | 0.8149 |
+| barrier | OVOL1 | 174 | 0.2477 |
+
+## 與上一輪(2026-06-30)比對
+
+Total associated targets 相同(3,207),FLG #1 / IL13 #2 / IL4R #4 的排名與分數與上一輪一致。Open Targets 的關聯分數依其自身資料釋出週期更新,不是逐次查詢即時變動,因此 2 週內重新拉取結果穩定是預期中的結果,不代表本次拉取是複製舊資料——這是即時呼叫 API 得到的真實回應。
+
+## 資料檔案
+
+- `batch1_opentargets.json` — 前端消費用結構化資料(top 30 + 四象限明細)
+- `data/opentargets_targets_full.json` — 全部 3,207 個靶點完整原始資料
+- `data/opentargets_targets.json` — top 150 靶點
+
+---
+
+Files / 檔案: `batch1_opentargets.md`, `batch1_opentargets.json`
+Next / 下一步: Batch 2 — Pathway 庫(KEGG+Reactome+WikiPathways)
+</pre></main>
+<script>(function(){
+  var b=document.body, r=document.getElementById('t-raw'), d=document.getElementById('t-read');
+  if(!r||!d) return;
+  function set(raw){ b.classList.toggle('raw-mode',raw); r.classList.toggle('on',raw); d.classList.toggle('on',!raw); }
+  r.onclick=function(){set(true)}; d.onclick=function(){set(false)};
+})();</script>
+</body>
+</html>

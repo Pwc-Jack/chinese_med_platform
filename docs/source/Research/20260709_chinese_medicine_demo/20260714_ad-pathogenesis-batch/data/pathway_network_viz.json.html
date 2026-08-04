@@ -1,0 +1,2231 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>pathway_network_viz.json</title>
+<style>:root{--brand:#d04a02;--bg:#f5f4f2;--surface:#fff;--surface-2:#faf9f8;--border:#e8e6e3;
+  --border-strong:#d1cecb;--neutral-bg:#f0efed;--text:#2d2d2d;--text-2:#545454;--text-3:#8c8c8c;
+  --mono:"SF Mono","JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);line-height:1.6;
+  font-family:"Inter","PingFang TC","Microsoft JhengHei","Noto Sans TC",system-ui,sans-serif}
+header{background:var(--surface);border-bottom:1px solid var(--border);padding:14px 24px;
+  display:flex;align-items:center;gap:16px;flex-wrap:wrap;position:sticky;top:0;z-index:5}
+.tag{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--text-3)}
+h1.fname{margin:2px 0 0;font-size:17px;font-weight:650;word-break:break-all}
+.path{font-size:12px;color:var(--text-3);word-break:break-all;margin-top:3px}
+.spacer{margin-left:auto}
+a.btn,button.btn{display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:7px;
+  background:var(--brand);color:#fff;text-decoration:none;font-size:13px;font-weight:550;
+  white-space:nowrap;border:none;cursor:pointer;font-family:inherit}
+.seg{display:flex;border:1px solid var(--border-strong);border-radius:7px;overflow:hidden}
+.seg button{background:var(--surface);color:var(--text-2);border:none;padding:7px 14px;
+  font-size:13px;font-family:inherit;cursor:pointer}
+.seg button+button{border-left:1px solid var(--border)}
+.seg button.on{background:var(--brand);color:#fff}
+main{padding:28px 24px 64px;max-width:960px;margin:0 auto}
+.note{background:#fdf2e0;border:1px solid #f3d9a8;color:#8a5a00;border-radius:8px;
+  padding:11px 15px;font-size:13px;margin-bottom:18px}
+
+/* 原始碼檢視 */
+pre.raw{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:20px;
+  overflow-x:auto;font-size:12.5px;line-height:1.65;white-space:pre-wrap;word-break:break-word;
+  font-family:var(--mono)}
+
+/* 閱讀檢視（比照 app 的 .md-body） */
+.md-body{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:32px 36px}
+.md-body>:first-child{margin-top:0}
+.md-body h1{font-size:23px;margin:22px 0 10px}
+.md-body h2{font-size:18px;margin:22px 0 8px;padding-bottom:6px;border-bottom:1px solid var(--border)}
+.md-body h3{font-size:15.5px;margin:18px 0 6px}
+.md-body h4,.md-body h5,.md-body h6{font-size:14px;margin:14px 0 4px}
+.md-body p{margin:0 0 11px;color:var(--text-2)}
+.md-body ul,.md-body ol{margin:8px 0 12px;padding-left:24px;color:var(--text-2)}
+.md-body li{margin:4px 0}
+.md-body blockquote{border-left:3px solid var(--border-strong);margin:12px 0;padding:8px 16px;
+  color:var(--text-3);background:var(--surface-2);border-radius:0 8px 8px 0}
+.md-body hr{border:none;border-top:1px solid var(--border);margin:22px 0}
+.md-body a{color:var(--brand);text-decoration:underline}
+.md-body code{font-family:var(--mono);font-size:.88em;background:var(--neutral-bg);
+  padding:1px 5px;border-radius:4px}
+.md-body pre.code-block{background:#0f1729;color:#e6edf7;padding:14px 16px;border-radius:8px;
+  overflow:auto;font-family:var(--mono);font-size:12px;margin:12px 0;line-height:1.6}
+.md-body pre.code-block code{background:none;padding:0;color:inherit}
+.md-body .table-wrap{overflow-x:auto;margin:12px 0}
+.md-body table.tbl{width:100%;border-collapse:collapse;font-size:13px}
+.md-body table.tbl th,.md-body table.tbl td{border:1px solid var(--border);padding:7px 11px;
+  text-align:left;vertical-align:top}
+.md-body table.tbl th{background:var(--surface-2);font-weight:600;white-space:nowrap}
+.md-body table.tbl tr:nth-child(even) td{background:#fcfcfb}
+
+/* 兩種檢視切換 */
+body:not(.raw-mode) #raw{display:none}
+body.raw-mode #read{display:none}
+
+ul.files{list-style:none;padding:0;margin:0;background:var(--surface);
+  border:1px solid var(--border);border-radius:10px;overflow:hidden}
+ul.files li{border-bottom:1px solid var(--border)}
+ul.files li:last-child{border-bottom:none}
+ul.files a{display:flex;gap:12px;padding:11px 18px;text-decoration:none;color:var(--text);font-size:13.5px}
+ul.files a:hover{background:var(--bg)}
+ul.files .sz{margin-left:auto;color:var(--text-3);font-size:12px}</style>
+</head>
+<body>
+<header><div>
+      <div class="tag">來源檔案 · 39.1 KB</div>
+      <h1 class="fname">pathway_network_viz.json</h1>
+      <div class="path">Research/20260709_chinese_medicine_demo/20260714_ad-pathogenesis-batch/data</div>
+    </div><div class="spacer"></div><a class="btn" href="pathway_network_viz.json" download>下載原始檔</a></header>
+<main><pre class="raw">{
+  &quot;nodes&quot;: [
+    {
+      &quot;id&quot;: &quot;hsa04621&quot;,
+      &quot;label&quot;: &quot;NOD-like&quot;,
+      &quot;kind&quot;: &quot;pathway&quot;,
+      &quot;axis&quot;: &quot;microbial&quot;,
+      &quot;axisLabel&quot;: &quot;微生物/先天免疫軸&quot;,
+      &quot;color&quot;: &quot;#12a594&quot;,
+      &quot;x&quot;: 636.0,
+      &quot;y&quot;: 729.5,
+      &quot;r&quot;: 29.4,
+      &quot;btw&quot;: 0.0269,
+      &quot;deg&quot;: 7,
+      &quot;degCent&quot;: 0.1111,
+      &quot;score&quot;: null,
+      &quot;nPath&quot;: null,
+      &quot;ot&quot;: null,
+      &quot;crossAxis&quot;: false,
+      &quot;fullName&quot;: &quot;NOD-like receptor signaling pathway&quot;,
+      &quot;coverage&quot;: 0.481
+    },
+    {
+      &quot;id&quot;: &quot;hsa04620&quot;,
+      &quot;label&quot;: &quot;Toll-like&quot;,
+      &quot;kind&quot;: &quot;pathway&quot;,
+      &quot;axis&quot;: &quot;microbial&quot;,
+      &quot;axisLabel&quot;: &quot;微生物/先天免疫軸&quot;,
+      &quot;color&quot;: &quot;#12a594&quot;,
+      &quot;x&quot;: 754.7,
+      &quot;y&quot;: 785.3,
+      &quot;r&quot;: 27.5,
+      &quot;btw&quot;: 0.0121,
+      &quot;deg&quot;: 6,
+      &quot;degCent&quot;: 0.0952,
+      &quot;score&quot;: null,
+      &quot;nPath&quot;: null,
+      &quot;ot&quot;: null,
+      &quot;crossAxis&quot;: false,
+      &quot;fullName&quot;: &quot;Toll-like receptor signaling pathway&quot;,
+      &quot;coverage&quot;: 0.624
+    },
+    {
+      &quot;id&quot;: &quot;hsa04151&quot;,
+      &quot;label&quot;: &quot;PI3K-Akt&quot;,
+      &quot;kind&quot;: &quot;pathway&quot;,
+      &quot;axis&quot;: &quot;hub&quot;,
+      &quot;axisLabel&quot;: &quot;訊號樞紐&quot;,
+      &quot;color&quot;: &quot;#f76b15&quot;,
+      &quot;x&quot;: 1118.6,
+      &quot;y&quot;: 590.6,
+      &quot;r&quot;: 42.9,
+      &quot;btw&quot;: 0.1359,
+      &quot;deg&quot;: 15,
+      &quot;degCent&quot;: 0.2381,
+      &quot;score&quot;: null,
+      &quot;nPath&quot;: null,
+      &quot;ot&quot;: null,
+      &quot;crossAxis&quot;: false,
+      &quot;fullName&quot;: &quot;PI3K-Akt signaling pathway&quot;,
+      &quot;coverage&quot;: 0.438
+    },
+    {
+      &quot;id&quot;: &quot;hsa04630&quot;,
+      &quot;label&quot;: &quot;JAK-STAT&quot;,
+      &quot;kind&quot;: &quot;pathway&quot;,
+      &quot;axis&quot;: &quot;immune&quot;,
+      &quot;axisLabel&quot;: &quot;免疫/發炎軸&quot;,
+      &quot;color&quot;: &quot;#e5484d&quot;,
+      &quot;x&quot;: 1057.2,
+      &quot;y&quot;: 519.2,
+      &quot;r&quot;: 44.8,
+      &quot;btw&quot;: 0.1505,
+      &quot;deg&quot;: 25,
+      &quot;degCent&quot;: 0.3968,
+      &quot;score&quot;: null,
+      &quot;nPath&quot;: null,
+      &quot;ot&quot;: null,
+      &quot;crossAxis&quot;: false,
+      &quot;fullName&quot;: &quot;JAK-STAT signaling pathway&quot;,
+      &quot;coverage&quot;: 0.625
+    },
+    {
+      &quot;id&quot;: &quot;hsa04060&quot;,
+      &quot;label&quot;: &quot;Cytokine-receptor&quot;,
+      &quot;kind&quot;: &quot;pathway&quot;,
+      &quot;axis&quot;: &quot;immune&quot;,
+      &quot;axisLabel&quot;: &quot;免疫/發炎軸&quot;,
+      &quot;color&quot;: &quot;#e5484d&quot;,
+      &quot;x&quot;: 1064.8,
+      &quot;y&quot;: 464.5,
+      &quot;r&quot;: 58.0,
+      &quot;btw&quot;: 0.2564,
+      &quot;deg&quot;: 27,
+      &quot;degCent&quot;: 0.4286,
+      &quot;score&quot;: null,
+      &quot;nPath&quot;: null,
+      &quot;ot&quot;: null,
+      &quot;crossAxis&quot;: false,
+      &quot;fullName&quot;: &quot;Cytokine-cytokine receptor interaction&quot;,
+      &quot;coverage&quot;: 0.664
+    },
+    {
+      &quot;id&quot;: &quot;hsa04658&quot;,
+      &quot;label&quot;: &quot;Th1/Th2&quot;,
+      &quot;kind&quot;: &quot;pathway&quot;,
+      &quot;axis&quot;: &quot;immune&quot;,
+      &quot;axisLabel&quot;: &quot;免疫/發炎軸&quot;,
+      &quot;color&quot;: &quot;#e5484d&quot;,
+      &quot;x&quot;: 845.3,
+      &quot;y&quot;: 600.6,
+      &quot;r&quot;: 37.5,
+      &quot;btw&quot;: 0.0922,
+      &quot;deg&quot;: 18,
+      &quot;degCent&quot;: 0.2857,
+      &quot;score&quot;: null,
+      &quot;nPath&quot;: null,
+      &quot;ot&quot;: null,
+      &quot;crossAxis&quot;: false,
+      &quot;fullName&quot;: &quot;Th1 and Th2 cell differentiation&quot;,
+      &quot;coverage&quot;: 0.667
+    },
+    {
+      &quot;id&quot;: &quot;hsa04659&quot;,
+      &quot;label&quot;: &quot;Th17&quot;,
+      &quot;kind&quot;: &quot;pathway&quot;,
+      &quot;axis&quot;: &quot;immune&quot;,
+      &quot;axisLabel&quot;: &quot;免疫/發炎軸&quot;,
+      &quot;color&quot;: &quot;#e5484d&quot;,
+      &quot;x&quot;: 878.6,
+      &quot;y&quot;: 583.6,
+      &quot;r&quot;: 60.0,
+      &quot;btw&quot;: 0.2727,
+      &quot;deg&quot;: 25,
+      &quot;degCent&quot;: 0.3968,
+      &quot;score&quot;: null,
+      &quot;nPath&quot;: null,
+      &quot;ot&quot;: null,
+      &quot;crossAxis&quot;: false,
+      &quot;fullName&quot;: &quot;Th17 cell differentiation&quot;,
+      &quot;coverage&quot;: 0.761
+    },
+    {
+      &quot;id&quot;: &quot;hsa04657&quot;,
+      &quot;label&quot;: &quot;IL-17&quot;,
+      &quot;kind&quot;: &quot;pathway&quot;,
+      &quot;axis&quot;: &quot;immune&quot;,
+      &quot;axisLabel&quot;: &quot;免疫/發炎軸&quot;,
+      &quot;color&quot;: &quot;#e5484d&quot;,
+      &quot;x&quot;: 893.6,
+      &quot;y&quot;: 729.6,
+      &quot;r&quot;: 31.3,
+      &quot;btw&quot;: 0.0427,
+      &quot;deg&quot;: 9,
+      &quot;degCent&quot;: 0.1429,
+      &quot;score&quot;: null,
+      &quot;nPath&quot;: null,
+      &quot;ot&quot;: null,
+      &quot;crossAxis&quot;: false,
+      &quot;fullName&quot;: &quot;IL-17 signaling pathway&quot;,
+      &quot;coverage&quot;: 0.734
+    },
+    {
+      &quot;id&quot;: &quot;hsa04640&quot;,
+      &quot;label&quot;: &quot;Hematopoietic lineage&quot;,
+      &quot;kind&quot;: &quot;pathway&quot;,
+      &quot;axis&quot;: &quot;immune&quot;,
+      &quot;axisLabel&quot;: &quot;免疫/發炎軸&quot;,
+      &quot;color&quot;: &quot;#e5484d&quot;,
+      &quot;x&quot;: 1115.4,
+      &quot;y&quot;: 549.6,
+      &quot;r&quot;: 30.5,
+      &quot;btw&quot;: 0.0359,
+      &quot;deg&quot;: 12,
+      &quot;degCent&quot;: 0.1905,
+      &quot;score&quot;: null,
+      &quot;nPath&quot;: null,
+      &quot;ot&quot;: null,
+      &quot;crossAxis&quot;: false,
+      &quot;fullName&quot;: &quot;Hematopoietic cell lineage&quot;,
+      &quot;coverage&quot;: 0.697
+    },
+    {
+      &quot;id&quot;: &quot;hsa04664&quot;,
+      &quot;label&quot;: &quot;FcεRI (IgE/mast)&quot;,
+      &quot;kind&quot;: &quot;pathway&quot;,
+      &quot;axis&quot;: &quot;immune&quot;,
+      &quot;axisLabel&quot;: &quot;免疫/發炎軸&quot;,
+      &quot;color&quot;: &quot;#e5484d&quot;,
+      &quot;x&quot;: 1342.6,
+      &quot;y&quot;: 571.2,
+      &quot;r&quot;: 28.1,
+      &quot;btw&quot;: 0.0172,
+      &quot;deg&quot;: 6,
+      &quot;degCent&quot;: 0.0952,
+      &quot;score&quot;: null,
+      &quot;nPath&quot;: null,
+      &quot;ot&quot;: null,
+      &quot;crossAxis&quot;: false,
+      &quot;fullName&quot;: &quot;Fc epsilon RI signaling pathway&quot;,
+      &quot;coverage&quot;: 0.515
+    },
+    {
+      &quot;id&quot;: &quot;hsa04062&quot;,
+      &quot;label&quot;: &quot;Chemokine&quot;,
+      &quot;kind&quot;: &quot;pathway&quot;,
+      &quot;axis&quot;: &quot;immune&quot;,
+      &quot;axisLabel&quot;: &quot;免疫/發炎軸&quot;,
+      &quot;color&quot;: &quot;#e5484d&quot;,
+      &quot;x&quot;: 861.6,
+      &quot;y&quot;: 362.8,
+      &quot;r&quot;: 27.6,
+      &quot;btw&quot;: 0.0128,
+      &quot;deg&quot;: 6,
+      &quot;degCent&quot;: 0.0952,
+      &quot;score&quot;: null,
+      &quot;nPath&quot;: null,
+      &quot;ot&quot;: null,
+      &quot;crossAxis&quot;: false,
+      &quot;fullName&quot;: &quot;Chemokine signaling pathway&quot;,
+      &quot;coverage&quot;: 0.487
+    },
+    {
+      &quot;id&quot;: &quot;hsa04915&quot;,
+      &quot;label&quot;: &quot;Estrogen&quot;,
+      &quot;kind&quot;: &quot;pathway&quot;,
+      &quot;axis&quot;: &quot;barrier&quot;,
+      &quot;axisLabel&quot;: &quot;屏障軸(弱)&quot;,
+      &quot;color&quot;: &quot;#3e63dd&quot;,
+      &quot;x&quot;: 1031.0,
+      &quot;y&quot;: 855.3,
+      &quot;r&quot;: 30.4,
+      &quot;btw&quot;: 0.0352,
+      &quot;deg&quot;: 3,
+      &quot;degCent&quot;: 0.0476,
+      &quot;score&quot;: null,
+      &quot;nPath&quot;: null,
+      &quot;ot&quot;: null,
+      &quot;crossAxis&quot;: false,
+      &quot;fullName&quot;: &quot;Estrogen signaling pathway&quot;,
+      &quot;coverage&quot;: 0.413
+    },
+    {
+      &quot;id&quot;: &quot;hsa04976&quot;,
+      &quot;label&quot;: &quot;Bile secretion&quot;,
+      &quot;kind&quot;: &quot;pathway&quot;,
+      &quot;axis&quot;: &quot;control&quot;,
+      &quot;axisLabel&quot;: &quot;對照組&quot;,
+      &quot;color&quot;: &quot;#8b8d98&quot;,
+      &quot;x&quot;: 751.3,
+      &quot;y&quot;: 1020.0,
+      &quot;r&quot;: 26.0,
+      &quot;btw&quot;: 0.0,
+      &quot;deg&quot;: 1,
+      &quot;degCent&quot;: 0.0159,
+      &quot;score&quot;: null,
+      &quot;nPath&quot;: null,
+      &quot;ot&quot;: null,
+      &quot;crossAxis&quot;: false,
+      &quot;fullName&quot;: &quot;Bile secretion&quot;,
+      &quot;coverage&quot;: 0.2
+    },
+    {
+      &quot;id&quot;: &quot;hsa04080&quot;,
+      &quot;label&quot;: &quot;Neuroactive R&quot;,
+      &quot;kind&quot;: &quot;pathway&quot;,
+      &quot;axis&quot;: &quot;itch&quot;,
+      &quot;axisLabel&quot;: &quot;癢覺/神經軸&quot;,
+      &quot;color&quot;: &quot;#8e4ec6&quot;,
+      &quot;x&quot;: 80.0,
+      &quot;y&quot;: 369.7,
+      &quot;r&quot;: 26.8,
+      &quot;btw&quot;: 0.0062,
+      &quot;deg&quot;: 3,
+      &quot;degCent&quot;: 0.0476,
+      &quot;score&quot;: null,
+      &quot;nPath&quot;: null,
+      &quot;ot&quot;: null,
+      &quot;crossAxis&quot;: false,
+      &quot;fullName&quot;: &quot;Neuroactive ligand-receptor interaction&quot;,
+      &quot;coverage&quot;: 0.375
+    },
+    {
+      &quot;id&quot;: &quot;hsa04750&quot;,
+      &quot;label&quot;: &quot;TRP channels&quot;,
+      &quot;kind&quot;: &quot;pathway&quot;,
+      &quot;axis&quot;: &quot;itch&quot;,
+      &quot;axisLabel&quot;: &quot;癢覺/神經軸&quot;,
+      &quot;color&quot;: &quot;#8e4ec6&quot;,
+      &quot;x&quot;: 421.5,
+      &quot;y&quot;: 287.6,
+      &quot;r&quot;: 36.7,
+      &quot;btw&quot;: 0.0862,
+      &quot;deg&quot;: 5,
+      &quot;degCent&quot;: 0.0794,
+      &quot;score&quot;: null,
+      &quot;nPath&quot;: null,
+      &quot;ot&quot;: null,
+      &quot;crossAxis&quot;: false,
+      &quot;fullName&quot;: &quot;Inflammatory mediator regulation of TRP channels&quot;,
+      &quot;coverage&quot;: 0.404
+    },
+    {
+      &quot;id&quot;: &quot;hsa04613&quot;,
+      &quot;label&quot;: &quot;NET formation&quot;,
+      &quot;kind&quot;: &quot;pathway&quot;,
+      &quot;axis&quot;: &quot;microbial&quot;,
+      &quot;axisLabel&quot;: &quot;微生物/先天免疫軸&quot;,
+      &quot;color&quot;: &quot;#12a594&quot;,
+      &quot;x&quot;: 1233.2,
+      &quot;y&quot;: 80.0,
+      &quot;r&quot;: 26.0,
+      &quot;btw&quot;: 0.0,
+      &quot;deg&quot;: 1,
+      &quot;degCent&quot;: 0.0159,
+      &quot;score&quot;: null,
+      &quot;nPath&quot;: null,
+      &quot;ot&quot;: null,
+      &quot;crossAxis&quot;: false,
+      &quot;fullName&quot;: &quot;Neutrophil extracellular trap formation&quot;,
+      &quot;coverage&quot;: 0.389
+    },
+    {
+      &quot;id&quot;: &quot;IL12B&quot;,
+      &quot;label&quot;: &quot;IL12B&quot;,
+      &quot;kind&quot;: &quot;target&quot;,
+      &quot;axis&quot;: &quot;immune&quot;,
+      &quot;axisLabel&quot;: &quot;免疫/發炎軸&quot;,
+      &quot;color&quot;: &quot;#d4a017&quot;,
+      &quot;x&quot;: 755.0,
+      &quot;y&quot;: 735.5,
+      &quot;r&quot;: 17.6,
+      &quot;btw&quot;: 0.0088,
+      &quot;deg&quot;: 4,
+      &quot;degCent&quot;: 0.0635,
+      &quot;score&quot;: 0.105,
+      &quot;nPath&quot;: 4,
+      &quot;ot&quot;: null,
+      &quot;crossAxis&quot;: true,
+      &quot;fullName&quot;: null,
+      &quot;coverage&quot;: null
+    },
+    {
+      &quot;id&quot;: &quot;STAT6&quot;,
+      &quot;label&quot;: &quot;STAT6&quot;,
+      &quot;kind&quot;: &quot;target&quot;,
+      &quot;axis&quot;: &quot;immune&quot;,
+      &quot;axisLabel&quot;: &quot;免疫/發炎軸&quot;,
+      &quot;color&quot;: &quot;#e5484d&quot;,
+      &quot;x&quot;: 1087.9,
+      &quot;y&quot;: 736.5,
+      &quot;r&quot;: 15.1,
+      &quot;btw&quot;: 0.0027,
+      &quot;deg&quot;: 3,
+      &quot;degCent&quot;: 0.0476,
+      &quot;score&quot;: 0.203,
+      &quot;nPath&quot;: 3,
+      &quot;ot&quot;: null,
+      &quot;crossAxis&quot;: false,
+      &quot;fullName&quot;: null,
+      &quot;coverage&quot;: null
+    },
+    {
+      &quot;id&quot;: &quot;TRPV1&quot;,
+      &quot;label&quot;: &quot;TRPV1&quot;,
+      &quot;kind&quot;: &quot;target&quot;,
+      &quot;axis&quot;: &quot;itch&quot;,
+      &quot;axisLabel&quot;: &quot;癢覺/神經軸&quot;,
+      &quot;color&quot;: &quot;#8e4ec6&quot;,
+      &quot;x&quot;: 243.0,
+      &quot;y&quot;: 183.0,
+      &quot;r&quot;: 19.7,
+      &quot;btw&quot;: 0.0139,
+      &quot;deg&quot;: 2,
+      &quot;degCent&quot;: 0.0317,
+      &quot;score&quot;: 0.299,
+      &quot;nPath&quot;: 2,
+      &quot;ot&quot;: 0.2994,
+      &quot;crossAxis&quot;: false,
+      &quot;fullName&quot;: null,
+      &quot;coverage&quot;: null
+    },
+    {
+      &quot;id&quot;: &quot;IL4R&quot;,
+      &quot;label&quot;: &quot;IL4R&quot;,
+      &quot;kind&quot;: &quot;target&quot;,
+      &quot;axis&quot;: &quot;immune&quot;,
+      &quot;axisLabel&quot;: &quot;免疫/發炎軸&quot;,
+      &quot;color&quot;: &quot;#d4a017&quot;,
+      &quot;x&quot;: 996.3,
+      &quot;y&quot;: 547.3,
+      &quot;r&quot;: 22.0,
+      &quot;btw&quot;: 0.0194,
+      &quot;deg&quot;: 6,
+      &quot;degCent&quot;: 0.0952,
+      &quot;score&quot;: 0.61,
+      &quot;nPath&quot;: 6,
+      &quot;ot&quot;: 0.6101,
+      &quot;crossAxis&quot;: true,
+      &quot;fullName&quot;: null,
+      &quot;coverage&quot;: null
+    },
+    {
+      &quot;id&quot;: &quot;JAK2&quot;,
+      &quot;label&quot;: &quot;JAK2&quot;,
+      &quot;kind&quot;: &quot;target&quot;,
+      &quot;axis&quot;: &quot;immune&quot;,
+      &quot;axisLabel&quot;: &quot;免疫/發炎軸&quot;,
+      &quot;color&quot;: &quot;#d4a017&quot;,
+      &quot;x&quot;: 881.9,
+      &quot;y&quot;: 498.3,
+      &quot;r&quot;: 20.7,
+      &quot;btw&quot;: 0.0162,
+      &quot;deg&quot;: 5,
+      &quot;degCent&quot;: 0.0794,
+      &quot;score&quot;: 0.585,
+      &quot;nPath&quot;: 5,
+      &quot;ot&quot;: 0.5845,
+      &quot;crossAxis&quot;: true,
+      &quot;fullName&quot;: null,
+      &quot;coverage&quot;: null
+    },
+    {
+      &quot;id&quot;: &quot;IL1A&quot;,
+      &quot;label&quot;: &quot;IL1A&quot;,
+      &quot;kind&quot;: &quot;target&quot;,
+      &quot;axis&quot;: &quot;immune&quot;,
+      &quot;axisLabel&quot;: &quot;免疫/發炎軸&quot;,
+      &quot;color&quot;: &quot;#e5484d&quot;,
+      &quot;x&quot;: 546.2,
+      &quot;y&quot;: 472.2,
+      &quot;r&quot;: 14.2,
+      &quot;btw&quot;: 0.0006,
+      &quot;deg&quot;: 2,
+      &quot;degCent&quot;: 0.0317,
+      &quot;score&quot;: 0.114,
+      &quot;nPath&quot;: 2,
+      &quot;ot&quot;: null,
+      &quot;crossAxis&quot;: false,
+      &quot;fullName&quot;: null,
+      &quot;coverage&quot;: null
+    },
+    {
+      &quot;id&quot;: &quot;GATA3&quot;,
+      &quot;label&quot;: &quot;GATA3&quot;,
+      &quot;kind&quot;: &quot;target&quot;,
+      &quot;axis&quot;: &quot;immune&quot;,
+      &quot;axisLabel&quot;: &quot;免疫/發炎軸&quot;,
+      &quot;color&quot;: &quot;#e5484d&quot;,
+      &quot;x&quot;: 553.7,
+      &quot;y&quot;: 587.7,
+      &quot;r&quot;: 14.2,
+      &quot;btw&quot;: 0.0004,
+      &quot;deg&quot;: 2,
+      &quot;degCent&quot;: 0.0317,
+      &quot;score&quot;: 0.342,
+      &quot;nPath&quot;: 2,
+      &quot;ot&quot;: 0.3415,
+      &quot;crossAxis&quot;: false,
+      &quot;fullName&quot;: null,
+      &quot;coverage&quot;: null
+    },
+    {
+      &quot;id&quot;: &quot;OPRM1&quot;,
+      &quot;label&quot;: &quot;OPRM1&quot;,
+      &quot;kind&quot;: &quot;target&quot;,
+      &quot;axis&quot;: &quot;barrier&quot;,
+      &quot;axisLabel&quot;: &quot;屏障軸(弱)&quot;,
+      &quot;color&quot;: &quot;#d4a017&quot;,
+      &quot;x&quot;: 435.6,
+      &quot;y&quot;: 834.2,
+      &quot;r&quot;: 17.3,
+      &quot;btw&quot;: 0.008,
+      &quot;deg&quot;: 2,
+      &quot;degCent&quot;: 0.0317,
+      &quot;score&quot;: 0.101,
+      &quot;nPath&quot;: 2,
+      &quot;ot&quot;: null,
+      &quot;crossAxis&quot;: true,
+      &quot;fullName&quot;: null,
+      &quot;coverage&quot;: null
+    },
+    {
+      &quot;id&quot;: &quot;IL18&quot;,
+      &quot;label&quot;: &quot;IL18&quot;,
+      &quot;kind&quot;: &quot;target&quot;,
+      &quot;axis&quot;: &quot;microbial&quot;,
+      &quot;axisLabel&quot;: &quot;微生物/先天免疫軸&quot;,
+      &quot;color&quot;: &quot;#d4a017&quot;,
+      &quot;x&quot;: 400.9,
+      &quot;y&quot;: 422.6,
+      &quot;r&quot;: 15.6,
+      &quot;btw&quot;: 0.0038,
+      &quot;deg&quot;: 2,
+      &quot;degCent&quot;: 0.0317,
+      &quot;score&quot;: 0.113,
+      &quot;nPath&quot;: 2,
+      &quot;ot&quot;: null,
+      &quot;crossAxis&quot;: true,
+      &quot;fullName&quot;: null,
+      &quot;coverage&quot;: null
+    },
+    {
+      &quot;id&quot;: &quot;IL6&quot;,
+      &quot;label&quot;: &quot;IL6&quot;,
+      &quot;kind&quot;: &quot;target&quot;,
+      &quot;axis&quot;: &quot;immune&quot;,
+      &quot;axisLabel&quot;: &quot;免疫/發炎軸&quot;,
+      &quot;color&quot;: &quot;#d4a017&quot;,
+      &quot;x&quot;: 963.1,
+      &quot;y&quot;: 667.5,
+      &quot;r&quot;: 36.0,
+      &quot;btw&quot;: 0.0532,
+      &quot;deg&quot;: 8,
+      &quot;degCent&quot;: 0.127,
+      &quot;score&quot;: 0.257,
+      &quot;nPath&quot;: 8,
+      &quot;ot&quot;: null,
+      &quot;crossAxis&quot;: true,
+      &quot;fullName&quot;: null,
+      &quot;coverage&quot;: null
+    },
+    {
+      &quot;id&quot;: &quot;JAK1&quot;,
+      &quot;label&quot;: &quot;JAK1&quot;,
+      &quot;kind&quot;: &quot;target&quot;,
+      &quot;axis&quot;: &quot;immune&quot;,
+      &quot;axisLabel&quot;: &quot;免疫/發炎軸&quot;,
+      &quot;color&quot;: &quot;#d4a017&quot;,
+      &quot;x&quot;: 880.8,
+      &quot;y&quot;: 666.5,
+      &quot;r&quot;: 25.2,
+      &quot;btw&quot;: 0.0272,
+      &quot;deg&quot;: 6,
+      &quot;degCent&quot;: 0.0952,
+      &quot;score&quot;: 0.599,
+      &quot;nPath&quot;: 6,
+      &quot;ot&quot;: 0.5985,
+      &quot;crossAxis&quot;: true,
+      &quot;fullName&quot;: null,
+      &quot;coverage&quot;: null
+    },
+    {
+      &quot;id&quot;: &quot;IL4&quot;,
+      &quot;label&quot;: &quot;IL4&quot;,
+      &quot;kind&quot;: &quot;target&quot;,
+      &quot;axis&quot;: &quot;immune&quot;,
+      &quot;axisLabel&quot;: &quot;免疫/發炎軸&quot;,
+      &quot;color&quot;: &quot;#d4a017&quot;,
+      &quot;x&quot;: 1127.8,
+      &quot;y&quot;: 639.7,
+      &quot;r&quot;: 32.7,
+      &quot;btw&quot;: 0.0452,
+      &quot;deg&quot;: 8,
+      &quot;degCent&quot;: 0.127,
+      &quot;score&quot;: 0.272,
+      &quot;nPath&quot;: 8,
+      &quot;ot&quot;: 0.2718,
+      &quot;crossAxis&quot;: true,
+      &quot;fullName&quot;: null,
+      &quot;coverage&quot;: null
+    },
+    {
+      &quot;id&quot;: &quot;JAK3&quot;,
+      &quot;label&quot;: &quot;JAK3&quot;,
+      &quot;kind&quot;: &quot;target&quot;,
+      &quot;axis&quot;: &quot;immune&quot;,
+      &quot;axisLabel&quot;: &quot;免疫/發炎軸&quot;,
+      &quot;color&quot;: &quot;#d4a017&quot;,
+      &quot;x&quot;: 927.9,
+      &quot;y&quot;: 493.7,
+      &quot;r&quot;: 20.7,
+      &quot;btw&quot;: 0.0162,
+      &quot;deg&quot;: 5,
+      &quot;degCent&quot;: 0.0794,
+      &quot;score&quot;: 0.578,
+      &quot;nPath&quot;: 5,
+      &quot;ot&quot;: 0.5782,
+      &quot;crossAxis&quot;: true,
+      &quot;fullName&quot;: null,
+      &quot;coverage&quot;: null
+    },
+    {
+      &quot;id&quot;: &quot;STAT3&quot;,
+      &quot;label&quot;: &quot;STAT3&quot;,
+      &quot;kind&quot;: &quot;target&quot;,
+      &quot;axis&quot;: &quot;immune&quot;,
+      &quot;axisLabel&quot;: &quot;免疫/發炎軸&quot;,
+      &quot;color&quot;: &quot;#e5484d&quot;,
+      &quot;x&quot;: 666.5,
+      &quot;y&quot;: 324.6,
+      &quot;r&quot;: 16.4,
+      &quot;btw&quot;: 0.0058,
+      &quot;deg&quot;: 3,
+      &quot;degCent&quot;: 0.0476,
+      &quot;score&quot;: 0.117,
+      &quot;nPath&quot;: 3,
+      &quot;ot&quot;: null,
+      &quot;crossAxis&quot;: false,
+      &quot;fullName&quot;: null,
+      &quot;coverage&quot;: null
+    },
+    {
+      &quot;id&quot;: &quot;IL3&quot;,
+      &quot;label&quot;: &quot;IL3&quot;,
+      &quot;kind&quot;: &quot;target&quot;,
+      &quot;axis&quot;: &quot;immune&quot;,
+      &quot;axisLabel&quot;: &quot;免疫/發炎軸&quot;,
+      &quot;color&quot;: &quot;#d4a017&quot;,
+      &quot;x&quot;: 1327.6,
+      &quot;y&quot;: 510.6,
+      &quot;r&quot;: 19.3,
+      &quot;btw&quot;: 0.0127,
+      &quot;deg&quot;: 5,
+      &quot;degCent&quot;: 0.0794,
+      &quot;score&quot;: 0.338,
+      &quot;nPath&quot;: 5,
+      &quot;ot&quot;: 0.3376,
+      &quot;crossAxis&quot;: true,
+      &quot;fullName&quot;: null,
+      &quot;coverage&quot;: null
+    },
+    {
+      &quot;id&quot;: &quot;CCR7&quot;,
+      &quot;label&quot;: &quot;CCR7&quot;,
+      &quot;kind&quot;: &quot;target&quot;,
+      &quot;axis&quot;: &quot;immune&quot;,
+      &quot;axisLabel&quot;: &quot;免疫/發炎軸&quot;,
+      &quot;color&quot;: &quot;#e5484d&quot;,
+      &quot;x&quot;: 1173.4,
+      &quot;y&quot;: 188.6,
+      &quot;r&quot;: 15.2,
+      &quot;btw&quot;: 0.0028,
+      &quot;deg&quot;: 2,
+      &quot;degCent&quot;: 0.0317,
+      &quot;score&quot;: 0.189,
+      &quot;nPath&quot;: 2,
+      &quot;ot&quot;: null,
+      &quot;crossAxis&quot;: false,
+      &quot;fullName&quot;: null,
+      &quot;coverage&quot;: null
+    },
+    {
+      &quot;id&quot;: &quot;TYK2&quot;,
+      &quot;label&quot;: &quot;TYK2&quot;,
+      &quot;kind&quot;: &quot;target&quot;,
+      &quot;axis&quot;: &quot;immune&quot;,
+      &quot;axisLabel&quot;: &quot;免疫/發炎軸&quot;,
+      &quot;color&quot;: &quot;#d4a017&quot;,
+      &quot;x&quot;: 801.3,
+      &quot;y&quot;: 667.1,
+      &quot;r&quot;: 20.7,
+      &quot;btw&quot;: 0.0161,
+      &quot;deg&quot;: 5,
+      &quot;degCent&quot;: 0.0794,
+      &quot;score&quot;: 0.581,
+      &quot;nPath&quot;: 5,
+      &quot;ot&quot;: 0.5813,
+      &quot;crossAxis&quot;: true,
+      &quot;fullName&quot;: null,
+      &quot;coverage&quot;: null
+    },
+    {
+      &quot;id&quot;: &quot;CD247&quot;,
+      &quot;label&quot;: &quot;CD247&quot;,
+      &quot;kind&quot;: &quot;target&quot;,
+      &quot;axis&quot;: &quot;immune&quot;,
+      &quot;axisLabel&quot;: &quot;免疫/發炎軸&quot;,
+      &quot;color&quot;: &quot;#e5484d&quot;,
+      &quot;x&quot;: 486.7,
+      &quot;y&quot;: 628.4,
+      &quot;r&quot;: 14.2,
+      &quot;btw&quot;: 0.0004,
+      &quot;deg&quot;: 2,
+      &quot;degCent&quot;: 0.0317,
+      &quot;score&quot;: 0.281,
+      &quot;nPath&quot;: 2,
+      &quot;ot&quot;: 0.2809,
+      &quot;crossAxis&quot;: false,
+      &quot;fullName&quot;: null,
+      &quot;coverage&quot;: null
+    },
+    {
+      &quot;id&quot;: &quot;TBX21&quot;,
+      &quot;label&quot;: &quot;TBX21&quot;,
+      &quot;kind&quot;: &quot;target&quot;,
+      &quot;axis&quot;: &quot;immune&quot;,
+      &quot;axisLabel&quot;: &quot;免疫/發炎軸&quot;,
+      &quot;color&quot;: &quot;#e5484d&quot;,
+      &quot;x&quot;: 528.8,
+      &quot;y&quot;: 685.1,
+      &quot;r&quot;: 14.2,
+      &quot;btw&quot;: 0.0004,
+      &quot;deg&quot;: 2,
+      &quot;degCent&quot;: 0.0317,
+      &quot;score&quot;: 0.28,
+      &quot;nPath&quot;: 2,
+      &quot;ot&quot;: 0.2804,
+      &quot;crossAxis&quot;: false,
+      &quot;fullName&quot;: null,
+      &quot;coverage&quot;: null
+    },
+    {
+      &quot;id&quot;: &quot;NFKBIA&quot;,
+      &quot;label&quot;: &quot;NFKBIA&quot;,
+      &quot;kind&quot;: &quot;target&quot;,
+      &quot;axis&quot;: &quot;immune&quot;,
+      &quot;axisLabel&quot;: &quot;免疫/發炎軸&quot;,
+      &quot;color&quot;: &quot;#d4a017&quot;,
+      &quot;x&quot;: 716.0,
+      &quot;y&quot;: 632.5,
+      &quot;r&quot;: 24.3,
+      &quot;btw&quot;: 0.0249,
+      &quot;deg&quot;: 6,
+      &quot;degCent&quot;: 0.0952,
+      &quot;score&quot;: 0.17,
+      &quot;nPath&quot;: 6,
+      &quot;ot&quot;: null,
+      &quot;crossAxis&quot;: true,
+      &quot;fullName&quot;: null,
+      &quot;coverage&quot;: null
+    },
+    {
+      &quot;id&quot;: &quot;TNFAIP3&quot;,
+      &quot;label&quot;: &quot;TNFAIP3&quot;,
+      &quot;kind&quot;: &quot;target&quot;,
+      &quot;axis&quot;: &quot;microbial&quot;,
+      &quot;axisLabel&quot;: &quot;微生物/先天免疫軸&quot;,
+      &quot;color&quot;: &quot;#d4a017&quot;,
+      &quot;x&quot;: 349.8,
+      &quot;y&quot;: 826.3,
+      &quot;r&quot;: 14.2,
+      &quot;btw&quot;: 0.0005,
+      &quot;deg&quot;: 2,
+      &quot;degCent&quot;: 0.0317,
+      &quot;score&quot;: 0.186,
+      &quot;nPath&quot;: 2,
+      &quot;ot&quot;: null,
+      &quot;crossAxis&quot;: true,
+      &quot;fullName&quot;: null,
+      &quot;coverage&quot;: null
+    },
+    {
+      &quot;id&quot;: &quot;IL5&quot;,
+      &quot;label&quot;: &quot;IL5&quot;,
+      &quot;kind&quot;: &quot;target&quot;,
+      &quot;axis&quot;: &quot;immune&quot;,
+      &quot;axisLabel&quot;: &quot;免疫/發炎軸&quot;,
+      &quot;color&quot;: &quot;#e5484d&quot;,
+      &quot;x&quot;: 1248.0,
+      &quot;y&quot;: 673.2,
+      &quot;r&quot;: 21.9,
+      &quot;btw&quot;: 0.0191,
+      &quot;deg&quot;: 6,
+      &quot;degCent&quot;: 0.0952,
+      &quot;score&quot;: 0.156,
+      &quot;nPath&quot;: 6,
+      &quot;ot&quot;: null,
+      &quot;crossAxis&quot;: false,
+      &quot;fullName&quot;: null,
+      &quot;coverage&quot;: null
+    },
+    {
+      &quot;id&quot;: &quot;IL15&quot;,
+      &quot;label&quot;: &quot;IL15&quot;,
+      &quot;kind&quot;: &quot;target&quot;,
+      &quot;axis&quot;: &quot;immune&quot;,
+      &quot;axisLabel&quot;: &quot;免疫/發炎軸&quot;,
+      &quot;color&quot;: &quot;#e5484d&quot;,
+      &quot;x&quot;: 1287.4,
+      &quot;y&quot;: 308.4,
+      &quot;r&quot;: 14.2,
+      &quot;btw&quot;: 0.0005,
+      &quot;deg&quot;: 2,
+      &quot;degCent&quot;: 0.0317,
+      &quot;score&quot;: 0.232,
+      &quot;nPath&quot;: 2,
+      &quot;ot&quot;: null,
+      &quot;crossAxis&quot;: false,
+      &quot;fullName&quot;: null,
+      &quot;coverage&quot;: null
+    },
+    {
+      &quot;id&quot;: &quot;IL13&quot;,
+      &quot;label&quot;: &quot;IL13&quot;,
+      &quot;kind&quot;: &quot;target&quot;,
+      &quot;axis&quot;: &quot;immune&quot;,
+      &quot;axisLabel&quot;: &quot;免疫/發炎軸&quot;,
+      &quot;color&quot;: &quot;#e5484d&quot;,
+      &quot;x&quot;: 1075.9,
+      &quot;y&quot;: 610.6,
+      &quot;r&quot;: 20.3,
+      &quot;btw&quot;: 0.0152,
+      &quot;deg&quot;: 5,
+      &quot;degCent&quot;: 0.0794,
+      &quot;score&quot;: 0.728,
+      &quot;nPath&quot;: 5,
+      &quot;ot&quot;: 0.728,
+      &quot;crossAxis&quot;: false,
+      &quot;fullName&quot;: null,
+      &quot;coverage&quot;: null
+    },
+    {
+      &quot;id&quot;: &quot;CSF2RB&quot;,
+      &quot;label&quot;: &quot;CSF2RB&quot;,
+      &quot;kind&quot;: &quot;target&quot;,
+      &quot;axis&quot;: &quot;immune&quot;,
+      &quot;axisLabel&quot;: &quot;免疫/發炎軸&quot;,
+      &quot;color&quot;: &quot;#e5484d&quot;,
+      &quot;x&quot;: 1327.9,
+      &quot;y&quot;: 396.6,
+      &quot;r&quot;: 14.2,
+      &quot;btw&quot;: 0.0005,
+      &quot;deg&quot;: 2,
+      &quot;degCent&quot;: 0.0317,
+      &quot;score&quot;: 0.411,
+      &quot;nPath&quot;: 2,
+      &quot;ot&quot;: 0.411,
+      &quot;crossAxis&quot;: false,
+      &quot;fullName&quot;: null,
+      &quot;coverage&quot;: null
+    },
+    {
+      &quot;id&quot;: &quot;SYK&quot;,
+      &quot;label&quot;: &quot;SYK&quot;,
+      &quot;kind&quot;: &quot;target&quot;,
+      &quot;axis&quot;: &quot;hub&quot;,
+      &quot;axisLabel&quot;: &quot;訊號樞紐&quot;,
+      &quot;color&quot;: &quot;#d4a017&quot;,
+      &quot;x&quot;: 1163.3,
+      &quot;y&quot;: 235.1,
+      &quot;r&quot;: 27.7,
+      &quot;btw&quot;: 0.0332,
+      &quot;deg&quot;: 3,
+      &quot;degCent&quot;: 0.0476,
+      &quot;score&quot;: 0.111,
+      &quot;nPath&quot;: 3,
+      &quot;ot&quot;: null,
+      &quot;crossAxis&quot;: true,
+      &quot;fullName&quot;: null,
+      &quot;coverage&quot;: null
+    },
+    {
+      &quot;id&quot;: &quot;IL2&quot;,
+      &quot;label&quot;: &quot;IL2&quot;,
+      &quot;kind&quot;: &quot;target&quot;,
+      &quot;axis&quot;: &quot;immune&quot;,
+      &quot;axisLabel&quot;: &quot;免疫/發炎軸&quot;,
+      &quot;color&quot;: &quot;#d4a017&quot;,
+      &quot;x&quot;: 980.7,
+      &quot;y&quot;: 475.5,
+      &quot;r&quot;: 20.3,
+      &quot;btw&quot;: 0.0152,
+      &quot;deg&quot;: 5,
+      &quot;degCent&quot;: 0.0794,
+      &quot;score&quot;: 0.35,
+      &quot;nPath&quot;: 5,
+      &quot;ot&quot;: 0.3503,
+      &quot;crossAxis&quot;: true,
+      &quot;fullName&quot;: null,
+      &quot;coverage&quot;: null
+    },
+    {
+      &quot;id&quot;: &quot;IL22&quot;,
+      &quot;label&quot;: &quot;IL22&quot;,
+      &quot;kind&quot;: &quot;target&quot;,
+      &quot;axis&quot;: &quot;immune&quot;,
+      &quot;axisLabel&quot;: &quot;免疫/發炎軸&quot;,
+      &quot;color&quot;: &quot;#e5484d&quot;,
+      &quot;x&quot;: 1014.4,
+      &quot;y&quot;: 416.7,
+      &quot;r&quot;: 15.9,
+      &quot;btw&quot;: 0.0046,
+      &quot;deg&quot;: 3,
+      &quot;degCent&quot;: 0.0476,
+      &quot;score&quot;: 0.53,
+      &quot;nPath&quot;: 3,
+      &quot;ot&quot;: 0.5303,
+      &quot;crossAxis&quot;: false,
+      &quot;fullName&quot;: null,
+      &quot;coverage&quot;: null
+    },
+    {
+      &quot;id&quot;: &quot;FASLG&quot;,
+      &quot;label&quot;: &quot;FASLG&quot;,
+      &quot;kind&quot;: &quot;target&quot;,
+      &quot;axis&quot;: &quot;hub&quot;,
+      &quot;axisLabel&quot;: &quot;訊號樞紐&quot;,
+      &quot;color&quot;: &quot;#d4a017&quot;,
+      &quot;x&quot;: 1458.3,
+      &quot;y&quot;: 468.7,
+      &quot;r&quot;: 15.1,
+      &quot;btw&quot;: 0.0026,
+      &quot;deg&quot;: 2,
+      &quot;degCent&quot;: 0.0317,
+      &quot;score&quot;: 0.292,
+      &quot;nPath&quot;: 2,
+      &quot;ot&quot;: 0.292,
+      &quot;crossAxis&quot;: true,
+      &quot;fullName&quot;: null,
+      &quot;coverage&quot;: null
+    },
+    {
+      &quot;id&quot;: &quot;RXRA&quot;,
+      &quot;label&quot;: &quot;RXRA&quot;,
+      &quot;kind&quot;: &quot;target&quot;,
+      &quot;axis&quot;: &quot;hub&quot;,
+      &quot;axisLabel&quot;: &quot;訊號樞紐&quot;,
+      &quot;color&quot;: &quot;#d4a017&quot;,
+      &quot;x&quot;: 938.2,
+      &quot;y&quot;: 812.9,
+      &quot;r&quot;: 27.9,
+      &quot;btw&quot;: 0.0337,
+      &quot;deg&quot;: 3,
+      &quot;degCent&quot;: 0.0476,
+      &quot;score&quot;: 0.387,
+      &quot;nPath&quot;: 3,
+      &quot;ot&quot;: 0.387,
+      &quot;crossAxis&quot;: true,
+      &quot;fullName&quot;: null,
+      &quot;coverage&quot;: null
+    },
+    {
+      &quot;id&quot;: &quot;CREB5&quot;,
+      &quot;label&quot;: &quot;CREB5&quot;,
+      &quot;kind&quot;: &quot;target&quot;,
+      &quot;axis&quot;: &quot;hub&quot;,
+      &quot;axisLabel&quot;: &quot;訊號樞紐&quot;,
+      &quot;color&quot;: &quot;#d4a017&quot;,
+      &quot;x&quot;: 1275.5,
+      &quot;y&quot;: 814.6,
+      &quot;r&quot;: 24.1,
+      &quot;btw&quot;: 0.0244,
+      &quot;deg&quot;: 2,
+      &quot;degCent&quot;: 0.0317,
+      &quot;score&quot;: 0.46,
+      &quot;nPath&quot;: 2,
+      &quot;ot&quot;: 0.4604,
+      &quot;crossAxis&quot;: true,
+      &quot;fullName&quot;: null,
+      &quot;coverage&quot;: null
+    },
+    {
+      &quot;id&quot;: &quot;IL6R&quot;,
+      &quot;label&quot;: &quot;IL6R&quot;,
+      &quot;kind&quot;: &quot;target&quot;,
+      &quot;axis&quot;: &quot;immune&quot;,
+      &quot;axisLabel&quot;: &quot;免疫/發炎軸&quot;,
+      &quot;color&quot;: &quot;#d4a017&quot;,
+      &quot;x&quot;: 1153.8,
+      &quot;y&quot;: 511.5,
+      &quot;r&quot;: 19.8,
+      &quot;btw&quot;: 0.014,
+      &quot;deg&quot;: 5,
+      &quot;degCent&quot;: 0.0794,
+      &quot;score&quot;: 0.554,
+      &quot;nPath&quot;: 5,
+      &quot;ot&quot;: 0.5537,
+      &quot;crossAxis&quot;: true,
+      &quot;fullName&quot;: null,
+      &quot;coverage&quot;: null
+    },
+    {
+      &quot;id&quot;: &quot;IL23A&quot;,
+      &quot;label&quot;: &quot;IL23A&quot;,
+      &quot;kind&quot;: &quot;target&quot;,
+      &quot;axis&quot;: &quot;immune&quot;,
+      &quot;axisLabel&quot;: &quot;免疫/發炎軸&quot;,
+      &quot;color&quot;: &quot;#e5484d&quot;,
+      &quot;x&quot;: 1520.0,
+      &quot;y&quot;: 556.1,
+      &quot;r&quot;: 15.9,
+      &quot;btw&quot;: 0.0046,
+      &quot;deg&quot;: 3,
+      &quot;degCent&quot;: 0.0476,
+      &quot;score&quot;: 0.103,
+      &quot;nPath&quot;: 3,
+      &quot;ot&quot;: null,
+      &quot;crossAxis&quot;: false,
+      &quot;fullName&quot;: null,
+      &quot;coverage&quot;: null
+    },
+    {
+      &quot;id&quot;: &quot;IL17A&quot;,
+      &quot;label&quot;: &quot;IL17A&quot;,
+      &quot;kind&quot;: &quot;target&quot;,
+      &quot;axis&quot;: &quot;immune&quot;,
+      &quot;axisLabel&quot;: &quot;免疫/發炎軸&quot;,
+      &quot;color&quot;: &quot;#e5484d&quot;,
+      &quot;x&quot;: 745.9,
+      &quot;y&quot;: 561.1,
+      &quot;r&quot;: 17.3,
+      &quot;btw&quot;: 0.0081,
+      &quot;deg&quot;: 3,
+      &quot;degCent&quot;: 0.0476,
+      &quot;score&quot;: 0.3,
+      &quot;nPath&quot;: 3,
+      &quot;ot&quot;: 0.3002,
+      &quot;crossAxis&quot;: false,
+      &quot;fullName&quot;: null,
+      &quot;coverage&quot;: null
+    },
+    {
+      &quot;id&quot;: &quot;TSLP&quot;,
+      &quot;label&quot;: &quot;TSLP&quot;,
+      &quot;kind&quot;: &quot;target&quot;,
+      &quot;axis&quot;: &quot;immune&quot;,
+      &quot;axisLabel&quot;: &quot;免疫/發炎軸&quot;,
+      &quot;color&quot;: &quot;#e5484d&quot;,
+      &quot;x&quot;: 532.5,
+      &quot;y&quot;: 381.6,
+      &quot;r&quot;: 14.2,
+      &quot;btw&quot;: 0.0005,
+      &quot;deg&quot;: 2,
+      &quot;degCent&quot;: 0.0317,
+      &quot;score&quot;: 0.103,
+      &quot;nPath&quot;: 2,
+      &quot;ot&quot;: null,
+      &quot;crossAxis&quot;: false,
+      &quot;fullName&quot;: null,
+      &quot;coverage&quot;: null
+    },
+    {
+      &quot;id&quot;: &quot;IL31&quot;,
+      &quot;label&quot;: &quot;IL31&quot;,
+      &quot;kind&quot;: &quot;target&quot;,
+      &quot;axis&quot;: &quot;immune&quot;,
+      &quot;axisLabel&quot;: &quot;免疫/發炎軸&quot;,
+      &quot;color&quot;: &quot;#e5484d&quot;,
+      &quot;x&quot;: 902.6,
+      &quot;y&quot;: 263.8,
+      &quot;r&quot;: 14.2,
+      &quot;btw&quot;: 0.0005,
+      &quot;deg&quot;: 2,
+      &quot;degCent&quot;: 0.0317,
+      &quot;score&quot;: 0.179,
+      &quot;nPath&quot;: 2,
+      &quot;ot&quot;: null,
+      &quot;crossAxis&quot;: false,
+      &quot;fullName&quot;: null,
+      &quot;coverage&quot;: null
+    },
+    {
+      &quot;id&quot;: &quot;IL1RAP&quot;,
+      &quot;label&quot;: &quot;IL1RAP&quot;,
+      &quot;kind&quot;: &quot;target&quot;,
+      &quot;axis&quot;: &quot;immune&quot;,
+      &quot;axisLabel&quot;: &quot;免疫/發炎軸&quot;,
+      &quot;color&quot;: &quot;#d4a017&quot;,
+      &quot;x&quot;: 945.4,
+      &quot;y&quot;: 225.8,
+      &quot;r&quot;: 29.9,
+      &quot;btw&quot;: 0.0384,
+      &quot;deg&quot;: 3,
+      &quot;degCent&quot;: 0.0476,
+      &quot;score&quot;: 0.101,
+      &quot;nPath&quot;: 3,
+      &quot;ot&quot;: null,
+      &quot;crossAxis&quot;: true,
+      &quot;fullName&quot;: null,
+      &quot;coverage&quot;: null
+    },
+    {
+      &quot;id&quot;: &quot;TRAF3&quot;,
+      &quot;label&quot;: &quot;TRAF3&quot;,
+      &quot;kind&quot;: &quot;target&quot;,
+      &quot;axis&quot;: &quot;microbial&quot;,
+      &quot;axisLabel&quot;: &quot;微生物/先天免疫軸&quot;,
+      &quot;color&quot;: &quot;#d4a017&quot;,
+      &quot;x&quot;: 646.9,
+      &quot;y&quot;: 859.0,
+      &quot;r&quot;: 14.5,
+      &quot;btw&quot;: 0.0013,
+      &quot;deg&quot;: 3,
+      &quot;degCent&quot;: 0.0476,
+      &quot;score&quot;: 0.442,
+      &quot;nPath&quot;: 3,
+      &quot;ot&quot;: 0.4416,
+      &quot;crossAxis&quot;: true,
+      &quot;fullName&quot;: null,
+      &quot;coverage&quot;: null
+    },
+    {
+      &quot;id&quot;: &quot;CCR4&quot;,
+      &quot;label&quot;: &quot;CCR4&quot;,
+      &quot;kind&quot;: &quot;target&quot;,
+      &quot;axis&quot;: &quot;immune&quot;,
+      &quot;axisLabel&quot;: &quot;免疫/發炎軸&quot;,
+      &quot;color&quot;: &quot;#e5484d&quot;,
+      &quot;x&quot;: 656.2,
+      &quot;y&quot;: 190.7,
+      &quot;r&quot;: 15.2,
+      &quot;btw&quot;: 0.0028,
+      &quot;deg&quot;: 2,
+      &quot;degCent&quot;: 0.0317,
+      &quot;score&quot;: 0.136,
+      &quot;nPath&quot;: 2,
+      &quot;ot&quot;: null,
+      &quot;crossAxis&quot;: false,
+      &quot;fullName&quot;: null,
+      &quot;coverage&quot;: null
+    },
+    {
+      &quot;id&quot;: &quot;IL1R1&quot;,
+      &quot;label&quot;: &quot;IL1R1&quot;,
+      &quot;kind&quot;: &quot;target&quot;,
+      &quot;axis&quot;: &quot;immune&quot;,
+      &quot;axisLabel&quot;: &quot;免疫/發炎軸&quot;,
+      &quot;color&quot;: &quot;#d4a017&quot;,
+      &quot;x&quot;: 778.3,
+      &quot;y&quot;: 402.4,
+      &quot;r&quot;: 34.5,
+      &quot;btw&quot;: 0.0496,
+      &quot;deg&quot;: 4,
+      &quot;degCent&quot;: 0.0635,
+      &quot;score&quot;: 0.276,
+      &quot;nPath&quot;: 4,
+      &quot;ot&quot;: 0.2756,
+      &quot;crossAxis&quot;: true,
+      &quot;fullName&quot;: null,
+      &quot;coverage&quot;: null
+    },
+    {
+      &quot;id&quot;: &quot;HLA-DRB5&quot;,
+      &quot;label&quot;: &quot;HLA-DRB5&quot;,
+      &quot;kind&quot;: &quot;target&quot;,
+      &quot;axis&quot;: &quot;immune&quot;,
+      &quot;axisLabel&quot;: &quot;免疫/發炎軸&quot;,
+      &quot;color&quot;: &quot;#e5484d&quot;,
+      &quot;x&quot;: 1202.4,
+      &quot;y&quot;: 771.0,
+      &quot;r&quot;: 15.0,
+      &quot;btw&quot;: 0.0024,
+      &quot;deg&quot;: 3,
+      &quot;degCent&quot;: 0.0476,
+      &quot;score&quot;: 0.143,
+      &quot;nPath&quot;: 3,
+      &quot;ot&quot;: null,
+      &quot;crossAxis&quot;: false,
+      &quot;fullName&quot;: null,
+      &quot;coverage&quot;: null
+    },
+    {
+      &quot;id&quot;: &quot;IL7R&quot;,
+      &quot;label&quot;: &quot;IL7R&quot;,
+      &quot;kind&quot;: &quot;target&quot;,
+      &quot;axis&quot;: &quot;immune&quot;,
+      &quot;axisLabel&quot;: &quot;免疫/發炎軸&quot;,
+      &quot;color&quot;: &quot;#d4a017&quot;,
+      &quot;x&quot;: 1244.8,
+      &quot;y&quot;: 488.6,
+      &quot;r&quot;: 16.8,
+      &quot;btw&quot;: 0.0068,
+      &quot;deg&quot;: 4,
+      &quot;degCent&quot;: 0.0635,
+      &quot;score&quot;: 0.553,
+      &quot;nPath&quot;: 4,
+      &quot;ot&quot;: 0.5526,
+      &quot;crossAxis&quot;: true,
+      &quot;fullName&quot;: null,
+      &quot;coverage&quot;: null
+    },
+    {
+      &quot;id&quot;: &quot;IL31RA&quot;,
+      &quot;label&quot;: &quot;IL31RA&quot;,
+      &quot;kind&quot;: &quot;target&quot;,
+      &quot;axis&quot;: &quot;immune&quot;,
+      &quot;axisLabel&quot;: &quot;免疫/發炎軸&quot;,
+      &quot;color&quot;: &quot;#e5484d&quot;,
+      &quot;x&quot;: 1213.7,
+      &quot;y&quot;: 379.2,
+      &quot;r&quot;: 14.2,
+      &quot;btw&quot;: 0.0005,
+      &quot;deg&quot;: 2,
+      &quot;degCent&quot;: 0.0317,
+      &quot;score&quot;: 0.536,
+      &quot;nPath&quot;: 2,
+      &quot;ot&quot;: 0.5361,
+      &quot;crossAxis&quot;: false,
+      &quot;fullName&quot;: null,
+      &quot;coverage&quot;: null
+    },
+    {
+      &quot;id&quot;: &quot;IL2RA&quot;,
+      &quot;label&quot;: &quot;IL2RA&quot;,
+      &quot;kind&quot;: &quot;target&quot;,
+      &quot;axis&quot;: &quot;immune&quot;,
+      &quot;axisLabel&quot;: &quot;免疫/發炎軸&quot;,
+      &quot;color&quot;: &quot;#d4a017&quot;,
+      &quot;x&quot;: 1010.6,
+      &quot;y&quot;: 594.6,
+      &quot;r&quot;: 22.0,
+      &quot;btw&quot;: 0.0194,
+      &quot;deg&quot;: 6,
+      &quot;degCent&quot;: 0.0952,
+      &quot;score&quot;: 0.412,
+      &quot;nPath&quot;: 6,
+      &quot;ot&quot;: 0.4121,
+      &quot;crossAxis&quot;: true,
+      &quot;fullName&quot;: null,
+      &quot;coverage&quot;: null
+    },
+    {
+      &quot;id&quot;: &quot;CSF2&quot;,
+      &quot;label&quot;: &quot;CSF2&quot;,
+      &quot;kind&quot;: &quot;target&quot;,
+      &quot;axis&quot;: &quot;immune&quot;,
+      &quot;axisLabel&quot;: &quot;免疫/發炎軸&quot;,
+      &quot;color&quot;: &quot;#e5484d&quot;,
+      &quot;x&quot;: 1274.5,
+      &quot;y&quot;: 625.9,
+      &quot;r&quot;: 19.1,
+      &quot;btw&quot;: 0.0123,
+      &quot;deg&quot;: 5,
+      &quot;degCent&quot;: 0.0794,
+      &quot;score&quot;: 0.248,
+      &quot;nPath&quot;: 5,
+      &quot;ot&quot;: null,
+      &quot;crossAxis&quot;: false,
+      &quot;fullName&quot;: null,
+      &quot;coverage&quot;: null
+    },
+    {
+      &quot;id&quot;: &quot;PRKCQ&quot;,
+      &quot;label&quot;: &quot;PRKCQ&quot;,
+      &quot;kind&quot;: &quot;target&quot;,
+      &quot;axis&quot;: &quot;immune&quot;,
+      &quot;axisLabel&quot;: &quot;免疫/發炎軸&quot;,
+      &quot;color&quot;: &quot;#d4a017&quot;,
+      &quot;x&quot;: 624.7,
+      &quot;y&quot;: 455.7,
+      &quot;r&quot;: 25.4,
+      &quot;btw&quot;: 0.0276,
+      &quot;deg&quot;: 3,
+      &quot;degCent&quot;: 0.0476,
+      &quot;score&quot;: 0.49,
+      &quot;nPath&quot;: 3,
+      &quot;ot&quot;: 0.49,
+      &quot;crossAxis&quot;: true,
+      &quot;fullName&quot;: null,
+      &quot;coverage&quot;: null
+    },
+    {
+      &quot;id&quot;: &quot;HRH1&quot;,
+      &quot;label&quot;: &quot;HRH1&quot;,
+      &quot;kind&quot;: &quot;target&quot;,
+      &quot;axis&quot;: &quot;itch&quot;,
+      &quot;axisLabel&quot;: &quot;癢覺/神經軸&quot;,
+      &quot;color&quot;: &quot;#8e4ec6&quot;,
+      &quot;x&quot;: 152.0,
+      &quot;y&quot;: 257.5,
+      &quot;r&quot;: 19.7,
+      &quot;btw&quot;: 0.0139,
+      &quot;deg&quot;: 2,
+      &quot;degCent&quot;: 0.0317,
+      &quot;score&quot;: 0.588,
+      &quot;nPath&quot;: 2,
+      &quot;ot&quot;: 0.5882,
+      &quot;crossAxis&quot;: false,
+      &quot;fullName&quot;: null,
+      &quot;coverage&quot;: null
+    },
+    {
+      &quot;id&quot;: &quot;RARA&quot;,
+      &quot;label&quot;: &quot;RARA&quot;,
+      &quot;kind&quot;: &quot;target&quot;,
+      &quot;axis&quot;: &quot;immune&quot;,
+      &quot;axisLabel&quot;: &quot;免疫/發炎軸&quot;,
+      &quot;color&quot;: &quot;#d4a017&quot;,
+      &quot;x&quot;: 883.1,
+      &quot;y&quot;: 857.4,
+      &quot;r&quot;: 28.8,
+      &quot;btw&quot;: 0.0358,
+      &quot;deg&quot;: 2,
+      &quot;degCent&quot;: 0.0317,
+      &quot;score&quot;: 0.376,
+      &quot;nPath&quot;: 2,
+      &quot;ot&quot;: 0.3757,
+      &quot;crossAxis&quot;: true,
+      &quot;fullName&quot;: null,
+      &quot;coverage&quot;: null
+    }
+  ],
+  &quot;edges&quot;: [
+    {
+      &quot;s&quot;: &quot;hsa04621&quot;,
+      &quot;t&quot;: &quot;IL18&quot;,
+      &quot;w&quot;: 0.113
+    },
+    {
+      &quot;s&quot;: &quot;hsa04621&quot;,
+      &quot;t&quot;: &quot;IL6&quot;,
+      &quot;w&quot;: 0.257
+    },
+    {
+      &quot;s&quot;: &quot;hsa04621&quot;,
+      &quot;t&quot;: &quot;JAK1&quot;,
+      &quot;w&quot;: 0.599
+    },
+    {
+      &quot;s&quot;: &quot;hsa04621&quot;,
+      &quot;t&quot;: &quot;TYK2&quot;,
+      &quot;w&quot;: 0.581
+    },
+    {
+      &quot;s&quot;: &quot;hsa04621&quot;,
+      &quot;t&quot;: &quot;NFKBIA&quot;,
+      &quot;w&quot;: 0.17
+    },
+    {
+      &quot;s&quot;: &quot;hsa04621&quot;,
+      &quot;t&quot;: &quot;TNFAIP3&quot;,
+      &quot;w&quot;: 0.186
+    },
+    {
+      &quot;s&quot;: &quot;hsa04621&quot;,
+      &quot;t&quot;: &quot;TRAF3&quot;,
+      &quot;w&quot;: 0.442
+    },
+    {
+      &quot;s&quot;: &quot;hsa04620&quot;,
+      &quot;t&quot;: &quot;IL12B&quot;,
+      &quot;w&quot;: 0.105
+    },
+    {
+      &quot;s&quot;: &quot;hsa04620&quot;,
+      &quot;t&quot;: &quot;IL6&quot;,
+      &quot;w&quot;: 0.257
+    },
+    {
+      &quot;s&quot;: &quot;hsa04620&quot;,
+      &quot;t&quot;: &quot;JAK1&quot;,
+      &quot;w&quot;: 0.599
+    },
+    {
+      &quot;s&quot;: &quot;hsa04620&quot;,
+      &quot;t&quot;: &quot;TYK2&quot;,
+      &quot;w&quot;: 0.581
+    },
+    {
+      &quot;s&quot;: &quot;hsa04620&quot;,
+      &quot;t&quot;: &quot;NFKBIA&quot;,
+      &quot;w&quot;: 0.17
+    },
+    {
+      &quot;s&quot;: &quot;hsa04620&quot;,
+      &quot;t&quot;: &quot;TRAF3&quot;,
+      &quot;w&quot;: 0.442
+    },
+    {
+      &quot;s&quot;: &quot;hsa04151&quot;,
+      &quot;t&quot;: &quot;IL4R&quot;,
+      &quot;w&quot;: 0.61
+    },
+    {
+      &quot;s&quot;: &quot;hsa04151&quot;,
+      &quot;t&quot;: &quot;JAK2&quot;,
+      &quot;w&quot;: 0.585
+    },
+    {
+      &quot;s&quot;: &quot;hsa04151&quot;,
+      &quot;t&quot;: &quot;IL6&quot;,
+      &quot;w&quot;: 0.257
+    },
+    {
+      &quot;s&quot;: &quot;hsa04151&quot;,
+      &quot;t&quot;: &quot;JAK1&quot;,
+      &quot;w&quot;: 0.599
+    },
+    {
+      &quot;s&quot;: &quot;hsa04151&quot;,
+      &quot;t&quot;: &quot;IL4&quot;,
+      &quot;w&quot;: 0.272
+    },
+    {
+      &quot;s&quot;: &quot;hsa04151&quot;,
+      &quot;t&quot;: &quot;JAK3&quot;,
+      &quot;w&quot;: 0.578
+    },
+    {
+      &quot;s&quot;: &quot;hsa04151&quot;,
+      &quot;t&quot;: &quot;IL3&quot;,
+      &quot;w&quot;: 0.338
+    },
+    {
+      &quot;s&quot;: &quot;hsa04151&quot;,
+      &quot;t&quot;: &quot;SYK&quot;,
+      &quot;w&quot;: 0.111
+    },
+    {
+      &quot;s&quot;: &quot;hsa04151&quot;,
+      &quot;t&quot;: &quot;IL2&quot;,
+      &quot;w&quot;: 0.35
+    },
+    {
+      &quot;s&quot;: &quot;hsa04151&quot;,
+      &quot;t&quot;: &quot;FASLG&quot;,
+      &quot;w&quot;: 0.292
+    },
+    {
+      &quot;s&quot;: &quot;hsa04151&quot;,
+      &quot;t&quot;: &quot;RXRA&quot;,
+      &quot;w&quot;: 0.387
+    },
+    {
+      &quot;s&quot;: &quot;hsa04151&quot;,
+      &quot;t&quot;: &quot;CREB5&quot;,
+      &quot;w&quot;: 0.46
+    },
+    {
+      &quot;s&quot;: &quot;hsa04151&quot;,
+      &quot;t&quot;: &quot;IL6R&quot;,
+      &quot;w&quot;: 0.554
+    },
+    {
+      &quot;s&quot;: &quot;hsa04151&quot;,
+      &quot;t&quot;: &quot;IL7R&quot;,
+      &quot;w&quot;: 0.553
+    },
+    {
+      &quot;s&quot;: &quot;hsa04151&quot;,
+      &quot;t&quot;: &quot;IL2RA&quot;,
+      &quot;w&quot;: 0.412
+    },
+    {
+      &quot;s&quot;: &quot;hsa04630&quot;,
+      &quot;t&quot;: &quot;IL12B&quot;,
+      &quot;w&quot;: 0.105
+    },
+    {
+      &quot;s&quot;: &quot;hsa04630&quot;,
+      &quot;t&quot;: &quot;STAT6&quot;,
+      &quot;w&quot;: 0.203
+    },
+    {
+      &quot;s&quot;: &quot;hsa04630&quot;,
+      &quot;t&quot;: &quot;IL4R&quot;,
+      &quot;w&quot;: 0.61
+    },
+    {
+      &quot;s&quot;: &quot;hsa04630&quot;,
+      &quot;t&quot;: &quot;JAK2&quot;,
+      &quot;w&quot;: 0.585
+    },
+    {
+      &quot;s&quot;: &quot;hsa04630&quot;,
+      &quot;t&quot;: &quot;IL6&quot;,
+      &quot;w&quot;: 0.257
+    },
+    {
+      &quot;s&quot;: &quot;hsa04630&quot;,
+      &quot;t&quot;: &quot;JAK1&quot;,
+      &quot;w&quot;: 0.599
+    },
+    {
+      &quot;s&quot;: &quot;hsa04630&quot;,
+      &quot;t&quot;: &quot;IL4&quot;,
+      &quot;w&quot;: 0.272
+    },
+    {
+      &quot;s&quot;: &quot;hsa04630&quot;,
+      &quot;t&quot;: &quot;JAK3&quot;,
+      &quot;w&quot;: 0.578
+    },
+    {
+      &quot;s&quot;: &quot;hsa04630&quot;,
+      &quot;t&quot;: &quot;STAT3&quot;,
+      &quot;w&quot;: 0.117
+    },
+    {
+      &quot;s&quot;: &quot;hsa04630&quot;,
+      &quot;t&quot;: &quot;IL3&quot;,
+      &quot;w&quot;: 0.338
+    },
+    {
+      &quot;s&quot;: &quot;hsa04630&quot;,
+      &quot;t&quot;: &quot;TYK2&quot;,
+      &quot;w&quot;: 0.581
+    },
+    {
+      &quot;s&quot;: &quot;hsa04630&quot;,
+      &quot;t&quot;: &quot;IL5&quot;,
+      &quot;w&quot;: 0.156
+    },
+    {
+      &quot;s&quot;: &quot;hsa04630&quot;,
+      &quot;t&quot;: &quot;IL15&quot;,
+      &quot;w&quot;: 0.232
+    },
+    {
+      &quot;s&quot;: &quot;hsa04630&quot;,
+      &quot;t&quot;: &quot;IL13&quot;,
+      &quot;w&quot;: 0.728
+    },
+    {
+      &quot;s&quot;: &quot;hsa04630&quot;,
+      &quot;t&quot;: &quot;CSF2RB&quot;,
+      &quot;w&quot;: 0.411
+    },
+    {
+      &quot;s&quot;: &quot;hsa04630&quot;,
+      &quot;t&quot;: &quot;IL2&quot;,
+      &quot;w&quot;: 0.35
+    },
+    {
+      &quot;s&quot;: &quot;hsa04630&quot;,
+      &quot;t&quot;: &quot;IL22&quot;,
+      &quot;w&quot;: 0.53
+    },
+    {
+      &quot;s&quot;: &quot;hsa04630&quot;,
+      &quot;t&quot;: &quot;IL6R&quot;,
+      &quot;w&quot;: 0.554
+    },
+    {
+      &quot;s&quot;: &quot;hsa04630&quot;,
+      &quot;t&quot;: &quot;IL23A&quot;,
+      &quot;w&quot;: 0.103
+    },
+    {
+      &quot;s&quot;: &quot;hsa04630&quot;,
+      &quot;t&quot;: &quot;TSLP&quot;,
+      &quot;w&quot;: 0.103
+    },
+    {
+      &quot;s&quot;: &quot;hsa04630&quot;,
+      &quot;t&quot;: &quot;IL31&quot;,
+      &quot;w&quot;: 0.179
+    },
+    {
+      &quot;s&quot;: &quot;hsa04630&quot;,
+      &quot;t&quot;: &quot;IL7R&quot;,
+      &quot;w&quot;: 0.553
+    },
+    {
+      &quot;s&quot;: &quot;hsa04630&quot;,
+      &quot;t&quot;: &quot;IL31RA&quot;,
+      &quot;w&quot;: 0.536
+    },
+    {
+      &quot;s&quot;: &quot;hsa04630&quot;,
+      &quot;t&quot;: &quot;IL2RA&quot;,
+      &quot;w&quot;: 0.412
+    },
+    {
+      &quot;s&quot;: &quot;hsa04630&quot;,
+      &quot;t&quot;: &quot;CSF2&quot;,
+      &quot;w&quot;: 0.248
+    },
+    {
+      &quot;s&quot;: &quot;hsa04060&quot;,
+      &quot;t&quot;: &quot;IL12B&quot;,
+      &quot;w&quot;: 0.105
+    },
+    {
+      &quot;s&quot;: &quot;hsa04060&quot;,
+      &quot;t&quot;: &quot;IL4R&quot;,
+      &quot;w&quot;: 0.61
+    },
+    {
+      &quot;s&quot;: &quot;hsa04060&quot;,
+      &quot;t&quot;: &quot;IL1A&quot;,
+      &quot;w&quot;: 0.114
+    },
+    {
+      &quot;s&quot;: &quot;hsa04060&quot;,
+      &quot;t&quot;: &quot;IL18&quot;,
+      &quot;w&quot;: 0.113
+    },
+    {
+      &quot;s&quot;: &quot;hsa04060&quot;,
+      &quot;t&quot;: &quot;IL6&quot;,
+      &quot;w&quot;: 0.257
+    },
+    {
+      &quot;s&quot;: &quot;hsa04060&quot;,
+      &quot;t&quot;: &quot;IL4&quot;,
+      &quot;w&quot;: 0.272
+    },
+    {
+      &quot;s&quot;: &quot;hsa04060&quot;,
+      &quot;t&quot;: &quot;IL3&quot;,
+      &quot;w&quot;: 0.338
+    },
+    {
+      &quot;s&quot;: &quot;hsa04060&quot;,
+      &quot;t&quot;: &quot;CCR7&quot;,
+      &quot;w&quot;: 0.189
+    },
+    {
+      &quot;s&quot;: &quot;hsa04060&quot;,
+      &quot;t&quot;: &quot;IL5&quot;,
+      &quot;w&quot;: 0.156
+    },
+    {
+      &quot;s&quot;: &quot;hsa04060&quot;,
+      &quot;t&quot;: &quot;IL15&quot;,
+      &quot;w&quot;: 0.232
+    },
+    {
+      &quot;s&quot;: &quot;hsa04060&quot;,
+      &quot;t&quot;: &quot;IL13&quot;,
+      &quot;w&quot;: 0.728
+    },
+    {
+      &quot;s&quot;: &quot;hsa04060&quot;,
+      &quot;t&quot;: &quot;CSF2RB&quot;,
+      &quot;w&quot;: 0.411
+    },
+    {
+      &quot;s&quot;: &quot;hsa04060&quot;,
+      &quot;t&quot;: &quot;IL2&quot;,
+      &quot;w&quot;: 0.35
+    },
+    {
+      &quot;s&quot;: &quot;hsa04060&quot;,
+      &quot;t&quot;: &quot;IL22&quot;,
+      &quot;w&quot;: 0.53
+    },
+    {
+      &quot;s&quot;: &quot;hsa04060&quot;,
+      &quot;t&quot;: &quot;FASLG&quot;,
+      &quot;w&quot;: 0.292
+    },
+    {
+      &quot;s&quot;: &quot;hsa04060&quot;,
+      &quot;t&quot;: &quot;IL6R&quot;,
+      &quot;w&quot;: 0.554
+    },
+    {
+      &quot;s&quot;: &quot;hsa04060&quot;,
+      &quot;t&quot;: &quot;IL23A&quot;,
+      &quot;w&quot;: 0.103
+    },
+    {
+      &quot;s&quot;: &quot;hsa04060&quot;,
+      &quot;t&quot;: &quot;IL17A&quot;,
+      &quot;w&quot;: 0.3
+    },
+    {
+      &quot;s&quot;: &quot;hsa04060&quot;,
+      &quot;t&quot;: &quot;TSLP&quot;,
+      &quot;w&quot;: 0.103
+    },
+    {
+      &quot;s&quot;: &quot;hsa04060&quot;,
+      &quot;t&quot;: &quot;IL31&quot;,
+      &quot;w&quot;: 0.179
+    },
+    {
+      &quot;s&quot;: &quot;hsa04060&quot;,
+      &quot;t&quot;: &quot;IL1RAP&quot;,
+      &quot;w&quot;: 0.101
+    },
+    {
+      &quot;s&quot;: &quot;hsa04060&quot;,
+      &quot;t&quot;: &quot;CCR4&quot;,
+      &quot;w&quot;: 0.136
+    },
+    {
+      &quot;s&quot;: &quot;hsa04060&quot;,
+      &quot;t&quot;: &quot;IL1R1&quot;,
+      &quot;w&quot;: 0.276
+    },
+    {
+      &quot;s&quot;: &quot;hsa04060&quot;,
+      &quot;t&quot;: &quot;IL7R&quot;,
+      &quot;w&quot;: 0.553
+    },
+    {
+      &quot;s&quot;: &quot;hsa04060&quot;,
+      &quot;t&quot;: &quot;IL31RA&quot;,
+      &quot;w&quot;: 0.536
+    },
+    {
+      &quot;s&quot;: &quot;hsa04060&quot;,
+      &quot;t&quot;: &quot;IL2RA&quot;,
+      &quot;w&quot;: 0.412
+    },
+    {
+      &quot;s&quot;: &quot;hsa04060&quot;,
+      &quot;t&quot;: &quot;CSF2&quot;,
+      &quot;w&quot;: 0.248
+    },
+    {
+      &quot;s&quot;: &quot;hsa04658&quot;,
+      &quot;t&quot;: &quot;IL12B&quot;,
+      &quot;w&quot;: 0.105
+    },
+    {
+      &quot;s&quot;: &quot;hsa04658&quot;,
+      &quot;t&quot;: &quot;STAT6&quot;,
+      &quot;w&quot;: 0.203
+    },
+    {
+      &quot;s&quot;: &quot;hsa04658&quot;,
+      &quot;t&quot;: &quot;IL4R&quot;,
+      &quot;w&quot;: 0.61
+    },
+    {
+      &quot;s&quot;: &quot;hsa04658&quot;,
+      &quot;t&quot;: &quot;JAK2&quot;,
+      &quot;w&quot;: 0.585
+    },
+    {
+      &quot;s&quot;: &quot;hsa04658&quot;,
+      &quot;t&quot;: &quot;GATA3&quot;,
+      &quot;w&quot;: 0.342
+    },
+    {
+      &quot;s&quot;: &quot;hsa04658&quot;,
+      &quot;t&quot;: &quot;JAK1&quot;,
+      &quot;w&quot;: 0.599
+    },
+    {
+      &quot;s&quot;: &quot;hsa04658&quot;,
+      &quot;t&quot;: &quot;IL4&quot;,
+      &quot;w&quot;: 0.272
+    },
+    {
+      &quot;s&quot;: &quot;hsa04658&quot;,
+      &quot;t&quot;: &quot;JAK3&quot;,
+      &quot;w&quot;: 0.578
+    },
+    {
+      &quot;s&quot;: &quot;hsa04658&quot;,
+      &quot;t&quot;: &quot;TYK2&quot;,
+      &quot;w&quot;: 0.581
+    },
+    {
+      &quot;s&quot;: &quot;hsa04658&quot;,
+      &quot;t&quot;: &quot;CD247&quot;,
+      &quot;w&quot;: 0.281
+    },
+    {
+      &quot;s&quot;: &quot;hsa04658&quot;,
+      &quot;t&quot;: &quot;TBX21&quot;,
+      &quot;w&quot;: 0.28
+    },
+    {
+      &quot;s&quot;: &quot;hsa04658&quot;,
+      &quot;t&quot;: &quot;NFKBIA&quot;,
+      &quot;w&quot;: 0.17
+    },
+    {
+      &quot;s&quot;: &quot;hsa04658&quot;,
+      &quot;t&quot;: &quot;IL5&quot;,
+      &quot;w&quot;: 0.156
+    },
+    {
+      &quot;s&quot;: &quot;hsa04658&quot;,
+      &quot;t&quot;: &quot;IL13&quot;,
+      &quot;w&quot;: 0.728
+    },
+    {
+      &quot;s&quot;: &quot;hsa04658&quot;,
+      &quot;t&quot;: &quot;IL2&quot;,
+      &quot;w&quot;: 0.35
+    },
+    {
+      &quot;s&quot;: &quot;hsa04658&quot;,
+      &quot;t&quot;: &quot;HLA-DRB5&quot;,
+      &quot;w&quot;: 0.143
+    },
+    {
+      &quot;s&quot;: &quot;hsa04658&quot;,
+      &quot;t&quot;: &quot;IL2RA&quot;,
+      &quot;w&quot;: 0.412
+    },
+    {
+      &quot;s&quot;: &quot;hsa04658&quot;,
+      &quot;t&quot;: &quot;PRKCQ&quot;,
+      &quot;w&quot;: 0.49
+    },
+    {
+      &quot;s&quot;: &quot;hsa04659&quot;,
+      &quot;t&quot;: &quot;STAT6&quot;,
+      &quot;w&quot;: 0.203
+    },
+    {
+      &quot;s&quot;: &quot;hsa04659&quot;,
+      &quot;t&quot;: &quot;IL4R&quot;,
+      &quot;w&quot;: 0.61
+    },
+    {
+      &quot;s&quot;: &quot;hsa04659&quot;,
+      &quot;t&quot;: &quot;JAK2&quot;,
+      &quot;w&quot;: 0.585
+    },
+    {
+      &quot;s&quot;: &quot;hsa04659&quot;,
+      &quot;t&quot;: &quot;GATA3&quot;,
+      &quot;w&quot;: 0.342
+    },
+    {
+      &quot;s&quot;: &quot;hsa04659&quot;,
+      &quot;t&quot;: &quot;IL6&quot;,
+      &quot;w&quot;: 0.257
+    },
+    {
+      &quot;s&quot;: &quot;hsa04659&quot;,
+      &quot;t&quot;: &quot;JAK1&quot;,
+      &quot;w&quot;: 0.599
+    },
+    {
+      &quot;s&quot;: &quot;hsa04659&quot;,
+      &quot;t&quot;: &quot;IL4&quot;,
+      &quot;w&quot;: 0.272
+    },
+    {
+      &quot;s&quot;: &quot;hsa04659&quot;,
+      &quot;t&quot;: &quot;JAK3&quot;,
+      &quot;w&quot;: 0.578
+    },
+    {
+      &quot;s&quot;: &quot;hsa04659&quot;,
+      &quot;t&quot;: &quot;STAT3&quot;,
+      &quot;w&quot;: 0.117
+    },
+    {
+      &quot;s&quot;: &quot;hsa04659&quot;,
+      &quot;t&quot;: &quot;TYK2&quot;,
+      &quot;w&quot;: 0.581
+    },
+    {
+      &quot;s&quot;: &quot;hsa04659&quot;,
+      &quot;t&quot;: &quot;CD247&quot;,
+      &quot;w&quot;: 0.281
+    },
+    {
+      &quot;s&quot;: &quot;hsa04659&quot;,
+      &quot;t&quot;: &quot;TBX21&quot;,
+      &quot;w&quot;: 0.28
+    },
+    {
+      &quot;s&quot;: &quot;hsa04659&quot;,
+      &quot;t&quot;: &quot;NFKBIA&quot;,
+      &quot;w&quot;: 0.17
+    },
+    {
+      &quot;s&quot;: &quot;hsa04659&quot;,
+      &quot;t&quot;: &quot;IL2&quot;,
+      &quot;w&quot;: 0.35
+    },
+    {
+      &quot;s&quot;: &quot;hsa04659&quot;,
+      &quot;t&quot;: &quot;IL22&quot;,
+      &quot;w&quot;: 0.53
+    },
+    {
+      &quot;s&quot;: &quot;hsa04659&quot;,
+      &quot;t&quot;: &quot;RXRA&quot;,
+      &quot;w&quot;: 0.387
+    },
+    {
+      &quot;s&quot;: &quot;hsa04659&quot;,
+      &quot;t&quot;: &quot;IL6R&quot;,
+      &quot;w&quot;: 0.554
+    },
+    {
+      &quot;s&quot;: &quot;hsa04659&quot;,
+      &quot;t&quot;: &quot;IL23A&quot;,
+      &quot;w&quot;: 0.103
+    },
+    {
+      &quot;s&quot;: &quot;hsa04659&quot;,
+      &quot;t&quot;: &quot;IL17A&quot;,
+      &quot;w&quot;: 0.3
+    },
+    {
+      &quot;s&quot;: &quot;hsa04659&quot;,
+      &quot;t&quot;: &quot;IL1RAP&quot;,
+      &quot;w&quot;: 0.101
+    },
+    {
+      &quot;s&quot;: &quot;hsa04659&quot;,
+      &quot;t&quot;: &quot;IL1R1&quot;,
+      &quot;w&quot;: 0.276
+    },
+    {
+      &quot;s&quot;: &quot;hsa04659&quot;,
+      &quot;t&quot;: &quot;HLA-DRB5&quot;,
+      &quot;w&quot;: 0.143
+    },
+    {
+      &quot;s&quot;: &quot;hsa04659&quot;,
+      &quot;t&quot;: &quot;IL2RA&quot;,
+      &quot;w&quot;: 0.412
+    },
+    {
+      &quot;s&quot;: &quot;hsa04659&quot;,
+      &quot;t&quot;: &quot;PRKCQ&quot;,
+      &quot;w&quot;: 0.49
+    },
+    {
+      &quot;s&quot;: &quot;hsa04659&quot;,
+      &quot;t&quot;: &quot;RARA&quot;,
+      &quot;w&quot;: 0.376
+    },
+    {
+      &quot;s&quot;: &quot;hsa04657&quot;,
+      &quot;t&quot;: &quot;IL6&quot;,
+      &quot;w&quot;: 0.257
+    },
+    {
+      &quot;s&quot;: &quot;hsa04657&quot;,
+      &quot;t&quot;: &quot;IL4&quot;,
+      &quot;w&quot;: 0.272
+    },
+    {
+      &quot;s&quot;: &quot;hsa04657&quot;,
+      &quot;t&quot;: &quot;NFKBIA&quot;,
+      &quot;w&quot;: 0.17
+    },
+    {
+      &quot;s&quot;: &quot;hsa04657&quot;,
+      &quot;t&quot;: &quot;TNFAIP3&quot;,
+      &quot;w&quot;: 0.186
+    },
+    {
+      &quot;s&quot;: &quot;hsa04657&quot;,
+      &quot;t&quot;: &quot;IL5&quot;,
+      &quot;w&quot;: 0.156
+    },
+    {
+      &quot;s&quot;: &quot;hsa04657&quot;,
+      &quot;t&quot;: &quot;IL13&quot;,
+      &quot;w&quot;: 0.728
+    },
+    {
+      &quot;s&quot;: &quot;hsa04657&quot;,
+      &quot;t&quot;: &quot;IL17A&quot;,
+      &quot;w&quot;: 0.3
+    },
+    {
+      &quot;s&quot;: &quot;hsa04657&quot;,
+      &quot;t&quot;: &quot;TRAF3&quot;,
+      &quot;w&quot;: 0.442
+    },
+    {
+      &quot;s&quot;: &quot;hsa04657&quot;,
+      &quot;t&quot;: &quot;CSF2&quot;,
+      &quot;w&quot;: 0.248
+    },
+    {
+      &quot;s&quot;: &quot;hsa04640&quot;,
+      &quot;t&quot;: &quot;IL4R&quot;,
+      &quot;w&quot;: 0.61
+    },
+    {
+      &quot;s&quot;: &quot;hsa04640&quot;,
+      &quot;t&quot;: &quot;IL1A&quot;,
+      &quot;w&quot;: 0.114
+    },
+    {
+      &quot;s&quot;: &quot;hsa04640&quot;,
+      &quot;t&quot;: &quot;IL6&quot;,
+      &quot;w&quot;: 0.257
+    },
+    {
+      &quot;s&quot;: &quot;hsa04640&quot;,
+      &quot;t&quot;: &quot;IL4&quot;,
+      &quot;w&quot;: 0.272
+    },
+    {
+      &quot;s&quot;: &quot;hsa04640&quot;,
+      &quot;t&quot;: &quot;IL3&quot;,
+      &quot;w&quot;: 0.338
+    },
+    {
+      &quot;s&quot;: &quot;hsa04640&quot;,
+      &quot;t&quot;: &quot;IL5&quot;,
+      &quot;w&quot;: 0.156
+    },
+    {
+      &quot;s&quot;: &quot;hsa04640&quot;,
+      &quot;t&quot;: &quot;IL6R&quot;,
+      &quot;w&quot;: 0.554
+    },
+    {
+      &quot;s&quot;: &quot;hsa04640&quot;,
+      &quot;t&quot;: &quot;IL1R1&quot;,
+      &quot;w&quot;: 0.276
+    },
+    {
+      &quot;s&quot;: &quot;hsa04640&quot;,
+      &quot;t&quot;: &quot;HLA-DRB5&quot;,
+      &quot;w&quot;: 0.143
+    },
+    {
+      &quot;s&quot;: &quot;hsa04640&quot;,
+      &quot;t&quot;: &quot;IL7R&quot;,
+      &quot;w&quot;: 0.553
+    },
+    {
+      &quot;s&quot;: &quot;hsa04640&quot;,
+      &quot;t&quot;: &quot;IL2RA&quot;,
+      &quot;w&quot;: 0.412
+    },
+    {
+      &quot;s&quot;: &quot;hsa04640&quot;,
+      &quot;t&quot;: &quot;CSF2&quot;,
+      &quot;w&quot;: 0.248
+    },
+    {
+      &quot;s&quot;: &quot;hsa04664&quot;,
+      &quot;t&quot;: &quot;IL4&quot;,
+      &quot;w&quot;: 0.272
+    },
+    {
+      &quot;s&quot;: &quot;hsa04664&quot;,
+      &quot;t&quot;: &quot;IL3&quot;,
+      &quot;w&quot;: 0.338
+    },
+    {
+      &quot;s&quot;: &quot;hsa04664&quot;,
+      &quot;t&quot;: &quot;IL5&quot;,
+      &quot;w&quot;: 0.156
+    },
+    {
+      &quot;s&quot;: &quot;hsa04664&quot;,
+      &quot;t&quot;: &quot;IL13&quot;,
+      &quot;w&quot;: 0.728
+    },
+    {
+      &quot;s&quot;: &quot;hsa04664&quot;,
+      &quot;t&quot;: &quot;SYK&quot;,
+      &quot;w&quot;: 0.111
+    },
+    {
+      &quot;s&quot;: &quot;hsa04664&quot;,
+      &quot;t&quot;: &quot;CSF2&quot;,
+      &quot;w&quot;: 0.248
+    },
+    {
+      &quot;s&quot;: &quot;hsa04062&quot;,
+      &quot;t&quot;: &quot;JAK2&quot;,
+      &quot;w&quot;: 0.585
+    },
+    {
+      &quot;s&quot;: &quot;hsa04062&quot;,
+      &quot;t&quot;: &quot;JAK3&quot;,
+      &quot;w&quot;: 0.578
+    },
+    {
+      &quot;s&quot;: &quot;hsa04062&quot;,
+      &quot;t&quot;: &quot;STAT3&quot;,
+      &quot;w&quot;: 0.117
+    },
+    {
+      &quot;s&quot;: &quot;hsa04062&quot;,
+      &quot;t&quot;: &quot;CCR7&quot;,
+      &quot;w&quot;: 0.189
+    },
+    {
+      &quot;s&quot;: &quot;hsa04062&quot;,
+      &quot;t&quot;: &quot;NFKBIA&quot;,
+      &quot;w&quot;: 0.17
+    },
+    {
+      &quot;s&quot;: &quot;hsa04062&quot;,
+      &quot;t&quot;: &quot;CCR4&quot;,
+      &quot;w&quot;: 0.136
+    },
+    {
+      &quot;s&quot;: &quot;hsa04915&quot;,
+      &quot;t&quot;: &quot;OPRM1&quot;,
+      &quot;w&quot;: 0.101
+    },
+    {
+      &quot;s&quot;: &quot;hsa04915&quot;,
+      &quot;t&quot;: &quot;CREB5&quot;,
+      &quot;w&quot;: 0.46
+    },
+    {
+      &quot;s&quot;: &quot;hsa04915&quot;,
+      &quot;t&quot;: &quot;RARA&quot;,
+      &quot;w&quot;: 0.376
+    },
+    {
+      &quot;s&quot;: &quot;hsa04976&quot;,
+      &quot;t&quot;: &quot;RXRA&quot;,
+      &quot;w&quot;: 0.387
+    },
+    {
+      &quot;s&quot;: &quot;hsa04080&quot;,
+      &quot;t&quot;: &quot;TRPV1&quot;,
+      &quot;w&quot;: 0.299
+    },
+    {
+      &quot;s&quot;: &quot;hsa04080&quot;,
+      &quot;t&quot;: &quot;OPRM1&quot;,
+      &quot;w&quot;: 0.101
+    },
+    {
+      &quot;s&quot;: &quot;hsa04080&quot;,
+      &quot;t&quot;: &quot;HRH1&quot;,
+      &quot;w&quot;: 0.588
+    },
+    {
+      &quot;s&quot;: &quot;hsa04750&quot;,
+      &quot;t&quot;: &quot;TRPV1&quot;,
+      &quot;w&quot;: 0.299
+    },
+    {
+      &quot;s&quot;: &quot;hsa04750&quot;,
+      &quot;t&quot;: &quot;IL1RAP&quot;,
+      &quot;w&quot;: 0.101
+    },
+    {
+      &quot;s&quot;: &quot;hsa04750&quot;,
+      &quot;t&quot;: &quot;IL1R1&quot;,
+      &quot;w&quot;: 0.276
+    },
+    {
+      &quot;s&quot;: &quot;hsa04750&quot;,
+      &quot;t&quot;: &quot;PRKCQ&quot;,
+      &quot;w&quot;: 0.49
+    },
+    {
+      &quot;s&quot;: &quot;hsa04750&quot;,
+      &quot;t&quot;: &quot;HRH1&quot;,
+      &quot;w&quot;: 0.588
+    },
+    {
+      &quot;s&quot;: &quot;hsa04613&quot;,
+      &quot;t&quot;: &quot;SYK&quot;,
+      &quot;w&quot;: 0.111
+    }
+  ],
+  &quot;axisLabel&quot;: {
+    &quot;immune&quot;: &quot;免疫/發炎軸&quot;,
+    &quot;itch&quot;: &quot;癢覺/神經軸&quot;,
+    &quot;microbial&quot;: &quot;微生物/先天免疫軸&quot;,
+    &quot;hub&quot;: &quot;訊號樞紐&quot;,
+    &quot;barrier&quot;: &quot;屏障軸(弱)&quot;,
+    &quot;control&quot;: &quot;對照組&quot;
+  },
+  &quot;axisColor&quot;: {
+    &quot;immune&quot;: &quot;#e5484d&quot;,
+    &quot;itch&quot;: &quot;#8e4ec6&quot;,
+    &quot;microbial&quot;: &quot;#12a594&quot;,
+    &quot;hub&quot;: &quot;#f76b15&quot;,
+    &quot;barrier&quot;: &quot;#3e63dd&quot;,
+    &quot;control&quot;: &quot;#8b8d98&quot;
+  },
+  &quot;W&quot;: 1600,
+  &quot;H&quot;: 1100
+}</pre></main>
+
+</body>
+</html>
