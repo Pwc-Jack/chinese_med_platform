@@ -430,6 +430,10 @@ export const TRACES = {
 
 // key：docstage 用 storeKey（indication/pathogenesis/moa）；filter/analysis 用 stageKey
 // kind：'plan' | 'step'(+i) | 'run'
+// 有沒有為這套語料手寫過旁白。traceFor 查不到會 fallback 到 MOA（見下），
+// 所以新語料必須先問過這裡，否則乾癬的步驟會播出白芷/七白散的旁白。
+export function hasTrace(key) { return !!TRACES[key]; }
+
 export function traceFor(key, kind, i = 0) {
   if (kind === 'plan') return (TRACES[key] || MOA).plan;
   if (kind === 'step') return ((TRACES[key] || MOA).steps[i]) || [];

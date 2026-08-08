@@ -153,7 +153,9 @@ export function renderIndex() {
       </div>
     </div>
 
-    ${renderGraphHost({ key: 'global', scope: 'all', height: 520, rail: true })}
+    ${/* 620 而不是 520：圖冊模式的上下兩條帶加欄頭就要吃掉約 180px，
+          矮一點磚區會只剩一點點。這一頁本來就會捲，多 100px 不花什麼成本。 */''}
+    ${renderGraphHost({ key: 'global', scope: 'all', height: 620, rail: true })}
 
     <div style="height:16px"></div>
     ${queryBar()}

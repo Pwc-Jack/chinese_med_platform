@@ -1,0 +1,483 @@
+{
+ "nodes": [
+  {
+   "id": "acne",
+   "type": "text",
+   "x": 0,
+   "y": -40,
+   "width": 220,
+   "height": 90,
+   "text": "# 痤瘡\nAcne vulgaris\nMONDO:0011438\nKEGG H01445\n1593 OT 靶點"
+  },
+  {
+   "id": "ax1",
+   "type": "text",
+   "x": 360,
+   "y": -460,
+   "width": 240,
+   "height": 120,
+   "text": "## ①皮脂/雄激素+脂質\nTGF-β/Estrogen/PPAR",
+   "color": 1
+  },
+  {
+   "id": "ax2",
+   "type": "text",
+   "x": 360,
+   "y": -200,
+   "width": 240,
+   "height": 120,
+   "text": "## ②角化\nCornified envelope\n(Reactome)",
+   "color": 2
+  },
+  {
+   "id": "ax3",
+   "type": "text",
+   "x": 360,
+   "y": 60,
+   "width": 240,
+   "height": 120,
+   "text": "## ③微生物\nTLR/NOD (C.acnes)",
+   "color": 3
+  },
+  {
+   "id": "ax4",
+   "type": "text",
+   "x": 360,
+   "y": 320,
+   "width": 240,
+   "height": 120,
+   "text": "## ④發炎\nIL-17/Th17/inflammasome",
+   "color": 4
+  },
+  {
+   "id": "t_TGFB2",
+   "type": "text",
+   "x": 760,
+   "y": -560,
+   "width": 220,
+   "height": 90,
+   "text": "**TGFB2**\n綜合#1/白地#1\nD1 0.76 白地",
+   "color": 1
+  },
+  {
+   "id": "t_FST",
+   "type": "text",
+   "x": 760,
+   "y": -450,
+   "width": 220,
+   "height": 90,
+   "text": "**FST**\n白地#2\nGWAS p=2e-15",
+   "color": 1
+  },
+  {
+   "id": "t_AR",
+   "type": "text",
+   "x": 760,
+   "y": -340,
+   "width": 220,
+   "height": 90,
+   "text": "**AR**\n紅海\ndrugs=42",
+   "color": 1
+  },
+  {
+   "id": "t_ESR1",
+   "type": "text",
+   "x": 760,
+   "y": -230,
+   "width": 220,
+   "height": 90,
+   "text": "**ESR1**\n紅海\ndrugs=24",
+   "color": 1
+  },
+  {
+   "id": "t_PPARG",
+   "type": "text",
+   "x": 760,
+   "y": -120,
+   "width": 220,
+   "height": 90,
+   "text": "**PPARG**\n脂質",
+   "color": 1
+  },
+  {
+   "id": "t_WNT10A",
+   "type": "text",
+   "x": 760,
+   "y": -10,
+   "width": 220,
+   "height": 90,
+   "text": "**WNT10A**\n白地#4\nGWAS+Reactome",
+   "color": 2
+  },
+  {
+   "id": "t_OVOL1",
+   "type": "text",
+   "x": 760,
+   "y": 100,
+   "width": 220,
+   "height": 90,
+   "text": "**OVOL1**\nGWAS p=5e-13",
+   "color": 2
+  },
+  {
+   "id": "t_RARG",
+   "type": "text",
+   "x": 760,
+   "y": 210,
+   "width": 220,
+   "height": 90,
+   "text": "**RARG**\n可成藥白地",
+   "color": 2
+  },
+  {
+   "id": "t_FLG",
+   "type": "text",
+   "x": 760,
+   "y": 320,
+   "width": 220,
+   "height": 90,
+   "text": "**FLG**\n屏障",
+   "color": 2
+  },
+  {
+   "id": "t_TLR2",
+   "type": "text",
+   "x": 760,
+   "y": 430,
+   "width": 220,
+   "height": 90,
+   "text": "**TLR2**\n文獻承擔\nSTRING deg15",
+   "color": 3
+  },
+  {
+   "id": "t_TLR4",
+   "type": "text",
+   "x": 760,
+   "y": 540,
+   "width": 220,
+   "height": 90,
+   "text": "**TLR4**\nSTRING deg19",
+   "color": 3
+  },
+  {
+   "id": "t_IL1B",
+   "type": "text",
+   "x": 760,
+   "y": 650,
+   "width": 220,
+   "height": 90,
+   "text": "**IL1B**\nSTRING deg26\n機轉表 GT-C7/8",
+   "color": 4
+  },
+  {
+   "id": "t_IL17A",
+   "type": "text",
+   "x": 760,
+   "y": 760,
+   "width": 220,
+   "height": 90,
+   "text": "**IL17A**\nSTRING deg21\n機轉表 GT-C5",
+   "color": 4
+  },
+  {
+   "id": "t_TNF",
+   "type": "text",
+   "x": 760,
+   "y": 870,
+   "width": 220,
+   "height": 90,
+   "text": "**TNF**\n白地#6 網路核心\ndrugs=0",
+   "color": 4
+  },
+  {
+   "id": "t_IL6",
+   "type": "text",
+   "x": 760,
+   "y": 980,
+   "width": 220,
+   "height": 90,
+   "text": "**IL6**\nSTRING deg27\nTop hub",
+   "color": 4
+  },
+  {
+   "id": "t_STAT3",
+   "type": "text",
+   "x": 760,
+   "y": 1090,
+   "width": 220,
+   "height": 90,
+   "text": "**STAT3**\n白地 Th17樞紐\ndrugs=0",
+   "color": 4
+  },
+  {
+   "id": "t_RELA",
+   "type": "text",
+   "x": 760,
+   "y": 1200,
+   "width": 220,
+   "height": 90,
+   "text": "**RELA**\n白地#5\nGWAS↔免疫橋接",
+   "color": 4
+  },
+  {
+   "id": "t_NLRP3",
+   "type": "text",
+   "x": 760,
+   "y": 1310,
+   "width": 220,
+   "height": 90,
+   "text": "**NLRP3**\nbeyond-scope C+1\ninflammasome→IL-1β",
+   "color": 4
+  },
+  {
+   "id": "t_CXCL8",
+   "type": "text",
+   "x": 760,
+   "y": 1420,
+   "width": 220,
+   "height": 90,
+   "text": "**CXCL8**\n招募 T 細胞",
+   "color": 4
+  },
+  {
+   "id": "d_ret",
+   "type": "text",
+   "x": 1140,
+   "y": -400,
+   "width": 240,
+   "height": 110,
+   "text": "### Retinoids\nAdapalene/Isotretinoin\n🔴老紅海",
+   "color": 2
+  },
+  {
+   "id": "d_abx",
+   "type": "text",
+   "x": 1140,
+   "y": -170,
+   "width": 240,
+   "height": 110,
+   "text": "### 抗生素+BPO\nDoxy/Clinda\n🔴紅海+抗藥",
+   "color": 3
+  },
+  {
+   "id": "d_horm",
+   "type": "text",
+   "x": 1140,
+   "y": 60,
+   "width": 240,
+   "height": 110,
+   "text": "### Clascoterone(2020)\n口服避孕\n🟠半成熟",
+   "color": 1
+  },
+  {
+   "id": "d_gap",
+   "type": "text",
+   "x": 1140,
+   "y": 290,
+   "width": 240,
+   "height": 110,
+   "text": "### ④標靶免疫療法\n❌ 幾乎空白 = 白地\n(TYK2/IL-1/生物製劑)",
+   "color": 4
+  },
+  {
+   "id": "legend",
+   "type": "text",
+   "x": -40,
+   "y": 560,
+   "width": 240,
+   "height": 180,
+   "text": "## 圖例\n🔴①荷爾蒙 🟠②角化\n🟡③微生物 🟢④發炎\n\n**核心結論**\nD3(成藥)↔D6(白地)反相關\n= 免疫軸 modality gap"
+  }
+ ],
+ "edges": [
+  {
+   "id": "e_d_ax1",
+   "fromNode": "acne",
+   "toNode": "ax1",
+   "fromSide": "right",
+   "toSide": "left"
+  },
+  {
+   "id": "e_d_ax2",
+   "fromNode": "acne",
+   "toNode": "ax2",
+   "fromSide": "right",
+   "toSide": "left"
+  },
+  {
+   "id": "e_d_ax3",
+   "fromNode": "acne",
+   "toNode": "ax3",
+   "fromSide": "right",
+   "toSide": "left"
+  },
+  {
+   "id": "e_d_ax4",
+   "fromNode": "acne",
+   "toNode": "ax4",
+   "fromSide": "right",
+   "toSide": "left"
+  },
+  {
+   "id": "e_ax1_TGFB2",
+   "fromNode": "ax1",
+   "toNode": "t_TGFB2",
+   "fromSide": "right",
+   "toSide": "left"
+  },
+  {
+   "id": "e_ax1_FST",
+   "fromNode": "ax1",
+   "toNode": "t_FST",
+   "fromSide": "right",
+   "toSide": "left"
+  },
+  {
+   "id": "e_ax1_AR",
+   "fromNode": "ax1",
+   "toNode": "t_AR",
+   "fromSide": "right",
+   "toSide": "left"
+  },
+  {
+   "id": "e_ax1_ESR1",
+   "fromNode": "ax1",
+   "toNode": "t_ESR1",
+   "fromSide": "right",
+   "toSide": "left"
+  },
+  {
+   "id": "e_ax1_PPARG",
+   "fromNode": "ax1",
+   "toNode": "t_PPARG",
+   "fromSide": "right",
+   "toSide": "left"
+  },
+  {
+   "id": "e_ax2_WNT10A",
+   "fromNode": "ax2",
+   "toNode": "t_WNT10A",
+   "fromSide": "right",
+   "toSide": "left"
+  },
+  {
+   "id": "e_ax2_OVOL1",
+   "fromNode": "ax2",
+   "toNode": "t_OVOL1",
+   "fromSide": "right",
+   "toSide": "left"
+  },
+  {
+   "id": "e_ax2_RARG",
+   "fromNode": "ax2",
+   "toNode": "t_RARG",
+   "fromSide": "right",
+   "toSide": "left"
+  },
+  {
+   "id": "e_ax2_FLG",
+   "fromNode": "ax2",
+   "toNode": "t_FLG",
+   "fromSide": "right",
+   "toSide": "left"
+  },
+  {
+   "id": "e_ax3_TLR2",
+   "fromNode": "ax3",
+   "toNode": "t_TLR2",
+   "fromSide": "right",
+   "toSide": "left"
+  },
+  {
+   "id": "e_ax3_TLR4",
+   "fromNode": "ax3",
+   "toNode": "t_TLR4",
+   "fromSide": "right",
+   "toSide": "left"
+  },
+  {
+   "id": "e_ax4_IL1B",
+   "fromNode": "ax4",
+   "toNode": "t_IL1B",
+   "fromSide": "right",
+   "toSide": "left"
+  },
+  {
+   "id": "e_ax4_IL17A",
+   "fromNode": "ax4",
+   "toNode": "t_IL17A",
+   "fromSide": "right",
+   "toSide": "left"
+  },
+  {
+   "id": "e_ax4_TNF",
+   "fromNode": "ax4",
+   "toNode": "t_TNF",
+   "fromSide": "right",
+   "toSide": "left"
+  },
+  {
+   "id": "e_ax4_IL6",
+   "fromNode": "ax4",
+   "toNode": "t_IL6",
+   "fromSide": "right",
+   "toSide": "left"
+  },
+  {
+   "id": "e_ax4_STAT3",
+   "fromNode": "ax4",
+   "toNode": "t_STAT3",
+   "fromSide": "right",
+   "toSide": "left"
+  },
+  {
+   "id": "e_ax4_RELA",
+   "fromNode": "ax4",
+   "toNode": "t_RELA",
+   "fromSide": "right",
+   "toSide": "left"
+  },
+  {
+   "id": "e_ax4_NLRP3",
+   "fromNode": "ax4",
+   "toNode": "t_NLRP3",
+   "fromSide": "right",
+   "toSide": "left"
+  },
+  {
+   "id": "e_ax4_CXCL8",
+   "fromNode": "ax4",
+   "toNode": "t_CXCL8",
+   "fromSide": "right",
+   "toSide": "left"
+  },
+  {
+   "id": "e_d_ret",
+   "fromNode": "t_RARG",
+   "toNode": "d_ret",
+   "fromSide": "right",
+   "toSide": "left"
+  },
+  {
+   "id": "e_d_abx",
+   "fromNode": "t_TLR2",
+   "toNode": "d_abx",
+   "fromSide": "right",
+   "toSide": "left"
+  },
+  {
+   "id": "e_d_horm",
+   "fromNode": "t_AR",
+   "toNode": "d_horm",
+   "fromSide": "right",
+   "toSide": "left"
+  },
+  {
+   "id": "e_d_gap",
+   "fromNode": "t_TNF",
+   "toNode": "d_gap",
+   "fromSide": "right",
+   "toSide": "left"
+  }
+ ]
+}

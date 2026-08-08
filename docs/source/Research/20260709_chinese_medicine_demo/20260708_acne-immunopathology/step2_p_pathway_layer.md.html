@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>step2_p_pathway_layer.md</title>
+<style>:root{--brand:#d04a02;--bg:#f5f4f2;--surface:#fff;--surface-2:#faf9f8;--border:#e8e6e3;
+  --border-strong:#d1cecb;--neutral-bg:#f0efed;--text:#2d2d2d;--text-2:#545454;--text-3:#8c8c8c;
+  --mono:"SF Mono","JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);line-height:1.6;
+  font-family:"Inter","PingFang TC","Microsoft JhengHei","Noto Sans TC",system-ui,sans-serif}
+header{background:var(--surface);border-bottom:1px solid var(--border);padding:14px 24px;
+  display:flex;align-items:center;gap:16px;flex-wrap:wrap;position:sticky;top:0;z-index:5}
+.tag{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--text-3)}
+h1.fname{margin:2px 0 0;font-size:17px;font-weight:650;word-break:break-all}
+.path{font-size:12px;color:var(--text-3);word-break:break-all;margin-top:3px}
+.spacer{margin-left:auto}
+a.btn,button.btn{display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:7px;
+  background:var(--brand);color:#fff;text-decoration:none;font-size:13px;font-weight:550;
+  white-space:nowrap;border:none;cursor:pointer;font-family:inherit}
+.seg{display:flex;border:1px solid var(--border-strong);border-radius:7px;overflow:hidden}
+.seg button{background:var(--surface);color:var(--text-2);border:none;padding:7px 14px;
+  font-size:13px;font-family:inherit;cursor:pointer}
+.seg button+button{border-left:1px solid var(--border)}
+.seg button.on{background:var(--brand);color:#fff}
+main{padding:28px 24px 64px;max-width:960px;margin:0 auto}
+.note{background:#fdf2e0;border:1px solid #f3d9a8;color:#8a5a00;border-radius:8px;
+  padding:11px 15px;font-size:13px;margin-bottom:18px}
+
+/* 原始碼檢視 */
+pre.raw{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:20px;
+  overflow-x:auto;font-size:12.5px;line-height:1.65;white-space:pre-wrap;word-break:break-word;
+  font-family:var(--mono)}
+
+/* 閱讀檢視（比照 app 的 .md-body） */
+.md-body{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:32px 36px}
+.md-body>:first-child{margin-top:0}
+.md-body h1{font-size:23px;margin:22px 0 10px}
+.md-body h2{font-size:18px;margin:22px 0 8px;padding-bottom:6px;border-bottom:1px solid var(--border)}
+.md-body h3{font-size:15.5px;margin:18px 0 6px}
+.md-body h4,.md-body h5,.md-body h6{font-size:14px;margin:14px 0 4px}
+.md-body p{margin:0 0 11px;color:var(--text-2)}
+.md-body ul,.md-body ol{margin:8px 0 12px;padding-left:24px;color:var(--text-2)}
+.md-body li{margin:4px 0}
+.md-body blockquote{border-left:3px solid var(--border-strong);margin:12px 0;padding:8px 16px;
+  color:var(--text-3);background:var(--surface-2);border-radius:0 8px 8px 0}
+.md-body hr{border:none;border-top:1px solid var(--border);margin:22px 0}
+.md-body a{color:var(--brand);text-decoration:underline}
+.md-body code{font-family:var(--mono);font-size:.88em;background:var(--neutral-bg);
+  padding:1px 5px;border-radius:4px}
+.md-body pre.code-block{background:#0f1729;color:#e6edf7;padding:14px 16px;border-radius:8px;
+  overflow:auto;font-family:var(--mono);font-size:12px;margin:12px 0;line-height:1.6}
+.md-body pre.code-block code{background:none;padding:0;color:inherit}
+.md-body .table-wrap{overflow-x:auto;margin:12px 0}
+.md-body table.tbl{width:100%;border-collapse:collapse;font-size:13px}
+.md-body table.tbl th,.md-body table.tbl td{border:1px solid var(--border);padding:7px 11px;
+  text-align:left;vertical-align:top}
+.md-body table.tbl th{background:var(--surface-2);font-weight:600;white-space:nowrap}
+.md-body table.tbl tr:nth-child(even) td{background:#fcfcfb}
+
+/* 兩種檢視切換 */
+body:not(.raw-mode) #raw{display:none}
+body.raw-mode #read{display:none}
+
+ul.files{list-style:none;padding:0;margin:0;background:var(--surface);
+  border:1px solid var(--border);border-radius:10px;overflow:hidden}
+ul.files li{border-bottom:1px solid var(--border)}
+ul.files li:last-child{border-bottom:none}
+ul.files a{display:flex;gap:12px;padding:11px 18px;text-decoration:none;color:var(--text);font-size:13.5px}
+ul.files a:hover{background:var(--bg)}
+ul.files .sz{margin-left:auto;color:var(--text-3);font-size:12px}</style>
+</head>
+<body>
+<header><div>
+      <div class="tag">來源檔案 · 8.1 KB</div>
+      <h1 class="fname">step2_p_pathway_layer.md</h1>
+      <div class="path">Research/20260709_chinese_medicine_demo/20260708_acne-immunopathology</div>
+    </div><div class="spacer"></div><div class="seg">
+      <button id="t-read" class="on" type="button">閱讀</button>
+      <button id="t-raw" type="button">原始碼</button>
+    </div><a class="btn" href="step2_p_pathway_layer.md" download>下載原始檔</a></header>
+<main>
+<div id="read" class="md-body"><hr><p>session_id: "20260708c"<br>track: "<em>p</em> (pathway/landscape 半)"<br>batch: "Batch 2 — Pathway 層 + 兩層歸類"<br>date: "2026-07-10"<br>step: "2_p (KEGG pathway → gene → OT join)"<br>sources: "KEGG disease H01445 + KEGG pathway REST (10 條四軸通路) + Open Targets top300 join"<br>outputs: "data/kegg_H01445.txt, data/kegg_pathways.json, data/opentargets_top300.json, data/pathway_ranking.json"</p><hr><h1>Batch 2 — Pathway 層 + 兩層結構(痤瘡 landscape 第 2 步)</h1><blockquote><strong>執行日</strong>: 2026-07-10<br><strong>來源</strong>: KEGG H01445(disease)+ 10 條四軸公認 KEGG pathway(pathway→gene)+ Open Targets top300 join<br><strong>產出</strong>: 第一層 pathway 排序(雙軌)、第二層各 pathway 的 acne 靶點明細</blockquote><hr><h2>一、KEGG H01445 送的三份大禮</h2><ol><li><strong>MeSH 錨點確認</strong>:<code>MeSH: D000152</code> → <strong>驗證 PLAN §1 待確認項</strong> ✅(ICD-11: ED80)</li><li><strong>官方四因子定義</strong>(DESCRIPTION 原文)完全對應 PLAN §3 四軸:</li></ol><blockquote><em>"androgen-induced increased sebum production(①), altered keratinization(②), inflammation(④), and bacterial colonization by P. acnes(③)"</em></blockquote><p>   → 四軸不是我編的,是 KEGG 官方痤瘡定義。</p><ol><li><strong>完整官方藥物清單(直接餵 Batch 4 競品維度)</strong> — 見 §五。</li></ol><blockquote>⚠️ <strong>KEGG 沒有單一 "acne" pathway</strong>(同 AD 的 H01358):<code>find/pathway/acne</code> 回空,H01445 無 PATHWAY/GENE 區塊(只歸類在 Bacterial infectious disease)。→ 四軸通路改由 KEGG <strong>pathway 庫直接抓</strong>(下表 10 條)。</blockquote><hr><h2>二、第一層 — Pathway 排序(⭐ 雙軌,揭露痤瘡核心矛盾)</h2><blockquote><strong>為何雙軌</strong>:Batch 1 已證痤瘡 overall 分反映「藥物地圖」非「致病遺傳」。pathway 層同樣分兩種排序,<strong>兩者打架本身就是結論</strong>。<br><strong>排序法</strong>:每條 pathway 取其 acne 靶點 Top5,分別加總 genetic 分項(致病遺傳)與 overall 分項(藥物地圖)。</blockquote>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>Pathway (KEGG)</th><th>軸</th><th>acne靶點命中</th><th><strong>Top5 genetic 和</strong></th><th>Top5 overall 和</th><th>Top5 靶點</th></tr></thead><tbody><tr><td>TGF-β signaling (hsa04350)</td><td>①</td><td>5</td><td><strong>1.21</strong> ⭐</td><td>0.90</td><td>FST, TGFB2, TNF, MYC, DCN</td></tr><tr><td>Cytokine-cytokine receptor (hsa04060)</td><td>④</td><td>21</td><td><strong>0.98</strong> ⭐</td><td>0.95</td><td>TGFB2, EDAR, IL17A, IL1B, IL1A</td></tr><tr><td>PPAR signaling / lipid (hsa03320)</td><td>①</td><td>8</td><td>0.41</td><td>1.01</td><td>MMP1, FADS2, ADIPOQ, FABP2, PPARG</td></tr><tr><td>Estrogen signaling (hsa04915)</td><td>①</td><td>8</td><td>0.0</td><td><strong>1.97</strong></td><td>ESR1, RARA, PGR, MMP2, EGFR</td></tr><tr><td>IL-17 signaling (hsa04657)</td><td>④</td><td>15</td><td>0.0</td><td><strong>1.57</strong></td><td>MMP1, MMP13, IL17A, IL1B, TNF</td></tr><tr><td>Th17 differentiation (hsa04659)</td><td>④</td><td>13</td><td>0.0</td><td>0.97</td><td>RARA, IL17A, IL1B, IL1RAP, IL6</td></tr><tr><td>NOD-like receptor (hsa04621)</td><td>③</td><td>12</td><td>0.0</td><td>0.46</td><td>IL1B, TNF, CXCL8, CAMP, <strong>NLRP3</strong></td></tr><tr><td>Toll-like receptor (hsa04620)</td><td>③</td><td>11</td><td>0.0</td><td>0.44</td><td>IL1B, TNF, CXCL8, <strong>TLR2, TLR4</strong></td></tr><tr><td>Ovarian steroidogenesis (hsa04913)</td><td>①</td><td>6</td><td>0.0</td><td>0.44</td><td>IGF1, PTGS2, INS, ALOX5, CYP19A1</td></tr><tr><td>Steroid hormone biosynthesis (hsa00140)</td><td>①</td><td>6</td><td>0.0</td><td>0.33</td><td>CYP21A2, SRD5A2, CYP19A1, CYP17A1, HSD11B1</td></tr></tbody></table></div>
+<h3>⭐ 這張表最重要的一句話</h3><p><strong>所有免疫發炎通路(IL-17 / TLR / NOD-inflammasome / Th17)的 Top5 genetic 和全是 0.0</strong> —— 它們的 acne 靶點(IL17A、IL1B、TLR2、NLRP3、CXCL8、TNF)<strong>在 KEGG 通路裡全找得到,但 Open Targets genetic 分數全是 0</strong>。</p><p>意思是:痤瘡免疫軸的靶點是「<strong>文獻/機轉已知關鍵、但遺傳訊號不強</strong>」的一類。它們既不會在 overall 榜頂(Batch 1 已證),也不會在 genetic 榜頂。<strong>→ 痤瘡免疫軸無法靠任何 Open Targets 分數排序,只能由文獻承擔</strong> —— 這正是既有 <a href="step6_mechanism_table_and_recall.md" target="_blank" rel="noreferrer"><code>step6_mechanism_table_and_recall.md</code></a> 用文獻建好的紅海軸(TLR-2→IL-12→Th1、sebocyte→Th17、NLRP3→IL-1β)。</p><p><strong>兩軌各自的意義</strong>:</p><ul><li><strong>genetic 軌(致病遺傳)</strong>:TGF-β + Cytokine-receptor + PPAR/lipid 領先 → 痤瘡的<strong>遺傳可歸因</strong>部分偏「TGF-β/activin 調控 + 脂質代謝」,不是免疫效應。</li><li><strong>overall 軌(藥物地圖)</strong>:Estrogen + IL-17 signaling 領先 → 反映痤瘡<strong>現有藥</strong>(荷爾蒙療法、外用 retinoid、抗生素抗發炎)打的通路。</li></ul><hr><h2>三、第二層 — 各軸靶點明細(兩層結構成形)</h2><p><strong>第一層 = pathway(上表 10 條)</strong>;<strong>第二層 = 每條 pathway 下的 acne 靶點(按 overall 排序)</strong>。三大可行動軸:</p><h3>① 皮脂/雄激素 + 脂質軸(genetic + overall 都有據 → 最穩)</h3><ul><li><strong>TGF-β/activin 子軸</strong>:FST(gen 0.656)、TGFB2(gen 0.557)—— genetic 最強,連結皮脂↔Th17 分化,<strong>Word §1 未強調 → 白地</strong>。</li><li><strong>荷爾蒙受體</strong>:ESR1、AR、PGR、RARA/B/G —— overall 高但 genetic=0(藥物靶,紅海)。</li><li><strong>脂質代謝</strong>:PPARG、FADS2、SREBF、ACACA/B、SOAT1 —— 皮脂生成上游。</li></ul><h3>③ 微生物/先天免疫軸(genetic=0,overall 低 → 只能靠文獻)</h3><ul><li><strong>TLR2, TLR4</strong>(C. acnes 辨識)、<strong>NLRP3</strong>(inflammasome→IL-1β 成熟)、CAMP(抗菌肽)、CXCL8。</li><li>這批全在 KEGG TLR/NOD 通路內,但 OT 分數全低 → <strong>對應既有機轉表 GT-C3/C4/C7 的文獻承擔</strong>。</li></ul><h3>④ 發炎軸(genetic=0 → 文獻承擔,既有機轉表已建)</h3><ul><li><strong>IL17A, IL1B, IL1A, TNF, IL6, IL1RAP</strong> —— IL-17/Th17/Cytokine-receptor 通路核心。</li><li>對應既有機轉表 GT-C5/C6(sebocyte→IL-6/TGF-β/IL-1β→Th17)、GT-C8(IL-1β)。</li></ul><h3>② 角化軸(pathway 涵蓋弱)</h3><ul><li>KEGG 無專門角化 pathway 命中 acne 靶點;RARA/RARB/RARG(維甲酸受體,調角化)散在 estrogen/Th17 通路。</li><li>⚠️ <strong>盲點同 AD</strong>:cornified envelope 需 Batch 3 <strong>Reactome R-HSA-6809371</strong> 補,KEGG 涵蓋不足。</li></ul><hr><h2>四、兩層結構 vs 既有文獻機轉表 — 互補關係</h2>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>軸</th><th>Batch 2 pathway 層(資料庫)</th><th>既有 step6 機轉表(文獻)</th><th>關係</th></tr></thead><tbody><tr><td>① 皮脂/雄激素</td><td>✅ 靶點齊(FST/TGFB2/AR/RAR/脂質)</td><td>部分(sebocyte cytokine)</td><td>資料庫主力</td></tr><tr><td>② 角化</td><td>⚠️ KEGG 弱,待 Reactome 補</td><td>部分(keratinocyte)</td><td>都需補</td></tr><tr><td>③ 微生物</td><td>🟡 靶點在通路但分數=0</td><td>✅ GT-C3/C4/C7(TLR-2→IL-12/發炎介質)</td><td><strong>文獻主力</strong></td></tr><tr><td>④ 發炎</td><td>🟡 靶點在通路但分數=0</td><td>✅ GT-C5/C6/C8(Th17/IL-1β)</td><td><strong>文獻主力</strong></td></tr></tbody></table></div>
+<blockquote><strong>這張表證明 landscape(<em>p</em>)與機轉表(<em>r</em>)必須並存</strong>:資料庫供①②軸靶點與遺傳分數,文獻供③④免疫軸機轉。任一單獨都不完整——這是痤瘡(荷爾蒙驅動)與乾癬(免疫驅動、OT 直接吐免疫軸)最大的方法論差異。</blockquote><hr><h2>五、KEGG H01445 官方藥物清單(直接餵 Batch 4 競品維度)</h2><p>痤瘡四代療法,對應軸:</p>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>類別</th><th>藥物(KEGG DR)</th><th>打的軸/靶</th></tr></thead><tbody><tr><td><strong>維甲酸(外用/口服)</strong></td><td>Tretinoin, Adapalene, Tazarotene, Trifarotene, Isotretinoin</td><td>②角化(RAR)</td></tr><tr><td><strong>抗生素</strong></td><td>Tetracycline, Doxycycline, Minocycline, Sarecycline, Clindamycin, Erythromycin</td><td>③微生物(C. acnes)</td></tr><tr><td><strong>抗菌氧化</strong></td><td>Benzoyl peroxide(+多種複方)</td><td>③微生物</td></tr><tr><td><strong>荷爾蒙</strong></td><td>Clascoterone(抗雄激素), Norgestimate+ethinyl estradiol(口服避孕)</td><td>①雄激素(AR/ESR)</td></tr><tr><td><strong>其他抗發炎</strong></td><td>Dapsone, Sulfacetamide</td><td>④發炎</td></tr></tbody></table></div>
+<blockquote><strong>競品地圖結論(預覽 Batch 4)</strong>:①②③軸 = 老紅海(retinoid/抗生素/荷爾蒙全上市數十年)。<strong>④發炎軸的生物製劑/JAK/IL-1 標靶療法在痤瘡幾乎空白</strong> → 這是白地方向(呼應既有 beyond-scope 的 TYK2、生物製劑 2025 綜述)。</blockquote><hr><h2>六、Batch 2 小結 + 下一步</h2>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>項目</th><th>結果</th></tr></thead><tbody><tr><td>KEGG acne pathway</td><td>❌ 無單一 pathway(同 AD);改抓 10 條四軸通路</td></tr><tr><td>MeSH 錨點</td><td>✅ D000152 確認</td></tr><tr><td>兩層結構</td><td>✅ 成形(pathway → 靶點),四軸靶點齊</td></tr><tr><td>核心發現</td><td>⭐ <strong>免疫軸通路 genetic 全=0 → 免疫軸只能文獻承擔</strong>(既有機轉表已建)</td></tr><tr><td>官方藥物清單</td><td>✅ 四代療法入袋,餵 Batch 4;④發炎軸=白地</td></tr><tr><td>盲點</td><td>②角化軸 KEGG 弱,待 Batch 3 Reactome 補</td></tr></tbody></table></div>
+<p><strong>下一步(Batch 3 證據增補)</strong>:</p><ol><li><strong>Reactome 補角化軸</strong>:R-HSA-6809371 (cornified envelope) + keratinization,填 KEGG ②軸盲點。</li><li><strong>STRING 網路中心性</strong>:top 靶點連 PPI,算 degree/betweenness → D4 + 找 hub。</li><li><strong>GWAS Catalog</strong>:acne genome-wide 顯著基因 → 強化 D1(且驗證 genetic 軌 pathway 排序)。</li></ol><p><em>來源:KEGG REST <code>rest.kegg.jp/get/H01445</code> + 10 條 hsa pathway;Open Targets top300 join。全部存 data/,pathway_ranking.json 可調 TopN 重排。</em></p></div>
+<pre id="raw" class="raw">---
+session_id: &quot;20260708c&quot;
+track: &quot;_p_ (pathway/landscape 半)&quot;
+batch: &quot;Batch 2 — Pathway 層 + 兩層歸類&quot;
+date: &quot;2026-07-10&quot;
+step: &quot;2_p (KEGG pathway → gene → OT join)&quot;
+sources: &quot;KEGG disease H01445 + KEGG pathway REST (10 條四軸通路) + Open Targets top300 join&quot;
+outputs: &quot;data/kegg_H01445.txt, data/kegg_pathways.json, data/opentargets_top300.json, data/pathway_ranking.json&quot;
+---
+
+# Batch 2 — Pathway 層 + 兩層結構(痤瘡 landscape 第 2 步)
+
+&gt; **執行日**: 2026-07-10
+&gt; **來源**: KEGG H01445(disease)+ 10 條四軸公認 KEGG pathway(pathway→gene)+ Open Targets top300 join
+&gt; **產出**: 第一層 pathway 排序(雙軌)、第二層各 pathway 的 acne 靶點明細
+
+---
+
+## 一、KEGG H01445 送的三份大禮
+
+1. **MeSH 錨點確認**:`MeSH: D000152` → **驗證 PLAN §1 待確認項** ✅(ICD-11: ED80)
+2. **官方四因子定義**(DESCRIPTION 原文)完全對應 PLAN §3 四軸:
+   &gt; *&quot;androgen-induced increased sebum production(①), altered keratinization(②), inflammation(④), and bacterial colonization by P. acnes(③)&quot;*
+   → 四軸不是我編的,是 KEGG 官方痤瘡定義。
+3. **完整官方藥物清單(直接餵 Batch 4 競品維度)** — 見 §五。
+
+&gt; ⚠️ **KEGG 沒有單一 &quot;acne&quot; pathway**(同 AD 的 H01358):`find/pathway/acne` 回空,H01445 無 PATHWAY/GENE 區塊(只歸類在 Bacterial infectious disease)。→ 四軸通路改由 KEGG **pathway 庫直接抓**(下表 10 條)。
+
+---
+
+## 二、第一層 — Pathway 排序(⭐ 雙軌,揭露痤瘡核心矛盾)
+
+&gt; **為何雙軌**:Batch 1 已證痤瘡 overall 分反映「藥物地圖」非「致病遺傳」。pathway 層同樣分兩種排序,**兩者打架本身就是結論**。
+&gt; **排序法**:每條 pathway 取其 acne 靶點 Top5,分別加總 genetic 分項(致病遺傳)與 overall 分項(藥物地圖)。
+
+| Pathway (KEGG) | 軸 | acne靶點命中 | **Top5 genetic 和** | Top5 overall 和 | Top5 靶點 |
+|---|---|---|---|---|---|
+| TGF-β signaling (hsa04350) | ① | 5 | **1.21** ⭐ | 0.90 | FST, TGFB2, TNF, MYC, DCN |
+| Cytokine-cytokine receptor (hsa04060) | ④ | 21 | **0.98** ⭐ | 0.95 | TGFB2, EDAR, IL17A, IL1B, IL1A |
+| PPAR signaling / lipid (hsa03320) | ① | 8 | 0.41 | 1.01 | MMP1, FADS2, ADIPOQ, FABP2, PPARG |
+| Estrogen signaling (hsa04915) | ① | 8 | 0.0 | **1.97** | ESR1, RARA, PGR, MMP2, EGFR |
+| IL-17 signaling (hsa04657) | ④ | 15 | 0.0 | **1.57** | MMP1, MMP13, IL17A, IL1B, TNF |
+| Th17 differentiation (hsa04659) | ④ | 13 | 0.0 | 0.97 | RARA, IL17A, IL1B, IL1RAP, IL6 |
+| NOD-like receptor (hsa04621) | ③ | 12 | 0.0 | 0.46 | IL1B, TNF, CXCL8, CAMP, **NLRP3** |
+| Toll-like receptor (hsa04620) | ③ | 11 | 0.0 | 0.44 | IL1B, TNF, CXCL8, **TLR2, TLR4** |
+| Ovarian steroidogenesis (hsa04913) | ① | 6 | 0.0 | 0.44 | IGF1, PTGS2, INS, ALOX5, CYP19A1 |
+| Steroid hormone biosynthesis (hsa00140) | ① | 6 | 0.0 | 0.33 | CYP21A2, SRD5A2, CYP19A1, CYP17A1, HSD11B1 |
+
+### ⭐ 這張表最重要的一句話
+**所有免疫發炎通路(IL-17 / TLR / NOD-inflammasome / Th17)的 Top5 genetic 和全是 0.0** —— 它們的 acne 靶點(IL17A、IL1B、TLR2、NLRP3、CXCL8、TNF)**在 KEGG 通路裡全找得到,但 Open Targets genetic 分數全是 0**。
+
+意思是:痤瘡免疫軸的靶點是「**文獻/機轉已知關鍵、但遺傳訊號不強**」的一類。它們既不會在 overall 榜頂(Batch 1 已證),也不會在 genetic 榜頂。**→ 痤瘡免疫軸無法靠任何 Open Targets 分數排序,只能由文獻承擔** —— 這正是既有 [`step6_mechanism_table_and_recall.md`](step6_mechanism_table_and_recall.md) 用文獻建好的紅海軸(TLR-2→IL-12→Th1、sebocyte→Th17、NLRP3→IL-1β)。
+
+**兩軌各自的意義**:
+- **genetic 軌(致病遺傳)**:TGF-β + Cytokine-receptor + PPAR/lipid 領先 → 痤瘡的**遺傳可歸因**部分偏「TGF-β/activin 調控 + 脂質代謝」,不是免疫效應。
+- **overall 軌(藥物地圖)**:Estrogen + IL-17 signaling 領先 → 反映痤瘡**現有藥**(荷爾蒙療法、外用 retinoid、抗生素抗發炎)打的通路。
+
+---
+
+## 三、第二層 — 各軸靶點明細(兩層結構成形)
+
+**第一層 = pathway(上表 10 條)**;**第二層 = 每條 pathway 下的 acne 靶點(按 overall 排序)**。三大可行動軸:
+
+### ① 皮脂/雄激素 + 脂質軸(genetic + overall 都有據 → 最穩)
+- **TGF-β/activin 子軸**:FST(gen 0.656)、TGFB2(gen 0.557)—— genetic 最強,連結皮脂↔Th17 分化,**Word §1 未強調 → 白地**。
+- **荷爾蒙受體**:ESR1、AR、PGR、RARA/B/G —— overall 高但 genetic=0(藥物靶,紅海)。
+- **脂質代謝**:PPARG、FADS2、SREBF、ACACA/B、SOAT1 —— 皮脂生成上游。
+
+### ③ 微生物/先天免疫軸(genetic=0,overall 低 → 只能靠文獻)
+- **TLR2, TLR4**(C. acnes 辨識)、**NLRP3**(inflammasome→IL-1β 成熟)、CAMP(抗菌肽)、CXCL8。
+- 這批全在 KEGG TLR/NOD 通路內,但 OT 分數全低 → **對應既有機轉表 GT-C3/C4/C7 的文獻承擔**。
+
+### ④ 發炎軸(genetic=0 → 文獻承擔,既有機轉表已建)
+- **IL17A, IL1B, IL1A, TNF, IL6, IL1RAP** —— IL-17/Th17/Cytokine-receptor 通路核心。
+- 對應既有機轉表 GT-C5/C6(sebocyte→IL-6/TGF-β/IL-1β→Th17)、GT-C8(IL-1β)。
+
+### ② 角化軸(pathway 涵蓋弱)
+- KEGG 無專門角化 pathway 命中 acne 靶點;RARA/RARB/RARG(維甲酸受體,調角化)散在 estrogen/Th17 通路。
+- ⚠️ **盲點同 AD**:cornified envelope 需 Batch 3 **Reactome R-HSA-6809371** 補,KEGG 涵蓋不足。
+
+---
+
+## 四、兩層結構 vs 既有文獻機轉表 — 互補關係
+
+| 軸 | Batch 2 pathway 層(資料庫) | 既有 step6 機轉表(文獻) | 關係 |
+|---|---|---|---|
+| ① 皮脂/雄激素 | ✅ 靶點齊(FST/TGFB2/AR/RAR/脂質) | 部分(sebocyte cytokine) | 資料庫主力 |
+| ② 角化 | ⚠️ KEGG 弱,待 Reactome 補 | 部分(keratinocyte) | 都需補 |
+| ③ 微生物 | 🟡 靶點在通路但分數=0 | ✅ GT-C3/C4/C7(TLR-2→IL-12/發炎介質) | **文獻主力** |
+| ④ 發炎 | 🟡 靶點在通路但分數=0 | ✅ GT-C5/C6/C8(Th17/IL-1β) | **文獻主力** |
+
+&gt; **這張表證明 landscape(_p_)與機轉表(_r_)必須並存**:資料庫供①②軸靶點與遺傳分數,文獻供③④免疫軸機轉。任一單獨都不完整——這是痤瘡(荷爾蒙驅動)與乾癬(免疫驅動、OT 直接吐免疫軸)最大的方法論差異。
+
+---
+
+## 五、KEGG H01445 官方藥物清單(直接餵 Batch 4 競品維度)
+
+痤瘡四代療法,對應軸:
+
+| 類別 | 藥物(KEGG DR) | 打的軸/靶 |
+|---|---|---|
+| **維甲酸(外用/口服)** | Tretinoin, Adapalene, Tazarotene, Trifarotene, Isotretinoin | ②角化(RAR) |
+| **抗生素** | Tetracycline, Doxycycline, Minocycline, Sarecycline, Clindamycin, Erythromycin | ③微生物(C. acnes) |
+| **抗菌氧化** | Benzoyl peroxide(+多種複方) | ③微生物 |
+| **荷爾蒙** | Clascoterone(抗雄激素), Norgestimate+ethinyl estradiol(口服避孕) | ①雄激素(AR/ESR) |
+| **其他抗發炎** | Dapsone, Sulfacetamide | ④發炎 |
+
+&gt; **競品地圖結論(預覽 Batch 4)**:①②③軸 = 老紅海(retinoid/抗生素/荷爾蒙全上市數十年)。**④發炎軸的生物製劑/JAK/IL-1 標靶療法在痤瘡幾乎空白** → 這是白地方向(呼應既有 beyond-scope 的 TYK2、生物製劑 2025 綜述)。
+
+---
+
+## 六、Batch 2 小結 + 下一步
+
+| 項目 | 結果 |
+|---|---|
+| KEGG acne pathway | ❌ 無單一 pathway(同 AD);改抓 10 條四軸通路 |
+| MeSH 錨點 | ✅ D000152 確認 |
+| 兩層結構 | ✅ 成形(pathway → 靶點),四軸靶點齊 |
+| 核心發現 | ⭐ **免疫軸通路 genetic 全=0 → 免疫軸只能文獻承擔**(既有機轉表已建) |
+| 官方藥物清單 | ✅ 四代療法入袋,餵 Batch 4;④發炎軸=白地 |
+| 盲點 | ②角化軸 KEGG 弱,待 Batch 3 Reactome 補 |
+
+**下一步(Batch 3 證據增補)**:
+1. **Reactome 補角化軸**:R-HSA-6809371 (cornified envelope) + keratinization,填 KEGG ②軸盲點。
+2. **STRING 網路中心性**:top 靶點連 PPI,算 degree/betweenness → D4 + 找 hub。
+3. **GWAS Catalog**:acne genome-wide 顯著基因 → 強化 D1(且驗證 genetic 軌 pathway 排序)。
+
+*來源:KEGG REST `rest.kegg.jp/get/H01445` + 10 條 hsa pathway;Open Targets top300 join。全部存 data/,pathway_ranking.json 可調 TopN 重排。*
+</pre></main>
+<script>(function(){
+  var b=document.body, r=document.getElementById('t-raw'), d=document.getElementById('t-read');
+  if(!r||!d) return;
+  function set(raw){ b.classList.toggle('raw-mode',raw); r.classList.toggle('on',raw); d.classList.toggle('on',!raw); }
+  r.onclick=function(){set(true)}; d.onclick=function(){set(false)};
+})();</script>
+</body>
+</html>

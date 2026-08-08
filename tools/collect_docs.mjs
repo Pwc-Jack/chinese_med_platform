@@ -33,11 +33,15 @@ const PRUNE = process.argv.includes('--prune');
 // 已搬家 / 更名的引用。新增條目請寫清楚對應關係。
 const ALIASES = {
   'Research/README 2.md': 'README.md',   // 文件說的「README 八步驟」實際是 PharmAI_KB/README.md
+  // 痤瘡 PLAN.md 引用 AD 範本時多寫了一層 session 目錄；目標檔本身是在的
+  'Research/20260709_chinese_medicine_demo/20260709_chinese_medicine_demo/20260630_atopic-dermatitis-pathway-landscape/PLAN.md':
+    'Research/20260709_chinese_medicine_demo/20260630_atopic-dermatitis-pathway-landscape/PLAN.md',
 };
 
 // 來源 repo 內確實不存在、且不打算補的引用 —— 執行期降級成「⚠ …（未收錄）」純文字。
 const EXPECTED_MISSING = new Set([
   'Research/.claude/skills/mechanism-mapper/SKILL.md',   // skill 定義不在 KB repo 內
+  'Research/.claude/skills/mechanism-mapper/references/pathogenesis.md', // 同上
 ]);
 
 // 目錄型引用的處置。不用隱式啟發式，一律明確指定。
@@ -66,15 +70,27 @@ if (!existsSync(SRC)) {
 }
 
 // ---------- 1. 掃描文件內的連結 ----------
-const { DOC_TEMPLATES } = await import('../js/mock/docTemplates.js');
+const { DOC_TEMPLATES, DOC_CORPORA } = await import('../js/mock/docTemplates.js');
 
-const links = [];   // { store, docId, label, target }
-for (const [store, tpl] of Object.entries(DOC_TEMPLATES)) {
-  if (!DOC_SOURCE_BASE[store]) continue;          // 手寫模板：零引用
+// 環節的預設模板，加上各語料變體（乾癬 / 痤瘡）。變體不在 DOC_TEMPLATES 裡，
+// 漏掉就等於它們的連結完全沒被掃描過。
+const ALL_TEMPLATES = [
+  ...Object.entries(DOC_TEMPLATES).map(([store, tpl]) => ({ store, tpl })),
+  ...Object.entries(DOC_CORPORA).map(([corpus, v]) => ({ store: v.store, corpus, tpl: v.tpl })),
+];
+
+// 每份文件的解析基準以它自己帶的 base 為準，DOC_SOURCE_BASE 只是後備 ——
+// 與 js/lib/docLinks.js 的執行期規則一致，否則會出現「工具收 A、畫面找 B」。
+const baseOf = (doc, store) => doc.base || DOC_SOURCE_BASE[store] || null;
+
+const links = [];   // { store, docId, base, label, target }
+for (const { store, tpl } of ALL_TEMPLATES) {
   const docs = [tpl.plan, ...(tpl.steps || []), tpl.summary].filter(Boolean);
   for (const doc of docs) {
+    const base = baseOf(doc, store);
+    if (!base) continue;                           // 手寫模板：零引用
     mapDocLinks(doc.md, (label, target) => {
-      links.push({ store, docId: doc.id, label, target });
+      links.push({ store, docId: doc.id, base, label, target });
       return null;                                 // 只收集，不改寫
     });
   }
@@ -85,7 +101,7 @@ const resolved = new Map();  // rel → { kind:'file'|'dir', refs:[{store,docId,
 const missing = [];          // { store, docId, target, rel, reason }
 
 for (const l of links) {
-  const n = normalizeTarget(DOC_SOURCE_BASE[l.store], l.target);
+  const n = normalizeTarget(l.base, l.target);
   if (!n) { missing.push({ ...l, rel: null, reason: 'escaped-root' }); continue; }
   const rel = ALIASES[n.rel] || n.rel;
   const full = join(SRC, rel);
@@ -144,6 +160,54 @@ for (const [rel, info] of resolved) {
     }
     log(`  + ${S.docsBase} 整棵樹 ${n} 個檔`);
   }
+}
+
+// ---------- 3b-2. 語料變體的 session 也整棵樹收錄 ----------
+// 乾癬 / 痤瘡不在 stepMap.mjs 的 SESSIONS 裡（那是產生器的設定，只認得它烘焙的三個），
+// 但它們每個步驟的內容就是從自己 session 的 .md 烘焙來的，那些來源檔同樣要能點開。
+// base 直接取自模板每份 doc 自帶的欄位；超過整包上限的（例如指向共用母資料夾的那種）跳過。
+{
+  const bases = new Set();
+  for (const v of Object.values(DOC_CORPORA)) {
+    for (const d of [v.tpl.plan, ...(v.tpl.steps || []), v.tpl.summary].filter(Boolean)) {
+      if (d.base) bases.add(d.base);
+    }
+  }
+  for (const b of [...bases].sort()) {
+    const abs = join(SRC, b);
+    if (!existsSync(abs)) { log(`  ! 語料 base 不存在：${b}`); continue; }
+    const files = walk(abs);
+    const total = files.reduce((s, f) => s + statSync(f).size, 0);
+    if (total > DIR_COPY_MAX) { log(`  · 跳過 ${b}（${(total / 1048576).toFixed(0)} MB，超過整包上限）`); continue; }
+    let n = 0;
+    for (const f of files) {
+      const rel = relative(SRC, f).split(/[\\/]/).join('/');
+      if (!fileRels.has(rel)) { fileRels.add(rel); n += 1; }
+    }
+    if (n) log(`  + ${b} 整棵樹另外 ${n} 個檔`);
+  }
+}
+
+// ---------- 3c. STEP_FILES 已列出的檔案一律視為必收 ----------
+// stepMap.mjs 是「哪些 session 要整棵樹收錄」的來源，但它只認得由產生器烘焙的三個
+// session；乾癬 / 痤瘡的步驟檔清單是另外產的，只存在於 js/mock/stepFiles.js。
+// 前端展開步驟時會照 href 去 fetch，所以那裡列到的檔案就是硬需求 ——
+// 不把它們納進來，--prune 會把它們當孤兒刪掉，畫面上就變成點開抓不到檔。
+{
+  const { STEP_FILES } = await import('../js/mock/stepFiles.js');
+  const prefix = `${DOCS_SERVE_ROOT}/`;
+  let n = 0;
+  for (const byDoc of Object.values(STEP_FILES)) {
+    for (const files of Object.values(byDoc)) {
+      for (const f of files) {
+        if (!f.href || !f.href.startsWith(prefix)) continue;
+        const rel = decodeURIComponent(f.href.slice(prefix.length));
+        if (!existsSync(join(SRC, rel))) { log(`  ! STEP_FILES 指向來源不存在的檔：${rel}`); continue; }
+        if (!fileRels.has(rel)) { fileRels.add(rel); n += 1; }
+      }
+    }
+  }
+  if (n) log(`  + STEP_FILES 另外需要 ${n} 個檔`);
 }
 
 // ---------- 4. 複製 + 產生檢視頁 ----------

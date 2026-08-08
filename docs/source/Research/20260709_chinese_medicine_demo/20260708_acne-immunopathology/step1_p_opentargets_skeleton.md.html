@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>step1_p_opentargets_skeleton.md</title>
+<style>:root{--brand:#d04a02;--bg:#f5f4f2;--surface:#fff;--surface-2:#faf9f8;--border:#e8e6e3;
+  --border-strong:#d1cecb;--neutral-bg:#f0efed;--text:#2d2d2d;--text-2:#545454;--text-3:#8c8c8c;
+  --mono:"SF Mono","JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);line-height:1.6;
+  font-family:"Inter","PingFang TC","Microsoft JhengHei","Noto Sans TC",system-ui,sans-serif}
+header{background:var(--surface);border-bottom:1px solid var(--border);padding:14px 24px;
+  display:flex;align-items:center;gap:16px;flex-wrap:wrap;position:sticky;top:0;z-index:5}
+.tag{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--text-3)}
+h1.fname{margin:2px 0 0;font-size:17px;font-weight:650;word-break:break-all}
+.path{font-size:12px;color:var(--text-3);word-break:break-all;margin-top:3px}
+.spacer{margin-left:auto}
+a.btn,button.btn{display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:7px;
+  background:var(--brand);color:#fff;text-decoration:none;font-size:13px;font-weight:550;
+  white-space:nowrap;border:none;cursor:pointer;font-family:inherit}
+.seg{display:flex;border:1px solid var(--border-strong);border-radius:7px;overflow:hidden}
+.seg button{background:var(--surface);color:var(--text-2);border:none;padding:7px 14px;
+  font-size:13px;font-family:inherit;cursor:pointer}
+.seg button+button{border-left:1px solid var(--border)}
+.seg button.on{background:var(--brand);color:#fff}
+main{padding:28px 24px 64px;max-width:960px;margin:0 auto}
+.note{background:#fdf2e0;border:1px solid #f3d9a8;color:#8a5a00;border-radius:8px;
+  padding:11px 15px;font-size:13px;margin-bottom:18px}
+
+/* 原始碼檢視 */
+pre.raw{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:20px;
+  overflow-x:auto;font-size:12.5px;line-height:1.65;white-space:pre-wrap;word-break:break-word;
+  font-family:var(--mono)}
+
+/* 閱讀檢視（比照 app 的 .md-body） */
+.md-body{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:32px 36px}
+.md-body>:first-child{margin-top:0}
+.md-body h1{font-size:23px;margin:22px 0 10px}
+.md-body h2{font-size:18px;margin:22px 0 8px;padding-bottom:6px;border-bottom:1px solid var(--border)}
+.md-body h3{font-size:15.5px;margin:18px 0 6px}
+.md-body h4,.md-body h5,.md-body h6{font-size:14px;margin:14px 0 4px}
+.md-body p{margin:0 0 11px;color:var(--text-2)}
+.md-body ul,.md-body ol{margin:8px 0 12px;padding-left:24px;color:var(--text-2)}
+.md-body li{margin:4px 0}
+.md-body blockquote{border-left:3px solid var(--border-strong);margin:12px 0;padding:8px 16px;
+  color:var(--text-3);background:var(--surface-2);border-radius:0 8px 8px 0}
+.md-body hr{border:none;border-top:1px solid var(--border);margin:22px 0}
+.md-body a{color:var(--brand);text-decoration:underline}
+.md-body code{font-family:var(--mono);font-size:.88em;background:var(--neutral-bg);
+  padding:1px 5px;border-radius:4px}
+.md-body pre.code-block{background:#0f1729;color:#e6edf7;padding:14px 16px;border-radius:8px;
+  overflow:auto;font-family:var(--mono);font-size:12px;margin:12px 0;line-height:1.6}
+.md-body pre.code-block code{background:none;padding:0;color:inherit}
+.md-body .table-wrap{overflow-x:auto;margin:12px 0}
+.md-body table.tbl{width:100%;border-collapse:collapse;font-size:13px}
+.md-body table.tbl th,.md-body table.tbl td{border:1px solid var(--border);padding:7px 11px;
+  text-align:left;vertical-align:top}
+.md-body table.tbl th{background:var(--surface-2);font-weight:600;white-space:nowrap}
+.md-body table.tbl tr:nth-child(even) td{background:#fcfcfb}
+
+/* 兩種檢視切換 */
+body:not(.raw-mode) #raw{display:none}
+body.raw-mode #read{display:none}
+
+ul.files{list-style:none;padding:0;margin:0;background:var(--surface);
+  border:1px solid var(--border);border-radius:10px;overflow:hidden}
+ul.files li{border-bottom:1px solid var(--border)}
+ul.files li:last-child{border-bottom:none}
+ul.files a{display:flex;gap:12px;padding:11px 18px;text-decoration:none;color:var(--text);font-size:13.5px}
+ul.files a:hover{background:var(--bg)}
+ul.files .sz{margin-left:auto;color:var(--text-3);font-size:12px}</style>
+</head>
+<body>
+<header><div>
+      <div class="tag">來源檔案 · 8.9 KB</div>
+      <h1 class="fname">step1_p_opentargets_skeleton.md</h1>
+      <div class="path">Research/20260709_chinese_medicine_demo/20260708_acne-immunopathology</div>
+    </div><div class="spacer"></div><div class="seg">
+      <button id="t-read" class="on" type="button">閱讀</button>
+      <button id="t-raw" type="button">原始碼</button>
+    </div><a class="btn" href="step1_p_opentargets_skeleton.md" download>下載原始檔</a></header>
+<main>
+<div id="read" class="md-body"><hr><p>session_id: "20260708c"<br>track: "<em>p</em> (pathway/landscape 半)"<br>batch: "Batch 1 — Open Targets skeleton"<br>disease_id: "MONDO_0011438"<br>date: "2026-07-10"<br>step: "1_p (Open Targets 骨架整理,復用既有 raw + 補 tractability)"<br>source_raw: "data/opentargets_batch1_raw.json (top40, with tractability)"<br>supersedes: "延續 step0_targets_raw.json (7/8 top35,本次擴為 top40 並補可成藥性 bucket)"</p><hr><h1>Batch 1 — Open Targets 骨架表(痤瘡 landscape 第 1 步)</h1><blockquote><strong>疾病錨點</strong>: MONDO_0011438 (acne) | <strong>關聯靶點總數: 1593</strong>(與 7/8 既有一致)<br><strong>來源</strong>: Open Targets Platform GraphQL v4,top 40 + tractability(可成藥性 bucket)<br><strong>執行</strong>: 2026-07-10,復用既有 1593 靶點清單,不重拉;新增 tractability 供第 4 步 D3 用<br><strong>端點驗證</strong>: <code>POST api.platform.opentargets.org/api/v4/graphql</code> → HTTP 200,count=1593,top1=MMP1 0.615 ✓</blockquote><hr><h2>一、Top 40 靶點骨架表(按四軸分類 + 可成藥性)</h2><blockquote>分數欄:<strong>綜合</strong> = OT overallScore;<strong>gen</strong> = genetic_association 分項;<strong>lit</strong> = literature 分項。<br>成藥欄:SM = 有小分子 tractability bucket;AB = 有抗體 bucket。軸欄對照 <a href="PLAN.md.html" target="_blank" rel="noreferrer">PLAN §3</a> 四大致病軸。</blockquote>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>#</th><th>靶點</th><th>綜合</th><th>gen</th><th>lit</th><th>成藥</th><th>軸</th><th>名稱</th></tr></thead><tbody><tr><td>1</td><td>MMP1</td><td>0.615</td><td>—</td><td>0.312</td><td>SM/AB</td><td>基質酶</td><td>matrix metallopeptidase 1</td></tr><tr><td>2</td><td>ESR1</td><td>0.611</td><td>—</td><td>0.476</td><td>SM/AB</td><td>①皮脂/雄激素</td><td>estrogen receptor 1</td></tr><tr><td>3</td><td>RARG</td><td>0.610</td><td>—</td><td>0.121</td><td>SM</td><td>②角化</td><td>retinoic acid receptor gamma</td></tr><tr><td>4</td><td>RARA</td><td>0.608</td><td>—</td><td>0.073</td><td>SM/AB</td><td>②角化</td><td>retinoic acid receptor alpha</td></tr><tr><td>5</td><td>RARB</td><td>0.607</td><td>—</td><td>0.024</td><td>SM</td><td>②角化</td><td>retinoic acid receptor beta</td></tr><tr><td>6</td><td>MMP13</td><td>0.605</td><td>—</td><td>0.053</td><td>SM/AB</td><td>基質酶</td><td>matrix metallopeptidase 13</td></tr><tr><td>7</td><td>MMP8</td><td>0.603</td><td>—</td><td>—</td><td>SM/AB</td><td>基質酶</td><td>matrix metallopeptidase 8</td></tr><tr><td>8</td><td>MMP7</td><td>0.603</td><td>—</td><td>—</td><td>SM/AB</td><td>基質酶</td><td>matrix metallopeptidase 7</td></tr><tr><td>9</td><td>PGR</td><td>0.597</td><td>—</td><td>0.018</td><td>SM/AB</td><td>①皮脂/雄激素</td><td>progesterone receptor</td></tr><tr><td>10</td><td>AR</td><td>0.590</td><td>—</td><td>0.424</td><td>SM/AB</td><td>①皮脂/雄激素</td><td>androgen receptor</td></tr><tr><td>11</td><td>NR3C2</td><td>0.581</td><td>—</td><td>0.038</td><td>SM/AB</td><td>①皮脂/雄激素</td><td>mineralocorticoid receptor</td></tr><tr><td>12</td><td>NR3C1</td><td>0.514</td><td>—</td><td>0.170</td><td>SM</td><td>①皮脂/雄激素</td><td>glucocorticoid receptor</td></tr><tr><td>13</td><td>SEMA4B</td><td>0.448</td><td>0.724</td><td>0.243</td><td>AB</td><td>—</td><td>semaphorin 4B</td></tr><tr><td>14</td><td>LAMC1</td><td>0.429</td><td>0.705</td><td>—</td><td>AB</td><td>—</td><td>laminin subunit gamma 1</td></tr><tr><td>15</td><td>TIMP3</td><td>0.406</td><td>0.667</td><td>0.015</td><td>AB</td><td>基質酶</td><td>TIMP metallopeptidase inhibitor 3</td></tr><tr><td>16</td><td><strong>FST</strong></td><td>0.402</td><td>0.656</td><td>0.130</td><td>AB</td><td>④發炎</td><td>follistatin</td></tr><tr><td>17</td><td>WNT10A</td><td>0.393</td><td>0.638</td><td>0.191</td><td>AB</td><td>②角化</td><td>Wnt family member 10A</td></tr><tr><td>18</td><td>LAMC2</td><td>0.386</td><td>0.629</td><td>0.116</td><td>AB</td><td>—</td><td>laminin subunit gamma 2</td></tr><tr><td>19</td><td>PGA5</td><td>0.370</td><td>—</td><td>—</td><td>SM/AB</td><td>—</td><td>pepsinogen A5</td></tr><tr><td>20</td><td>ACACA</td><td>0.361</td><td>—</td><td>—</td><td>SM</td><td>①皮脂/雄激素</td><td>acetyl-CoA carboxylase alpha</td></tr><tr><td>21</td><td>ACACB</td><td>0.361</td><td>—</td><td>—</td><td>SM</td><td>①皮脂/雄激素</td><td>acetyl-CoA carboxylase beta</td></tr><tr><td>22</td><td>CSTA</td><td>0.360</td><td>0.581</td><td>0.213</td><td>SM/AB</td><td>②角化</td><td>cystatin A</td></tr><tr><td>23</td><td>LYPLAL1</td><td>0.354</td><td>0.582</td><td>—</td><td>SM</td><td>—</td><td>lysophospholipase like 1</td></tr><tr><td>24</td><td><strong>TGFB2</strong></td><td>0.347</td><td>0.557</td><td>0.265</td><td>AB</td><td>④發炎</td><td>transforming growth factor beta 2</td></tr><tr><td>25</td><td>TIMP4</td><td>0.341</td><td>0.529</td><td>0.633</td><td>AB</td><td>基質酶</td><td>TIMP metallopeptidase inhibitor 4</td></tr><tr><td>26</td><td>CDC42BPG</td><td>0.334</td><td>0.549</td><td>—</td><td>SM</td><td>—</td><td>CDC42 binding protein kinase gamma</td></tr><tr><td>27</td><td>PNPLA3</td><td>0.322</td><td>0.525</td><td>0.065</td><td>AB</td><td>—</td><td>patatin like phospholipase 3</td></tr><tr><td>28</td><td>MYEOV</td><td>0.319</td><td>0.524</td><td>—</td><td>—</td><td>—</td><td>myeloma overexpressed</td></tr><tr><td>29</td><td>NAV2</td><td>0.306</td><td>0.503</td><td>—</td><td>AB</td><td>—</td><td>neuron navigator 2</td></tr><tr><td>30</td><td>MOCS2</td><td>0.302</td><td>0.497</td><td>—</td><td>—</td><td>—</td><td>molybdenum cofactor synthesis 2</td></tr><tr><td>31</td><td>UPB1</td><td>0.299</td><td>0.489</td><td>—</td><td>—</td><td>—</td><td>beta-ureidopropionase 1</td></tr><tr><td>32</td><td>SOAT1</td><td>0.296</td><td>0.484</td><td>0.033</td><td>SM/AB</td><td>①皮脂/雄激素</td><td>sterol O-acyltransferase 1</td></tr><tr><td>33</td><td>CLEC16A</td><td>0.295</td><td>0.486</td><td>—</td><td>AB</td><td>—</td><td>C-type lectin domain containing 16A</td></tr><tr><td>34</td><td>FGF10</td><td>0.283</td><td>0.462</td><td>0.076</td><td>AB</td><td>—</td><td>fibroblast growth factor 10</td></tr><tr><td>35</td><td>SHB</td><td>0.280</td><td>0.460</td><td>—</td><td>AB</td><td>—</td><td>SH2 domain adaptor protein B</td></tr><tr><td>36</td><td>RASSF10</td><td>0.279</td><td>0.459</td><td>—</td><td>—</td><td>—</td><td>Ras association domain family 10</td></tr><tr><td>37</td><td>ADAMTS18</td><td>0.278</td><td>0.458</td><td>—</td><td>AB</td><td>—</td><td>ADAMTS 18</td></tr><tr><td>38</td><td>DLC1</td><td>0.275</td><td>0.452</td><td>—</td><td>AB</td><td>—</td><td>DLC1 Rho GTPase activating protein</td></tr><tr><td>39</td><td>PAWR</td><td>0.274</td><td>0.451</td><td>—</td><td>AB</td><td>—</td><td>pro-apoptotic WT1 regulator</td></tr><tr><td>40</td><td>DLG1</td><td>0.268</td><td>0.441</td><td>—</td><td>SM/AB</td><td>—</td><td>discs large MAGUK scaffold protein 1</td></tr></tbody></table></div>
+<hr><h2>二、§2 荷爾蒙軸預測 — 完全驗證 ✅</h2><p>PLAN §2 預測「Open Targets 榜頂是荷爾蒙受體 + 基質酶,免疫軸不在榜上」。Batch 1 真實資料:</p>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>預測</th><th>真實結果</th><th>判定</th></tr></thead><tbody><tr><td>荷爾蒙受體在頂</td><td>top12 含 ESR1/AR/PGR/NR3C1/NR3C2(核受體)+ RARA/B/G(維甲酸)</td><td>✅ 命中</td></tr><tr><td>基質酶在頂</td><td>MMP1/7/8/13 佔 top8 的一半</td><td>✅ 命中</td></tr><tr><td><strong>免疫核心不在榜</strong></td><td><strong>TLR2 / IL1B / IL17A / NLRP3 / IL6 / CXCL8 / C.acnes 軸 = 零命中(top40 全無)</strong></td><td>✅ 命中(關鍵)</td></tr><tr><td>發炎軸僅弱訊號</td><td>④發炎軸只有 FST(#16)、TGFB2(#24),且皆非免疫效應子而是 TGF-β 調控子</td><td>✅ 命中</td></tr></tbody></table></div>
+<p><strong>軸分佈(top40)</strong>:①皮脂/雄激素 8 · 基質酶 6 · ②角化 5 · ④發炎 2 · ③微生物 0 · 未分類 19</p><h3>一個 Batch 1 才看得出的關鍵細節</h3><p>top12(綜合分最高群)的 <strong>genetic_association 分數全是「—」</strong>,分數全來自 <code>literature</code> / 藥物證據;<strong>genetic 訊號要到第 13 名 SEMA4B(gen 0.724)才出現</strong>。這證實榜頂反映的是「痤瘡的<strong>藥物地圖</strong>」(retinoid 打 RAR、抗雄激素打 AR、抗生素/外用打 MMP),不是「痤瘡的<strong>致病遺傳</strong>」。</p><blockquote><strong>→ landscape 的方法論結論</strong>:痤瘡的 6 維 ranking(第 5 步)<strong>D1 因果維度不能用綜合分頂端</strong>,要用 genetic_association 分項(#13 起才有意義)。這跟 AD(免疫效應子在榜上)根本不同,直接影響第 5 步的權重設計。</blockquote><hr><h2>三、兩層結構的「第二層」預備(靶點 → 待第 2 步分 pathway)</h2><p>top40 已按四軸初步歸類,但<strong>③微生物軸(C. acnes/TLR)零命中、④發炎軸只有 2 個弱訊號</strong> —— 這兩軸的靶點(TLR2/4、IL1B、NLRP3、IL17A、IL6、CXCL8)<strong>不在 Open Targets 榜上,必須由第 2 步 pathway 庫(KEGG IL-17/TLR/inflammasome 通路)+ 第 6–10 步文獻補齊</strong>。這正是既有 <code>step6_mechanism_table_and_recall.md</code> 已用文獻建好的紅海免疫軸。</p><p><strong>兩層結構現況</strong>:</p><ul><li><strong>第一層(pathway)</strong>:待 Batch 2 從 KEGG H01445 + 四軸公認通路建立。</li><li><strong>第二層(靶點)</strong>:Open Targets 供了①②軸 + 基質酶的靶點(本表);③④軸靶點缺口已標記,待 pathway + 文獻補。</li></ul><hr><h2>四、白地候選(供第 5 步 gap + 第 6–10 步 whitespace 查詢)</h2><p>高 genetic、Word §1 未強調、可能是更優解(與既有 step0 白地組一致並擴充):</p>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>靶點</th><th>gen</th><th>成藥</th><th>為何是白地</th></tr></thead><tbody><tr><td><strong>FST</strong> (follistatin)</td><td>0.656</td><td>AB</td><td>調控 TGF-β/activin,連結皮脂↔發炎,Word 未提;既有 step0 已標</td></tr><tr><td><strong>TGFB2</strong></td><td>0.557</td><td>AB</td><td>TGF-β 亞型,與 Th17 分化 + 皮脂相關,Word 提 TGF-β 未指亞型</td></tr><tr><td><strong>MMP1/13/8</strong></td><td>—</td><td>SM/AB</td><td>Word 僅提 MMP-9;MMP 家族其餘為 OT 最高分,基質重塑軸</td></tr><tr><td><strong>SEMA4B / LAMC1</strong></td><td>0.724 / 0.705</td><td>AB</td><td>genetic 最強兩個,機制未描述,純 whitespace,值得第 6–10 步查</td></tr><tr><td><strong>WNT10A</strong></td><td>0.638</td><td>AB</td><td>角化/毛囊發育,gen 有據,痤瘡機制冷門</td></tr></tbody></table></div>
+<hr><h2>五、Batch 1 小結 + 下一步</h2>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>項目</th><th>結果</th></tr></thead><tbody><tr><td>端點/資料一致性</td><td>✅ 1593 靶點,與 7/8 既有一致;新增 tractability</td></tr><tr><td>§2 荷爾蒙軸預測</td><td>✅ 完全驗證(免疫核心 top40 零命中)</td></tr><tr><td>對第 5 步 ranking 的影響</td><td>⚠️ D1 因果不能用綜合分頂端,須用 genetic 分項(#13 起)</td></tr><tr><td>免疫軸(③④)缺口</td><td>已標記,待 Batch 2 pathway + 既有文獻機轉表補</td></tr></tbody></table></div>
+<p><strong>下一步(Batch 2)</strong>:KEGG H01445 拿關聯 pathway/藥物清單 + 補四軸公認通路(IL-17 signaling、TLR、NLRP3 inflammasome、steroid biosynthesis、keratinization),建第一層 pathway 結構,把③微生物/④發炎軸的靶點從通路補回來。</p><p><em>來源:<code>data/opentargets_batch1_raw.json</code>(OT GraphQL v4,MONDO_0011438,top40+tractability,2026-07-10 拉取)。可重跑:同一 GraphQL query 換 size 即擴充。</em></p></div>
+<pre id="raw" class="raw">---
+session_id: &quot;20260708c&quot;
+track: &quot;_p_ (pathway/landscape 半)&quot;
+batch: &quot;Batch 1 — Open Targets skeleton&quot;
+disease_id: &quot;MONDO_0011438&quot;
+date: &quot;2026-07-10&quot;
+step: &quot;1_p (Open Targets 骨架整理,復用既有 raw + 補 tractability)&quot;
+source_raw: &quot;data/opentargets_batch1_raw.json (top40, with tractability)&quot;
+supersedes: &quot;延續 step0_targets_raw.json (7/8 top35,本次擴為 top40 並補可成藥性 bucket)&quot;
+---
+
+# Batch 1 — Open Targets 骨架表(痤瘡 landscape 第 1 步)
+
+&gt; **疾病錨點**: MONDO_0011438 (acne) | **關聯靶點總數: 1593**(與 7/8 既有一致)
+&gt; **來源**: Open Targets Platform GraphQL v4,top 40 + tractability(可成藥性 bucket)
+&gt; **執行**: 2026-07-10,復用既有 1593 靶點清單,不重拉;新增 tractability 供第 4 步 D3 用
+&gt; **端點驗證**: `POST api.platform.opentargets.org/api/v4/graphql` → HTTP 200,count=1593,top1=MMP1 0.615 ✓
+
+---
+
+## 一、Top 40 靶點骨架表(按四軸分類 + 可成藥性)
+
+&gt; 分數欄:**綜合** = OT overallScore;**gen** = genetic_association 分項;**lit** = literature 分項。
+&gt; 成藥欄:SM = 有小分子 tractability bucket;AB = 有抗體 bucket。軸欄對照 [PLAN §3](PLAN.md) 四大致病軸。
+
+| #  | 靶點       | 綜合    | gen   | lit   | 成藥    | 軸           | 名稱 |
+|----|----------|-------|-------|-------|-------|-------------|------|
+| 1  | MMP1     | 0.615 | —     | 0.312 | SM/AB | 基質酶       | matrix metallopeptidase 1 |
+| 2  | ESR1     | 0.611 | —     | 0.476 | SM/AB | ①皮脂/雄激素 | estrogen receptor 1 |
+| 3  | RARG     | 0.610 | —     | 0.121 | SM    | ②角化        | retinoic acid receptor gamma |
+| 4  | RARA     | 0.608 | —     | 0.073 | SM/AB | ②角化        | retinoic acid receptor alpha |
+| 5  | RARB     | 0.607 | —     | 0.024 | SM    | ②角化        | retinoic acid receptor beta |
+| 6  | MMP13    | 0.605 | —     | 0.053 | SM/AB | 基質酶       | matrix metallopeptidase 13 |
+| 7  | MMP8     | 0.603 | —     | —     | SM/AB | 基質酶       | matrix metallopeptidase 8 |
+| 8  | MMP7     | 0.603 | —     | —     | SM/AB | 基質酶       | matrix metallopeptidase 7 |
+| 9  | PGR      | 0.597 | —     | 0.018 | SM/AB | ①皮脂/雄激素 | progesterone receptor |
+| 10 | AR       | 0.590 | —     | 0.424 | SM/AB | ①皮脂/雄激素 | androgen receptor |
+| 11 | NR3C2    | 0.581 | —     | 0.038 | SM/AB | ①皮脂/雄激素 | mineralocorticoid receptor |
+| 12 | NR3C1    | 0.514 | —     | 0.170 | SM    | ①皮脂/雄激素 | glucocorticoid receptor |
+| 13 | SEMA4B   | 0.448 | 0.724 | 0.243 | AB    | —           | semaphorin 4B |
+| 14 | LAMC1    | 0.429 | 0.705 | —     | AB    | —           | laminin subunit gamma 1 |
+| 15 | TIMP3    | 0.406 | 0.667 | 0.015 | AB    | 基質酶       | TIMP metallopeptidase inhibitor 3 |
+| 16 | **FST**  | 0.402 | 0.656 | 0.130 | AB    | ④發炎        | follistatin |
+| 17 | WNT10A   | 0.393 | 0.638 | 0.191 | AB    | ②角化        | Wnt family member 10A |
+| 18 | LAMC2    | 0.386 | 0.629 | 0.116 | AB    | —           | laminin subunit gamma 2 |
+| 19 | PGA5     | 0.370 | —     | —     | SM/AB | —           | pepsinogen A5 |
+| 20 | ACACA    | 0.361 | —     | —     | SM    | ①皮脂/雄激素 | acetyl-CoA carboxylase alpha |
+| 21 | ACACB    | 0.361 | —     | —     | SM    | ①皮脂/雄激素 | acetyl-CoA carboxylase beta |
+| 22 | CSTA     | 0.360 | 0.581 | 0.213 | SM/AB | ②角化        | cystatin A |
+| 23 | LYPLAL1  | 0.354 | 0.582 | —     | SM    | —           | lysophospholipase like 1 |
+| 24 | **TGFB2**| 0.347 | 0.557 | 0.265 | AB    | ④發炎        | transforming growth factor beta 2 |
+| 25 | TIMP4    | 0.341 | 0.529 | 0.633 | AB    | 基質酶       | TIMP metallopeptidase inhibitor 4 |
+| 26 | CDC42BPG | 0.334 | 0.549 | —     | SM    | —           | CDC42 binding protein kinase gamma |
+| 27 | PNPLA3   | 0.322 | 0.525 | 0.065 | AB    | —           | patatin like phospholipase 3 |
+| 28 | MYEOV    | 0.319 | 0.524 | —     | —     | —           | myeloma overexpressed |
+| 29 | NAV2     | 0.306 | 0.503 | —     | AB    | —           | neuron navigator 2 |
+| 30 | MOCS2    | 0.302 | 0.497 | —     | —     | —           | molybdenum cofactor synthesis 2 |
+| 31 | UPB1     | 0.299 | 0.489 | —     | —     | —           | beta-ureidopropionase 1 |
+| 32 | SOAT1    | 0.296 | 0.484 | 0.033 | SM/AB | ①皮脂/雄激素 | sterol O-acyltransferase 1 |
+| 33 | CLEC16A  | 0.295 | 0.486 | —     | AB    | —           | C-type lectin domain containing 16A |
+| 34 | FGF10    | 0.283 | 0.462 | 0.076 | AB    | —           | fibroblast growth factor 10 |
+| 35 | SHB      | 0.280 | 0.460 | —     | AB    | —           | SH2 domain adaptor protein B |
+| 36 | RASSF10  | 0.279 | 0.459 | —     | —     | —           | Ras association domain family 10 |
+| 37 | ADAMTS18 | 0.278 | 0.458 | —     | AB    | —           | ADAMTS 18 |
+| 38 | DLC1     | 0.275 | 0.452 | —     | AB    | —           | DLC1 Rho GTPase activating protein |
+| 39 | PAWR     | 0.274 | 0.451 | —     | AB    | —           | pro-apoptotic WT1 regulator |
+| 40 | DLG1     | 0.268 | 0.441 | —     | SM/AB | —           | discs large MAGUK scaffold protein 1 |
+
+---
+
+## 二、§2 荷爾蒙軸預測 — 完全驗證 ✅
+
+PLAN §2 預測「Open Targets 榜頂是荷爾蒙受體 + 基質酶,免疫軸不在榜上」。Batch 1 真實資料:
+
+| 預測 | 真實結果 | 判定 |
+|---|---|---|
+| 荷爾蒙受體在頂 | top12 含 ESR1/AR/PGR/NR3C1/NR3C2(核受體)+ RARA/B/G(維甲酸) | ✅ 命中 |
+| 基質酶在頂 | MMP1/7/8/13 佔 top8 的一半 | ✅ 命中 |
+| **免疫核心不在榜** | **TLR2 / IL1B / IL17A / NLRP3 / IL6 / CXCL8 / C.acnes 軸 = 零命中(top40 全無)** | ✅ 命中(關鍵) |
+| 發炎軸僅弱訊號 | ④發炎軸只有 FST(#16)、TGFB2(#24),且皆非免疫效應子而是 TGF-β 調控子 | ✅ 命中 |
+
+**軸分佈(top40)**:①皮脂/雄激素 8 · 基質酶 6 · ②角化 5 · ④發炎 2 · ③微生物 0 · 未分類 19
+
+### 一個 Batch 1 才看得出的關鍵細節
+top12(綜合分最高群)的 **genetic_association 分數全是「—」**,分數全來自 `literature` / 藥物證據;**genetic 訊號要到第 13 名 SEMA4B(gen 0.724)才出現**。這證實榜頂反映的是「痤瘡的**藥物地圖**」(retinoid 打 RAR、抗雄激素打 AR、抗生素/外用打 MMP),不是「痤瘡的**致病遺傳**」。
+
+&gt; **→ landscape 的方法論結論**:痤瘡的 6 維 ranking(第 5 步)**D1 因果維度不能用綜合分頂端**,要用 genetic_association 分項(#13 起才有意義)。這跟 AD(免疫效應子在榜上)根本不同,直接影響第 5 步的權重設計。
+
+---
+
+## 三、兩層結構的「第二層」預備(靶點 → 待第 2 步分 pathway)
+
+top40 已按四軸初步歸類,但**③微生物軸(C. acnes/TLR)零命中、④發炎軸只有 2 個弱訊號** —— 這兩軸的靶點(TLR2/4、IL1B、NLRP3、IL17A、IL6、CXCL8)**不在 Open Targets 榜上,必須由第 2 步 pathway 庫(KEGG IL-17/TLR/inflammasome 通路)+ 第 6–10 步文獻補齊**。這正是既有 `step6_mechanism_table_and_recall.md` 已用文獻建好的紅海免疫軸。
+
+**兩層結構現況**:
+- **第一層(pathway)**:待 Batch 2 從 KEGG H01445 + 四軸公認通路建立。
+- **第二層(靶點)**:Open Targets 供了①②軸 + 基質酶的靶點(本表);③④軸靶點缺口已標記,待 pathway + 文獻補。
+
+---
+
+## 四、白地候選(供第 5 步 gap + 第 6–10 步 whitespace 查詢)
+
+高 genetic、Word §1 未強調、可能是更優解(與既有 step0 白地組一致並擴充):
+
+| 靶點 | gen | 成藥 | 為何是白地 |
+|---|---|---|---|
+| **FST** (follistatin) | 0.656 | AB | 調控 TGF-β/activin,連結皮脂↔發炎,Word 未提;既有 step0 已標 |
+| **TGFB2** | 0.557 | AB | TGF-β 亞型,與 Th17 分化 + 皮脂相關,Word 提 TGF-β 未指亞型 |
+| **MMP1/13/8** | — | SM/AB | Word 僅提 MMP-9;MMP 家族其餘為 OT 最高分,基質重塑軸 |
+| **SEMA4B / LAMC1** | 0.724 / 0.705 | AB | genetic 最強兩個,機制未描述,純 whitespace,值得第 6–10 步查 |
+| **WNT10A** | 0.638 | AB | 角化/毛囊發育,gen 有據,痤瘡機制冷門 |
+
+---
+
+## 五、Batch 1 小結 + 下一步
+
+| 項目 | 結果 |
+|---|---|
+| 端點/資料一致性 | ✅ 1593 靶點,與 7/8 既有一致;新增 tractability |
+| §2 荷爾蒙軸預測 | ✅ 完全驗證(免疫核心 top40 零命中) |
+| 對第 5 步 ranking 的影響 | ⚠️ D1 因果不能用綜合分頂端,須用 genetic 分項(#13 起) |
+| 免疫軸(③④)缺口 | 已標記,待 Batch 2 pathway + 既有文獻機轉表補 |
+
+**下一步(Batch 2)**:KEGG H01445 拿關聯 pathway/藥物清單 + 補四軸公認通路(IL-17 signaling、TLR、NLRP3 inflammasome、steroid biosynthesis、keratinization),建第一層 pathway 結構,把③微生物/④發炎軸的靶點從通路補回來。
+
+*來源:`data/opentargets_batch1_raw.json`(OT GraphQL v4,MONDO_0011438,top40+tractability,2026-07-10 拉取)。可重跑:同一 GraphQL query 換 size 即擴充。*
+</pre></main>
+<script>(function(){
+  var b=document.body, r=document.getElementById('t-raw'), d=document.getElementById('t-read');
+  if(!r||!d) return;
+  function set(raw){ b.classList.toggle('raw-mode',raw); r.classList.toggle('on',raw); d.classList.toggle('on',!raw); }
+  r.onclick=function(){set(true)}; d.onclick=function(){set(false)};
+})();</script>
+</body>
+</html>

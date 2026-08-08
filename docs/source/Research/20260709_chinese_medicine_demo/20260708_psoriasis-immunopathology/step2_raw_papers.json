@@ -1,0 +1,347 @@
+{
+  "session_id": "20260708b",
+  "topic": "Immunopathology of psoriasis",
+  "search_timestamp": "2026-07-08",
+  "search_summary": {
+    "after_dedup": 22,
+    "final_count": 22,
+    "reviews": 12,
+    "abstract_coverage": "22/22",
+    "ground_truth_papers": [
+      "PMID 35291649 (Song et al. — Word §1 引用綜述)",
+      "PMID 37781383/33524368 (cDC3/mononuclear phagocyte source)"
+    ]
+  },
+  "papers": [
+    {
+      "id": "paper_001",
+      "title": "Exploring the Gut Microbiome's Association in Psoriasis and Psoriatic Arthritis: A Scoping Review.",
+      "year": 2026,
+      "journal": "Journal of psoriasis and psoriatic arthritis",
+      "doi": "10.3390/ijms20061475",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42358596/",
+      "abstract": "Psoriasis (PsO) and psoriatic arthritis (PsA) are chronic inflammatory conditions treated with primarily immune-modulating medication. However, interest is growing in gut microbiome therapies. Studies have reported altered gut microbiota in PsO/PsA and explored probiotics and fecal microbiota transplantation (FMT) as potential therapies. This review synthesizes global studies on the microbiome's associations in PsO/PsA. We conducted a scoping literature review to understand the association between gut microbiota in PsO and PsA patients. Pubmed was used to identify 4,126 published manuscripts between 2015-2025. Thirty studies were included, encompassing 749,275 participants, with balanced gender representation and ages ranging from 18 to 76 years. These studies included 21 case-control studies, 1 case-series, 2 genome-wide analyses, 5 clinical trials, and 1 retrospective review. Eighteen studies reported significant gut microbiome differences in PsO/PsA vs healthy controls. Variation in the Firmicutes/Bacteroides (F/B) ratio was of interest, with one study suggesting a low F/B ratio and five studies suggesting an elevated F/B ratio in PsO. A higher F/B ratio was linked to increased acetate production. Acetate and propionate, key short-chain fatty acids (SCFAs), were associated with modulation of the IL-23/Th17 axis in psoriasis and activation of keratinocytes. The role of therapeutics targeting the gut microbiome was explored. Ustekinumab and tofacitinib altered gut microbiome composition. Probiotic and FMT interventions showed mixed outcomes. Six of eight probiotic studies reported increased SCFA producing species and/or reduced inflammatory markers. FMT improved immune markers in mice but had no significant benefit in human trials. Alterations in the microbiome linked to inflammation and immune response, suggest the microbiome as a potential therapeutic target for PsO/PsA.",
+      "pubmed_id": "42358596",
+      "is_review": true,
+      "sources_found_in": [
+        "pubmed"
+      ],
+      "is_seed_paper": false
+    },
+    {
+      "id": "paper_002",
+      "title": "Dual targeting of cutaneous inflammation and vasculopathy via STING-NF-κB blockade underlies the anti-psoriatic efficacy of Yinxie Granules.",
+      "year": 2026,
+      "journal": "Chinese journal of natural medicines",
+      "doi": "10.1016/S1875-5364(26)61112-0",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42285688/",
+      "abstract": "Psoriasis is a chronic skin disease driven by skin inflammation and abnormal subcutaneous blood vessels. Yinxie Granules (YXKL) is a clinically effective traditional Chinese medicine (TCM) formula that has shown promise in psoriasis treatment, but its pharmacological mechanisms and material basis remain unclear, limiting its clinical application and co-administration with other drugs. In this study, we explored the mechanism and active components of YXKL in the treatment of psoriasis using patient samples, IMQ-induced psoriatic mice, zebrafish, and in vitro assays. We discovered that YXKL alleviated skin inflammation and restored the skin barrier by reducing M1 macrophage/Th17 infiltration, lowering pro-inflammatory cytokines (IL-6, IFN-β, IL-23, IL-17), and increasing loricrin expression. Mechanistically, we identified a dynamic transition in STING signaling during psoriasis progression. Both the STING/IRF3 and STING/NF-κB pathways were activated in moderate psoriasis, while only the STING/NF-κB pathway was hyperactivated in severe disease. YXKL specifically targeted the STING/NF-κB pathway to mitigate inflammation and vasculopathy but had no significant impact on the upstream regulators, including TRAF6, LKB1, AMPK, and ULK1. Quercetin and kaempferol were identified as the primary STING-modulating components in YXKL, binding to STING proteins and inhibiting downstream pathway activation. These flavonoid components mediate the anti-psoriatic effects of YXKL by simultaneously suppressing skin inflammation and angiogenesis while enhancing vascular integrity through STING inhibition in both keratinocytes and endothelial cells. Our results elucidated the molecular basis of YXKL for psoriasis treatment, highlighting STING/NF-κB as a pivotal therapeutic target in mitigating psoriasis development and providing natural candidate compounds as potential STING inhibitors.",
+      "pubmed_id": "42285688",
+      "is_review": false,
+      "sources_found_in": [
+        "pubmed"
+      ],
+      "is_seed_paper": false
+    },
+    {
+      "id": "paper_003",
+      "title": "Immunosenescence in Older Patients with Psoriasis: Mechanistic Insights and Opportunities for Biologic Therapy.",
+      "year": 2026,
+      "journal": "Psoriasis (Auckland, N.Z.)",
+      "doi": "10.1007/s11596-007-0533-z",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42226768/",
+      "abstract": "Psoriasis is a chronic systemic inflammatory disease that is increasingly seen in older patients. As the immune system ages, the mechanisms that normally keep immune responses in balance become less precise. The adaptive immune system is reshaped both quantitatively and structurally, whereas innate immunity becomes less well regulated rather than simply less active. Age-related changes in the skin microenvironment may also help sustain local inflammatory signaling. In older patients with psoriasis, these age-related immune changes intersect with the pathways already known to drive disease. Th17 and cytotoxic CD8⁺ T (Tc17) responses remain prominent, control of antigen-presenting cells (APCs) is less tightly regulated, and natural killer (NK) cell function is also altered. These changes help sustain inflammation and further compromise the epidermal barrier. Treatment decisions are made more complex by common comorbidities, especially cardiovascular disease and metabolic syndrome. Biologic agents targeting TNF-α, IL-12/23, IL-23, IL-17, and IL-36 have markedly expanded the therapeutic options for psoriasis. Direct evidence in older patients with psoriasis remains limited, but the studies available so far suggest that treatment efficacy is broadly comparable to that seen in younger populations. Even so, immune aging may still affect both susceptibility to infection and the likelihood of remaining on treatment over time. TNF inhibitors remain particularly useful in patients with systemic inflammatory comorbidities, although infection risk requires close attention. IL-12/23 inhibitors offer the advantage of dual cytokine blockade. Selective IL-23 inhibitors allow more focused control of Th17-driven inflammation while leaving Th1 function relatively preserved. IL-17 inhibitors are often associated with rapid clinical improvement, whereas IL-36 inhibitors may be particularly promising in pustular disease. Clarifying how immunosenescence shapes disease behavior and treatment response in older patients should make it easier to individualize therapy.",
+      "pubmed_id": "42226768",
+      "is_review": true,
+      "sources_found_in": [
+        "pubmed"
+      ],
+      "is_seed_paper": false
+    },
+    {
+      "id": "paper_004",
+      "title": "PRELP negatively regulates IL-17A-mediated proliferation and the inflammatory response in psoriasis.",
+      "year": 2026,
+      "journal": "Signal transduction and targeted therapy",
+      "doi": "10.1016/j.celrep.2024.114513",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42204138/",
+      "abstract": "Psoriasis is a common immune-mediated skin disease driven largely by interleukin-17A (IL-17A). Although IL-17A plays a key role in disease pathogenesis, the underlying mechanisms remain incompletely understood. Through bioinformatic analysis, we discovered that proline/arginine-rich end leucine-rich repeat protein (PRELP) expression is upregulated in skin lesions from psoriasis patients following treatment with IL-17A inhibitors (secukinumab, ixekizumab, and brodalumab), despite being significantly downregulated in lesional compared to nonlesional skin at baseline. Experimental assays confirmed that IL-17A suppressed PRELP expression in keratinocytes, consistent with its reduced expression in lesional tissues from both murine models and human patients. Functionally, PRELP suppressed keratinocyte proliferation, promoted apoptosis, and attenuated activation of the NF-κB and MAPK pathways, along with downstream proinflammatory cytokine and chemokine production. By downregulating IL6 in keratinocytes, PRELP further attenuated local IL-17A production via IL6 modulation, suggesting a break in the feed-forward loop of psoriatic inflammation. Intradermal administration of AAV-K14-PRELP ameliorated psoriasis-like findings in mice, including erythema, scaling, epidermal hyperplasia, and Th17 cell infiltration. Mechanistically, IL-17A suppressed PRELP transcription by activating STAT3, which directly binds to the PRELP promoter as a transcriptional repressor. Collectively, our findings identify PRELP as a negative regulator of IL-17A signaling in psoriasis, acting through keratinocyte dysregulation and modulation of Th17 cells. Therapeutic strategies aimed at enhancing PRELP expression may represent a novel approach for treating psoriasis and other Th17-driven inflammatory diseases.",
+      "pubmed_id": "42204138",
+      "is_review": false,
+      "sources_found_in": [
+        "pubmed"
+      ],
+      "is_seed_paper": false
+    },
+    {
+      "id": "paper_005",
+      "title": "IL-36-Driven Inflammation in Generalized Pustular Psoriasis: Immunological Insights from Plaque Psoriasis and Implications for Targeted Therapy.",
+      "year": 2026,
+      "journal": "International journal of molecular sciences",
+      "doi": "10.1080/09546634.2025.2578253",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42196416/",
+      "abstract": "Generalized pustular psoriasis (GPP) is a rare, severe, and potentially life-threatening inflammatory dermatosis increasingly recognized as a distinct disease entity rather than a variant of plaque psoriasis. Emerging evidence indicates that GPP is primarily driven by dysregulation of the interleukin-36 (IL-36) signaling axis, leading to amplification of proinflammatory cascades in keratinocytes and a predominantly innate, neutrophil-driven immune response. This promotes rapid neutrophil recruitment, sterile pustule formation, and abrupt cutaneous and systemic inflammation. Consistent with this, GPP demonstrates a greater predominance of innate immune and neutrophil-driven inflammation, whereas plaque psoriasis is more strongly associated with IL-23/Th17-mediated adaptive immune responses. Transcriptomic and genetic studies further support this distinction, demonstrating enrichment of IL-36-associated and neutrophil-related signatures, activation of MyD88-dependent pathways, and mutations in genes regulating the IL-36 axis, including",
+      "pubmed_id": "42196416",
+      "is_review": true,
+      "sources_found_in": [
+        "pubmed"
+      ],
+      "is_seed_paper": false
+    },
+    {
+      "id": "paper_006",
+      "title": "Potential of a bacterial immunomodulatory enzyme to restore health in a Th17 cytokine cocktail-induced skin psoriasis model.",
+      "year": 2026,
+      "journal": "Tissue & cell",
+      "doi": "10.1016/j.tice.2026.103600",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42127544/",
+      "abstract": "Psoriasis is a chronic disorder, characterized by immune dysregulation and inflammation, presenting in the form of hyperproliferation and impaired differentiation of keratinocytes. Th17-type cytokines are pivotal in regulating dendritic cell activation, antigen processing and presentation, cell adhesion and migration. Th17 cells are also critical for the production of cytokines and chemokines central to the development and progression of psoriasis. Here, streptococcal C5a peptidase (ScpA), a potent anaphylatoxin, was investigated as a potential anti-inflammatory therapeutic agent in a Th17 cytokine-induced pathogenesis of psoriasis in vitro model. Preclinical healthy human keratinocyte-derived epidermal equivalents (HEEs) were developed using neonatal human epidermal keratinocytes. Psoriatic HEEs were generated by stimulating HEEs with a Th17 cytokine cocktail (IL-17 and IL-22). These psoriatic HEEs were then treated with ScpA and a standard psoriasis medication, retinoic acid (RA). Histological analysis and barrier function assays revealed that the cellular barrier integrity was compromised under psoriatic conditions induced by the Th17 cytokine cocktail. While treatment with either ScpA and RA significantly restored the barrier function, superior restoration was achieved by ScpA. Additionally, immunofluorescence and gene expression studies showed a reversal of psoriatic HEEs towards a phenotype resembling healthy HEEs following treatment with both drugs. ScpA does not cleave IL-17 or IL-22 directly, but it has been shown to cleave complement factors C5a and C3 and IFN-γ, mediators known to be upregulated in psoriatic inflammation. Thus, this study suggests that ScpA, a bacterial immunomodulatory enzyme, can modulate a downstream Th17-driven inflammatory response.",
+      "pubmed_id": "42127544",
+      "is_review": false,
+      "sources_found_in": [
+        "pubmed"
+      ],
+      "is_seed_paper": false
+    },
+    {
+      "id": "paper_007",
+      "title": "Single-cell RNA sequencing identifies long non-coding RNAs enriched in psoriatic epidermal subsets.",
+      "year": 2026,
+      "journal": "Journal of dermatological science",
+      "doi": "10.1016/j.jdermsci.2026.03.002",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41904046/",
+      "abstract": "Psoriasis is a chronic inflammatory skin disease characterised by disrupted crosstalk between keratinocytes and immune cells, resulting in epidermal dysfunction. Long non-coding RNAs (lncRNAs) regulate gene expression in a cell- or tissue-specific manner, yet their role in psoriatic epidermal dysfunction remains poorly understood. To generate a single-cell atlas of lncRNA expression in healthy and psoriatic epidermis and identify cell state-specific lncRNAs associated with disease. Data from Smart-seq2 single-cell RNA sequencing of sorted CD45⁺ and CD45⁻ epidermal cells from healthy controls and lesional/non-lesional psoriatic skin were analysed. Selected lncRNAs were validated by RT-qPCR, single-molecule in situ hybridisation (RNAscope), and immunofluorescence. The regulation of LINC01137 was studied in IL-17A-treated primary keratinocytes and 3D epidermal models, and its function assessed using siRNA-mediated knockdown in keratinocytes. We identified 1412 epidermal lncRNAs with robust expression across distinct keratinocyte and immune cell states. LncRNAs exhibited strong cell type-specific expression in both keratinocytes and immune cells, moreover, several lncRNAs showed selective expression in psoriasis-associated cell states. LINC01137 was enriched in activated keratinocytes, induced by IL-17A and correlated with TGF-β pathway activity; its knockdown in primary keratinocytes attenuated TGF-β-induced SERPINE1/PAI-1 expression. LINC00892 was enriched in lesional Th1, Th17 and proliferating CD8 This study identifies the single-cell non-coding transcriptomic landscape of the psoriatic epidermis and highlights distinct lncRNA signatures in keratinocytes and immune cells, suggesting their involvement in pathogenic processes in psoriasis.",
+      "pubmed_id": "41904046",
+      "is_review": false,
+      "sources_found_in": [
+        "pubmed"
+      ],
+      "is_seed_paper": false
+    },
+    {
+      "id": "paper_008",
+      "title": "IL-1-targeted therapy in dermatologic conditions.",
+      "year": 2026,
+      "journal": "Journal of the American Academy of Dermatology",
+      "doi": "10.1016/j.jaad.2026.06.021",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42264383/",
+      "abstract": "Interleukin-1 (IL-1) plays a key role in inflammasome activation, keratinocyte signaling and neutrophil recruitment, and is a driving force behind many neutrophil-rich and suppurative dermatoses. There is robust evidence supporting the use of IL-1 blockade as a disease-modifying therapy in cryopyrin-associated periodic syndromes and other monogenic periodic fever syndromes, as well as in the treatment of Schnitzler syndrome, where it can rapidly control urticarial and neutrophilic eruptions. Cohort- and series-level data demonstrate high efficacy in IL-1 receptor antagonist deficiency and steroid-refractory pyoderma gangrenosum, whereas benefits appear more heterogeneous in hidradenitis suppurativa, pustular psoriasis and proline-serine-threonine phosphatase-interacting protein 1-associated autoinflammatory diseases. In contrast, conditions such as IL-36 receptor antagonist deficiency, synovitis acne pustulosis hyperostosis osteitis syndrome, Sweet syndrome and vacuoles, E1 enzyme, X-linked, autoinflammatory, somatic syndrome are supported only by scattered case reports or theoretical rationale, with highly variable or uncertain responses to IL-1 blockade, highlighting the importance of careful clinical and, where possible, genetic phenotyping. We summarize practical considerations for selecting agents, pediatric and adult dosing and safety. IL-1 antagonists are indispensable for a subset of IL-1-driven disorders and represent a rational rescue option for selected neutrophilic dermatoses.",
+      "pubmed_id": "42264383",
+      "is_review": true,
+      "sources_found_in": [
+        "pubmed"
+      ],
+      "is_seed_paper": false
+    },
+    {
+      "id": "paper_009",
+      "title": "Entadamide A-β-D-glucopyranoside attenuates psoriatic dermatitis by restoring keratinocyte homeostasis and suppressing neutrophil extracellular traps.",
+      "year": 2026,
+      "journal": "Journal of ethnopharmacology",
+      "doi": "10.1016/j.jep.2026.121488",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41833762/",
+      "abstract": "The seeds of Entada phaseoloides (L.) Merr. is a well-established traditional Chinese medicine (TCM) and Dai Medicine historically utilized for treating inflammatory skin conditions like dermatitis, as well as hemorrhoids and arthritis, leveraging its wound-healing, analgesic, antipyretic, and detoxifying properties. Entadamide A-β-D-glucopyranoside (EA), a major bioactive constituent in the seeds of Entada phaseoloides (L.) Merr., has demonstrated anti-inflammatory potential while its efficacy and possible mechanism against psoriasis remain unknown. To investigate the therapeutic potential and underlying mechanisms of EA against psoriatic dermatitis. The efficacy of EA was evaluated using histopathological changes analysis, immunohistochemistry, immunofluorescence, immunoblotting, molecular docking and RT-qPCR based on the in vitro models, an ex vivo model and in vivo imiquimod (IMQ)-induced mouse psoriasis model. EA treatment significantly alleviated IMQ-induced psoriasiform dermatitis, reducing epidermal hyperplasia, scaling, immune cell infiltration, and PASI scores. Further, EA suppressed keratinocyte hyperproliferation (as marked by keratin 16, keratin 17 and PCNA) and restored differentiation markers (as marked by keratin 1). EA potently inhibited pro-inflammatory cytokine release including interleukin-36 (IL-36) cytokines, IL-1β, IL-6, tumor necrosis factor (TNF)-α, HMGB1 and neutrophil extracellular trap (NET) formation in psoriatic lesions. Mechanistically, molecular docking indicated that EA exhibits moderate binding affinity for both IL-36R and P2X7R, inhibiting downstream NLRP3 inflammasome activation. EA alleviates psoriasiform dermatitis by restoring keratinocyte homeostasis, suppressing immune cell infiltration and NET formation, suggesting its potential as a therapeutic agent derived from TCM.",
+      "pubmed_id": "41833762",
+      "is_review": false,
+      "sources_found_in": [
+        "pubmed"
+      ],
+      "is_seed_paper": false
+    },
+    {
+      "id": "paper_010",
+      "title": "[Comprehensive characterization of primary ciliated cells in inflammatory skin diseases].",
+      "year": 2026,
+      "journal": "Nihon yakurigaku zasshi. Folia pharmacologica Japonica",
+      "doi": "10.1254/fpj.25073",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42091477/",
+      "abstract": "Primary cilia are non-motile organelles that act as cellular \"antennas\" to sense extracellular signals. As functional studies of primary cilia across various organs and tissues have progressed, it has become clear that primary cilia are also formed in skin-resident cells, including keratinocytes. Keratinocytes maintain skin homeostasis by producing cytokines and chemokines in response to external stimuli, and supporting skin tissue homeostasis through interactions with surrounding cells. Therefore, dysregulation of keratinocyte signaling leads to the development of inflammatory skin diseases. We revealed that ciliated cells are markedly increased in atopic dermatitis (AD) and psoriasis. However, their functional roles remain unclear. We combined immunofluorescence staining and spatial transcriptomics (Visium HD), which provides single-cell-level spatial resolution within tissue sections. Immunostaining of healthy skin, AD lesions, and psoriatic skin before and after phototherapy revealed that, even after phototherapy-when epidermal thickening and inflammation were alleviated-the number of ciliated cells remained higher than in healthy skin. Transcriptomic analysis revealed that ciliated cells retained features of undifferentiated keratinocytes and exhibited upregulation of metabolic, cell-cycle, and signaling pathways compared to post-treatment cells. These findings suggest that disease-associated primary cilia may disrupt keratinocyte signaling and skin barrier maturation, and could promote disease relapse by facilitating rapid inflammatory responses upon re-stimulation. Our findings suggest that modulating cilia formation or cilia-associated signaling could provide a potential therapeutic strategy for inflammatory skin diseases.",
+      "pubmed_id": "42091477",
+      "is_review": true,
+      "sources_found_in": [
+        "pubmed"
+      ],
+      "is_seed_paper": false
+    },
+    {
+      "id": "paper_011",
+      "title": "Spatial transcriptomics maps early B-cell and T-cell activation in hidradenitis suppurativa.",
+      "year": 2026,
+      "journal": "The Journal of investigative dermatology",
+      "doi": "10.1016/j.jid.2026.01.041",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41722764/",
+      "abstract": "Hidradenitis suppurativa is a chronic, debilitating inflammatory skin disease that progresses from superficial nodules in early stages to dermal tunnels, tertiary lymphoid structures, and fibrosis in advanced lesions. Interplays between dermal tunnel keratinocytes, tertiary lymphoid structures, and fibroblasts promote pathogenic T-cell and B-cell inflammation in late-stage disease. However, whether these immune activations sequentially precede or follow late-stage structure formation is unclear. To delineate the temporal sequence of immune activation, we integrated spatial and single-cell transcriptomic analyses of early- and late-stage hidradenitis suppurativa and compared them with those of acne conglobata and psoriasis. Spatial transcriptomics of 156 regions of interest revealed robust dermal immune activation in early-stage hidradenitis suppurativa, including B-cell enrichment, type 17 T-cell pathway activation, and neutrophilic infiltration, occurring prior to tunnel or tertiary lymphoid structure formation. Single-cell RNA sequencing confirmed early plasma cell expansion and identified multifunctional B cells expressing proinflammatory cytokines, antigen-presentation machinery, and Igs. Notably, T cells rather than fibroblasts were the predominant producers of the B-cell chemoattractant CXCL13 in early lesions. Together, these findings demonstrate that hidradenitis suppurativa exhibits early and sustained immune activation that precedes dermal remodeling, underscoring the aggressive nature from its onset and suggesting that early therapeutic targeting of the type 17 T-cell axis and B-cell-mediated inflammation may help prevent disease progression.",
+      "pubmed_id": "41722764",
+      "is_review": false,
+      "sources_found_in": [
+        "pubmed"
+      ],
+      "is_seed_paper": false
+    },
+    {
+      "id": "paper_012",
+      "title": "Exosomes in Psoriasis: From Pathogenic Mechanisms to Therapeutic Innovations.",
+      "year": 2026,
+      "journal": "Clinical, cosmetic and investigational dermatology",
+      "doi": "10.1007/s00403-011-1125-0",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42328489/",
+      "abstract": "Psoriasis is a chronic recurrent inflammatory disease driven by keratinocytes and immune cells. Exosomes, as key mediators of intercellular communication, play multidimensional roles in this disease. In terms of pathogenic mechanisms, exosomes released from psoriatic lesions carry non‑coding RNAs and proteins that program T‑cell polarization, drive M1 macrophage activation, and amplify keratinocyte inflammation, thereby sustaining the IL‑23/Th17 immune axis. Translational breakthroughs have repurposed these same vesicles into diagnostic and therapeutic tools. Circulating exosomal fingerprints offer non‑invasive biomarkers for disease activity and psoriatic arthritis differentiation. Leveraging their biocompatibility and low immunogenicity, exosomes from mesenchymal stem cells, plants, and microbes serve as cell‑free platforms achieving immune regulation, antioxidant effects, and microecological repair. Engineering strategies-including cargo loading, membrane surface modification and intelligent microneedle delivery systems-further enhance targeting and efficacy. Despite these advances, clinical translation faces fundamental challenges: lack of production standardization, undefined core active components and insufficient high‑level clinical evidence. Future efforts should prioritize international standards, rational design, and rigorous trials to accelerate exosome‑based precision medicine for psoriasis.",
+      "pubmed_id": "42328489",
+      "is_review": true,
+      "sources_found_in": [
+        "pubmed"
+      ],
+      "is_seed_paper": false
+    },
+    {
+      "id": "paper_013",
+      "title": "Curcumol reprograms the psoriatic microenvironment by interrupting the IL-36-NLRP3-NETs inflammatory circuit.",
+      "year": 2025,
+      "journal": "Biochemical and biophysical research communications",
+      "doi": "10.1016/j.bbrc.2025.152964",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41253054/",
+      "abstract": "Psoriasis, a chronic immune-mediated dermatosis, poses significant therapeutic challenges due to its complex multifactorial pathogenesis. Curcumol, a bioactive sesquiterpenoid derived from Rhizoma Curcumae, demonstrates broad-spectrum pharmacological activities including notable anti-inflammatory and immunomodulatory properties. We first demonstrated that curcumol disrupts the synergistic pro-inflammatory crosstalk between fibroblasts and keratinocytes by suppressing Poly(I:C)/LPS-induced expression of IL-36α, IL-36γ, and NLRP3 inflammasome activation. Using an ex vivo model, we further showed that curcumol interrupts a self-amplifying loop between IL-36γ and the NLRP3 inflammasome. In imiquimod-induced murine psoriasis, curcumol not only ameliorated skin inflammation and restored keratinocyte differentiation but also profoundly reshaped the immune landscape by dual targeting of inflammasome activation and neutrophil NETosis, thereby attenuating the infiltration of neutrophils and macrophages. These findings reveal that curcumol alleviates psoriatic pathology via coordinated modulation of the IL-36γ-NLRP3-NETs inflammatory circuit, highlighting its potential as a novel multi-target therapeutic strategy for psoriasis management.",
+      "pubmed_id": "41253054",
+      "is_review": false,
+      "sources_found_in": [
+        "pubmed"
+      ],
+      "is_seed_paper": false
+    },
+    {
+      "id": "paper_014",
+      "title": "Systemic Psoriasis: From Molecular Mechanisms to Global Management Strategies.",
+      "year": 2025,
+      "journal": "Clinical reviews in allergy & immunology",
+      "doi": "10.1159/000528945",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40775488/",
+      "abstract": "Psoriasis is a chronic, immune-mediated inflammatory disorder marked by a complex interplay between genetic predisposition, cytokine dysregulation, and environmental triggers. Originally perceived as a superficial dermatological condition, it is now recognized as a systemic disease with far-reaching health implications. Advances in molecular genetics have uncovered over 80 susceptibility loci, with key variants such as HLA-C*06:02, IL23R, and CARD14 contributing to the multifactorial nature of the disorder. Central to its pathogenesis is the aberrant activation of the IL-23/Th17 axis, resulting in excessive production of proinflammatory cytokines that promote rapid keratinocyte proliferation and sustained inflammation. Epigenetic modifications further influence gene expression, while interactions with environmental factors, such as mechanical stress, ultraviolet exposure, and air pollution, exacerbate the inflammatory cascade. Recent progress in targeted therapeutic strategies, notably biologic agents and small molecule inhibitors, has transformed the treatment landscape by specifically modulating these pathogenic pathways. Such innovations are paving the way toward personalized medicine, aiming to optimize therapeutic outcomes and reduce the overall disease burden. This review offers a comprehensive synthesis of current knowledge on the genetic, immunologic, and molecular mechanisms underlying psoriasis. The review emphasizes recent advances in targeted therapies underlining the potential for translational applications that address both cutaneous manifestations and systemic inflammation. It also explores global disparities in psoriasis care and the need for inclusive approaches that bridge disparities and promote equitable, innovative disease management strategies.",
+      "pubmed_id": "40775488",
+      "is_review": true,
+      "sources_found_in": [
+        "pubmed"
+      ],
+      "is_seed_paper": false
+    },
+    {
+      "id": "paper_015",
+      "title": "Dissecting the molecular mechanisms of T cell infiltration in psoriatic lesions ",
+      "year": 2025,
+      "journal": "Open life sciences",
+      "doi": "10.3390/ijms24098452",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41883387/",
+      "abstract": "This study aims to elucidate the intercellular communication mechanisms underlying T cell infiltration in psoriatic skin. Single-cell RNA sequencing revealed increased proportions of endothelial cells and T cells, alongside a reduction in melanocytes in psoriatic skin. Pseudotime analysis demonstrated dynamic transitions in T cell states, with significant gene expression changes at key branching points. These genes were enriched in pathways related to the ribosome, cytoplasmic translation, and ribosomal structural components. Cell-cell communication analysis showed enhanced interactions, particularly between T cells and fibroblasts in psoriasis. Fibroblasts exhibited upregulated MK signaling, characterized by elevated MDK expression and increased MDK receptor levels on T cells, suggesting MDK-mediated T cell recruitment. Regulatory network analysis identified IL-6 as a primary ligand regulating MDK",
+      "pubmed_id": "41883387",
+      "is_review": false,
+      "sources_found_in": [
+        "pubmed"
+      ],
+      "is_seed_paper": false
+    },
+    {
+      "id": "paper_016",
+      "title": "Synovial immunopathology in psoriatic arthritis: cellular and molecular insights.",
+      "year": 2025,
+      "journal": "The Lancet. Rheumatology",
+      "doi": "10.1016/S2665-9913(25)00231-0",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41043452/",
+      "abstract": "Although psoriatic arthritis and rheumatoid arthritis are both common types of inflammatory arthritis characterised by synovial inflammation, there are distinct molecular and cellular landscapes between these conditions. Recent advances in synovial research in psoriatic arthritis have begun to unlock important insights into disease pathogenesis and potential clinical applications. For example, studies using high-dimensional technologies have identified psoriatic arthritis-specific macrophage, fibroblast, and mast cell subsets, as well as specific cytokines, such as IL-36 and IL-41, that drive pathogenesis. This Review explores how research of the synovium has advanced the understanding of psoriatic arthritis, the potential of identified cell types and cytokines as biomarkers and novel therapeutic targets, how limited sample sizes in high-dimensional studies are hindering clinical translation, and the future directions for synovial research in psoriatic arthritis.",
+      "pubmed_id": "41043452",
+      "is_review": true,
+      "sources_found_in": [
+        "pubmed"
+      ],
+      "is_seed_paper": false
+    },
+    {
+      "id": "paper_017",
+      "title": "Skin-resident T Cells Contribute to the Dynamic Disease Manifestations of Psoriasis.",
+      "year": 2024,
+      "journal": "Journal of immunology (Baltimore, Md. : 1950)",
+      "doi": "10.4049/jimmunol.2400020",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39432869/",
+      "abstract": "The human skin forms a dynamic barrier to physical injuries and microbial invasion. Constant interactions between stroma and tissue-confined immune cells maintain skin homeostasis. However, the cellular interactions that maintain skin health also contribute to focal immunopathology. Psoriasis is a common disease that manifests with focal pathology induced by environmental triggers in genetically susceptible individuals. Within psoriasis plaques, cross-talk between skin-resident T cells and stroma cells leads to chronic inflammation. Inflammatory cytokines such as TNF-α, IL-17, IL-22, and IL-23 amplify the local chronic inflammation and sustain the well-demarcated thick and scaly plaques that characterize the disease. In resolved lesions, T cells remain poised for IL-17 and IL-22 production, and postinflammatory epigenetic modifications lower the threshold for initiation of local relapse. This review focuses on how tissue-resident memory T cells contribute to the onset, maintenance, resolution, and relapse of psoriasis.",
+      "pubmed_id": "39432869",
+      "is_review": true,
+      "sources_found_in": [
+        "pubmed"
+      ],
+      "is_seed_paper": false
+    },
+    {
+      "id": "paper_018",
+      "title": "Spesolimab for generalized pustular psoriasis: a review of two key clinical trials supporting initial US regulatory approval.",
+      "year": 2024,
+      "journal": "Frontiers in immunology",
+      "doi": "10.1016/j.jaad.2023.09.080",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39104539/",
+      "abstract": "Generalized pustular psoriasis (GPP) is a chronic, rare, and potentially life-threatening inflammatory disease, characterized by the rapid and widespread eruption of small, sterile pustules with surrounding skin erythema. Abnormal signaling of the interleukin-36 (IL-36) pathway appears to have a central role in GPP immunopathology, and provides a rational therapeutic target. Spesolimab is a first-in-class humanized monoclonal antibody that binds specifically to the IL-36 receptor, and antagonizes IL-36 signaling. Spesolimab obtained regulatory approval in the United States (US) in September 2022 for use in the treatment of GPP flares in adults, and was subsequently approved for GPP flare treatment in many other countries across the world. Recently, regulatory approval was granted for subcutaneous dosing of spesolimab for treatment of GPP when not experiencing a flare. Here, we review data from two key clinical trials that supported the initial US regulatory approval; namely, the phase 1 proof-of-concept trial (ClinicalTrials.gov ID, NCT02978690), and Effisayil",
+      "pubmed_id": "39104539",
+      "is_review": true,
+      "sources_found_in": [
+        "pubmed"
+      ],
+      "is_seed_paper": false
+    },
+    {
+      "id": "paper_019",
+      "title": "Multi-omics segregate different transcriptomic impacts of anti-IL-17A blockade on type 17 T-cells and regulatory immune cells in psoriasis skin.",
+      "year": 2023,
+      "journal": "Frontiers in immunology",
+      "doi": "10.1016/j.jaci.2018.11.042",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37781383/",
+      "abstract": "Durable psoriasis improvement has been reported in a subset of psoriasis patients after treatment withdrawal of biologics blocking IL-23/Type 17 T-cell (T17) autoimmune axis. However, it is not well understood if systemic blockade of the IL-23/T17 axis promotes immune tolerance in psoriasis skin. The purpose of the study was to find translational evidence that systemic IL-17A blockade promotes regulatory transcriptome modification in human psoriasis skin immune cell subsets. We analyzed human psoriasis lesional skin 6 mm punch biopsy tissues before and after systemic IL-17A blockade using the muti-genomics approach integrating immune cell-enriched scRNA-seq (n = 18), microarray (n = 61), and immunohistochemistry (n = 61) with repository normal control skin immune cell-enriched scRNA-seq (n = 10) and microarray (n = 8) data. For the T17 axis transcriptome, systemic IL-17A blockade depleted 100% of",
+      "pubmed_id": "37781383",
+      "is_review": false,
+      "sources_found_in": [
+        "pubmed"
+      ],
+      "is_seed_paper": true
+    },
+    {
+      "id": "paper_020",
+      "title": "Role of neutrophil interleukin-23 in spondyloarthropathy spectrum disorders.",
+      "year": 2023,
+      "journal": "The Lancet. Rheumatology",
+      "doi": "10.1016/S2665-9913(22)00334-4",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38251507/",
+      "abstract": "Neutrophilic inflammation is a pervasive characteristic common to spondyloarthropathies and related disorders. This inflammation manifests as Munro's microabscesses of the skin and osteoarticular neutrophilic inflammation in patients with psoriatic arthritis, intestinal crypt abscesses in patients with inflammatory bowel disease, ocular hypopyon in anterior uveitis, and neutrophilic macroscopic and microscopic inflammation in patients with Behçet's disease. Strong MHC class I associations are seen in these diseases, which represent so-called MHC-I-opathies, and these associations indicate an involvement of CD8 T-cell immunopathology that is not yet well understood. In this Personal View, we highlight emerging data suggesting that the T-cell-neutrophil axis involves both a T-cell-mediated and interleukin (IL)-17-mediated (type 17) recruitment and activation of neutrophils, and also a sequestration of activated neutrophils at disease sites that might directly amplify type 17 T-cell responses. This amplification likely involves neutrophilic production of IL-23 and proteases as well as other feedback mechanisms that could be regulated by local microbiota, pathogens, or tissue damage. This crosstalk between innate and adaptive immunity offers a novel explanation for how bacterial and fungal microbes at barrier sites could innately control type 17 T-cell development, with the aim of restoring tissue homoeostasis, and could potentially explain features of clinical disease and treatment response, such as the fast-onset action of the IL-23 pathway blockade in certain patients. This axis could be crucial to understanding non-response to IL-23 inhibitors among patients with ankylosing spondylitis, as the axial skeleton is a site rich in neutrophils and a site of haematopoiesis with myelopoiesis in adults.",
+      "pubmed_id": "38251507",
+      "is_review": true,
+      "sources_found_in": [
+        "pubmed"
+      ],
+      "is_seed_paper": false
+    },
+    {
+      "id": "paper_021",
+      "title": "Immunopathology and Immunotherapy of Inflammatory Skin Diseases.",
+      "year": 2022,
+      "journal": "Immune network",
+      "doi": "10.1038/s41590-021-00985-3",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35291649/",
+      "abstract": "Recently, there have been impressive advancements in understanding of the immune mechanisms underlying cutaneous inflammatory diseases. To understand these diseases on a deeper level and clarify the therapeutic targets more precisely, numerous studies including",
+      "pubmed_id": "35291649",
+      "is_review": true,
+      "sources_found_in": [
+        "pubmed"
+      ],
+      "is_seed_paper": true
+    },
+    {
+      "id": "paper_022",
+      "title": "Differential Changes in Inflammatory Mononuclear Phagocyte and T-Cell Profiles within Psoriatic Skin during Treatment with Guselkumab vs. Secukinumab.",
+      "year": 2021,
+      "journal": "The Journal of investigative dermatology",
+      "doi": "10.1016/j.jid.2021.01.005",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33524368/",
+      "abstract": "Cellular sources of IL-23 and IL-17A driving skin inflammation in psoriasis remain unclear. Using high-dimensional unsupervised flow cytometry analysis, mononuclear phagocytes and T cells were examined in the same lesions of patients before and during guselkumab (IL-23p19 blocker) or secukinumab (IL-17A blocker) treatment. Among CD11c",
+      "pubmed_id": "33524368",
+      "is_review": false,
+      "sources_found_in": [
+        "pubmed"
+      ],
+      "is_seed_paper": true
+    }
+  ]
+}

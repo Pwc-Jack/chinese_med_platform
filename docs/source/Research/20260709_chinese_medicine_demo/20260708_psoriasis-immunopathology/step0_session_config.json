@@ -1,0 +1,67 @@
+{
+  "session_id": "20260708b",
+  "topic": "Immunopathology of psoriasis: IL-23/IL-17 axis, IL-17+ T cells, and cellular cytokine sources",
+  "topic_original": "免疫機轉重建 — 乾癬(Task A A-PsO)",
+  "topic_slug": "psoriasis-immunopathology",
+  "timestamp": "2026-07-08T11:00:00+08:00",
+  "current_step": 6,
+  "project_context": {
+    "role": "階段二 Task A 第一病(A-PsO);產出乾癬細胞×cytokine 機轉表列",
+    "ground_truth": "Mechanism of chronic inflammatory skin diseases.docx §1 Psoriasis",
+    "parent_plan": "10_Research/PLAN_taskAB_execution.md",
+    "opentargets_disease_id": "MONDO_0005083",
+    "redsea_targets": [
+      "IL23A",
+      "IL12B",
+      "IL17A",
+      "TYK2"
+    ],
+    "whitespace_targets": [
+      "CARD14",
+      "IL36RN",
+      "TRAF3IP2"
+    ],
+    "status": "A-PsO 跑通至 Step6;機轉表+recall 完成(摘要層);全文補強待 NCBI rate-limit 解除"
+  },
+  "pico": {
+    "population": "Epidermal/dermal immune cells in psoriatic lesional skin: T cells (Th17, Tc17), dendritic cells (cDC3), keratinocytes",
+    "intervention": "Inflammatory cytokine signaling of the IL-23/IL-17 axis (cellular source and effector cytokines)",
+    "comparison": "Normal skin / other inflammatory skin diseases (to surface psoriasis-specific mechanisms)",
+    "outcome": "Which cell type is induced by whom and secretes which cytokines — cell x inducer x cytokine mapping",
+    "setting": "Human lesional skin, in-vitro keratinocyte/T-cell studies, mouse psoriasis models",
+    "timeframe": "2015-2026"
+  },
+  "source_urls": [],
+  "queries": [
+    {
+      "id": "Q1",
+      "strategy": "Core: axis + cellular",
+      "query": "psoriasis IL-23 IL-17 axis Th17 Tc17 keratinocyte cytokine",
+      "rationale": "Direct hit on the psoriasis核心免疫軸 at cell level"
+    },
+    {
+      "id": "Q2",
+      "strategy": "Synonyms + review",
+      "query": "psoriasis immunopathology immune cell cytokine network review",
+      "rationale": "Immunology reviews that structure the cell-cytokine landscape"
+    },
+    {
+      "id": "Q3",
+      "strategy": "Mechanism: cellular source",
+      "query": "psoriasis cellular source IL-23 cDC3 dendritic cell keratinocyte IL-17 production",
+      "rationale": "Directly targets 誰誘導誰誰分泌什麼 — the cell x cytokine mechanism, matches Word §1 table"
+    },
+    {
+      "id": "Q4",
+      "strategy": "Methodology: single-cell / lesional",
+      "query": "psoriasis lesional skin single-cell RNA-seq T cell keratinocyte cytokine",
+      "rationale": "High-resolution cell-type-resolved cytokine evidence"
+    },
+    {
+      "id": "Q5",
+      "strategy": "Whitespace axis",
+      "query": "psoriasis CARD14 IL-36 IL36RN keratinocyte innate inflammation",
+      "rationale": "掃白地軸(CARD14/IL-36)— Word §1 未涵蓋,找更優解"
+    }
+  ]
+}

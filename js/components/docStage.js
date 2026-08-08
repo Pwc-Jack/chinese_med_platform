@@ -13,8 +13,9 @@ import { entriesFor, openDocHistoryModal } from './auditUI.js';
 import { battlefieldScatterSvg, networkIframeHtml } from '../mock/moaFigures.js';
 import { advanceBtn } from './hitlStage.js';
 import { renderConsole, streamConsole, traceToggle } from './agentConsole.js';
-import { traceFor } from '../mock/agentTraces.js';
+import { traceFor, hasTrace } from '../mock/agentTraces.js';
 import { renderStepFiles } from './stepFiles.js';
+import { templateFor } from '../mock/docTemplates.js';
 import { openBranchModal } from './branchModal.js';
 import { toast } from './toast.js';
 import { register, rerender, icon, esc, uid, val } from '../dom.js';
@@ -34,6 +35,13 @@ function withStage(pid, idx, fn) {
   update((s) => { const p = s.pipelines.find((x) => x.id === pid); if (p) { fn(p, p.stages[idx]); p.updatedAt = new Date().toISOString(); } });
 }
 function docsOf(p, store) { return (p.docs && p.docs[store]) || null; }
+
+// 有效語料：這個環節的文件是哪套語料產的（乾癬 / 痤瘡 / 與環節同名的預設）。
+// 檔案清單與執行旁白都以它查表，不能用 storeKey —— 乾癬的檔案掛在 STEP_FILES.psoriasis 底下。
+function corpusOf(p, store) {
+  const ds = docsOf(p, store);
+  return (ds && ds.corpus) || store;
+}
 function findDoc(p, store, id) {
   const ds = docsOf(p, store);
   if (!ds) return null;
@@ -83,18 +91,30 @@ function stepBlock(pipeline, store, sd, st, idx, i) {
   const key = `${pipeline.id}:${store}:${sd.id}`;
   if (!seededCollapse.has(key)) { collapseSet.add(key); seededCollapse.add(key); }
   let html = docCard(pipeline, store, sd, false); // 唯讀（不可編輯）
-  // 該步驟實際產出的檔案（JSON / 腳本 / 全文論文…）攤在文件卡之後
-  html += renderStepFiles(store, sd.id);
-  html += traceToggle(stepId(pipeline.id, store, i), st.trace || traceOfStep(store, sd, i));
+  // 該步驟實際產出的檔案（JSON / 腳本 / 全文論文…）攤在文件卡之後。
+  // 傳有效語料而非 storeKey：renderStepFiles 會把它寫進 data-store，展開時再拿去查表，
+  // 只改這裡的引數還不夠的話會變成「清單看得到、點下去查錯表」。
+  const corpus = corpusOf(pipeline, store);
+  html += renderStepFiles(corpus, sd.id);
+  html += traceToggle(stepId(pipeline.id, store, i), st.trace || traceOfStep(corpus, sd, i));
   return `<div class="stack" style="gap:10px">${html}</div>`;
 }
 
 // 步驟從 20 個拆成 29 個之後，手寫的 agentTraces 只蓋得到前 6–7 步。
 // 後面的步驟改用烘焙時依「該步真的產出了什麼」推導出來的 trace，
 // 否則執行動畫會跑一個空黑框。
-function traceOfStep(store, sd, i) {
-  const hand = traceFor(store, 'step', i);
+// 沒有手寫旁白的語料（乾癬 / 痤瘡）一律走 fallbackTrace —— traceFor 查不到 key 時
+// 會回 MoA 的旁白而不是空陣列，不先問 hasTrace 就會播出白芷/七白散的內容。
+function traceOfStep(corpus, sd, i) {
+  const hand = hasTrace(corpus) ? traceFor(corpus, 'step', i) : null;
   return (hand && hand.length) ? hand : (sd.fallbackTrace || []);
+}
+
+// 計畫卡的旁白：同樣要擋 traceFor 的 MoA fallback。沒有就不顯示執行紀錄（traceToggle 對空陣列回 ''）
+function planTraceOf(pipeline, store, stage) {
+  if (stage && stage.planTrace) return stage.planTrace;
+  const corpus = corpusOf(pipeline, store);
+  return hasTrace(corpus) ? traceFor(corpus, 'plan') : [];
 }
 
 // 掃 md 的 level-2 標題 → 目錄子項（id 與 renderMarkdown 的標題流水號一致）
@@ -116,31 +136,61 @@ function outlineChildren(md, anchor) {
   return out;
 }
 
-function toc(entries) {
+// groups：步驟分組（目前只有作用機轉有：白芷 POC / 七白散正式）。
+// 內容區不分區、仍是一條連續的清單，這裡只是把側欄依 group 折成兩段。
+function toc(entries, groups = null, foldPrefix = '') {
   const item = (t) => `<button class="moa-toc__item" data-action="doc-scroll" data-target="${t.a}" data-key="${t.key}">${t.n != null ? `<span class="moa-toc__n">${t.n}</span>` : '<span class="moa-toc__dot"></span>'}<span>${esc(t.l)}</span></button>`;
+
+  // 既有的「一個項目底下掛子項」資料夾（Paper Outline 的七味藥子節）
+  const folder = (t, parent) => {
+    const closed = tocFoldSet.has(t.fold) ? ' collapsed' : '';
+    return `<li class="moa-toc__folder${closed}">
+      <div class="moa-toc__frow">
+        <button class="moa-toc__fold" data-action="toc-fold" data-fkey="${t.fold}" title="收合 / 展開">${icon('chevron')}</button>
+        ${item(parent)}
+      </div>
+      <ul class="moa-toc__children">${t.children.map((c) => `<li>${item(c)}</li>`).join('')}</ul>
+    </li>`;
+  };
+  const row = (t, n) => {
+    const parent = { ...t, n };
+    return (t.children && t.children.length >= 2) ? folder(t, parent) : `<li>${item(parent)}</li>`;
+  };
+
   let k = 0;
-  const lis = entries.map((t) => {
-    k += 1;
-    const parent = { ...t, n: k };
-    if (t.children && t.children.length >= 2) {
-      const closed = tocFoldSet.has(t.fold) ? ' collapsed' : '';
-      return `<li class="moa-toc__folder${closed}">
-        <div class="moa-toc__frow">
-          <button class="moa-toc__fold" data-action="toc-fold" data-fkey="${t.fold}" title="收合 / 展開">${icon('chevron')}</button>
-          ${item(parent)}
+  const out = [];
+  let i = 0;
+  while (i < entries.length) {
+    const g = entries[i].group;
+    const def = g && (groups || []).find((x) => x.key === g);
+    if (!def) { k += 1; out.push(row(entries[i], k)); i += 1; continue; }
+
+    // 同一個 group 的連續項目折成一段
+    const chunk = [];
+    while (i < entries.length && entries[i].group === g) { k += 1; chunk.push(row(entries[i], k)); i += 1; }
+    const fkey = `${foldPrefix}group:${g}`;
+    const closed = tocFoldSet.has(fkey) ? ' collapsed' : '';
+    // 分區標題刻意不是 .moa-toc__item —— updateActiveToc() 是查那個 class 的，
+    // 標題沒有對應的卡片，混進去會有兩個項目搶同一個捲動目標、高亮亂跳。
+    out.push(`<li class="moa-toc__folder moa-toc__group${closed}">
+      <div class="moa-toc__frow">
+        <button class="moa-toc__fold" data-action="toc-fold" data-fkey="${esc(fkey)}" title="收合 / 展開">${icon('chevron')}</button>
+        <div class="moa-toc__ghead">
+          <span class="moa-toc__glabel">${esc(def.label)}</span>
+          ${def.sub ? `<span class="moa-toc__gsub">${esc(def.sub)}</span>` : ''}
         </div>
-        <ul class="moa-toc__children">${t.children.map((c) => `<li>${item(c)}</li>`).join('')}</ul>
-      </li>`;
-    }
-    return `<li>${item(parent)}</li>`;
-  }).join('');
+      </div>
+      <ul class="moa-toc__children">${chunk.join('')}</ul>
+    </li>`);
+  }
+
   return `<nav class="moa-toc">
     <div class="moa-toc__head">${icon('flow')}執行程序</div>
     <div class="moa-toc__tools">
       <button class="btn btn--ghost btn--sm" data-action="stage-collapse-all">全部收合</button>
       <button class="btn btn--ghost btn--sm" data-action="stage-expand-all">全部展開</button>
     </div>
-    <ul class="moa-toc__list">${lis}</ul>
+    <ul class="moa-toc__list">${out.join('')}</ul>
   </nav>`;
 }
 
@@ -196,7 +246,7 @@ export function renderDocStage(pipeline, idx, cfg, opts = {}) {
       <div class="btn-row"><button class="btn btn--primary" data-action="doc-gen-plan" data-pid="${pid}" data-store="${store}" data-idx="${idx}" ${dis}>${icon('bulb')}產生研究計畫</button></div>`;
   }
   if (stage.status === 'plan_review') {
-    return `<div class="stack">${promptNote(stage)}${docCard(pipeline, store, docs.plan)}${traceToggle(planId(pid, store), stage.planTrace || traceFor(store, 'plan'))}
+    return `<div class="stack">${promptNote(stage)}${docCard(pipeline, store, docs.plan)}${traceToggle(planId(pid, store), planTraceOf(pipeline, store, stage))}
       <div class="btn-row">
         <button class="btn btn--success" data-action="doc-confirm" data-pid="${pid}" data-store="${store}" data-idx="${idx}" ${dis}>${icon('check')}確認計畫，開始執行</button>
         <button class="btn" data-action="doc-replan" data-pid="${pid}" data-store="${store}" data-idx="${idx}" ${dis}>${icon('refresh')}重新產生（可改指示）</button>
@@ -209,12 +259,15 @@ export function renderDocStage(pipeline, idx, cfg, opts = {}) {
     ? `<div class="callout callout--info mb-2">${icon('info')}<div>Agent 正依計畫逐步執行，中間無需人工確認；每個步驟跑完會先展開該步產出，再自動接著下一步。</div></div>`
     : '';
   const parts = [promptNote(stage) + docCard(pipeline, store, docs.plan) + planBranchHint + runningNote
-    + traceToggle(planId(pid, store), stage.planTrace || traceFor(store, 'plan'))];
+    + traceToggle(planId(pid, store), planTraceOf(pipeline, store, stage))];
   const entries = [{ a: `doc-${store}-plan`, l: '研究計畫', key: `${pid}:${store}:plan` }];
+  const tplSteps = templateFor(store, docs.corpus)?.steps || [];
   docs.steps.forEach((sd, i) => {
     const st = (stage.steps && stage.steps[i]) || (stage.status === 'done' ? { status: 'done' } : { status: 'pending' });
     parts.push(stepBlock(pipeline, store, sd, st, idx, i));
-    entries.push({ a: `doc-${store}-${sd.id}`, l: sd.title, key: `${pid}:${store}:${sd.id}` });
+    // group 同樣以模板為準（理由同下方 groups）—— clone 的 group 可能是舊的
+    const g = (tplSteps[i] || sd).group;
+    entries.push({ a: `doc-${store}-${sd.id}`, l: sd.title, key: `${pid}:${store}:${sd.id}`, group: g });
   });
   if (stage.status === 'done') {
     parts.push(docCard(pipeline, store, docs.summary));
@@ -245,7 +298,12 @@ export function renderDocStage(pipeline, idx, cfg, opts = {}) {
     }
     if (isCurrent && !opts.hideAdvance) parts.push(advanceBtn(pid, runAllowed));
   }
-  return `<div class="moa-layout">${toc(entries)}<div class="moa-content stack" id="doc-stage-content">${parts.join('')}</div></div>`;
+  // 分組定義一律讀「活的模板」，不讀 pipeline 自己那份 clone。
+  // clone 只有在步數改變時才會被 store.js 換掉，所以改標題（步數沒變）在
+  // 既有的 localStorage 上永遠不會生效 —— 而分組是純呈現用的中繼資料、
+  // 使用者不會編輯它，本來就不該跟著可編輯的內容一起被凍在 clone 裡。
+  const groups = templateFor(store, docs.corpus)?.groups || docs.groups;
+  return `<div class="moa-layout">${toc(entries, groups, `${pid}:${store}:`)}<div class="moa-content stack" id="doc-stage-content">${parts.join('')}</div></div>`;
 }
 
 // ---- 動作 ----

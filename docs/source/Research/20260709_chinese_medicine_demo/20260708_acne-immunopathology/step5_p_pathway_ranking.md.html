@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>step5_p_pathway_ranking.md</title>
+<style>:root{--brand:#d04a02;--bg:#f5f4f2;--surface:#fff;--surface-2:#faf9f8;--border:#e8e6e3;
+  --border-strong:#d1cecb;--neutral-bg:#f0efed;--text:#2d2d2d;--text-2:#545454;--text-3:#8c8c8c;
+  --mono:"SF Mono","JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);line-height:1.6;
+  font-family:"Inter","PingFang TC","Microsoft JhengHei","Noto Sans TC",system-ui,sans-serif}
+header{background:var(--surface);border-bottom:1px solid var(--border);padding:14px 24px;
+  display:flex;align-items:center;gap:16px;flex-wrap:wrap;position:sticky;top:0;z-index:5}
+.tag{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--text-3)}
+h1.fname{margin:2px 0 0;font-size:17px;font-weight:650;word-break:break-all}
+.path{font-size:12px;color:var(--text-3);word-break:break-all;margin-top:3px}
+.spacer{margin-left:auto}
+a.btn,button.btn{display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:7px;
+  background:var(--brand);color:#fff;text-decoration:none;font-size:13px;font-weight:550;
+  white-space:nowrap;border:none;cursor:pointer;font-family:inherit}
+.seg{display:flex;border:1px solid var(--border-strong);border-radius:7px;overflow:hidden}
+.seg button{background:var(--surface);color:var(--text-2);border:none;padding:7px 14px;
+  font-size:13px;font-family:inherit;cursor:pointer}
+.seg button+button{border-left:1px solid var(--border)}
+.seg button.on{background:var(--brand);color:#fff}
+main{padding:28px 24px 64px;max-width:960px;margin:0 auto}
+.note{background:#fdf2e0;border:1px solid #f3d9a8;color:#8a5a00;border-radius:8px;
+  padding:11px 15px;font-size:13px;margin-bottom:18px}
+
+/* 原始碼檢視 */
+pre.raw{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:20px;
+  overflow-x:auto;font-size:12.5px;line-height:1.65;white-space:pre-wrap;word-break:break-word;
+  font-family:var(--mono)}
+
+/* 閱讀檢視（比照 app 的 .md-body） */
+.md-body{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:32px 36px}
+.md-body>:first-child{margin-top:0}
+.md-body h1{font-size:23px;margin:22px 0 10px}
+.md-body h2{font-size:18px;margin:22px 0 8px;padding-bottom:6px;border-bottom:1px solid var(--border)}
+.md-body h3{font-size:15.5px;margin:18px 0 6px}
+.md-body h4,.md-body h5,.md-body h6{font-size:14px;margin:14px 0 4px}
+.md-body p{margin:0 0 11px;color:var(--text-2)}
+.md-body ul,.md-body ol{margin:8px 0 12px;padding-left:24px;color:var(--text-2)}
+.md-body li{margin:4px 0}
+.md-body blockquote{border-left:3px solid var(--border-strong);margin:12px 0;padding:8px 16px;
+  color:var(--text-3);background:var(--surface-2);border-radius:0 8px 8px 0}
+.md-body hr{border:none;border-top:1px solid var(--border);margin:22px 0}
+.md-body a{color:var(--brand);text-decoration:underline}
+.md-body code{font-family:var(--mono);font-size:.88em;background:var(--neutral-bg);
+  padding:1px 5px;border-radius:4px}
+.md-body pre.code-block{background:#0f1729;color:#e6edf7;padding:14px 16px;border-radius:8px;
+  overflow:auto;font-family:var(--mono);font-size:12px;margin:12px 0;line-height:1.6}
+.md-body pre.code-block code{background:none;padding:0;color:inherit}
+.md-body .table-wrap{overflow-x:auto;margin:12px 0}
+.md-body table.tbl{width:100%;border-collapse:collapse;font-size:13px}
+.md-body table.tbl th,.md-body table.tbl td{border:1px solid var(--border);padding:7px 11px;
+  text-align:left;vertical-align:top}
+.md-body table.tbl th{background:var(--surface-2);font-weight:600;white-space:nowrap}
+.md-body table.tbl tr:nth-child(even) td{background:#fcfcfb}
+
+/* 兩種檢視切換 */
+body:not(.raw-mode) #raw{display:none}
+body.raw-mode #read{display:none}
+
+ul.files{list-style:none;padding:0;margin:0;background:var(--surface);
+  border:1px solid var(--border);border-radius:10px;overflow:hidden}
+ul.files li{border-bottom:1px solid var(--border)}
+ul.files li:last-child{border-bottom:none}
+ul.files a{display:flex;gap:12px;padding:11px 18px;text-decoration:none;color:var(--text);font-size:13.5px}
+ul.files a:hover{background:var(--bg)}
+ul.files .sz{margin-left:auto;color:var(--text-3);font-size:12px}</style>
+</head>
+<body>
+<header><div>
+      <div class="tag">來源檔案 · 7.3 KB</div>
+      <h1 class="fname">step5_p_pathway_ranking.md</h1>
+      <div class="path">Research/20260709_chinese_medicine_demo/20260708_acne-immunopathology</div>
+    </div><div class="spacer"></div><div class="seg">
+      <button id="t-read" class="on" type="button">閱讀</button>
+      <button id="t-raw" type="button">原始碼</button>
+    </div><a class="btn" href="step5_p_pathway_ranking.md" download>下載原始檔</a></header>
+<main>
+<div id="read" class="md-body"><hr><p>session_id: "20260708c"<br>track: "<em>p</em> (pathway/landscape 半)"<br>batch: "Batch 5 — 六維 Ranking + 三榜(前半主交付)"<br>date: "2026-07-10"<br>step: "5_p (六維整合 ranking)"<br>sources: "Batch 1-4 整合 (OT genetic/GWAS · OT literature · ChEMBL · STRING · OT safety)"<br>outputs: "data/ranking_final.json, step5_p_knowledge_graph.canvas"</p><hr><h1>Batch 5 — 痤瘡靶點六維 Ranking(landscape 前半主交付)⭐</h1><blockquote><strong>執行日</strong>: 2026-07-10 | 整合 Batch 1–4,可調權重重算<br><strong>權重</strong>(PLAN §5,證據為主幹):D1 0.30 / D2 0.15 / D3 0.20 / D4 0.10 / D5 0.10 / D6 0.15</blockquote><h2>⚠️ 痤瘡的關鍵評分決策 — D1 用 genetic 分項,不用 overall</h2><p>Batch 1–3 三度證實:痤瘡 OT <strong>overall 分反映藥物地圖(荷爾蒙軸),不是致病重要性</strong>。若 D1 用 overall,AR/ESR1/RAR 會霸榜、把真正有遺傳/機制證據的靶點壓下去。<strong>故 D1 = genetic_association 分項 + GWAS 命中加權</strong>,這是本病 ranking 與 AD(可用 overall)最大的方法論差異。</p><p><strong>六維定義</strong>:</p><ul><li><strong>D1 因果</strong> = OT genetic 分項 + (GWAS 命中 +0.2)</li><li><strong>D2 人類證據</strong> = OT literature 分項(human-derived proxy)</li><li><strong>D3 可成藥</strong> = tractability(SM=1.0/AB=0.6/無=0.2)</li><li><strong>D4 中心性</strong> = STRING degree / max</li><li><strong>D5 安全</strong> = 1−min(safety事件/5)(反向)</li><li><strong>D6 競品</strong> = 1−min(藥物數/40)(反向,ChEMBL 代理)</li></ul><hr><h2>榜 A — 綜合分 Top 15(平衡六維)</h2>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>靶點</th><th>軸</th><th>綜合</th><th>D1</th><th>D2</th><th>D3</th><th>D4</th><th>D5</th><th>D6</th></tr></thead><tbody><tr><td><strong>TGFB2</strong></td><td>①TGF-β</td><td><strong>0.677</strong></td><td>0.76</td><td>0.27</td><td>0.60</td><td>0.48</td><td>1.0</td><td>0.95</td></tr><tr><td><strong>FST</strong></td><td>①TGF-β</td><td><strong>0.657</strong></td><td>0.86</td><td>0.13</td><td>0.60</td><td>0.18</td><td>1.0</td><td>0.95</td></tr><tr><td>SEMA4B</td><td>—</td><td>0.596</td><td>0.92</td><td>0.24</td><td>0.20</td><td>0.0</td><td>1.0</td><td>0.95</td></tr><tr><td>WNT10A</td><td>②角化</td><td>0.563</td><td>0.84</td><td>0.19</td><td>0.20</td><td>0.0</td><td>1.0</td><td>0.95</td></tr><tr><td>LAMC2</td><td>基質</td><td>0.549</td><td>0.83</td><td>0.12</td><td>0.20</td><td>0.0</td><td>1.0</td><td>0.95</td></tr><tr><td><strong>TNF</strong></td><td>④發炎</td><td>0.517</td><td>0.0</td><td>0.87</td><td>0.20</td><td>0.96</td><td>1.0</td><td>1.0</td></tr><tr><td>IGF1</td><td>①皮脂</td><td>0.493</td><td>0.0</td><td>0.91</td><td>0.20</td><td>0.74</td><td>1.0</td><td>0.95</td></tr><tr><td><strong>IL1B</strong></td><td>④發炎</td><td>0.486</td><td>0.0</td><td>0.79</td><td>0.20</td><td>0.96</td><td>1.0</td><td>0.88</td></tr><tr><td>CXCL8</td><td>④發炎</td><td>0.484</td><td>0.0</td><td>0.78</td><td>0.20</td><td>0.85</td><td>1.0</td><td>0.95</td></tr><tr><td>MMP1</td><td>基質酶</td><td>0.474</td><td>0.0</td><td>0.31</td><td>1.0</td><td>0.56</td><td>0.4</td><td>0.88</td></tr><tr><td>MMP13</td><td>基質酶</td><td>0.471</td><td>0.0</td><td>0.05</td><td>1.0</td><td>0.56</td><td>0.8</td><td>0.85</td></tr><tr><td><strong>IL17A</strong></td><td>④發炎</td><td>0.456</td><td>0.0</td><td>0.87</td><td>0.20</td><td>0.78</td><td>1.0</td><td>0.72</td></tr><tr><td>RARG</td><td>②角化</td><td>0.439</td><td>0.0</td><td>0.12</td><td>1.0</td><td>0.18</td><td>0.6</td><td>0.95</td></tr><tr><td><strong>NLRP3</strong></td><td>④inflamm</td><td>0.422</td><td>0.0</td><td>0.56</td><td>0.20</td><td>0.52</td><td>1.0</td><td>0.97</td></tr><tr><td>TLR2</td><td>③微生物</td><td>0.421</td><td>0.0</td><td>0.55</td><td>0.20</td><td>0.56</td><td>1.0</td><td>0.95</td></tr></tbody></table></div>
+<blockquote><strong>讀法</strong>:綜合榜頂端是<strong>遺傳白地(TGFB2/FST/SEMA4B/WNT10A)</strong>,免疫軸(TNF/IL1B/IL17A/NLRP3)靠 D2 文獻+D4 中心性排中段。荷爾蒙軸(AR/ESR1)因 D1=0、D5=0 <strong>跌出 top15</strong> —— 這正是「D1 用 genetic」的效果:藥物地圖不再霸榜。</blockquote><hr><h2>榜 B — 驗證度 Top 12(D1×0.5+D2×0.25+D4×0.25,fast-follow / me-better)</h2><p>證據最硬、不管競爭。適合「想要有把握的靶點」:</p>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>靶點</th><th>軸</th><th>驗證分</th><th>硬證據來源</th></tr></thead><tbody><tr><td><strong>TGFB2</strong></td><td>①TGF-β</td><td>0.565</td><td>GWAS p=1e-11 + OT gen 0.557 + STRING</td></tr><tr><td>SEMA4B</td><td>—</td><td>0.523</td><td>GWAS p=6e-15 + OT gen 0.724(最強遺傳)</td></tr><tr><td><strong>FST</strong></td><td>①TGF-β</td><td>0.507</td><td>GWAS p=2e-15(全庫最強)+ OT gen 0.656</td></tr><tr><td>WNT10A</td><td>②角化</td><td>0.467</td><td>GWAS p=2e-12 + Reactome 角化</td></tr><tr><td><strong>TNF</strong></td><td>④發炎</td><td>0.458</td><td>STRING deg26 + 文獻 D2 0.87(機制核心)</td></tr><tr><td>LAMC2</td><td>基質</td><td>0.444</td><td>GWAS p=4e-12</td></tr><tr><td><strong>IL1B</strong></td><td>④發炎</td><td>0.437</td><td>STRING deg26 + 既有機轉表 GT-C7/8</td></tr><tr><td>IGF1</td><td>①皮脂</td><td>0.412</td><td>文獻 D2 0.91(皮脂上游)</td></tr><tr><td><strong>IL17A</strong></td><td>④發炎</td><td>0.412</td><td>STRING deg21 + 既有機轉表 GT-C5</td></tr><tr><td>CXCL8</td><td>④發炎</td><td>0.407</td><td>STRING deg23(招募 T 細胞)</td></tr><tr><td>IL6</td><td>④發炎</td><td>0.342</td><td>STRING deg27(最高 hub)</td></tr><tr><td>ESR1</td><td>①荷爾蒙</td><td>0.304</td><td>僅 D2/D3(D1=0,D5=0)</td></tr></tbody></table></div>
+<blockquote><strong>兩類 fast-follow</strong>:遺傳硬(TGFB2/FST/WNT10A,GWAS 背書)vs 機制硬(TNF/IL1B/IL17A/IL6,STRING+文獻機轉表背書)。前者適合 novel-but-genetic,後者是既有機轉表已建的紅海免疫軸。</blockquote><hr><h2>榜 C — 白地 Top 12(D1×0.4+D6×0.4+D4×0.2,first-mover)</h2><p>有據 + 競爭少。適合「想搶先」:</p>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>靶點</th><th>軸</th><th>白地分</th><th>為何白地</th></tr></thead><tbody><tr><td><strong>TGFB2</strong></td><td>①TGF-β</td><td>0.779</td><td>遺傳強 + 幾乎零藥 + Word 未提亞型</td></tr><tr><td><strong>FST</strong></td><td>①TGF-β</td><td>0.759</td><td>GWAS 最強 + 零痤瘡藥 + TGF-β/皮脂橋接</td></tr><tr><td>SEMA4B</td><td>—</td><td>0.750</td><td>遺傳最強但機制未描述(純 whitespace)</td></tr><tr><td>WNT10A</td><td>②角化</td><td>0.715</td><td>GWAS+Reactome + 零藥</td></tr><tr><td>LAMC2</td><td>基質</td><td>0.712</td><td>GWAS 有據 + 零藥</td></tr><tr><td><strong>RELA (NF-κB)</strong></td><td>④發炎</td><td>0.606</td><td>⭐ GWAS↔免疫唯一橋接 + STRING deg17 + drugs=0</td></tr><tr><td><strong>TNF</strong></td><td>④發炎</td><td>0.593</td><td>網路核心 + drugs=0(痤瘡未用)</td></tr><tr><td><strong>STAT3</strong></td><td>④發炎</td><td>0.585</td><td>Th17 樞紐 deg25 + drugs=0(呼應 TYK2 beyond-scope)</td></tr><tr><td>CXCL8</td><td>④發炎</td><td>0.550</td><td>招募軸 + 近零藥</td></tr><tr><td><strong>IL1B</strong></td><td>④發炎</td><td>0.545</td><td>inflammasome 下游 + 既有 C+1</td></tr><tr><td>IGF1</td><td>①皮脂</td><td>0.528</td><td>皮脂上游 + 近零藥</td></tr><tr><td>TLR4</td><td>③微生物</td><td>0.521</td><td>C.acnes 辨識 + STRING deg19</td></tr></tbody></table></div>
+<blockquote><strong>兩類 first-mover</strong>:遺傳白地(TGFB2/FST/SEMA4B/WNT10A,有 GWAS 但需驗證因果)vs 機制白地(RELA/TNF/STAT3/IL1B,網路核心+零藥,但 D3=0.2 難成藥→需新 modality)。</blockquote><hr><h2>三榜交叉 — 痤瘡靶點的三個戰略象限</h2>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>象限</th><th>靶點</th><th>三榜表現</th><th>戰略</th></tr></thead><tbody><tr><td><strong>遺傳三冠王</strong></td><td><strong>TGFB2, FST</strong></td><td>綜合+驗證+白地皆 top3</td><td>⭐ 最強單一機會:遺傳硬、零藥、可 target validation</td></tr><tr><td><strong>機制白地</strong></td><td>RELA, TNF, STAT3, IL1B, NLRP3</td><td>白地高、驗證中、綜合中</td><td>有機轉表背書+零藥,卡在 D3 modality</td></tr><tr><td><strong>可成藥紅海</strong></td><td>AR, ESR1, RAR, PGR</td><td>三榜皆低/中</td><td>D3 高但 D1=0、D6 低,fast-follow 空間小</td></tr></tbody></table></div>
+<hr><h2>小結</h2><ul><li><strong>landscape 前半收斂到一句話</strong>:痤瘡最佳靶點分兩路 —— <strong>遺傳路(TGFB2/FST,三榜三冠)</strong> 與 <strong>機制路(RELA/TNF/STAT3/NLRP3,免疫軸網路核心但難成藥)</strong>。荷爾蒙軸是可成藥的紅海,非新藥機會。</li><li>知識圖譜見 <a href="step5_p_knowledge_graph.canvas" target="_blank" rel="noreferrer"><code>step5_p_knowledge_graph.canvas</code></a>(四軸著色,疾病→pathway→靶點→藥物)。</li><li>gap 分析(免疫軸 modality gap × 專案外泌體)見 <a href="step5_p_gap_analysis.md" target="_blank" rel="noreferrer"><code>step5_p_gap_analysis.md</code></a>。</li></ul><p><em>可複現:調 <code>data/ranking_final.json</code> 權重重算。D1 用 genetic 是本病 ranking 的關鍵決策,勿改回 overall。</em></p></div>
+<pre id="raw" class="raw">---
+session_id: &quot;20260708c&quot;
+track: &quot;_p_ (pathway/landscape 半)&quot;
+batch: &quot;Batch 5 — 六維 Ranking + 三榜(前半主交付)&quot;
+date: &quot;2026-07-10&quot;
+step: &quot;5_p (六維整合 ranking)&quot;
+sources: &quot;Batch 1-4 整合 (OT genetic/GWAS · OT literature · ChEMBL · STRING · OT safety)&quot;
+outputs: &quot;data/ranking_final.json, step5_p_knowledge_graph.canvas&quot;
+---
+
+# Batch 5 — 痤瘡靶點六維 Ranking(landscape 前半主交付)⭐
+
+&gt; **執行日**: 2026-07-10 | 整合 Batch 1–4,可調權重重算
+&gt; **權重**(PLAN §5,證據為主幹):D1 0.30 / D2 0.15 / D3 0.20 / D4 0.10 / D5 0.10 / D6 0.15
+
+## ⚠️ 痤瘡的關鍵評分決策 — D1 用 genetic 分項,不用 overall
+Batch 1–3 三度證實:痤瘡 OT **overall 分反映藥物地圖(荷爾蒙軸),不是致病重要性**。若 D1 用 overall,AR/ESR1/RAR 會霸榜、把真正有遺傳/機制證據的靶點壓下去。**故 D1 = genetic_association 分項 + GWAS 命中加權**,這是本病 ranking 與 AD(可用 overall)最大的方法論差異。
+
+**六維定義**:
+- **D1 因果** = OT genetic 分項 + (GWAS 命中 +0.2)
+- **D2 人類證據** = OT literature 分項(human-derived proxy)
+- **D3 可成藥** = tractability(SM=1.0/AB=0.6/無=0.2)
+- **D4 中心性** = STRING degree / max
+- **D5 安全** = 1−min(safety事件/5)(反向)
+- **D6 競品** = 1−min(藥物數/40)(反向,ChEMBL 代理)
+
+---
+
+## 榜 A — 綜合分 Top 15(平衡六維)
+
+| 靶點        | 軸        | 綜合        | D1   | D2   | D3   | D4   | D5  | D6   |
+| --------- | -------- | --------- | ---- | ---- | ---- | ---- | --- | ---- |
+| **TGFB2** | ①TGF-β   | **0.677** | 0.76 | 0.27 | 0.60 | 0.48 | 1.0 | 0.95 |
+| **FST**   | ①TGF-β   | **0.657** | 0.86 | 0.13 | 0.60 | 0.18 | 1.0 | 0.95 |
+| SEMA4B    | —        | 0.596     | 0.92 | 0.24 | 0.20 | 0.0  | 1.0 | 0.95 |
+| WNT10A    | ②角化      | 0.563     | 0.84 | 0.19 | 0.20 | 0.0  | 1.0 | 0.95 |
+| LAMC2     | 基質       | 0.549     | 0.83 | 0.12 | 0.20 | 0.0  | 1.0 | 0.95 |
+| **TNF**   | ④發炎      | 0.517     | 0.0  | 0.87 | 0.20 | 0.96 | 1.0 | 1.0  |
+| IGF1      | ①皮脂      | 0.493     | 0.0  | 0.91 | 0.20 | 0.74 | 1.0 | 0.95 |
+| **IL1B**  | ④發炎      | 0.486     | 0.0  | 0.79 | 0.20 | 0.96 | 1.0 | 0.88 |
+| CXCL8     | ④發炎      | 0.484     | 0.0  | 0.78 | 0.20 | 0.85 | 1.0 | 0.95 |
+| MMP1      | 基質酶      | 0.474     | 0.0  | 0.31 | 1.0  | 0.56 | 0.4 | 0.88 |
+| MMP13     | 基質酶      | 0.471     | 0.0  | 0.05 | 1.0  | 0.56 | 0.8 | 0.85 |
+| **IL17A** | ④發炎      | 0.456     | 0.0  | 0.87 | 0.20 | 0.78 | 1.0 | 0.72 |
+| RARG      | ②角化      | 0.439     | 0.0  | 0.12 | 1.0  | 0.18 | 0.6 | 0.95 |
+| **NLRP3** | ④inflamm | 0.422     | 0.0  | 0.56 | 0.20 | 0.52 | 1.0 | 0.97 |
+| TLR2      | ③微生物     | 0.421     | 0.0  | 0.55 | 0.20 | 0.56 | 1.0 | 0.95 |
+
+&gt; **讀法**:綜合榜頂端是**遺傳白地(TGFB2/FST/SEMA4B/WNT10A)**,免疫軸(TNF/IL1B/IL17A/NLRP3)靠 D2 文獻+D4 中心性排中段。荷爾蒙軸(AR/ESR1)因 D1=0、D5=0 **跌出 top15** —— 這正是「D1 用 genetic」的效果:藥物地圖不再霸榜。
+
+---
+
+## 榜 B — 驗證度 Top 12(D1×0.5+D2×0.25+D4×0.25,fast-follow / me-better)
+
+證據最硬、不管競爭。適合「想要有把握的靶點」:
+
+| 靶點        | 軸      | 驗證分   | 硬證據來源                                |
+| --------- | ------ | ----- | ------------------------------------ |
+| **TGFB2** | ①TGF-β | 0.565 | GWAS p=1e-11 + OT gen 0.557 + STRING |
+| SEMA4B    | —      | 0.523 | GWAS p=6e-15 + OT gen 0.724(最強遺傳)    |
+| **FST**   | ①TGF-β | 0.507 | GWAS p=2e-15(全庫最強)+ OT gen 0.656     |
+| WNT10A    | ②角化    | 0.467 | GWAS p=2e-12 + Reactome 角化           |
+| **TNF**   | ④發炎    | 0.458 | STRING deg26 + 文獻 D2 0.87(機制核心)      |
+| LAMC2     | 基質     | 0.444 | GWAS p=4e-12                         |
+| **IL1B**  | ④發炎    | 0.437 | STRING deg26 + 既有機轉表 GT-C7/8         |
+| IGF1      | ①皮脂    | 0.412 | 文獻 D2 0.91(皮脂上游)                     |
+| **IL17A** | ④發炎    | 0.412 | STRING deg21 + 既有機轉表 GT-C5           |
+| CXCL8     | ④發炎    | 0.407 | STRING deg23(招募 T 細胞)                |
+| IL6       | ④發炎    | 0.342 | STRING deg27(最高 hub)                 |
+| ESR1      | ①荷爾蒙   | 0.304 | 僅 D2/D3(D1=0,D5=0)                   |
+
+&gt; **兩類 fast-follow**:遺傳硬(TGFB2/FST/WNT10A,GWAS 背書)vs 機制硬(TNF/IL1B/IL17A/IL6,STRING+文獻機轉表背書)。前者適合 novel-but-genetic,後者是既有機轉表已建的紅海免疫軸。
+
+---
+
+## 榜 C — 白地 Top 12(D1×0.4+D6×0.4+D4×0.2,first-mover)
+
+有據 + 競爭少。適合「想搶先」:
+
+| 靶點               | 軸      | 白地分   | 為何白地                                          |
+| ---------------- | ------ | ----- | --------------------------------------------- |
+| **TGFB2**        | ①TGF-β | 0.779 | 遺傳強 + 幾乎零藥 + Word 未提亞型                        |
+| **FST**          | ①TGF-β | 0.759 | GWAS 最強 + 零痤瘡藥 + TGF-β/皮脂橋接                   |
+| SEMA4B           | —      | 0.750 | 遺傳最強但機制未描述(純 whitespace)                      |
+| WNT10A           | ②角化    | 0.715 | GWAS+Reactome + 零藥                            |
+| LAMC2            | 基質     | 0.712 | GWAS 有據 + 零藥                                  |
+| **RELA (NF-κB)** | ④發炎    | 0.606 | ⭐ GWAS↔免疫唯一橋接 + STRING deg17 + drugs=0        |
+| **TNF**          | ④發炎    | 0.593 | 網路核心 + drugs=0(痤瘡未用)                          |
+| **STAT3**        | ④發炎    | 0.585 | Th17 樞紐 deg25 + drugs=0(呼應 TYK2 beyond-scope) |
+| CXCL8            | ④發炎    | 0.550 | 招募軸 + 近零藥                                     |
+| **IL1B**         | ④發炎    | 0.545 | inflammasome 下游 + 既有 C+1                      |
+| IGF1             | ①皮脂    | 0.528 | 皮脂上游 + 近零藥                                    |
+| TLR4             | ③微生物   | 0.521 | C.acnes 辨識 + STRING deg19                     |
+
+&gt; **兩類 first-mover**:遺傳白地(TGFB2/FST/SEMA4B/WNT10A,有 GWAS 但需驗證因果)vs 機制白地(RELA/TNF/STAT3/IL1B,網路核心+零藥,但 D3=0.2 難成藥→需新 modality)。
+
+---
+
+## 三榜交叉 — 痤瘡靶點的三個戰略象限
+
+| 象限 | 靶點 | 三榜表現 | 戰略 |
+|---|---|---|---|
+| **遺傳三冠王** | **TGFB2, FST** | 綜合+驗證+白地皆 top3 | ⭐ 最強單一機會:遺傳硬、零藥、可 target validation |
+| **機制白地** | RELA, TNF, STAT3, IL1B, NLRP3 | 白地高、驗證中、綜合中 | 有機轉表背書+零藥,卡在 D3 modality |
+| **可成藥紅海** | AR, ESR1, RAR, PGR | 三榜皆低/中 | D3 高但 D1=0、D6 低,fast-follow 空間小 |
+
+---
+
+## 小結
+- **landscape 前半收斂到一句話**:痤瘡最佳靶點分兩路 —— **遺傳路(TGFB2/FST,三榜三冠)** 與 **機制路(RELA/TNF/STAT3/NLRP3,免疫軸網路核心但難成藥)**。荷爾蒙軸是可成藥的紅海,非新藥機會。
+- 知識圖譜見 [`step5_p_knowledge_graph.canvas`](step5_p_knowledge_graph.canvas)(四軸著色,疾病→pathway→靶點→藥物)。
+- gap 分析(免疫軸 modality gap × 專案外泌體)見 [`step5_p_gap_analysis.md`](step5_p_gap_analysis.md)。
+
+*可複現:調 `data/ranking_final.json` 權重重算。D1 用 genetic 是本病 ranking 的關鍵決策,勿改回 overall。*
+</pre></main>
+<script>(function(){
+  var b=document.body, r=document.getElementById('t-raw'), d=document.getElementById('t-read');
+  if(!r||!d) return;
+  function set(raw){ b.classList.toggle('raw-mode',raw); r.classList.toggle('on',raw); d.classList.toggle('on',!raw); }
+  r.onclick=function(){set(true)}; d.onclick=function(){set(false)};
+})();</script>
+</body>
+</html>

@@ -345,6 +345,17 @@ table.tbl { width: 100%; border-collapse: collapse; font-size: var(--fs-md); }
 .hyp-formula { background: var(--surface-2); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 10px 12px; font-size: var(--fs-sm); line-height: 1.7; overflow-x: auto; }
 .tbl.hyp-score th, .tbl.hyp-score td { padding: 8px 12px; }
 .hyp-score__sum td { border-top: 2px solid var(--border-strong); background: var(--surface-2); }
+
+/* 假說總表的原始欄位（左欄標題、右欄內容）—— 分數是從這些欄位換算的，攤開才追得到出處 */
+.tbl.hyp-fields th {
+  width: 190px; white-space: nowrap; vertical-align: top;
+  background: var(--surface-2); font-weight: 600; color: var(--text-2);
+  font-size: var(--fs-sm);
+}
+.tbl.hyp-fields td { vertical-align: top; line-height: 1.6; font-size: var(--fs-sm); }
+@media (max-width: 720px) {
+  .tbl.hyp-fields th { width: auto; white-space: normal; }
+}
 @media (max-width: 720px) { .hyp__tags { flex-basis: 100%; order: 5; } }
 
 /* ---------- 建立研究：三種研究情境選擇卡 ---------- */

@@ -1,0 +1,86 @@
+{
+ "AR": {
+  "chembl_id": null,
+  "info": "target search fail"
+ },
+ "ESR1": {
+  "chembl_id": "CHEMBL206",
+  "info": "24 mech-linked drugs"
+ },
+ "RARA": {
+  "chembl_id": "CHEMBL2055",
+  "info": "2 mech-linked drugs"
+ },
+ "RARG": {
+  "chembl_id": "CHEMBL2003",
+  "info": "2 mech-linked drugs"
+ },
+ "PGR": {
+  "chembl_id": "CHEMBL208",
+  "info": "34 mech-linked drugs"
+ },
+ "NR3C1": {
+  "chembl_id": "CHEMBL2034",
+  "info": "75 mech-linked drugs"
+ },
+ "MMP1": {
+  "chembl_id": "CHEMBL332",
+  "info": "5 mech-linked drugs"
+ },
+ "MMP13": {
+  "chembl_id": "CHEMBL280",
+  "info": "6 mech-linked drugs"
+ },
+ "PPARG": {
+  "chembl_id": "CHEMBL235",
+  "info": "31 mech-linked drugs"
+ },
+ "IL17A": {
+  "chembl_id": "CHEMBL3390822",
+  "info": "11 mech-linked drugs"
+ },
+ "IL1B": {
+  "chembl_id": "CHEMBL1909490",
+  "info": "5 mech-linked drugs"
+ },
+ "TNF": {
+  "chembl_id": "CHEMBL3588728",
+  "info": "0 mech-linked drugs"
+ },
+ "IL6": {
+  "chembl_id": "CHEMBL1795129",
+  "info": "8 mech-linked drugs"
+ },
+ "TLR2": {
+  "chembl_id": "CHEMBL4163",
+  "info": "2 mech-linked drugs"
+ },
+ "NLRP3": {
+  "chembl_id": "CHEMBL1741208",
+  "info": "1 mech-linked drugs"
+ },
+ "STAT3": {
+  "chembl_id": "CHEMBL4026",
+  "info": "0 mech-linked drugs"
+ },
+ "RELA": {
+  "chembl_id": "CHEMBL5533",
+  "info": "0 mech-linked drugs"
+ },
+ "TGFB2": {
+  "chembl_id": "CHEMBL3217393",
+  "info": "2 mech-linked drugs"
+ },
+ "FST": {
+  "chembl_id": null,
+  "info": "no human single-protein target"
+ },
+ "IGF1": {
+  "chembl_id": "CHEMBL3217394",
+  "info": "2 mech-linked drugs"
+ },
+ "CXCL8": {
+  "chembl_id": "CHEMBL2157",
+  "info": "2 mech-linked drugs"
+ }
+}

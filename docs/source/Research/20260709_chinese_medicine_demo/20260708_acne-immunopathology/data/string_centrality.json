@@ -1,0 +1,150 @@
+{
+ "NR3C1": {
+  "degree": 15,
+  "wdeg": 10.21
+ },
+ "IL1A": {
+  "degree": 23,
+  "wdeg": 16.89
+ },
+ "CXCL8": {
+  "degree": 23,
+  "wdeg": 17.0
+ },
+ "TLR4": {
+  "degree": 19,
+  "wdeg": 14.71
+ },
+ "IGF1": {
+  "degree": 20,
+  "wdeg": 13.52
+ },
+ "RARA": {
+  "degree": 6,
+  "wdeg": 4.61
+ },
+ "IL1B": {
+  "degree": 26,
+  "wdeg": 20.84
+ },
+ "IL6": {
+  "degree": 27,
+  "wdeg": 21.0
+ },
+ "PPARG": {
+  "degree": 18,
+  "wdeg": 12.44
+ },
+ "PGR": {
+  "degree": 11,
+  "wdeg": 7.07
+ },
+ "TNF": {
+  "degree": 26,
+  "wdeg": 20.04
+ },
+ "AR": {
+  "degree": 12,
+  "wdeg": 8.25
+ },
+ "RELA": {
+  "degree": 17,
+  "wdeg": 14.78
+ },
+ "ESR1": {
+  "degree": 20,
+  "wdeg": 13.51
+ },
+ "NR3C2": {
+  "degree": 7,
+  "wdeg": 4.12
+ },
+ "STAT3": {
+  "degree": 25,
+  "wdeg": 18.96
+ },
+ "MMP8": {
+  "degree": 10,
+  "wdeg": 6.15
+ },
+ "IL17A": {
+  "degree": 21,
+  "wdeg": 14.23
+ },
+ "MMP7": {
+  "degree": 13,
+  "wdeg": 7.76
+ },
+ "CAMP": {
+  "degree": 13,
+  "wdeg": 8.59
+ },
+ "TIMP3": {
+  "degree": 13,
+  "wdeg": 7.49
+ },
+ "KRT1": {
+  "degree": 7,
+  "wdeg": 5.23
+ },
+ "RARG": {
+  "degree": 5,
+  "wdeg": 3.22
+ },
+ "CSTA": {
+  "degree": 5,
+  "wdeg": 3.44
+ },
+ "IVL": {
+  "degree": 5,
+  "wdeg": 4.4
+ },
+ "DSG1": {
+  "degree": 5,
+  "wdeg": 4.03
+ },
+ "FLG": {
+  "degree": 13,
+  "wdeg": 8.3
+ },
+ "KRT10": {
+  "degree": 4,
+  "wdeg": 3.51
+ },
+ "RARB": {
+  "degree": 5,
+  "wdeg": 3.5
+ },
+ "FST": {
+  "degree": 5,
+  "wdeg": 2.41
+ },
+ "TGFB2": {
+  "degree": 13,
+  "wdeg": 7.65
+ },
+ "TLR2": {
+  "degree": 15,
+  "wdeg": 11.89
+ },
+ "MMP1": {
+  "degree": 15,
+  "wdeg": 10.46
+ },
+ "CASP1": {
+  "degree": 14,
+  "wdeg": 10.59
+ },
+ "NLRP3": {
+  "degree": 14,
+  "wdeg": 10.5
+ },
+ "MMP13": {
+  "degree": 15,
+  "wdeg": 9.33
+ },
+ "OVOL1": {
+  "degree": 1,
+  "wdeg": 0.51
+ }
+}

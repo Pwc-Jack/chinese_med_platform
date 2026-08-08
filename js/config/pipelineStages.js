@@ -80,7 +80,9 @@ const DEF = {
     key: 'pathogenesis',
     title: '致病機轉研究',
     short: '致病機轉',
-    subtitle: 'Agent 從 Batch 0–6 重跑疾病致病機轉：多資料庫靶點骨架、通路分層、六維排序，到 PMID 可追溯機轉表（內容可編輯）',
+    // 不寫死批次編號：同一個環節在不同疾病用的是不同語料，步數也不同
+    //（異位性皮膚炎 Batch 0–6、痤瘡 Batch 1–5、乾癬只有頭尾兩步），寫死就會與畫面矛盾
+    subtitle: 'Agent 重跑疾病致病機轉：多資料庫靶點骨架、通路分層、證據增補與排序，到 PMID 可追溯機轉表（內容可編輯）',
     icon: 'target',
     type: 'docstage',
     storeKey: 'pathogenesis',

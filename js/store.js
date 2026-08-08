@@ -2,7 +2,7 @@
 // 全域狀態 + localStorage 持久化 + 簡易 pub/sub
 // ============================================================
 import { seedState } from './seed.js';
-import { buildDocs, cloneDocSet, DOC_TEMPLATES } from './mock/docTemplates.js';
+import { cloneDocSet, templateFor, DOC_KEYS } from './mock/docTemplates.js';
 import { stageConfig, stagesOfScenario, makeStageInstances, inferScenarioKey } from './config/pipelineStages.js';
 
 // ResearchFlow 通用版：移除外泌體相關（獨立 localStorage KEY）
@@ -10,8 +10,6 @@ import { stageConfig, stagesOfScenario, makeStageInstances, inferScenarioKey } f
 //     v5 的 5 步陣列與任一新情境都對不上位置，故換 KEY 讓舊 state 失效重新 seed。
 const KEY = 'rf_demo_state_v6';
 const subs = new Set();
-
-const DOC_KEYS = ['moa', 'indication', 'compound', 'pathogenesis', 'wetlabProposal', 'rwd', 'clinical'];
 
 function clone(o) { return JSON.parse(JSON.stringify(o)); }
 
@@ -34,12 +32,25 @@ function migrate(s) {
     if (p.indicationName === undefined) p.indicationName = null;
     if (!p.docs) p.docs = {};
     DOC_KEYS.forEach((k) => {
-      // 文件模板在開發期會改步數；步數不符就整份換掉，否則 docstage 會渲染出舊內容。
-      const tpl = DOC_TEMPLATES[k];
       const cur = p.docs[k];
-      const bad = !cur || !Array.isArray(cur.steps)
-        || (tpl && Array.isArray(tpl.steps) && cur.steps.length !== tpl.steps.length);
-      if (bad) p.docs[k] = cloneDocSet(k);
+      // 這份文件用的是哪套語料（乾癬 / 痤瘡 / 預設）—— 唯一真相在文件本身。
+      // 先讀出來，下面「整份換掉」時才會換成同一套語料的新版本，而不是掉回預設。
+      const corpus = (cur && cur.corpus) || null;
+      const tpl = templateFor(k, corpus);
+      // 文件模板在開發期會改步數；步數不符就整份換掉，否則 docstage 會渲染出舊內容。
+      // 只在「模板本身有 steps」時才比 —— wetlabProposal / rwd / clinical 是具名槽
+      //（report / requirements / irb / plan），本來就沒有 steps 陣列；拿 steps 當判準
+      // 會讓它們每次載入都被還原，Wet Lab 提案的產出與編輯就會在重整後消失。
+      const tplSteps = !!(tpl && Array.isArray(tpl.steps));
+      // rev 是模板的內容指紋（烘焙時算的）。原本只比步數，所以「改標題、改內文
+      // 但步數沒變」在既有的 localStorage 上永遠不會生效 —— 分區標籤、Paper Outline
+      // 新增小節都踩過這個坑。比 rev 才是這條規則本來的用意：模板變了就換新的。
+      // 手寫模板（proposalDocs / compoundDocs）沒有 rev，這條自動略過、行為不變。
+      const staleRev = !!(tpl && tpl.rev && cur && cur.rev !== tpl.rev);
+      const bad = !cur
+        || staleRev
+        || (tplSteps && (!Array.isArray(cur.steps) || cur.steps.length !== tpl.steps.length));
+      if (bad) p.docs[k] = cloneDocSet(k, corpus);
     });
 
     // 研究情境：舊資料沒有 scenarioKey，依 stage key 集合反推

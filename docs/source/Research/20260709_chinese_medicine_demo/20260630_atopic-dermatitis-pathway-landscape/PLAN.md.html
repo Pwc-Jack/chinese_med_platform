@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PLAN.md</title>
+<style>:root{--brand:#d04a02;--bg:#f5f4f2;--surface:#fff;--surface-2:#faf9f8;--border:#e8e6e3;
+  --border-strong:#d1cecb;--neutral-bg:#f0efed;--text:#2d2d2d;--text-2:#545454;--text-3:#8c8c8c;
+  --mono:"SF Mono","JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);line-height:1.6;
+  font-family:"Inter","PingFang TC","Microsoft JhengHei","Noto Sans TC",system-ui,sans-serif}
+header{background:var(--surface);border-bottom:1px solid var(--border);padding:14px 24px;
+  display:flex;align-items:center;gap:16px;flex-wrap:wrap;position:sticky;top:0;z-index:5}
+.tag{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--text-3)}
+h1.fname{margin:2px 0 0;font-size:17px;font-weight:650;word-break:break-all}
+.path{font-size:12px;color:var(--text-3);word-break:break-all;margin-top:3px}
+.spacer{margin-left:auto}
+a.btn,button.btn{display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:7px;
+  background:var(--brand);color:#fff;text-decoration:none;font-size:13px;font-weight:550;
+  white-space:nowrap;border:none;cursor:pointer;font-family:inherit}
+.seg{display:flex;border:1px solid var(--border-strong);border-radius:7px;overflow:hidden}
+.seg button{background:var(--surface);color:var(--text-2);border:none;padding:7px 14px;
+  font-size:13px;font-family:inherit;cursor:pointer}
+.seg button+button{border-left:1px solid var(--border)}
+.seg button.on{background:var(--brand);color:#fff}
+main{padding:28px 24px 64px;max-width:960px;margin:0 auto}
+.note{background:#fdf2e0;border:1px solid #f3d9a8;color:#8a5a00;border-radius:8px;
+  padding:11px 15px;font-size:13px;margin-bottom:18px}
+
+/* 原始碼檢視 */
+pre.raw{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:20px;
+  overflow-x:auto;font-size:12.5px;line-height:1.65;white-space:pre-wrap;word-break:break-word;
+  font-family:var(--mono)}
+
+/* 閱讀檢視（比照 app 的 .md-body） */
+.md-body{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:32px 36px}
+.md-body>:first-child{margin-top:0}
+.md-body h1{font-size:23px;margin:22px 0 10px}
+.md-body h2{font-size:18px;margin:22px 0 8px;padding-bottom:6px;border-bottom:1px solid var(--border)}
+.md-body h3{font-size:15.5px;margin:18px 0 6px}
+.md-body h4,.md-body h5,.md-body h6{font-size:14px;margin:14px 0 4px}
+.md-body p{margin:0 0 11px;color:var(--text-2)}
+.md-body ul,.md-body ol{margin:8px 0 12px;padding-left:24px;color:var(--text-2)}
+.md-body li{margin:4px 0}
+.md-body blockquote{border-left:3px solid var(--border-strong);margin:12px 0;padding:8px 16px;
+  color:var(--text-3);background:var(--surface-2);border-radius:0 8px 8px 0}
+.md-body hr{border:none;border-top:1px solid var(--border);margin:22px 0}
+.md-body a{color:var(--brand);text-decoration:underline}
+.md-body code{font-family:var(--mono);font-size:.88em;background:var(--neutral-bg);
+  padding:1px 5px;border-radius:4px}
+.md-body pre.code-block{background:#0f1729;color:#e6edf7;padding:14px 16px;border-radius:8px;
+  overflow:auto;font-family:var(--mono);font-size:12px;margin:12px 0;line-height:1.6}
+.md-body pre.code-block code{background:none;padding:0;color:inherit}
+.md-body .table-wrap{overflow-x:auto;margin:12px 0}
+.md-body table.tbl{width:100%;border-collapse:collapse;font-size:13px}
+.md-body table.tbl th,.md-body table.tbl td{border:1px solid var(--border);padding:7px 11px;
+  text-align:left;vertical-align:top}
+.md-body table.tbl th{background:var(--surface-2);font-weight:600;white-space:nowrap}
+.md-body table.tbl tr:nth-child(even) td{background:#fcfcfb}
+
+/* 兩種檢視切換 */
+body:not(.raw-mode) #raw{display:none}
+body.raw-mode #read{display:none}
+
+ul.files{list-style:none;padding:0;margin:0;background:var(--surface);
+  border:1px solid var(--border);border-radius:10px;overflow:hidden}
+ul.files li{border-bottom:1px solid var(--border)}
+ul.files li:last-child{border-bottom:none}
+ul.files a{display:flex;gap:12px;padding:11px 18px;text-decoration:none;color:var(--text);font-size:13.5px}
+ul.files a:hover{background:var(--bg)}
+ul.files .sz{margin-left:auto;color:var(--text-3);font-size:12px}</style>
+</head>
+<body>
+<header><div>
+      <div class="tag">來源檔案 · 12.2 KB</div>
+      <h1 class="fname">PLAN.md</h1>
+      <div class="path">Research/20260709_chinese_medicine_demo/20260630_atopic-dermatitis-pathway-landscape</div>
+    </div><div class="spacer"></div><div class="seg">
+      <button id="t-read" class="on" type="button">閱讀</button>
+      <button id="t-raw" type="button">原始碼</button>
+    </div><a class="btn" href="PLAN.md" download>下載原始檔</a></header>
+<main>
+<div id="read" class="md-body"><h1>異位性皮膚炎 Pathway Landscape — 執行計畫書</h1><blockquote><strong>Session</strong>: <code>20260630_atopic-dermatitis-pathway-landscape</code><br><strong>建立日</strong>: 2026-06-30<br><strong>狀態</strong>: 📋 計畫書 (待 review,尚未拉資料)<br><strong>目標</strong>: 盡可能完整覆蓋全世界已被收錄的 AD 致病 pathway,以「pathway → 靶點」兩層結構整理,並用 6 維評分對所有靶點做 ranking。<br><strong>定位</strong>: 對應 <a href="../../../README.md.html" target="_blank" rel="noreferrer">README 八步驟</a> 的 <strong>Step 1 — Target Identification &amp; Validation</strong>(README L42–57)。</blockquote><hr><h2>0. 先講清楚做得到什麼、做不到什麼(誠實邊界)</h2>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>你問的</th><th>現實答案</th></tr></thead><tbody><tr><td>「找到全世界<strong>所有</strong> AD pathway」</td><td>⚠️ 字面「窮盡」不可能。但能做到<strong>領域共識認可的完整覆蓋</strong>:KEGG + Reactome + WikiPathways 收錄的全部 AD pathway + Open Targets 列出的全部關聯靶點。這已涵蓋製藥界實際在看的範圍。真正「全新、尚未被任一資料庫收錄」的 pathway 只存在於最新論文,靠 Layer 3 文獻補。</td></tr><tr><td>「除了文獻能搜資料庫嗎」</td><td>✅ 能,而且資料庫是 pathway 研究的<strong>主力</strong>,文獻是輔助。見 Layer 0–3。</td></tr><tr><td>「能搜專利嗎」</td><td>✅ 能。見 Layer 4。專利反映「靶點商業熱度 + 擁擠程度」。</td></tr><tr><td>「能把所有 pathway 做 ranking 嗎」</td><td>✅ 能。用 6 維客觀分數組多維評分表。見 Layer 5。</td></tr></tbody></table></div>
+<p><strong>ranking 不是憑感覺</strong>,每一維都對應一個可程式抓取的客觀來源,scoring 規則在 Layer 5 寫死、可複現。</p><hr><h2>1. 範圍決策(已與使用者確認)</h2><ul><li><strong>Ranking 單位</strong>:✅ <strong>兩層 (pathway → 靶點)</strong> — 先把 pathway 分類,每條 pathway 下再列並排序其中靶點。</li><li><strong>評分維度</strong>:✅ <strong>完整 6 維</strong>(含專利)— 對齊 README L44。</li><li><strong>疾病錨點</strong>:Atopic Dermatitis = <strong>EFO_0000274</strong>(Open Targets / EFO 本體);MeSH = D003876;MONDO = MONDO:0004980。</li></ul><hr><h2>2. 資料來源清單(全部已驗證可用 / 已標註時效風險)</h2>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>#</th><th>來源</th><th>收什麼</th><th>AD 用法</th><th>存取方式</th><th>驗證狀態</th></tr></thead><tbody><tr><td><strong>L0</strong></td><td><strong>Open Targets</strong></td><td>疾病↔靶點↔證據(整合 GWAS/文獻/通路/藥物),<strong>自帶關聯分數</strong></td><td>EFO_0000274 → 全部關聯靶點 + overallScore + 各 datatype 分數</td><td>GraphQL <code>https://api.platform.opentargets.org/api/v4/graphql</code></td><td>✅ 端點確認</td></tr><tr><td><strong>L1a</strong></td><td><strong>KEGG Pathway</strong></td><td>經典訊號/代謝 pathway 圖</td><td><code>find/pathway/atopic dermatitis</code> → hsa pathway IDs;再 <code>get</code> 拿基因清單</td><td>REST <code>https://rest.kegg.jp/</code></td><td>✅ REST 可用</td></tr><tr><td><strong>L1b</strong></td><td><strong>Reactome</strong></td><td>人類分子反應網路(細到反應層)</td><td>AD cytokine signaling 拆到反應</td><td>ContentService REST + AnalysisService</td><td>✅ 公開 API</td></tr><tr><td><strong>L1c</strong></td><td><strong>WikiPathways</strong></td><td>社群策展 pathway(有 AD 專屬條目)</td><td>搜 AD pathway、抓 GPML/基因</td><td>REST API</td><td>✅ 公開 API</td></tr><tr><td><strong>L2</strong></td><td>(由 L1 + L0 交叉)</td><td>pathway 內的基因/靶點</td><td>每條 pathway 的基因 → 對回 L0 證據分數</td><td>本地 join</td><td>—</td></tr><tr><td><strong>L3a</strong></td><td><strong>STRING</strong></td><td>蛋白互作網路</td><td>把靶點連成網路,算 degree / betweenness(通路中心性)</td><td>REST <code>https://string-db.org/api/</code></td><td>✅ 公開 API</td></tr><tr><td><strong>L3b</strong></td><td><strong>GWAS Catalog</strong></td><td>疾病-變異關聯</td><td>AD 的 genome-wide 顯著關聯基因</td><td>REST API</td><td>✅ 公開 API</td></tr><tr><td><strong>L3c</strong></td><td><strong>文獻 (PubMed/Europe PMC)</strong></td><td>最新機轉論文</td><td>補資料庫尚未收錄的新 pathway</td><td>E-utilities / Europe PMC REST</td><td>✅ 公開 API</td></tr><tr><td><strong>L4a</strong></td><td><strong>ChEMBL</strong></td><td>生物活性 + 藥物開發階段</td><td>每靶點的已知藥物 / max_phase(臨床階段)</td><td>REST <code>https://www.ebi.ac.uk/chembl/api/</code></td><td>✅ 公開 API</td></tr><tr><td><strong>L4b</strong></td><td><strong>專利 — The Lens</strong></td><td>全球專利(學術免費)</td><td>每靶點專利數、近年趨勢、主要 assignee</td><td>lens.org API(需免費 token)</td><td>⚠️ 需申請 token</td></tr><tr><td><strong>L4c</strong></td><td><strong>專利 — USPTO Open Data Portal</strong></td><td>美國專利</td><td>同上(美國範圍)</td><td><code>https://data.uspto.gov/</code> ⚠️ <strong>PatentsView legacy hub 已於 2026-06-05 下線</strong>,改用 ODP</td><td>⚠️ 端點遷移中</td></tr><tr><td><strong>L4d</strong></td><td><strong>專利 — Google Patents</strong></td><td>全球專利(human-readable 備援)</td><td>手動/半自動查擁擠度</td><td>WebFetch / scholar.google</td><td>✅ 備援</td></tr></tbody></table></div>
+<blockquote><strong>專利策略</strong>:優先 The Lens(全球 + 有結構化 API);若 token 申請卡住,退到 Google Patents 半自動 + USPTO ODP。專利這層<strong>最可能成為瓶頸</strong>,Layer 5 的 ranking 會設計成「專利維度缺失時仍可出 partial ranking」。</blockquote><hr><h2>3. 六層執行架構</h2><pre class="code-block"><code>Layer 0  疾病錨定      Open Targets EFO_0000274 → 全部關聯靶點 + 證據分數(骨架)
+Layer 1  Pathway 層    KEGG + Reactome + WikiPathways → 所有 AD pathway + 各自基因清單
+Layer 2  靶點層        pathway 基因 ∪ Open Targets 靶點 → 對應證據(兩層結構成形)
+Layer 3  證據增補      STRING(中心性) + GWAS(遺傳) + 文獻(最新機轉)
+Layer 4  競品/專利     ChEMBL(已上市藥+臨床階段) + Lens/USPTO(專利擁擠度)
+Layer 5  Ranking       6 維加權評分 + Obsidian Canvas 知識圖譜</code></pre><p>對應 <code>/research</code> pipeline:<strong>L0–L1 = step2 search 的擴充</strong>(從只搜文獻 → 資料庫+專利+文獻三源)、L5 = step6 SOTA + knowledge_graph.canvas。</p><hr><h2>4. 六維評分維度(對齊 README L44)</h2>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>維度</th><th>README 對應</th><th>資料來源</th><th>scoring 規則(0–1 normalize)</th></tr></thead><tbody><tr><td><strong>D1 因果關聯</strong> Causal relevance</td><td>causal relevance</td><td>Open Targets genetic + GWAS Catalog</td><td>genetic association score;有 GWAS hit 加權</td></tr><tr><td><strong>D2 人類證據</strong> Human relevance</td><td>human relevance</td><td>Open Targets(human genetic / expression / 文獻)</td><td>overallScore 的 human-derived 部分</td></tr><tr><td><strong>D3 可成藥性</strong> Druggability</td><td>druggability</td><td>Open Targets tractability bucket + ChEMBL</td><td>small molecule / antibody tractability bucket</td></tr><tr><td><strong>D4 可檢測性</strong> Assay ability</td><td>assay ability</td><td>ChEMBL assay 數 + STRING(是否有已知 readout)</td><td>已知 bioassay 數量分級</td></tr><tr><td><strong>D5 安全風險</strong> Safety liability</td><td>safety liability</td><td>Open Targets safety + 必要表現組織</td><td>反向計分(風險越高扣越多);黑框警示標記</td></tr><tr><td><strong>D6 競品差異化</strong> Competitive</td><td>競品差異化</td><td>ChEMBL max_phase + 專利擁擠度</td><td>反向:已上市/擁擠 = 紅海扣分,白地加分</td></tr></tbody></table></div>
+<p><strong>綜合分</strong> = 加權和(預設等權,Layer 5 提供可調權重)。輸出兩種 ranking:</p><ul><li><strong>「驗證度排序」</strong>(D1+D2+D3 高 = 最穩,適合 fast-follow)</li><li><strong>「白地排序」</strong>(D1+D2 高 但 D6 低 = 有證據但競爭少,適合 first-mover)</li></ul><hr><h2>5. 預期產出檔案</h2><pre class="code-block"><code>10_Research/20260630_atopic-dermatitis-pathway-landscape/
+├── PLAN.md                          ← 本檔
+├── step0_session_config.json        ← PICO + 來源清單(餵 pipeline)
+├── data/
+│   ├── opentargets_targets.json     ← L0 raw
+│   ├── kegg_pathways.json           ← L1a raw
+│   ├── reactome_pathways.json       ← L1b raw
+│   ├── wikipathways.json            ← L1c raw
+│   ├── string_network.json          ← L3a raw
+│   ├── gwas_catalog.json            ← L3b raw
+│   ├── chembl_drugs.json            ← L4a raw
+│   └── patents_&lt;source&gt;.json        ← L4 raw
+├── scripts/
+│   ├── fetch_opentargets.py         ← 可重跑的拉資料腳本
+│   ├── fetch_pathways.py
+│   ├── fetch_patents.py
+│   └── build_ranking.py             ← 6 維 normalize + 加權
+├── step6_pathway_ranking.md         ← 兩層 ranking 表(主交付物)
+├── step6_knowledge_graph.canvas     ← Obsidian Canvas:pathway→靶點→藥物
+└── step7_gap_analysis.md            ← 白地靶點 / 未開發 pathway</code></pre><hr><h2>6. 工作量與順序(建議分批執行)</h2>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>批次</th><th>內容</th><th>產出</th><th>預估</th></tr></thead><tbody><tr><td><strong>Batch 1</strong></td><td>L0 Open Targets 拉骨架</td><td>全部 AD 靶點 + 證據分數表</td><td>最快,先看到真資料</td></tr><tr><td><strong>Batch 2</strong></td><td>L1 三個 pathway 庫</td><td>所有 AD pathway + 基因清單,兩層結構成形</td><td>中</td></tr><tr><td><strong>Batch 3</strong></td><td>L3 證據增補(STRING+GWAS+文獻)</td><td>補齊 D1/D2/D4</td><td>中</td></tr><tr><td><strong>Batch 4</strong></td><td>L4 ChEMBL + 專利</td><td>補齊 D3/D5/D6(專利可能卡 token)</td><td>慢,有風險</td></tr><tr><td><strong>Batch 5</strong></td><td>L5 ranking + Canvas + gap</td><td>主交付物</td><td>中</td></tr></tbody></table></div>
+<blockquote><strong>建議</strong>:先批准 Batch 1,看到 Open Targets 真實 top-N 靶點表後,再決定要不要全跑。這樣你能用真資料校準範圍,而不是一次 commit 整個工程。</blockquote><hr><h2>7. 風險與緩解</h2>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>風險</th><th>影響</th><th>緩解</th></tr></thead><tbody><tr><td>專利 API token 申請卡住</td><td>D6 競品維度缺失</td><td>ranking 設計成 partial-friendly;退 Google Patents 半自動</td></tr><tr><td>USPTO PatentsView 端點 2026-06 遷移未穩</td><td>美國專利抓不到</td><td>改用 The Lens(全球涵蓋更廣)</td></tr><tr><td>pathway 庫之間基因 ID 不一致(KEGG vs Ensembl vs UniProt)</td><td>兩層 join 出錯</td><td>統一映射到 Ensembl gene ID(Open Targets 原生)</td></tr><tr><td>「全世界所有」過度承諾</td><td>期待落空</td><td>已在 §0 劃界;最新 pathway 靠 L3 文獻補但不保證窮盡</td></tr><tr><td>Open Targets 關聯靶點數百個</td><td>ranking 過長失焦</td><td>設 overallScore 閾值(如 top 50)+ 全表存 JSON 備查</td></tr></tbody></table></div>
+<hr><h2>8. 下一步(等你決定)</h2><ul><li>[ ] <strong>review 本計畫書</strong> — 維度、來源、範圍有沒有要改?</li><li>[ ] 批准後我先跑 <strong>Batch 1 (Open Targets)</strong>,產出真實靶點表給你看</li><li>[ ] 看完真資料再決定是否續跑 Batch 2–5</li></ul><hr><p><em>來源驗證紀錄(2026-06-30):Open Targets GraphQL 端點 <code>api.platform.opentargets.org/api/v4/graphql</code> 確認;KEGG REST <code>rest.kegg.jp</code> 確認;PatentsView legacy hub 已於 2026-06-05 下線,改 USPTO ODP <code>data.uspto.gov</code>。</em></p></div>
+<pre id="raw" class="raw"># 異位性皮膚炎 Pathway Landscape — 執行計畫書
+
+&gt; **Session**: `20260630_atopic-dermatitis-pathway-landscape`
+&gt; **建立日**: 2026-06-30
+&gt; **狀態**: 📋 計畫書 (待 review,尚未拉資料)
+&gt; **目標**: 盡可能完整覆蓋全世界已被收錄的 AD 致病 pathway,以「pathway → 靶點」兩層結構整理,並用 6 維評分對所有靶點做 ranking。
+&gt; **定位**: 對應 [README 八步驟](../../README%202.md) 的 **Step 1 — Target Identification &amp; Validation**(README L42–57)。
+
+---
+
+## 0. 先講清楚做得到什麼、做不到什麼(誠實邊界)
+
+| 你問的 | 現實答案 |
+|---|---|
+| 「找到全世界**所有** AD pathway」 | ⚠️ 字面「窮盡」不可能。但能做到**領域共識認可的完整覆蓋**:KEGG + Reactome + WikiPathways 收錄的全部 AD pathway + Open Targets 列出的全部關聯靶點。這已涵蓋製藥界實際在看的範圍。真正「全新、尚未被任一資料庫收錄」的 pathway 只存在於最新論文,靠 Layer 3 文獻補。 |
+| 「除了文獻能搜資料庫嗎」 | ✅ 能,而且資料庫是 pathway 研究的**主力**,文獻是輔助。見 Layer 0–3。 |
+| 「能搜專利嗎」 | ✅ 能。見 Layer 4。專利反映「靶點商業熱度 + 擁擠程度」。 |
+| 「能把所有 pathway 做 ranking 嗎」 | ✅ 能。用 6 維客觀分數組多維評分表。見 Layer 5。 |
+
+**ranking 不是憑感覺**,每一維都對應一個可程式抓取的客觀來源,scoring 規則在 Layer 5 寫死、可複現。
+
+---
+
+## 1. 範圍決策(已與使用者確認)
+
+- **Ranking 單位**:✅ **兩層 (pathway → 靶點)** — 先把 pathway 分類,每條 pathway 下再列並排序其中靶點。
+- **評分維度**:✅ **完整 6 維**(含專利)— 對齊 README L44。
+- **疾病錨點**:Atopic Dermatitis = **EFO_0000274**(Open Targets / EFO 本體);MeSH = D003876;MONDO = MONDO:0004980。
+
+---
+
+## 2. 資料來源清單(全部已驗證可用 / 已標註時效風險)
+
+| #       | 來源                              | 收什麼                                   | AD 用法                                                            | 存取方式                                                                            | 驗證狀態         |
+| ------- | ------------------------------- | ------------------------------------- | ---------------------------------------------------------------- | ------------------------------------------------------------------------------- | ------------ |
+| **L0**  | **Open Targets**                | 疾病↔靶點↔證據(整合 GWAS/文獻/通路/藥物),**自帶關聯分數** | EFO_0000274 → 全部關聯靶點 + overallScore + 各 datatype 分數              | GraphQL `https://api.platform.opentargets.org/api/v4/graphql`                   | ✅ 端點確認       |
+| **L1a** | **KEGG Pathway**                | 經典訊號/代謝 pathway 圖                     | `find/pathway/atopic dermatitis` → hsa pathway IDs;再 `get` 拿基因清單 | REST `https://rest.kegg.jp/`                                                    | ✅ REST 可用    |
+| **L1b** | **Reactome**                    | 人類分子反應網路(細到反應層)                       | AD cytokine signaling 拆到反應                                       | ContentService REST + AnalysisService                                           | ✅ 公開 API     |
+| **L1c** | **WikiPathways**                | 社群策展 pathway(有 AD 專屬條目)               | 搜 AD pathway、抓 GPML/基因                                           | REST API                                                                        | ✅ 公開 API     |
+| **L2**  | (由 L1 + L0 交叉)                  | pathway 內的基因/靶點                       | 每條 pathway 的基因 → 對回 L0 證據分數                                      | 本地 join                                                                         | —            |
+| **L3a** | **STRING**                      | 蛋白互作網路                                | 把靶點連成網路,算 degree / betweenness(通路中心性)                            | REST `https://string-db.org/api/`                                               | ✅ 公開 API     |
+| **L3b** | **GWAS Catalog**                | 疾病-變異關聯                               | AD 的 genome-wide 顯著關聯基因                                          | REST API                                                                        | ✅ 公開 API     |
+| **L3c** | **文獻 (PubMed/Europe PMC)**      | 最新機轉論文                                | 補資料庫尚未收錄的新 pathway                                               | E-utilities / Europe PMC REST                                                   | ✅ 公開 API     |
+| **L4a** | **ChEMBL**                      | 生物活性 + 藥物開發階段                         | 每靶點的已知藥物 / max_phase(臨床階段)                                       | REST `https://www.ebi.ac.uk/chembl/api/`                                        | ✅ 公開 API     |
+| **L4b** | **專利 — The Lens**               | 全球專利(學術免費)                            | 每靶點專利數、近年趨勢、主要 assignee                                          | lens.org API(需免費 token)                                                         | ⚠️ 需申請 token |
+| **L4c** | **專利 — USPTO Open Data Portal** | 美國專利                                  | 同上(美國範圍)                                                         | `https://data.uspto.gov/` ⚠️ **PatentsView legacy hub 已於 2026-06-05 下線**,改用 ODP | ⚠️ 端點遷移中     |
+| **L4d** | **專利 — Google Patents**         | 全球專利(human-readable 備援)               | 手動/半自動查擁擠度                                                       | WebFetch / scholar.google                                                       | ✅ 備援         |
+
+&gt; **專利策略**:優先 The Lens(全球 + 有結構化 API);若 token 申請卡住,退到 Google Patents 半自動 + USPTO ODP。專利這層**最可能成為瓶頸**,Layer 5 的 ranking 會設計成「專利維度缺失時仍可出 partial ranking」。
+
+---
+
+## 3. 六層執行架構
+
+```
+Layer 0  疾病錨定      Open Targets EFO_0000274 → 全部關聯靶點 + 證據分數(骨架)
+Layer 1  Pathway 層    KEGG + Reactome + WikiPathways → 所有 AD pathway + 各自基因清單
+Layer 2  靶點層        pathway 基因 ∪ Open Targets 靶點 → 對應證據(兩層結構成形)
+Layer 3  證據增補      STRING(中心性) + GWAS(遺傳) + 文獻(最新機轉)
+Layer 4  競品/專利     ChEMBL(已上市藥+臨床階段) + Lens/USPTO(專利擁擠度)
+Layer 5  Ranking       6 維加權評分 + Obsidian Canvas 知識圖譜
+```
+
+對應 `/research` pipeline:**L0–L1 = step2 search 的擴充**(從只搜文獻 → 資料庫+專利+文獻三源)、L5 = step6 SOTA + knowledge_graph.canvas。
+
+---
+
+## 4. 六維評分維度(對齊 README L44)
+
+| 維度                           | README 對應        | 資料來源                                          | scoring 規則(0–1 normalize)                     |
+| ---------------------------- | ---------------- | --------------------------------------------- | --------------------------------------------- |
+| **D1 因果關聯** Causal relevance | causal relevance | Open Targets genetic + GWAS Catalog           | genetic association score;有 GWAS hit 加權       |
+| **D2 人類證據** Human relevance  | human relevance  | Open Targets(human genetic / expression / 文獻) | overallScore 的 human-derived 部分               |
+| **D3 可成藥性** Druggability     | druggability     | Open Targets tractability bucket + ChEMBL     | small molecule / antibody tractability bucket |
+| **D4 可檢測性** Assay ability    | assay ability    | ChEMBL assay 數 + STRING(是否有已知 readout)        | 已知 bioassay 數量分級                              |
+| **D5 安全風險** Safety liability | safety liability | Open Targets safety + 必要表現組織                  | 反向計分(風險越高扣越多);黑框警示標記                          |
+| **D6 競品差異化** Competitive     | 競品差異化            | ChEMBL max_phase + 專利擁擠度                      | 反向:已上市/擁擠 = 紅海扣分,白地加分                         |
+
+**綜合分** = 加權和(預設等權,Layer 5 提供可調權重)。輸出兩種 ranking:
+- **「驗證度排序」**(D1+D2+D3 高 = 最穩,適合 fast-follow)
+- **「白地排序」**(D1+D2 高 但 D6 低 = 有證據但競爭少,適合 first-mover)
+
+---
+
+## 5. 預期產出檔案
+
+```
+10_Research/20260630_atopic-dermatitis-pathway-landscape/
+├── PLAN.md                          ← 本檔
+├── step0_session_config.json        ← PICO + 來源清單(餵 pipeline)
+├── data/
+│   ├── opentargets_targets.json     ← L0 raw
+│   ├── kegg_pathways.json           ← L1a raw
+│   ├── reactome_pathways.json       ← L1b raw
+│   ├── wikipathways.json            ← L1c raw
+│   ├── string_network.json          ← L3a raw
+│   ├── gwas_catalog.json            ← L3b raw
+│   ├── chembl_drugs.json            ← L4a raw
+│   └── patents_&lt;source&gt;.json        ← L4 raw
+├── scripts/
+│   ├── fetch_opentargets.py         ← 可重跑的拉資料腳本
+│   ├── fetch_pathways.py
+│   ├── fetch_patents.py
+│   └── build_ranking.py             ← 6 維 normalize + 加權
+├── step6_pathway_ranking.md         ← 兩層 ranking 表(主交付物)
+├── step6_knowledge_graph.canvas     ← Obsidian Canvas:pathway→靶點→藥物
+└── step7_gap_analysis.md            ← 白地靶點 / 未開發 pathway
+```
+
+---
+
+## 6. 工作量與順序(建議分批執行)
+
+| 批次          | 內容                        | 產出                          | 預估        |
+| ----------- | ------------------------- | --------------------------- | --------- |
+| **Batch 1** | L0 Open Targets 拉骨架       | 全部 AD 靶點 + 證據分數表            | 最快,先看到真資料 |
+| **Batch 2** | L1 三個 pathway 庫           | 所有 AD pathway + 基因清單,兩層結構成形 | 中         |
+| **Batch 3** | L3 證據增補(STRING+GWAS+文獻)   | 補齊 D1/D2/D4                 | 中         |
+| **Batch 4** | L4 ChEMBL + 專利            | 補齊 D3/D5/D6(專利可能卡 token)    | 慢,有風險     |
+| **Batch 5** | L5 ranking + Canvas + gap | 主交付物                        | 中         |
+
+&gt; **建議**:先批准 Batch 1,看到 Open Targets 真實 top-N 靶點表後,再決定要不要全跑。這樣你能用真資料校準範圍,而不是一次 commit 整個工程。
+
+---
+
+## 7. 風險與緩解
+
+| 風險                                               | 影響           | 緩解                                                |
+| ------------------------------------------------ | ------------ | ------------------------------------------------- |
+| 專利 API token 申請卡住                                | D6 競品維度缺失    | ranking 設計成 partial-friendly;退 Google Patents 半自動 |
+| USPTO PatentsView 端點 2026-06 遷移未穩                | 美國專利抓不到      | 改用 The Lens(全球涵蓋更廣)                               |
+| pathway 庫之間基因 ID 不一致(KEGG vs Ensembl vs UniProt) | 兩層 join 出錯   | 統一映射到 Ensembl gene ID(Open Targets 原生)            |
+| 「全世界所有」過度承諾                                      | 期待落空         | 已在 §0 劃界;最新 pathway 靠 L3 文獻補但不保證窮盡                |
+| Open Targets 關聯靶點數百個                             | ranking 過長失焦 | 設 overallScore 閾值(如 top 50)+ 全表存 JSON 備查          |
+
+---
+
+## 8. 下一步(等你決定)
+
+- [ ] **review 本計畫書** — 維度、來源、範圍有沒有要改?
+- [ ] 批准後我先跑 **Batch 1 (Open Targets)**,產出真實靶點表給你看
+- [ ] 看完真資料再決定是否續跑 Batch 2–5
+
+---
+
+*來源驗證紀錄(2026-06-30):Open Targets GraphQL 端點 `api.platform.opentargets.org/api/v4/graphql` 確認;KEGG REST `rest.kegg.jp` 確認;PatentsView legacy hub 已於 2026-06-05 下線,改 USPTO ODP `data.uspto.gov`。*
+</pre></main>
+<script>(function(){
+  var b=document.body, r=document.getElementById('t-raw'), d=document.getElementById('t-read');
+  if(!r||!d) return;
+  function set(raw){ b.classList.toggle('raw-mode',raw); r.classList.toggle('on',raw); d.classList.toggle('on',!raw); }
+  r.onclick=function(){set(true)}; d.onclick=function(){set(false)};
+})();</script>
+</body>
+</html>

@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>step4_p_competitive.md</title>
+<style>:root{--brand:#d04a02;--bg:#f5f4f2;--surface:#fff;--surface-2:#faf9f8;--border:#e8e6e3;
+  --border-strong:#d1cecb;--neutral-bg:#f0efed;--text:#2d2d2d;--text-2:#545454;--text-3:#8c8c8c;
+  --mono:"SF Mono","JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);line-height:1.6;
+  font-family:"Inter","PingFang TC","Microsoft JhengHei","Noto Sans TC",system-ui,sans-serif}
+header{background:var(--surface);border-bottom:1px solid var(--border);padding:14px 24px;
+  display:flex;align-items:center;gap:16px;flex-wrap:wrap;position:sticky;top:0;z-index:5}
+.tag{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--text-3)}
+h1.fname{margin:2px 0 0;font-size:17px;font-weight:650;word-break:break-all}
+.path{font-size:12px;color:var(--text-3);word-break:break-all;margin-top:3px}
+.spacer{margin-left:auto}
+a.btn,button.btn{display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:7px;
+  background:var(--brand);color:#fff;text-decoration:none;font-size:13px;font-weight:550;
+  white-space:nowrap;border:none;cursor:pointer;font-family:inherit}
+.seg{display:flex;border:1px solid var(--border-strong);border-radius:7px;overflow:hidden}
+.seg button{background:var(--surface);color:var(--text-2);border:none;padding:7px 14px;
+  font-size:13px;font-family:inherit;cursor:pointer}
+.seg button+button{border-left:1px solid var(--border)}
+.seg button.on{background:var(--brand);color:#fff}
+main{padding:28px 24px 64px;max-width:960px;margin:0 auto}
+.note{background:#fdf2e0;border:1px solid #f3d9a8;color:#8a5a00;border-radius:8px;
+  padding:11px 15px;font-size:13px;margin-bottom:18px}
+
+/* 原始碼檢視 */
+pre.raw{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:20px;
+  overflow-x:auto;font-size:12.5px;line-height:1.65;white-space:pre-wrap;word-break:break-word;
+  font-family:var(--mono)}
+
+/* 閱讀檢視（比照 app 的 .md-body） */
+.md-body{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:32px 36px}
+.md-body>:first-child{margin-top:0}
+.md-body h1{font-size:23px;margin:22px 0 10px}
+.md-body h2{font-size:18px;margin:22px 0 8px;padding-bottom:6px;border-bottom:1px solid var(--border)}
+.md-body h3{font-size:15.5px;margin:18px 0 6px}
+.md-body h4,.md-body h5,.md-body h6{font-size:14px;margin:14px 0 4px}
+.md-body p{margin:0 0 11px;color:var(--text-2)}
+.md-body ul,.md-body ol{margin:8px 0 12px;padding-left:24px;color:var(--text-2)}
+.md-body li{margin:4px 0}
+.md-body blockquote{border-left:3px solid var(--border-strong);margin:12px 0;padding:8px 16px;
+  color:var(--text-3);background:var(--surface-2);border-radius:0 8px 8px 0}
+.md-body hr{border:none;border-top:1px solid var(--border);margin:22px 0}
+.md-body a{color:var(--brand);text-decoration:underline}
+.md-body code{font-family:var(--mono);font-size:.88em;background:var(--neutral-bg);
+  padding:1px 5px;border-radius:4px}
+.md-body pre.code-block{background:#0f1729;color:#e6edf7;padding:14px 16px;border-radius:8px;
+  overflow:auto;font-family:var(--mono);font-size:12px;margin:12px 0;line-height:1.6}
+.md-body pre.code-block code{background:none;padding:0;color:inherit}
+.md-body .table-wrap{overflow-x:auto;margin:12px 0}
+.md-body table.tbl{width:100%;border-collapse:collapse;font-size:13px}
+.md-body table.tbl th,.md-body table.tbl td{border:1px solid var(--border);padding:7px 11px;
+  text-align:left;vertical-align:top}
+.md-body table.tbl th{background:var(--surface-2);font-weight:600;white-space:nowrap}
+.md-body table.tbl tr:nth-child(even) td{background:#fcfcfb}
+
+/* 兩種檢視切換 */
+body:not(.raw-mode) #raw{display:none}
+body.raw-mode #read{display:none}
+
+ul.files{list-style:none;padding:0;margin:0;background:var(--surface);
+  border:1px solid var(--border);border-radius:10px;overflow:hidden}
+ul.files li{border-bottom:1px solid var(--border)}
+ul.files li:last-child{border-bottom:none}
+ul.files a{display:flex;gap:12px;padding:11px 18px;text-decoration:none;color:var(--text);font-size:13.5px}
+ul.files a:hover{background:var(--bg)}
+ul.files .sz{margin-left:auto;color:var(--text-3);font-size:12px}</style>
+</head>
+<body>
+<header><div>
+      <div class="tag">來源檔案 · 7.7 KB</div>
+      <h1 class="fname">step4_p_competitive.md</h1>
+      <div class="path">Research/20260709_chinese_medicine_demo/20260708_acne-immunopathology</div>
+    </div><div class="spacer"></div><div class="seg">
+      <button id="t-read" class="on" type="button">閱讀</button>
+      <button id="t-raw" type="button">原始碼</button>
+    </div><a class="btn" href="step4_p_competitive.md" download>下載原始檔</a></header>
+<main>
+<div id="read" class="md-body"><hr><p>session_id: "20260708c"<br>track: "<em>p</em> (pathway/landscape 半)"<br>batch: "Batch 4 — 競品/專利 (D3 可成藥 / D5 安全 / D6 競品)"<br>date: "2026-07-10"<br>step: "4_p (ChEMBL max_phase + OT tractability/safety + 專利代理)"<br>sources: "ChEMBL mechanism API + OT tractability/safetyLiabilities + KEGG 官方藥物清單"<br>outputs: "data/ot_competitive.json, data/chembl_targets.json, data/competitive_scores.json"</p><hr><h1>Batch 4 — 競品/專利(痤瘡 landscape 第 4 步)</h1><blockquote><strong>執行日</strong>: 2026-07-10<br><strong>三維</strong>: D3 可成藥性(OT tractability)· D5 安全風險(OT safetyLiabilities,反向)· D6 競品差異化(ChEMBL 藥物數,反向)<br><strong>專利策略</strong>: The Lens 需 token(未申請)→ 依 PLAN §4 退 <strong>ChEMBL 藥物數當擁擠度代理</strong>,partial-friendly。</blockquote><blockquote>⚠️ <strong>誠實邊界</strong>:ChEMBL 藥物數是<strong>全適應症</strong>計數(如 AR 42 個藥多為攝護腺癌/雄性禿,非痤瘡專屬)。作為「痤瘡競品擁擠度」是<strong>保守上界</strong> —— 它反映「這個靶點被藥廠打過的總熱度」,非「痤瘡市場的擁擠度」。真痤瘡競品另見 KEGG 官方痤瘡藥清單(§三)。</blockquote><hr><h2>一、D3 / D5 / D6 三維評分表</h2>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>靶點</th><th>軸</th><th>overall</th><th>成藥</th><th>safety事件</th><th>藥物數</th><th><strong>D3</strong>可成藥</th><th><strong>D5</strong>安全</th><th><strong>D6</strong>競品</th></tr></thead><tbody><tr><td>MMP1</td><td>基質酶</td><td>0.615</td><td>SM/AB</td><td>3</td><td>5</td><td>1.0</td><td>0.4</td><td>0.88</td></tr><tr><td>MMP13</td><td>基質酶</td><td>0.605</td><td>SM/AB</td><td>1</td><td>6</td><td>1.0</td><td>0.8</td><td>0.85</td></tr><tr><td>ESR1</td><td>①荷爾蒙</td><td>0.611</td><td>SM/AB</td><td>39</td><td>24</td><td>1.0</td><td><strong>0</strong></td><td>0.4</td></tr><tr><td>RARA</td><td>①/②角化</td><td>0.608</td><td>SM/AB</td><td>3</td><td>2</td><td>1.0</td><td>0.4</td><td>0.95</td></tr><tr><td>RARG</td><td>①/②角化</td><td>0.610</td><td>SM</td><td>2</td><td>2</td><td>1.0</td><td>0.6</td><td>0.95</td></tr><tr><td>PGR</td><td>①荷爾蒙</td><td>0.597</td><td>SM/AB</td><td>7</td><td>34</td><td>1.0</td><td><strong>0</strong></td><td>0.15</td></tr><tr><td><strong>AR</strong></td><td>①荷爾蒙</td><td>0.590</td><td>SM/AB</td><td>40</td><td>42</td><td>1.0</td><td><strong>0</strong></td><td><strong>0</strong></td></tr><tr><td>NR3C1</td><td>①荷爾蒙</td><td>0.514</td><td>SM</td><td>42</td><td>75</td><td>1.0</td><td><strong>0</strong></td><td><strong>0</strong></td></tr><tr><td>PPARG</td><td>①脂質</td><td>—</td><td>—</td><td>0</td><td>31</td><td>0.2</td><td>1.0</td><td>0.22</td></tr><tr><td><strong>IL17A</strong></td><td>④發炎</td><td>—</td><td>—</td><td>0</td><td>11</td><td>0.2</td><td>1.0</td><td>0.72</td></tr><tr><td><strong>IL1B</strong></td><td>④發炎</td><td>—</td><td>—</td><td>0</td><td>5</td><td>0.2</td><td>1.0</td><td>0.88</td></tr><tr><td><strong>TNF</strong></td><td>④發炎</td><td>—</td><td>—</td><td>0</td><td>0</td><td>0.2</td><td>1.0</td><td><strong>1.0</strong></td></tr><tr><td><strong>IL6</strong></td><td>④發炎</td><td>—</td><td>—</td><td>0</td><td>8</td><td>0.2</td><td>1.0</td><td>0.8</td></tr><tr><td><strong>CXCL8</strong></td><td>④發炎</td><td>—</td><td>—</td><td>0</td><td>2</td><td>0.2</td><td>1.0</td><td>0.95</td></tr><tr><td><strong>TLR2</strong></td><td>③微生物</td><td>—</td><td>—</td><td>0</td><td>2</td><td>0.2</td><td>1.0</td><td>0.95</td></tr><tr><td><strong>NLRP3</strong></td><td>④inflamm</td><td>—</td><td>—</td><td>0</td><td>1</td><td>0.2</td><td>1.0</td><td>0.97</td></tr><tr><td><strong>STAT3</strong></td><td>④發炎</td><td>—</td><td>—</td><td>0</td><td>0</td><td>0.2</td><td>1.0</td><td><strong>1.0</strong></td></tr><tr><td><strong>RELA</strong></td><td>④發炎</td><td>—</td><td>—</td><td>0</td><td>0</td><td>0.2</td><td>1.0</td><td><strong>1.0</strong></td></tr><tr><td>TGFB2</td><td>①/④</td><td>0.347</td><td>AB</td><td>0</td><td>2</td><td>0.6</td><td>1.0</td><td>0.95</td></tr><tr><td>FST</td><td>①TGF-β</td><td>0.402</td><td>AB</td><td>0</td><td>—</td><td>0.6</td><td>1.0</td><td>—</td></tr><tr><td>IGF1</td><td>①皮脂</td><td>—</td><td>AB</td><td>0</td><td>2</td><td>0.2</td><td>1.0</td><td>0.95</td></tr></tbody></table></div>
+<blockquote>評分規則:<strong>D3</strong> SM=1.0/AB=0.6/無=0.2;<strong>D5</strong> = 1−min(safety事件/5, 1)(反向,事件多扣多);<strong>D6</strong> = 1−min(藥物數/40, 1)(反向,藥多=紅海扣分)。</blockquote><hr><h2>二、⭐ 痤瘡的核心張力 — D6 白地 vs D3 不可成藥,恰好反相關</h2><p>把三維放一起,痤瘡的靶點清楚分成兩群,而且<strong>兩群的 D3/D6 完全反相關</strong>:</p>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>群</th><th>靶點</th><th>D3 可成藥</th><th>D6 競品</th><th>診斷</th></tr></thead><tbody><tr><td><strong>A. 荷爾蒙/基質(藥物地圖)</strong></td><td>AR, NR3C1, PGR, ESR1, RAR, MMP</td><td>🟢 高(1.0,SM可成藥)</td><td>🔴 低(紅海,drugs 24–75)</td><td><strong>可成藥但擁擠</strong>;還 D5 差(荷爾蒙全身副作用)</td></tr><tr><td><strong>B. 免疫軸(機制核心)</strong></td><td>IL-17, IL-1β, TNF, STAT3, RELA, NLRP3, TLR2</td><td>🔴 低(0.2,難成藥)</td><td>🟢 高(白地,drugs 0–11)</td><td><strong>白地但難成藥</strong>;D5 佳(局部發炎靶,無 OT safety)</td></tr></tbody></table></div>
+<h3>這張表就是痤瘡新藥的「不可能三角」</h3><ul><li>想要<strong>可成藥 + 有據</strong>?→ 只剩荷爾蒙軸,但那是幾十年紅海(clascoterone 2020 才擠進來)。</li><li>想要<strong>白地 + 機制核心</strong>?→ 免疫軸(STAT3/RELA/TNF 全 0 藥、D6=1.0),但 <strong>D3=0.2 難用傳統小分子/抗體打</strong>。</li><li><strong>痤瘡未被滿足的需求 = 免疫軸的 modality gap</strong> —— 跟 AD 的 FLG 屏障軸「有靶無 modality」是同一類問題,不是「找不到靶」,是「靶不好打」。</li></ul><blockquote>⭐ <strong>與專案差異化資產的接口</strong>:免疫軸(局部發炎、D5 安全佳)特別適合<strong>局部遞送 / 外泌體 / 拓撲修飾</strong> 繞過全身性——這正是既有 AD gap 分析指向的外泌體平台方向。痤瘡的 IL-1β/NLRP3 局部抑制若能用非傳統 modality,就同時吃到 D6 白地 + D5 安全。</blockquote><hr><h2>三、KEGG 官方痤瘡藥 vs 靶點軸(真競品地圖)</h2><p>Batch 2 §5 的 KEGG H01445 官方藥清單(痤瘡專屬,非全適應症),對回四軸:</p>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>軸</th><th>已上市痤瘡藥</th><th>競品狀態</th></tr></thead><tbody><tr><td>②角化(RAR)</td><td>Tretinoin, Adapalene, Tazarotene, Trifarotene, Isotretinoin</td><td>🔴 老紅海(5 代 retinoid)</td></tr><tr><td>③微生物</td><td>Tetracycline, Doxy/Mino/Sarecycline, Clindamycin, Erythromycin, BPO</td><td>🔴 老紅海(抗生素抗藥性問題)</td></tr><tr><td>①荷爾蒙</td><td>Clascoterone(2020), 口服避孕藥</td><td>🟠 半成熟(clascoterone 新)</td></tr><tr><td>④發炎</td><td>Dapsone, Sulfacetamide(老抗發炎)</td><td>🟢 <strong>標靶生物製劑/JAK 幾乎空白</strong></td></tr></tbody></table></div>
+<blockquote><strong>真競品結論</strong>:痤瘡四代療法覆蓋①②③軸,但<strong>④發炎軸只有老式廣譜抗發炎(dapsone),沒有標靶免疫療法</strong> —— 這與 §二 B 群(免疫軸白地)一致。痤瘡的 IL-17/IL-1/JAK-STAT 標靶藥是<strong>真正的臨床白地</strong>(呼應既有 beyond-scope 的 TYK2、2025 生物製劑綜述)。</blockquote><hr><h2>四、D5 安全特別警示</h2>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>靶點</th><th>safety 事件</th><th>警示</th></tr></thead><tbody><tr><td>NR3C1(糖皮質受體)</td><td>42</td><td>全身類固醇副作用(骨質/血糖/免疫抑制)</td></tr><tr><td>AR</td><td>40</td><td>抗雄激素:致畸、性功能、電解質</td></tr><tr><td>ESR1</td><td>39</td><td>雌激素:血栓、乳癌風險</td></tr><tr><td>PGR</td><td>7</td><td>黃體素相關</td></tr><tr><td><strong>isotretinoin(藥物層級)</strong></td><td>—</td><td>⚠️ <strong>強致畸(iPLEDGE 管制)</strong> — 痤瘡最有效口服藥的最大安全負擔;非靶點 safety 而是藥物 safety,landscape 需另記</td></tr></tbody></table></div>
+<blockquote>免疫軸靶點(IL-1β/IL-17/STAT3…)OT safety 事件全 0 → D5=1.0。但這是「痤瘡局部使用」下的評估;若全身抑制(如系統性 JAK)則另有感染風險,ranking 需標「局部 vs 全身」情境。</blockquote><hr><h2>五、更新競品維度後的白地總結(供 Batch 5 三榜)</h2>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>白地層級</th><th>靶點</th><th>D3</th><th>D5</th><th>D6</th><th>附註</th></tr></thead><tbody><tr><td><strong>有據白地(可 fast-follow)</strong></td><td>IL17A, IL1B</td><td>0.2</td><td>1.0</td><td>0.72–0.88</td><td>機制硬(既有機轉表)、半擁擠、需 modality</td></tr><tr><td><strong>機制核心白地</strong></td><td>TNF, STAT3, RELA, NLRP3</td><td>0.2</td><td>1.0</td><td>0.97–1.0</td><td>網路 hub、零藥、但難成藥 → modality gap</td></tr><tr><td><strong>可成藥白地</strong></td><td>RARA, RARG</td><td>1.0</td><td>0.4–0.6</td><td>0.95</td><td>少見:可成藥 + 痤瘡藥少(但②軸已有其他 retinoid)</td></tr><tr><td><strong>遺傳白地</strong></td><td>FST, TGFB2, OVOL1, RELA</td><td>0.6/AB</td><td>1.0</td><td>0.95</td><td>GWAS 有據、幾乎零藥、Word 未提</td></tr></tbody></table></div>
+<hr><h2>六、Batch 4 小結 + 下一步</h2>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>維度</th><th>結果</th></tr></thead><tbody><tr><td>D3 可成藥</td><td>荷爾蒙/基質軸=1.0;免疫軸=0.2(難成藥)</td></tr><tr><td>D5 安全</td><td>荷爾蒙軸差(全身副作用);免疫軸佳(局部);isotretinoin 致畸另記</td></tr><tr><td>D6 競品</td><td>荷爾蒙軸紅海(drugs 24–75);免疫軸白地(0–11);④發炎軸=真臨床白地</td></tr><tr><td>⭐核心張力</td><td><strong>D3 與 D6 反相關 → 痤瘡未滿足需求 = 免疫軸的 modality gap</strong></td></tr><tr><td>專利</td><td>用 ChEMBL 代理(The Lens token 未申請);partial-friendly ✓</td></tr></tbody></table></div>
+<p><strong>下一步(Batch 5 ranking + Canvas + gap,前半主交付)</strong>:</p><ol><li>六維整合(D1 GWAS/OT-genetic · D2 OT-human · D3/D5/D6 本批 · D4 STRING),<strong>D1 用 genetic 分項不用 overall</strong>(Batch 1-2 教訓)。</li><li>三榜:綜合 / 驗證度(fast-follow)/ 白地(first-mover)。</li><li>Obsidian Canvas 知識圖譜(pathway→靶點→藥物,四軸著色)。</li><li>gap 分析:免疫軸 modality gap × 專案外泌體資產。</li></ol><p><em>來源:ChEMBL mechanism API(21 靶點)+ OT tractability/safetyLiabilities(top40)+ KEGG H01445 官方藥清單。全存 data/,competitive_scores.json 可重算。專利維度為 ChEMBL 代理,The Lens 真專利數待 token。</em></p></div>
+<pre id="raw" class="raw">---
+session_id: &quot;20260708c&quot;
+track: &quot;_p_ (pathway/landscape 半)&quot;
+batch: &quot;Batch 4 — 競品/專利 (D3 可成藥 / D5 安全 / D6 競品)&quot;
+date: &quot;2026-07-10&quot;
+step: &quot;4_p (ChEMBL max_phase + OT tractability/safety + 專利代理)&quot;
+sources: &quot;ChEMBL mechanism API + OT tractability/safetyLiabilities + KEGG 官方藥物清單&quot;
+outputs: &quot;data/ot_competitive.json, data/chembl_targets.json, data/competitive_scores.json&quot;
+---
+
+# Batch 4 — 競品/專利(痤瘡 landscape 第 4 步)
+
+&gt; **執行日**: 2026-07-10
+&gt; **三維**: D3 可成藥性(OT tractability)· D5 安全風險(OT safetyLiabilities,反向)· D6 競品差異化(ChEMBL 藥物數,反向)
+&gt; **專利策略**: The Lens 需 token(未申請)→ 依 PLAN §4 退 **ChEMBL 藥物數當擁擠度代理**,partial-friendly。
+
+&gt; ⚠️ **誠實邊界**:ChEMBL 藥物數是**全適應症**計數(如 AR 42 個藥多為攝護腺癌/雄性禿,非痤瘡專屬)。作為「痤瘡競品擁擠度」是**保守上界** —— 它反映「這個靶點被藥廠打過的總熱度」,非「痤瘡市場的擁擠度」。真痤瘡競品另見 KEGG 官方痤瘡藥清單(§三)。
+
+---
+
+## 一、D3 / D5 / D6 三維評分表
+
+| 靶點 | 軸 | overall | 成藥 | safety事件 | 藥物數 | **D3**可成藥 | **D5**安全 | **D6**競品 |
+|---|---|---|---|---|---|---|---|---|
+| MMP1 | 基質酶 | 0.615 | SM/AB | 3 | 5 | 1.0 | 0.4 | 0.88 |
+| MMP13 | 基質酶 | 0.605 | SM/AB | 1 | 6 | 1.0 | 0.8 | 0.85 |
+| ESR1 | ①荷爾蒙 | 0.611 | SM/AB | 39 | 24 | 1.0 | **0** | 0.4 |
+| RARA | ①/②角化 | 0.608 | SM/AB | 3 | 2 | 1.0 | 0.4 | 0.95 |
+| RARG | ①/②角化 | 0.610 | SM | 2 | 2 | 1.0 | 0.6 | 0.95 |
+| PGR | ①荷爾蒙 | 0.597 | SM/AB | 7 | 34 | 1.0 | **0** | 0.15 |
+| **AR** | ①荷爾蒙 | 0.590 | SM/AB | 40 | 42 | 1.0 | **0** | **0** |
+| NR3C1 | ①荷爾蒙 | 0.514 | SM | 42 | 75 | 1.0 | **0** | **0** |
+| PPARG | ①脂質 | — | — | 0 | 31 | 0.2 | 1.0 | 0.22 |
+| **IL17A** | ④發炎 | — | — | 0 | 11 | 0.2 | 1.0 | 0.72 |
+| **IL1B** | ④發炎 | — | — | 0 | 5 | 0.2 | 1.0 | 0.88 |
+| **TNF** | ④發炎 | — | — | 0 | 0 | 0.2 | 1.0 | **1.0** |
+| **IL6** | ④發炎 | — | — | 0 | 8 | 0.2 | 1.0 | 0.8 |
+| **CXCL8** | ④發炎 | — | — | 0 | 2 | 0.2 | 1.0 | 0.95 |
+| **TLR2** | ③微生物 | — | — | 0 | 2 | 0.2 | 1.0 | 0.95 |
+| **NLRP3** | ④inflamm | — | — | 0 | 1 | 0.2 | 1.0 | 0.97 |
+| **STAT3** | ④發炎 | — | — | 0 | 0 | 0.2 | 1.0 | **1.0** |
+| **RELA** | ④發炎 | — | — | 0 | 0 | 0.2 | 1.0 | **1.0** |
+| TGFB2 | ①/④ | 0.347 | AB | 0 | 2 | 0.6 | 1.0 | 0.95 |
+| FST | ①TGF-β | 0.402 | AB | 0 | — | 0.6 | 1.0 | — |
+| IGF1 | ①皮脂 | — | AB | 0 | 2 | 0.2 | 1.0 | 0.95 |
+
+&gt; 評分規則:**D3** SM=1.0/AB=0.6/無=0.2;**D5** = 1−min(safety事件/5, 1)(反向,事件多扣多);**D6** = 1−min(藥物數/40, 1)(反向,藥多=紅海扣分)。
+
+---
+
+## 二、⭐ 痤瘡的核心張力 — D6 白地 vs D3 不可成藥,恰好反相關
+
+把三維放一起,痤瘡的靶點清楚分成兩群,而且**兩群的 D3/D6 完全反相關**:
+
+| 群 | 靶點 | D3 可成藥 | D6 競品 | 診斷 |
+|---|---|---|---|---|
+| **A. 荷爾蒙/基質(藥物地圖)** | AR, NR3C1, PGR, ESR1, RAR, MMP | 🟢 高(1.0,SM可成藥) | 🔴 低(紅海,drugs 24–75) | **可成藥但擁擠**;還 D5 差(荷爾蒙全身副作用) |
+| **B. 免疫軸(機制核心)** | IL-17, IL-1β, TNF, STAT3, RELA, NLRP3, TLR2 | 🔴 低(0.2,難成藥) | 🟢 高(白地,drugs 0–11) | **白地但難成藥**;D5 佳(局部發炎靶,無 OT safety) |
+
+### 這張表就是痤瘡新藥的「不可能三角」
+- 想要**可成藥 + 有據**?→ 只剩荷爾蒙軸,但那是幾十年紅海(clascoterone 2020 才擠進來)。
+- 想要**白地 + 機制核心**?→ 免疫軸(STAT3/RELA/TNF 全 0 藥、D6=1.0),但 **D3=0.2 難用傳統小分子/抗體打**。
+- **痤瘡未被滿足的需求 = 免疫軸的 modality gap** —— 跟 AD 的 FLG 屏障軸「有靶無 modality」是同一類問題,不是「找不到靶」,是「靶不好打」。
+
+&gt; ⭐ **與專案差異化資產的接口**:免疫軸(局部發炎、D5 安全佳)特別適合**局部遞送 / 外泌體 / 拓撲修飾** 繞過全身性——這正是既有 AD gap 分析指向的外泌體平台方向。痤瘡的 IL-1β/NLRP3 局部抑制若能用非傳統 modality,就同時吃到 D6 白地 + D5 安全。
+
+---
+
+## 三、KEGG 官方痤瘡藥 vs 靶點軸(真競品地圖)
+
+Batch 2 §5 的 KEGG H01445 官方藥清單(痤瘡專屬,非全適應症),對回四軸:
+
+| 軸 | 已上市痤瘡藥 | 競品狀態 |
+|---|---|---|
+| ②角化(RAR) | Tretinoin, Adapalene, Tazarotene, Trifarotene, Isotretinoin | 🔴 老紅海(5 代 retinoid) |
+| ③微生物 | Tetracycline, Doxy/Mino/Sarecycline, Clindamycin, Erythromycin, BPO | 🔴 老紅海(抗生素抗藥性問題) |
+| ①荷爾蒙 | Clascoterone(2020), 口服避孕藥 | 🟠 半成熟(clascoterone 新) |
+| ④發炎 | Dapsone, Sulfacetamide(老抗發炎) | 🟢 **標靶生物製劑/JAK 幾乎空白** |
+
+&gt; **真競品結論**:痤瘡四代療法覆蓋①②③軸,但**④發炎軸只有老式廣譜抗發炎(dapsone),沒有標靶免疫療法** —— 這與 §二 B 群(免疫軸白地)一致。痤瘡的 IL-17/IL-1/JAK-STAT 標靶藥是**真正的臨床白地**(呼應既有 beyond-scope 的 TYK2、2025 生物製劑綜述)。
+
+---
+
+## 四、D5 安全特別警示
+
+| 靶點 | safety 事件 | 警示 |
+|---|---|---|
+| NR3C1(糖皮質受體) | 42 | 全身類固醇副作用(骨質/血糖/免疫抑制) |
+| AR | 40 | 抗雄激素:致畸、性功能、電解質 |
+| ESR1 | 39 | 雌激素:血栓、乳癌風險 |
+| PGR | 7 | 黃體素相關 |
+| **isotretinoin(藥物層級)** | — | ⚠️ **強致畸(iPLEDGE 管制)** — 痤瘡最有效口服藥的最大安全負擔;非靶點 safety 而是藥物 safety,landscape 需另記 |
+
+&gt; 免疫軸靶點(IL-1β/IL-17/STAT3…)OT safety 事件全 0 → D5=1.0。但這是「痤瘡局部使用」下的評估;若全身抑制(如系統性 JAK)則另有感染風險,ranking 需標「局部 vs 全身」情境。
+
+---
+
+## 五、更新競品維度後的白地總結(供 Batch 5 三榜)
+
+| 白地層級 | 靶點 | D3 | D5 | D6 | 附註 |
+|---|---|---|---|---|---|
+| **有據白地(可 fast-follow)** | IL17A, IL1B | 0.2 | 1.0 | 0.72–0.88 | 機制硬(既有機轉表)、半擁擠、需 modality |
+| **機制核心白地** | TNF, STAT3, RELA, NLRP3 | 0.2 | 1.0 | 0.97–1.0 | 網路 hub、零藥、但難成藥 → modality gap |
+| **可成藥白地** | RARA, RARG | 1.0 | 0.4–0.6 | 0.95 | 少見:可成藥 + 痤瘡藥少(但②軸已有其他 retinoid) |
+| **遺傳白地** | FST, TGFB2, OVOL1, RELA | 0.6/AB | 1.0 | 0.95 | GWAS 有據、幾乎零藥、Word 未提 |
+
+---
+
+## 六、Batch 4 小結 + 下一步
+
+| 維度 | 結果 |
+|---|---|
+| D3 可成藥 | 荷爾蒙/基質軸=1.0;免疫軸=0.2(難成藥) |
+| D5 安全 | 荷爾蒙軸差(全身副作用);免疫軸佳(局部);isotretinoin 致畸另記 |
+| D6 競品 | 荷爾蒙軸紅海(drugs 24–75);免疫軸白地(0–11);④發炎軸=真臨床白地 |
+| ⭐核心張力 | **D3 與 D6 反相關 → 痤瘡未滿足需求 = 免疫軸的 modality gap** |
+| 專利 | 用 ChEMBL 代理(The Lens token 未申請);partial-friendly ✓ |
+
+**下一步(Batch 5 ranking + Canvas + gap,前半主交付)**:
+1. 六維整合(D1 GWAS/OT-genetic · D2 OT-human · D3/D5/D6 本批 · D4 STRING),**D1 用 genetic 分項不用 overall**(Batch 1-2 教訓)。
+2. 三榜:綜合 / 驗證度(fast-follow)/ 白地(first-mover)。
+3. Obsidian Canvas 知識圖譜(pathway→靶點→藥物,四軸著色)。
+4. gap 分析:免疫軸 modality gap × 專案外泌體資產。
+
+*來源:ChEMBL mechanism API(21 靶點)+ OT tractability/safetyLiabilities(top40)+ KEGG H01445 官方藥清單。全存 data/,competitive_scores.json 可重算。專利維度為 ChEMBL 代理,The Lens 真專利數待 token。*
+</pre></main>
+<script>(function(){
+  var b=document.body, r=document.getElementById('t-raw'), d=document.getElementById('t-read');
+  if(!r||!d) return;
+  function set(raw){ b.classList.toggle('raw-mode',raw); r.classList.toggle('on',raw); d.classList.toggle('on',!raw); }
+  r.onclick=function(){set(true)}; d.onclick=function(){set(false)};
+})();</script>
+</body>
+</html>

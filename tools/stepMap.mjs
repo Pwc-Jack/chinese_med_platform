@@ -41,6 +41,19 @@ export const SESSIONS = {
       md: 'paper_outline.md',
       // manifest 的 final_deliverable 指向這份，屬於總結不屬於任何單一 batch
       files: ['knowledge_system/body/B_draft_AD_pathogenesis_pathway_v2.md'],
+      // 三病共用 vs 疾病特異的 cytokine 對照表。原表在 TASK_A 那份重建報告裡
+      // （母資料夾層級，橫跨 AD / 乾癬 / 痤瘡三個 session，不屬於任何單一 session），
+      // 這裡在建置時把那一節整段抓過來，而不是手抄一份 —— 手抄的複本會跟來源漂掉。
+      // 放在 3.7 之後、Discussion 之前：它是跨疾病的比對「結果」，不是解讀。
+      inserts: [
+        {
+          before: '## 4. Discussion',
+          heading: '### 3.8 三病共用 vs 疾病特異 cytokine（跨疾病比對）',
+          fromKbFile: 'Research/20260709_chinese_medicine_demo/TASK_A_summary_word_section1_reconstruction.md',
+          section: '## 三、三病共用 vs 疾病特異 cytokine',
+          note: '此節取自 `TASK_A_summary_word_section1_reconstruction.md`——由 AD / 乾癬 / 痤瘡三個獨立 session 的結果合併而成，故不列於本 session 的產出檔中。',
+        },
+      ],
     },
     steps: [
       {
@@ -149,8 +162,56 @@ export const SESSIONS = {
     dir: '20260714_chinese_medicine_moa',
     idPrefix: 'step-cmoa',
     docsBase: 'Research/20260709_chinese_medicine_demo/20260714_chinese_medicine_moa',
-    plan: { md: 'PLAN.md', files: [] },
+
+    // 這條研究其實是兩階段的，來源在兩個不同的 session 資料夾。
+    // steps 依時間排序（POC 在前）—— runStep() 是照陣列順序跑的，
+    // 排好順序「兩組都跑」就自動成立，不必動執行邏輯。
+    groupDefs: [
+      {
+        key: 'poc',
+        label: '白芷 POC',
+        sub: '先導驗證',
+        docsBase: 'Research/20260709_chinese_medicine_demo/20260708_baizhi-phellopterin-moa',
+      },
+      { key: 'main', label: '七白散正式', sub: '六味藥展開' },
+    ],
+
+    plan: {
+      group: 'main',
+      md: 'PLAN.md',
+      files: [],
+      // 插在 PLAN.md 第一個標題之後。刻意寫在這裡而不是去改
+      // PharmAI_KB/…/PLAN.md —— 那是另一個 repo 裡的真實研究紀錄，
+      // 事後改它等於竄改。內容全部是那份 PLAN 本來就有的事實
+      // （白芷已是 POC 規格、不重跑、六味藥依同一套規格展開、
+      // 白芷僅在 recall 對照與 STAT 收斂假說中橫向引用），
+      // 只是把「白芷不在本次範疇內」這個否定句改寫成正敘述。
+      prepend: [
+        '## 兩階段執行：先以白芷驗證，再展開其餘六味',
+        '',
+        '本研究分兩個 session 完成，前端的「執行程序」也依此分成兩區：',
+        '',
+        '**第一階段——白芷 POC**：先拿白芷單味藥把完整管線跑過一遍',
+        '（檢索式設計 → 原始文獻池 → 篩選 → 參考文獻匯出 → 全文取得 → Recall 驗證），',
+        '目的是確認「中藥材的 MoA 文獻回顧」這件事到底要怎麼做——檢索式怎麼下、',
+        '篩選判準怎麼訂、全文要取到什麼深度、recall 要拿什麼當對照。',
+        '',
+        '**第二階段——七白散正式**：其餘六味藥（白朮、白芨、白蘞、白茯苓、',
+        '白附子、細辛）依第一階段驗證過的同一套規格展開，與白芷合為七白散。',
+        '',
+        '白芷本身**不重跑**——它已經是完整 pipeline 規格，重跑沒有新資訊；',
+        '它在第二階段的角色是橫向引用：Recall 驗證對照的基準，以及 STAT 家族跨藥材',
+        '收斂假說的起點（該假說由白芷發現，本次要驗證是否擴展到第三味藥）。',
+        '白芷的論文大綱仍收在本階段的 Paper Outline 裡，定位是引用稽核而非重跑。',
+        '',
+        '> POC 階段有一個已知限制：當時 Bash/WebFetch 網路層受限，全文實際只做到**摘要深度**，',
+        '> 不是真全文。這正是第二階段堅持走 PDF fallback 的原因——18 篇全文皆存檔可回查。',
+        '',
+        '---',
+      ].join('\n'),
+    },
     summary: {
+      group: 'main',
       md: null,                                  // 由 buildHerbOutlines() 合成
       // 七味藥各自的大綱＝PLAN 裡說的 batch7_per_herb_outlines
       files: [
@@ -161,11 +222,47 @@ export const SESSIONS = {
       ],
     },
     steps: [
+      // ── 第一階段：白芷 POC（2026-07-08，step0–step6，共 12 個檔）──
       {
+        group: 'poc', key: 'poc-step0', title: 'Step 0：Config / PICO（白芷單味藥）', md: null,
+        note: 'POC 的研究範疇界定：白芷（Angelica dahurica）的 Phellopterin 與 Imperatorin 兩個化合物，主題是異位性皮膚炎與角質細胞的抗發炎機轉。此步驟沒有 md 報告，範疇本身就寫在 config 裡。',
+        files: ['step0_session_config.json'],
+      },
+      {
+        group: 'poc', key: 'poc-step1', title: 'Step 1：檢索式設計', md: 'step1_search_queries.md',
+        files: [],
+      },
+      {
+        group: 'poc', key: 'poc-step2', title: 'Step 2：原始文獻池', md: 'step2_search_summary.md',
+        files: ['step2_raw_papers.json'],
+      },
+      {
+        group: 'poc', key: 'poc-step3', title: 'Step 3：文獻篩選', md: 'step3_screening_results.md',
+        files: ['step3_shortlist.json'],
+      },
+      {
+        group: 'poc', key: 'poc-step4', title: 'Step 4：參考文獻匯出（APA / BibTeX）',
+        md: 'step4_references_apa.md',
+        files: ['step4_citation_keys.md', 'step4_references.bib'],
+      },
+      {
+        group: 'poc', key: 'poc-step5', title: 'Step 5：全文取得（2 篇）', md: null,
+        note: '取高分文獻的全文。POC 當時 Bash/WebFetch 網路層受限，實際只做到摘要深度而非真全文——這正是第二階段改走 PDF fallback 的原因。',
+        dirs: ['step5_full_text'],
+      },
+      {
+        group: 'poc', key: 'poc-step6', title: 'Step 6：Recall 驗證對照',
+        md: 'step6_recall_comparison.md', files: [],
+      },
+
+      // ── 第二階段：七白散正式（2026-07-14）──
+      {
+        group: 'main',
         key: 'batch0', title: 'Batch 0：Config / PICO（六味藥清單）', md: 'batch0_session_config.md',
         files: ['batch0_session_config.json'],
       },
       {
+        group: 'main',
         key: 'batch1', title: 'Batch 1：文獻搜尋（逐藥材 × 化合物）', md: null,
         note: '對六味藥各自的代表化合物跑 PubMed 檢索。此步驟沒有 md 報告，產出是三份依藥材分組的原始檢索結果。',
         files: [
@@ -175,29 +272,35 @@ export const SESSIONS = {
         ],
       },
       {
+        group: 'main',
         key: 'batch2', title: 'Batch 2：原始文獻池彙整', md: null,
         note: '把三份檢索結果合併去重成單一文獻池，作為下一步篩選的輸入。此步驟沒有 md 報告。',
         files: ['batch2_raw_papers.json'],
       },
       {
+        group: 'main',
         key: 'batch3', title: 'Batch 3：文獻篩選', md: 'batch3_screening_results.md',
         files: ['batch3_shortlist.json'],
       },
       {
+        group: 'main',
         key: 'batch4', title: 'Batch 4：參考文獻匯出（APA / BibTeX）', md: 'batch4_references_apa.md',
         files: ['batch4_citation_keys.md', 'batch4_references.bib', 'data/_papers_with_keys.json'],
       },
       {
+        group: 'main',
         key: 'batch5', title: 'Batch 5：全文取得（18 篇）', md: null,
         note: 'PLAN.md 明載「18 篇全文皆存檔於 batch5_full_text/ 可回查」——高分文獻走 PDF fallback 取真全文，避免 WebFetch 摘要化蓋掉 Results 細節。',
         files: ['data/fulltext_priority_list.json'],
         dirs: ['batch5_full_text'],
       },
       {
+        group: 'main',
         key: 'batch6a', title: 'Batch 6-1：SOTA 主題式綜述', md: 'batch6_sota_review.md',
         files: [],
       },
       {
+        group: 'main',
         key: 'batch6b', title: 'Batch 6-2：機轉表 + Layer-2 ChEMBL 交叉核對',
         md: 'batch6_mechanism_map.md',
         files: [
@@ -207,6 +310,7 @@ export const SESSIONS = {
         ],
       },
       {
+        group: 'main',
         key: 'batch6c', title: 'Batch 6-3：Recall 驗證對照', md: 'batch6_recall_comparison.md',
         files: ['data/_safety_papers.json'],
       },

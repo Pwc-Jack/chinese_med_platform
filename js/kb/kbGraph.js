@@ -12,6 +12,7 @@
 // ============================================================
 import { subscribe } from '../store.js';
 import { esc } from '../dom.js';
+import { buildAtlas } from './kbAtlas.js';
 import { createSim, GROUP_MODE, RELATIONAL_MODE } from './kbForce.js';
 import { GROUPS, visibleGroups, cohesionGroups, isExpandable } from './kbGroups.js';
 import { regionPath, ribbonPath, boundsOf } from './kbHull.js';
@@ -31,7 +32,7 @@ const instances = new Map();   // key -> instance
 const uiState = new Map();     // key -> { sel, hover, layers:Set, band, labels, match:Set|null }
 const camState = new Map();    // key -> { k, tx, ty }
 const nudges = new Map();      // key -> Map(id -> {x,y})
-const modeState = new Map();   // key -> 'overview' | 'group'
+const modeState = new Map();   // key -> 'overview' | 'group' | 'relational' | 'atlas'
 const expanded = new Map();    // key -> Set(groupId)
 const focusState = new Map();  // key -> groupId | null
 let dragging = null;           // { inst, mode:'pan'|'node', id?, ox, oy }
@@ -39,8 +40,34 @@ let dragging = null;           // { inst, mode:'pan'|'node', id?, ox, oy }
 // 模式會改變節點集合，所以必須進 sigOf() 才會觸發重建。但它存在這裡而不是
 // host 的 data 屬性上 —— 切換模式不能走 rerender()（違反「控制項不重繪整頁」
 // 的紀律），改狀態後呼叫 schedule()，scan() 就會發現 sig 變了而重建。
+export const MODES = ['overview', 'group', 'relational', 'atlas'];
+
+// 側欄頁籤只列這幾個。總覽與關係兩個 renderer 仍然完整存在 —— 卡片頁那張沒有側欄的
+// ego 圖就是用總覽渲染的 —— 只是不再開放給使用者切換。要放回來就把名字加回這個陣列。
+export const RAIL_MODES = ['group', 'atlas'];
+
 export function modeOf(key) {
   return modeState.get(key) || 'overview';
+}
+
+// 有側欄時的模式。預設值與舊狀態都可能停在已隱藏的模式上，那樣側欄會是一片空白，
+// 而且沒有任何按鈕能切回來 —— 所以在輸出 host 之前就地校正並寫回狀態。
+export function railModeOf(key) {
+  const m = modeOf(key);
+  if (RAIL_MODES.includes(m)) return m;
+  modeState.set(key, RAIL_MODES[0]);
+  return RAIL_MODES[0];
+}
+
+// 圖冊需要側欄（排法 / 篩選 / 詳情全在那）與足夠的高度（上下兩條帶加欄頭就要 238px）。
+// 卡片頁的 ego 圖是 rail:false + 260px，兩個條件都不成立。modeState 是以 key 分隔的
+// module Map，卡片用的是 'card'、兩個知識庫頁用 'global'，正常情況下不會互相污染 ——
+// 但陳舊狀態不該讓一個承載不了的 host 卡在圖冊模式，所以這裡實際去問 DOM。
+export function atlasAllowed(key) {
+  const host = document.querySelector(`[data-kbg][data-kbg-key="${key}"]`);
+  if (!host) return true;                       // host 還沒出現，交給輸出端把關
+  if (!host.querySelector('[data-kbg-rail]')) return false;
+  return host.dataset.kbgFill === '1' || Number(host.dataset.kbgHeight || 0) >= 560;
 }
 
 export function expandedOf(key) {
@@ -545,10 +572,13 @@ function renderDetail(inst) {
   if (!host) return;
   const st = stateOf(inst.key);
   if (!st.detail) {
-    const hint = inst.mode === 'overview'
-      ? '點一下任一節點看內容'
-      : '點一下節點，或側欄裡的線 / 面 / 體';
-    host.innerHTML = `<div class="kbg-detail__empty">${hint}<br><span class="muted">拖曳可以拉扯整張圖</span></div>`;
+    const hint = inst.mode === 'atlas'
+      ? '點一下磚、欄頭，或帶上的線'
+      : inst.mode === 'overview'
+        ? '點一下任一節點看內容'
+        : '點一下節點，或側欄裡的線 / 面 / 體';
+    const tip = inst.mode === 'atlas' ? '拖曳可以拉扯鄰近的磚' : '拖曳可以拉扯整張圖';
+    host.innerHTML = `<div class="kbg-detail__empty">${hint}<br><span class="muted">${tip}</span></div>`;
     return;
   }
   const c = CARD.get(st.detail);
@@ -605,6 +635,12 @@ function startLoop(inst) {
 // ---------- 建立 instance ----------
 function build(host, sig) {
   const key = host.dataset.kbgKey;
+  // 圖冊是另一個 renderer：沒有力學、沒有相機、沒有 SVG 舞台，跟底下這一整段
+  // 完全無關。分流放在這裡而不是 scan() —— scan() 扛的是領養不變式，
+  // 它必須對 renderer 無知，只認 buildX() 回傳的那個介面。
+  // stateOf / renderDetail 是用注入的，不讓 kbAtlas 反向 import 回來 ——
+  // 匯入方向保持單向，四個模式才共用得了同一個詳情面板而不繞成循環。
+  if (modeOf(key) === 'atlas') return buildAtlas(host, sig, { stateOf, renderDetail });
   const scope = host.dataset.kbgScope || 'all';
   const root = host.dataset.kbgRoot || null;
   const depth = Number(host.dataset.kbgDepth || 1);
@@ -670,6 +706,12 @@ function build(host, sig) {
   applyHi(inst);
   renderDetail(inst);
   startLoop(inst);
+
+  // 兩個 renderer 共通的介面。scan() 與 setMatch() 只透過這幾個鉤子跟 instance
+  // 說話，於是加第二種畫法不必在四處 apply* 裡各埋一個「不是我就 return」。
+  inst.adopt = () => { applyCam(inst); applyVis(inst); applyHi(inst); renderDetail(inst); };
+  inst.setMatch = () => applyVis(inst);
+  inst.action = null;   // 力導向的控制項繼續走 graphAction 既有的 switch
 
   // 收斂後自動 fit（只在沒有既存相機時）
   if (!camState.has(key)) {
@@ -837,10 +879,7 @@ function scan() {
         host.insertBefore(inst.stage, rail || null);
         host.querySelector('.kbg__boot')?.remove();
         inst.host = host;
-        applyCam(inst);
-        applyVis(inst);
-        applyHi(inst);
-        renderDetail(inst);
+        inst.adopt();
       }
       return;
     }
@@ -869,14 +908,20 @@ if (typeof window !== 'undefined') {
 export function graphAction(key, action, ds, ev) {
   const inst = instances.get(key);
   const st = stateOf(key);
+  // 'mode' 永遠留在這裡處理 —— 它管的是跨 renderer 的切換，
+  // 連同 modeState / camState / nudges / focusState 與 data-kbg-mode 的同步。
+  // 其餘動作若當前 renderer 自己有處理器就交給它。
+  if (action !== 'mode' && inst?.action) return inst.action(action, ds, ev);
   switch (action) {
-    case 'zoom-in': if (inst) zoomAt(inst, 1.25, ...center(inst)); break;
-    case 'zoom-out': if (inst) zoomAt(inst, 0.8, ...center(inst)); break;
-    case 'fit': if (inst) fit(inst); break;
+    // 相機類的動作對沒有相機的 renderer 沒有意義。CSS 把按鈕藏起來不算防護 ——
+    // 重繪的空檔裡仍可能有陳舊的 DOM 節點把事件送進來。
+    case 'zoom-in': if (inst?.sim) zoomAt(inst, 1.25, ...center(inst)); break;
+    case 'zoom-out': if (inst?.sim) zoomAt(inst, 0.8, ...center(inst)); break;
+    case 'fit': if (inst?.sim) fit(inst); break;
     case 'reset':
       nudges.delete(key);
       camState.delete(key);
-      if (inst) { inst.sim.reset(); startLoop(inst); setTimeout(() => inst.host?.isConnected && fit(inst), 900); }
+      if (inst?.sim) { inst.sim.reset(); startLoop(inst); setTimeout(() => inst.host?.isConnected && fit(inst), 900); }
       break;
     case 'band':
       st.band = !st.band;
@@ -904,7 +949,9 @@ export function graphAction(key, action, ds, ev) {
     // 切模式：改 module-level 狀態後排一次 scan()。sigOf 含模式，
     // scan() 會發現 sig 變了而重建 —— 不需要 rerender() 整頁。
     case 'mode': {
-      const next = ['group', 'relational'].includes(ds.mode) ? ds.mode : 'overview';
+      let next = MODES.includes(ds.mode) ? ds.mode : RAIL_MODES[0];
+      // 承載不了圖冊的 host 只可能是有側欄但太矮的那種，退回看得見的第一個頁籤
+      if (next === 'atlas' && !atlasAllowed(key)) next = RAIL_MODES[0];
       if (modeOf(key) === next) break;
       modeState.set(key, next);
       st.pick = null;         // 圖例點選是關係圖模式專屬的，換模式就清掉
@@ -1033,8 +1080,10 @@ function center(inst) {
 // （移除會改變節點集合、觸發重新佈局，把使用者記住的圖打散）
 export function setMatch(key, ids) {
   stateOf(key).match = ids;
-  const inst = instances.get(key);
-  if (inst) applyVis(inst);
+  // 必須走 renderer 的鉤子。這個函式由 knowledgeBase.js 在每次 render 的最前面
+  // 同步呼叫，而 applyVis 會取 inst.svg —— 圖冊沒有 svg，直接呼叫會在 render()
+  // 裡丟 TypeError 並清空整個 #app。
+  instances.get(key)?.setMatch?.(ids);
 }
 
 export { ALL_LAYERS, DEFAULT_LAYERS };

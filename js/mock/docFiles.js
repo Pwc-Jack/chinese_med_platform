@@ -6,9 +6,39 @@ export const DOC_FILES = {
   "root": "docs/source",
   "files": {
     "README.md": 15397,
+    "Research/20260709_chinese_medicine_demo/20260630_atopic-dermatitis-pathway-landscape/PLAN.md": 12515,
     "Research/20260709_chinese_medicine_demo/20260630_atopic-dermatitis-pathway-landscape/scripts/fetch_moa_direction.py": 4490,
     "Research/20260709_chinese_medicine_demo/20260708_acne-immunopathology/PLAN.md": 19820,
+    "Research/20260709_chinese_medicine_demo/20260708_acne-immunopathology/data/chembl_targets.json": 1615,
+    "Research/20260709_chinese_medicine_demo/20260708_acne-immunopathology/data/competitive_scores.json": 3529,
+    "Research/20260709_chinese_medicine_demo/20260708_acne-immunopathology/data/gwas_acne_mondo.json": 365740,
+    "Research/20260709_chinese_medicine_demo/20260708_acne-immunopathology/data/gwas_acne_trait.json": 365752,
+    "Research/20260709_chinese_medicine_demo/20260708_acne-immunopathology/data/gwas_genes.json": 4648,
+    "Research/20260709_chinese_medicine_demo/20260708_acne-immunopathology/data/kegg_H01445.txt": 2973,
+    "Research/20260709_chinese_medicine_demo/20260708_acne-immunopathology/data/kegg_pathways.json": 15771,
+    "Research/20260709_chinese_medicine_demo/20260708_acne-immunopathology/data/key_abstracts.json": 22128,
+    "Research/20260709_chinese_medicine_demo/20260708_acne-immunopathology/data/opentargets_batch1_raw.json": 76567,
+    "Research/20260709_chinese_medicine_demo/20260708_acne-immunopathology/data/opentargets_top300.json": 45744,
+    "Research/20260709_chinese_medicine_demo/20260708_acne-immunopathology/data/ot_competitive.json": 77132,
+    "Research/20260709_chinese_medicine_demo/20260708_acne-immunopathology/data/pathway_ranking.json": 3701,
+    "Research/20260709_chinese_medicine_demo/20260708_acne-immunopathology/data/ranking_final.json": 5846,
+    "Research/20260709_chinese_medicine_demo/20260708_acne-immunopathology/data/reactome_cornified.json": 336125,
+    "Research/20260709_chinese_medicine_demo/20260708_acne-immunopathology/data/string_centrality.json": 1709,
+    "Research/20260709_chinese_medicine_demo/20260708_acne-immunopathology/data/whitespace_papers.json": 8315,
+    "Research/20260709_chinese_medicine_demo/20260708_acne-immunopathology/data/whitespace_search.json": 798,
+    "Research/20260709_chinese_medicine_demo/20260708_acne-immunopathology/step0_opentargets_landscape.md": 3122,
     "Research/20260709_chinese_medicine_demo/20260708_acne-immunopathology/step0_session_config.json": 3108,
+    "Research/20260709_chinese_medicine_demo/20260708_acne-immunopathology/step0_targets_raw.json": 1914,
+    "Research/20260709_chinese_medicine_demo/20260708_acne-immunopathology/step1_p_opentargets_skeleton.md": 9072,
+    "Research/20260709_chinese_medicine_demo/20260708_acne-immunopathology/step2_p_pathway_layer.md": 8295,
+    "Research/20260709_chinese_medicine_demo/20260708_acne-immunopathology/step2_raw_papers.json": 32955,
+    "Research/20260709_chinese_medicine_demo/20260708_acne-immunopathology/step3_p_evidence.md": 7617,
+    "Research/20260709_chinese_medicine_demo/20260708_acne-immunopathology/step4_p_competitive.md": 7848,
+    "Research/20260709_chinese_medicine_demo/20260708_acne-immunopathology/step5_p_gap_analysis.md": 6500,
+    "Research/20260709_chinese_medicine_demo/20260708_acne-immunopathology/step5_p_knowledge_graph.canvas": 8418,
+    "Research/20260709_chinese_medicine_demo/20260708_acne-immunopathology/step5_p_pathway_ranking.md": 7494,
+    "Research/20260709_chinese_medicine_demo/20260708_acne-immunopathology/step6_mechanism_table_and_recall.md": 5044,
+    "Research/20260709_chinese_medicine_demo/20260708_acne-immunopathology/step6_r_mechanism_map_deep.md": 11442,
     "Research/20260709_chinese_medicine_demo/20260708_baizhi-phellopterin-moa/step0_session_config.json": 3168,
     "Research/20260709_chinese_medicine_demo/20260708_baizhi-phellopterin-moa/step1_search_queries.md": 2965,
     "Research/20260709_chinese_medicine_demo/20260708_baizhi-phellopterin-moa/step2_raw_papers.json": 70263,
@@ -21,6 +51,14 @@ export const DOC_FILES = {
     "Research/20260709_chinese_medicine_demo/20260708_baizhi-phellopterin-moa/step5_full_text/ChenEtAl2022.md": 3394,
     "Research/20260709_chinese_medicine_demo/20260708_baizhi-phellopterin-moa/step5_full_text/LeeEtAl2012.md": 2489,
     "Research/20260709_chinese_medicine_demo/20260708_baizhi-phellopterin-moa/step6_recall_comparison.md": 6993,
+    "Research/20260709_chinese_medicine_demo/20260708_psoriasis-DEEP/step5_full_text/AoEtAl2022_keratinocyte.md": 1520,
+    "Research/20260709_chinese_medicine_demo/20260708_psoriasis-DEEP/step5_full_text/Immunology2024_CurrentConcepts.md": 1930,
+    "Research/20260709_chinese_medicine_demo/20260708_psoriasis-DEEP/step6_deep_recall_vs_shallow.md": 4401,
+    "Research/20260709_chinese_medicine_demo/20260708_psoriasis-immunopathology/step0_opentargets_landscape.md": 2544,
+    "Research/20260709_chinese_medicine_demo/20260708_psoriasis-immunopathology/step0_session_config.json": 2842,
+    "Research/20260709_chinese_medicine_demo/20260708_psoriasis-immunopathology/step0_targets_raw.json": 2332,
+    "Research/20260709_chinese_medicine_demo/20260708_psoriasis-immunopathology/step2_raw_papers.json": 42281,
+    "Research/20260709_chinese_medicine_demo/20260708_psoriasis-immunopathology/step6_mechanism_table_and_recall.md": 4806,
     "Research/20260709_chinese_medicine_demo/20260714_ad-pathogenesis-batch/PLAN.md": 10780,
     "Research/20260709_chinese_medicine_demo/20260714_ad-pathogenesis-batch/PLAN_withReasonsAndReference.md": 22190,
     "Research/20260709_chinese_medicine_demo/20260714_ad-pathogenesis-batch/batch0_config.json": 4782,
@@ -188,11 +226,13 @@ export const DOC_FILES = {
     "Research/20260709_chinese_medicine_demo/TASK_B_remaining4_moa_and_recall.md": 8359
   },
   "dirs": {
+    "Research/20260624_target-validation-efficacy": "index-only",
     "Research/20260709_chinese_medicine_demo": "index-only",
     "Research/20260709_chinese_medicine_demo/20260708_baizhi-phellopterin-moa": "copy"
   },
   "aliases": {
-    "Research/README 2.md": "README.md"
+    "Research/README 2.md": "README.md",
+    "Research/20260709_chinese_medicine_demo/20260709_chinese_medicine_demo/20260630_atopic-dermatitis-pathway-landscape/PLAN.md": "Research/20260709_chinese_medicine_demo/20260630_atopic-dermatitis-pathway-landscape/PLAN.md"
   },
   "missing": [
     {
@@ -201,12 +241,40 @@ export const DOC_FILES = {
       "target": "../../.claude/skills/mechanism-mapper/SKILL.md",
       "rel": "Research/.claude/skills/mechanism-mapper/SKILL.md",
       "reason": "not-on-disk"
+    },
+    {
+      "store": "pathogenesis",
+      "doc": "plan",
+      "target": "../../.claude/skills/mechanism-mapper/references/pathogenesis.md",
+      "rel": "Research/.claude/skills/mechanism-mapper/references/pathogenesis.md",
+      "reason": "not-on-disk"
+    },
+    {
+      "store": "pathogenesis",
+      "doc": "plan",
+      "target": "../../.claude/skills/mechanism-mapper/references/pathogenesis.md",
+      "rel": "Research/.claude/skills/mechanism-mapper/references/pathogenesis.md",
+      "reason": "not-on-disk"
+    },
+    {
+      "store": "pathogenesis",
+      "doc": "plan",
+      "target": "../../.claude/skills/mechanism-mapper/references/pathogenesis.md",
+      "rel": "Research/.claude/skills/mechanism-mapper/references/pathogenesis.md",
+      "reason": "not-on-disk"
+    },
+    {
+      "store": "pathogenesis",
+      "doc": "plan",
+      "target": "../../.claude/skills/mechanism-mapper/SKILL.md",
+      "rel": "Research/.claude/skills/mechanism-mapper/SKILL.md",
+      "reason": "not-on-disk"
     }
   ],
   "stats": {
-    "links": 92,
-    "unique": 45,
-    "files": 181,
-    "bytes": 53384526
+    "links": 101,
+    "unique": 49,
+    "files": 219,
+    "bytes": 54907511
   }
 };

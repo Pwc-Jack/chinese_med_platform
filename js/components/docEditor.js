@@ -27,7 +27,7 @@ export function renderDocView(doc, ctx = {}) {
       <h3 data-action="doc-toggle" data-key="${key}">${esc(doc.title)}</h3>
       <div class="spacer"></div>${histBtn}${editBtn}
     </div>
-    <div class="card__body"><div class="doc md-body">${renderDocMd(doc.md, anchor, store)}</div></div>
+    <div class="card__body"><div class="doc md-body">${renderDocMd(doc.md, anchor, store, doc.base)}</div></div>
   </div>`;
 }
 

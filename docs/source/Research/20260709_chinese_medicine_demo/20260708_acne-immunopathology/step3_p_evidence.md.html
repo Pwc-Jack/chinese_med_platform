@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>step3_p_evidence.md</title>
+<style>:root{--brand:#d04a02;--bg:#f5f4f2;--surface:#fff;--surface-2:#faf9f8;--border:#e8e6e3;
+  --border-strong:#d1cecb;--neutral-bg:#f0efed;--text:#2d2d2d;--text-2:#545454;--text-3:#8c8c8c;
+  --mono:"SF Mono","JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);line-height:1.6;
+  font-family:"Inter","PingFang TC","Microsoft JhengHei","Noto Sans TC",system-ui,sans-serif}
+header{background:var(--surface);border-bottom:1px solid var(--border);padding:14px 24px;
+  display:flex;align-items:center;gap:16px;flex-wrap:wrap;position:sticky;top:0;z-index:5}
+.tag{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--text-3)}
+h1.fname{margin:2px 0 0;font-size:17px;font-weight:650;word-break:break-all}
+.path{font-size:12px;color:var(--text-3);word-break:break-all;margin-top:3px}
+.spacer{margin-left:auto}
+a.btn,button.btn{display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:7px;
+  background:var(--brand);color:#fff;text-decoration:none;font-size:13px;font-weight:550;
+  white-space:nowrap;border:none;cursor:pointer;font-family:inherit}
+.seg{display:flex;border:1px solid var(--border-strong);border-radius:7px;overflow:hidden}
+.seg button{background:var(--surface);color:var(--text-2);border:none;padding:7px 14px;
+  font-size:13px;font-family:inherit;cursor:pointer}
+.seg button+button{border-left:1px solid var(--border)}
+.seg button.on{background:var(--brand);color:#fff}
+main{padding:28px 24px 64px;max-width:960px;margin:0 auto}
+.note{background:#fdf2e0;border:1px solid #f3d9a8;color:#8a5a00;border-radius:8px;
+  padding:11px 15px;font-size:13px;margin-bottom:18px}
+
+/* 原始碼檢視 */
+pre.raw{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:20px;
+  overflow-x:auto;font-size:12.5px;line-height:1.65;white-space:pre-wrap;word-break:break-word;
+  font-family:var(--mono)}
+
+/* 閱讀檢視（比照 app 的 .md-body） */
+.md-body{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:32px 36px}
+.md-body>:first-child{margin-top:0}
+.md-body h1{font-size:23px;margin:22px 0 10px}
+.md-body h2{font-size:18px;margin:22px 0 8px;padding-bottom:6px;border-bottom:1px solid var(--border)}
+.md-body h3{font-size:15.5px;margin:18px 0 6px}
+.md-body h4,.md-body h5,.md-body h6{font-size:14px;margin:14px 0 4px}
+.md-body p{margin:0 0 11px;color:var(--text-2)}
+.md-body ul,.md-body ol{margin:8px 0 12px;padding-left:24px;color:var(--text-2)}
+.md-body li{margin:4px 0}
+.md-body blockquote{border-left:3px solid var(--border-strong);margin:12px 0;padding:8px 16px;
+  color:var(--text-3);background:var(--surface-2);border-radius:0 8px 8px 0}
+.md-body hr{border:none;border-top:1px solid var(--border);margin:22px 0}
+.md-body a{color:var(--brand);text-decoration:underline}
+.md-body code{font-family:var(--mono);font-size:.88em;background:var(--neutral-bg);
+  padding:1px 5px;border-radius:4px}
+.md-body pre.code-block{background:#0f1729;color:#e6edf7;padding:14px 16px;border-radius:8px;
+  overflow:auto;font-family:var(--mono);font-size:12px;margin:12px 0;line-height:1.6}
+.md-body pre.code-block code{background:none;padding:0;color:inherit}
+.md-body .table-wrap{overflow-x:auto;margin:12px 0}
+.md-body table.tbl{width:100%;border-collapse:collapse;font-size:13px}
+.md-body table.tbl th,.md-body table.tbl td{border:1px solid var(--border);padding:7px 11px;
+  text-align:left;vertical-align:top}
+.md-body table.tbl th{background:var(--surface-2);font-weight:600;white-space:nowrap}
+.md-body table.tbl tr:nth-child(even) td{background:#fcfcfb}
+
+/* 兩種檢視切換 */
+body:not(.raw-mode) #raw{display:none}
+body.raw-mode #read{display:none}
+
+ul.files{list-style:none;padding:0;margin:0;background:var(--surface);
+  border:1px solid var(--border);border-radius:10px;overflow:hidden}
+ul.files li{border-bottom:1px solid var(--border)}
+ul.files li:last-child{border-bottom:none}
+ul.files a{display:flex;gap:12px;padding:11px 18px;text-decoration:none;color:var(--text);font-size:13.5px}
+ul.files a:hover{background:var(--bg)}
+ul.files .sz{margin-left:auto;color:var(--text-3);font-size:12px}</style>
+</head>
+<body>
+<header><div>
+      <div class="tag">來源檔案 · 7.4 KB</div>
+      <h1 class="fname">step3_p_evidence.md</h1>
+      <div class="path">Research/20260709_chinese_medicine_demo/20260708_acne-immunopathology</div>
+    </div><div class="spacer"></div><div class="seg">
+      <button id="t-read" class="on" type="button">閱讀</button>
+      <button id="t-raw" type="button">原始碼</button>
+    </div><a class="btn" href="step3_p_evidence.md" download>下載原始檔</a></header>
+<main>
+<div id="read" class="md-body"><hr><p>session_id: "20260708c"<br>track: "<em>p</em> (pathway/landscape 半)"<br>batch: "Batch 3 — 證據增補 (Reactome + STRING + GWAS)"<br>date: "2026-07-10"<br>step: "3_p (角化軸補齊 + 網路中心性 + 遺傳證據)"<br>sources: "Reactome R-HSA-6809371 + STRING network API + GWAS Catalog MONDO_0011438"<br>outputs: "data/reactome_cornified.json, data/string_centrality.json, data/gwas_genes.json"</p><hr><h1>Batch 3 — 證據增補(痤瘡 landscape 第 3 步)</h1><blockquote><strong>執行日</strong>: 2026-07-10<br><strong>三來源</strong>: Reactome(補②角化軸盲點)+ STRING(網路中心性→D4+hub)+ GWAS Catalog(遺傳→D1)<br><strong>一句總結</strong>: 三個獨立來源(OT genetic / GWAS / STRING)<strong>收斂到同一結論</strong> —— 痤瘡的證據結構是「遺傳指向 TGF-β/角化,網路中心性指向免疫 cytokine,兩者被荷爾蒙藥物地圖掩蓋」。</blockquote><hr><h2>一、Reactome 補齊 ②角化軸(填 KEGG 盲點)</h2><p>Batch 2 標記 KEGG 對角化涵蓋不足。Reactome <strong>Formation of the cornified envelope (R-HSA-6809371)</strong> 拉到 <strong>129 個基因</strong>,補上痤瘡「altered keratinization」軸(KEGG 官方四因子之一):</p>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>類別</th><th>代表基因</th><th>痤瘡意義</th></tr></thead><tbody><tr><td><strong>屏障結構蛋白</strong></td><td>FLG, IVL, LOR, TGM1/3, SPRR 家族</td><td>毛囊漏斗部角化;FLG 屏障</td></tr><tr><td><strong>角蛋白</strong></td><td>KRT1/10/14/16/17… (全套)</td><td>角質細胞分化;KRT17 與痤瘡毛囊過度角化相關</td></tr><tr><td><strong>橋粒/黏附</strong></td><td>DSG1/3, DSC1/3, JUP, DSP, CDSN</td><td>角質細胞黏附 → 微粉刺形成</td></tr><tr><td><strong>蛋白酶</strong></td><td>KLK5/8/12/13/14, CASP14, CAPN1</td><td>角質脫屑調控</td></tr><tr><td><strong>與 GWAS 交集</strong> ⭐</td><td><strong>OVOL1, CSTA, WNT10A</strong></td><td>角化調控子,<strong>同時是 acne GWAS 命中</strong>(見 §三)</td></tr></tbody></table></div>
+<blockquote><strong>關鍵交集</strong>:OVOL1(角化轉錄調控)+ WNT10A(毛囊發育)+ CSTA(cystatin A)<strong>同時出現在 Reactome 角化軸與 GWAS acne 命中</strong> → 這是「遺傳有據 + 機制明確」的②角化軸真實靶點,補上了 Open Targets 榜上看不清的角化維度。</blockquote><hr><h2>二、STRING 網路中心性 ⭐(D4 維度 + 揭露真 hub)</h2><p>40 個節點(OT top + 四軸免疫靶 + GWAS top + 角化代表)建 PPI 網路,<strong>253 條邊</strong>。按 degree 排:</p>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>排名</th><th>靶點</th><th>degree</th><th>加權</th><th>軸</th><th>OT overall</th><th>OT genetic</th></tr></thead><tbody><tr><td>1</td><td><strong>IL6</strong></td><td>27</td><td>21.0</td><td>④發炎</td><td>0.046</td><td>0.0</td></tr><tr><td>2</td><td><strong>IL1B</strong></td><td>26</td><td>20.8</td><td>④發炎</td><td>0.114</td><td>0.0</td></tr><tr><td>3</td><td><strong>TNF</strong></td><td>26</td><td>20.0</td><td>④發炎</td><td>0.106</td><td>0.0</td></tr><tr><td>4</td><td><strong>STAT3</strong></td><td>25</td><td>19.0</td><td>④發炎(Th17)</td><td>—</td><td>0.0</td></tr><tr><td>5</td><td>IL1A</td><td>23</td><td>16.9</td><td>④發炎</td><td>0.108</td><td>0.0</td></tr><tr><td>6</td><td>CXCL8</td><td>23</td><td>17.0</td><td>④發炎</td><td>0.099</td><td>0.0</td></tr><tr><td>7</td><td><strong>IL17A</strong></td><td>21</td><td>14.2</td><td>④發炎</td><td>0.125</td><td>0.0</td></tr><tr><td>8</td><td>IGF1</td><td>20</td><td>13.5</td><td>①皮脂</td><td>0.11</td><td>0.0</td></tr><tr><td>9</td><td>ESR1</td><td>20</td><td>13.5</td><td>①荷爾蒙</td><td>0.611</td><td>0.0</td></tr><tr><td>10</td><td>TLR4</td><td>19</td><td>14.7</td><td>③微生物</td><td>0.053</td><td>0.0</td></tr><tr><td>12</td><td>RELA (NF-κB)</td><td>17</td><td>14.8</td><td>④發炎</td><td>—</td><td>GWAS✓</td></tr><tr><td>14</td><td>TLR2</td><td>15</td><td>11.9</td><td>③微生物</td><td>0.067</td><td>0.0</td></tr><tr><td>15</td><td>MMP1</td><td>15</td><td>10.5</td><td>基質酶</td><td><strong>0.615</strong></td><td>0.0</td></tr><tr><td>17</td><td>CASP1</td><td>14</td><td>10.6</td><td>④inflammasome</td><td>—</td><td>0.0</td></tr><tr><td>18</td><td><strong>NLRP3</strong></td><td>14</td><td>10.5</td><td>④inflammasome</td><td>0.069</td><td>0.0</td></tr></tbody></table></div>
+<h3>⭐ 決定性發現:網路中心性把免疫軸推到頂</h3><p><strong>OT 兩軌(overall + genetic)都=0 或極低的免疫 cytokine,在網路中心性上全是最高 hub</strong>:IL6/IL1B/TNF/STAT3/CXCL8/IL17A 佔據 degree top7。反觀 OT overall 榜首的 MMP1(0.615)在網路只排第 15。</p><p>這是<strong>第三個獨立視角證實痤瘡免疫軸的重要性</strong>:</p><ul><li>Batch 1(OT overall):免疫軸不在榜 → 藥物地圖掩蓋</li><li>Batch 2(OT genetic + pathway):免疫軸 genetic=0 → 遺傳訊號弱</li><li><strong>Batch 3(STRING):免疫軸=網路核心 hub</strong> → <strong>機制中心性最高</strong></li></ul><p>→ 三來源收斂:<strong>痤瘡免疫軸(IL-1/IL-6/IL-17/TLR/NLRP3)機制上是核心,但遺傳與藥物證據弱</strong> —— 完美解釋為何它「只能靠文獻承擔」(既有機轉表),且<strong>證明既有機轉表選對了軸</strong>。</p><hr><h2>三、GWAS Catalog 遺傳證據(D1,224 基因)</h2><p>acne MONDO_0011438 → <strong>147 associations / 224 author-reported 基因</strong>。Top(按 p-value):</p>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>基因</th><th>p-value</th><th>軸</th><th>交叉驗證</th></tr></thead><tbody><tr><td><strong>FST</strong></td><td>2e-15</td><td>①TGF-β/activin</td><td>✅ OT genetic 0.656 最高 + Batch2 genetic 軌第一</td></tr><tr><td><strong>SEMA4B</strong></td><td>6e-15</td><td>—</td><td>✅ OT genetic 0.724</td></tr><tr><td><strong>OVOL1</strong></td><td>5e-13</td><td>②角化</td><td>✅ Reactome 角化軸交集</td></tr><tr><td>MAP3K11</td><td>5e-13</td><td>訊號</td><td>—</td></tr><tr><td><strong>WNT10A</strong></td><td>2e-12</td><td>②角化/毛囊</td><td>✅ Reactome + OT genetic 0.638</td></tr><tr><td>LAMC2</td><td>4e-12</td><td>基質</td><td>✅ OT genetic 0.629</td></tr><tr><td><strong>TGFB2</strong></td><td>1e-11</td><td>①TGF-β/④</td><td>✅ OT genetic 0.557 + Batch2 genetic 軌</td></tr><tr><td>FOSL1</td><td>3e-11</td><td>AP-1 訊號</td><td>—</td></tr><tr><td><strong>RELA (NF-κB p65)</strong></td><td>3e-11</td><td>④發炎</td><td>⭐ <strong>唯一連結遺傳↔免疫軸的命中</strong></td></tr></tbody></table></div>
+<h3>GWAS 的兩個結論</h3><ol><li><strong>驗證 genetic 軌 pathway 排序</strong>:GWAS top(FST/TGFB2/WNT10A/OVOL1)= Batch 2 genetic 軌領先 pathway(TGF-β、角化)的靶點 → <strong>兩個獨立遺傳來源(OT genetic + GWAS)互證</strong>,痤瘡遺傳可歸因於 TGF-β/activin + 角化,不是免疫效應。</li><li><strong>RELA(NF-κB)是唯一橋接</strong>:發炎轉錄樞紐 RELA 有 GWAS 命中(p=3e-11),是痤瘡「遺傳↔免疫軸」少數的連結點 → <strong>whitespace 候選</strong>(遺傳有據的上游發炎開關,Word 未提)。</li></ol><hr><h2>四、三來源收斂總表(痤瘡證據結構全貌)</h2>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>軸</th><th>OT overall(藥物)</th><th>OT genetic / GWAS(遺傳)</th><th>STRING(網路中心)</th><th>承擔者</th></tr></thead><tbody><tr><td><strong>①皮脂/荷爾蒙</strong></td><td>🔴 高(ESR1/AR/RAR)</td><td>🟡 中(FST/TGFB2/WNT10A)</td><td>🟡 中(IGF1/ESR1)</td><td><strong>資料庫</strong></td></tr><tr><td><strong>②角化</strong></td><td>🟡 中(RAR/MMP)</td><td>🟢 GWAS(OVOL1/WNT10A/CSTA)</td><td>低</td><td><strong>Reactome+GWAS</strong></td></tr><tr><td><strong>③微生物</strong></td><td>低</td><td>⚪ 0</td><td>🟡 中(TLR4/TLR2)</td><td><strong>文獻</strong></td></tr><tr><td><strong>④發炎</strong></td><td>低</td><td>⚪ 0(僅 RELA)</td><td>🔴 <strong>最高(IL6/IL1B/TNF/IL17A)</strong></td><td><strong>文獻+STRING</strong></td></tr></tbody></table></div>
+<blockquote><strong>這張表是痤瘡 landscape 的核心情報</strong>:沒有任何單一來源能涵蓋四軸。荷爾蒙軸靠資料庫、角化軸靠 Reactome+GWAS、免疫軸靠文獻+網路中心性。<strong>這正是為何 <code>_p_</code>(landscape)與 <code>_r_</code>(文獻機轉表)必須並存</strong> —— 且 Batch 3 用 STRING 客觀證明了既有機轉表選的免疫軸是網路核心,不是主觀挑的。</blockquote><hr><h2>五、更新白地候選(供 Batch 5 gap + 第 6–10 步 whitespace)</h2>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>靶點</th><th>三來源證據</th><th>為何白地</th></tr></thead><tbody><tr><td><strong>RELA (NF-κB)</strong></td><td>GWAS p=3e-11 + STRING deg17</td><td>⭐ 唯一遺傳↔免疫橋接;上游發炎開關,Word 未提</td></tr><tr><td><strong>OVOL1</strong></td><td>GWAS p=5e-13 + Reactome 角化</td><td>角化調控,遺傳強,痤瘡機制冷門</td></tr><tr><td><strong>FST</strong></td><td>GWAS p=2e-15 + OT gen 0.656</td><td>genetic 全庫最強,TGF-β/皮脂橋接</td></tr><tr><td><strong>STAT3</strong></td><td>STRING deg25(Th17 樞紐)</td><td>網路核心,連 IL-6→Th17,痤瘡 JAK-STAT 白地(呼應既有 TYK2 beyond-scope)</td></tr><tr><td><strong>NLRP3/CASP1</strong></td><td>STRING deg14 + 既有機轉表 C+1</td><td>inflammasome→IL-1β,既有已標為最有價值 beyond-scope</td></tr></tbody></table></div>
+<hr><h2>六、Batch 3 小結 + 下一步</h2>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>來源</th><th>產出</th><th>對維度</th></tr></thead><tbody><tr><td>Reactome</td><td>129 角化基因,補②軸盲點</td><td>補全四軸</td></tr><tr><td>STRING</td><td>253 邊,免疫 cytokine=top hub</td><td><strong>D4 中心性</strong></td></tr><tr><td>GWAS</td><td>224 基因,FST/TGFB2/OVOL1/RELA</td><td><strong>D1 因果</strong></td></tr><tr><td><strong>收斂結論</strong></td><td>三來源互證免疫軸「機制核心但遺傳/藥物弱」</td><td>證明機轉表選對軸</td></tr></tbody></table></div>
+<p><strong>下一步(Batch 4 競品/專利)</strong>:</p><ol><li><strong>ChEMBL</strong>:各靶點已知藥 + max_phase(競品成熟度)。KEGG 官方藥物清單(Batch 2 §5)已備一半。</li><li><strong>專利擁擠度</strong>:The Lens(需 token)或退 Google Patents + ChEMBL 代理。</li><li>產出 D3(可成藥)/ D5(安全,isotretinoin 致畸)/ D6(競品,④發炎軸=白地)三維。</li></ol><p><em>來源:Reactome ContentService R-HSA-6809371;STRING network API(40 節點/253 邊);GWAS Catalog REST MONDO_0011438(147 assoc)。全存 data/,可重跑。</em></p></div>
+<pre id="raw" class="raw">---
+session_id: &quot;20260708c&quot;
+track: &quot;_p_ (pathway/landscape 半)&quot;
+batch: &quot;Batch 3 — 證據增補 (Reactome + STRING + GWAS)&quot;
+date: &quot;2026-07-10&quot;
+step: &quot;3_p (角化軸補齊 + 網路中心性 + 遺傳證據)&quot;
+sources: &quot;Reactome R-HSA-6809371 + STRING network API + GWAS Catalog MONDO_0011438&quot;
+outputs: &quot;data/reactome_cornified.json, data/string_centrality.json, data/gwas_genes.json&quot;
+---
+
+# Batch 3 — 證據增補(痤瘡 landscape 第 3 步)
+
+&gt; **執行日**: 2026-07-10
+&gt; **三來源**: Reactome(補②角化軸盲點)+ STRING(網路中心性→D4+hub)+ GWAS Catalog(遺傳→D1)
+&gt; **一句總結**: 三個獨立來源(OT genetic / GWAS / STRING)**收斂到同一結論** —— 痤瘡的證據結構是「遺傳指向 TGF-β/角化,網路中心性指向免疫 cytokine,兩者被荷爾蒙藥物地圖掩蓋」。
+
+---
+
+## 一、Reactome 補齊 ②角化軸(填 KEGG 盲點)
+
+Batch 2 標記 KEGG 對角化涵蓋不足。Reactome **Formation of the cornified envelope (R-HSA-6809371)** 拉到 **129 個基因**,補上痤瘡「altered keratinization」軸(KEGG 官方四因子之一):
+
+| 類別 | 代表基因 | 痤瘡意義 |
+|---|---|---|
+| **屏障結構蛋白** | FLG, IVL, LOR, TGM1/3, SPRR 家族 | 毛囊漏斗部角化;FLG 屏障 |
+| **角蛋白** | KRT1/10/14/16/17… (全套) | 角質細胞分化;KRT17 與痤瘡毛囊過度角化相關 |
+| **橋粒/黏附** | DSG1/3, DSC1/3, JUP, DSP, CDSN | 角質細胞黏附 → 微粉刺形成 |
+| **蛋白酶** | KLK5/8/12/13/14, CASP14, CAPN1 | 角質脫屑調控 |
+| **與 GWAS 交集** ⭐ | **OVOL1, CSTA, WNT10A** | 角化調控子,**同時是 acne GWAS 命中**(見 §三) |
+
+&gt; **關鍵交集**:OVOL1(角化轉錄調控)+ WNT10A(毛囊發育)+ CSTA(cystatin A)**同時出現在 Reactome 角化軸與 GWAS acne 命中** → 這是「遺傳有據 + 機制明確」的②角化軸真實靶點,補上了 Open Targets 榜上看不清的角化維度。
+
+---
+
+## 二、STRING 網路中心性 ⭐(D4 維度 + 揭露真 hub)
+
+40 個節點(OT top + 四軸免疫靶 + GWAS top + 角化代表)建 PPI 網路,**253 條邊**。按 degree 排:
+
+| 排名 | 靶點 | degree | 加權 | 軸 | OT overall | OT genetic |
+|---|---|---|---|---|---|---|
+| 1 | **IL6** | 27 | 21.0 | ④發炎 | 0.046 | 0.0 |
+| 2 | **IL1B** | 26 | 20.8 | ④發炎 | 0.114 | 0.0 |
+| 3 | **TNF** | 26 | 20.0 | ④發炎 | 0.106 | 0.0 |
+| 4 | **STAT3** | 25 | 19.0 | ④發炎(Th17) | — | 0.0 |
+| 5 | IL1A | 23 | 16.9 | ④發炎 | 0.108 | 0.0 |
+| 6 | CXCL8 | 23 | 17.0 | ④發炎 | 0.099 | 0.0 |
+| 7 | **IL17A** | 21 | 14.2 | ④發炎 | 0.125 | 0.0 |
+| 8 | IGF1 | 20 | 13.5 | ①皮脂 | 0.11 | 0.0 |
+| 9 | ESR1 | 20 | 13.5 | ①荷爾蒙 | 0.611 | 0.0 |
+| 10 | TLR4 | 19 | 14.7 | ③微生物 | 0.053 | 0.0 |
+| 12 | RELA (NF-κB) | 17 | 14.8 | ④發炎 | — | GWAS✓ |
+| 14 | TLR2 | 15 | 11.9 | ③微生物 | 0.067 | 0.0 |
+| 15 | MMP1 | 15 | 10.5 | 基質酶 | **0.615** | 0.0 |
+| 17 | CASP1 | 14 | 10.6 | ④inflammasome | — | 0.0 |
+| 18 | **NLRP3** | 14 | 10.5 | ④inflammasome | 0.069 | 0.0 |
+
+### ⭐ 決定性發現:網路中心性把免疫軸推到頂
+**OT 兩軌(overall + genetic)都=0 或極低的免疫 cytokine,在網路中心性上全是最高 hub**:IL6/IL1B/TNF/STAT3/CXCL8/IL17A 佔據 degree top7。反觀 OT overall 榜首的 MMP1(0.615)在網路只排第 15。
+
+這是**第三個獨立視角證實痤瘡免疫軸的重要性**:
+- Batch 1(OT overall):免疫軸不在榜 → 藥物地圖掩蓋
+- Batch 2(OT genetic + pathway):免疫軸 genetic=0 → 遺傳訊號弱
+- **Batch 3(STRING):免疫軸=網路核心 hub** → **機制中心性最高**
+
+→ 三來源收斂:**痤瘡免疫軸(IL-1/IL-6/IL-17/TLR/NLRP3)機制上是核心,但遺傳與藥物證據弱** —— 完美解釋為何它「只能靠文獻承擔」(既有機轉表),且**證明既有機轉表選對了軸**。
+
+---
+
+## 三、GWAS Catalog 遺傳證據(D1,224 基因)
+
+acne MONDO_0011438 → **147 associations / 224 author-reported 基因**。Top(按 p-value):
+
+| 基因 | p-value | 軸 | 交叉驗證 |
+|---|---|---|---|
+| **FST** | 2e-15 | ①TGF-β/activin | ✅ OT genetic 0.656 最高 + Batch2 genetic 軌第一 |
+| **SEMA4B** | 6e-15 | — | ✅ OT genetic 0.724 |
+| **OVOL1** | 5e-13 | ②角化 | ✅ Reactome 角化軸交集 |
+| MAP3K11 | 5e-13 | 訊號 | — |
+| **WNT10A** | 2e-12 | ②角化/毛囊 | ✅ Reactome + OT genetic 0.638 |
+| LAMC2 | 4e-12 | 基質 | ✅ OT genetic 0.629 |
+| **TGFB2** | 1e-11 | ①TGF-β/④ | ✅ OT genetic 0.557 + Batch2 genetic 軌 |
+| FOSL1 | 3e-11 | AP-1 訊號 | — |
+| **RELA (NF-κB p65)** | 3e-11 | ④發炎 | ⭐ **唯一連結遺傳↔免疫軸的命中** |
+
+### GWAS 的兩個結論
+1. **驗證 genetic 軌 pathway 排序**:GWAS top(FST/TGFB2/WNT10A/OVOL1)= Batch 2 genetic 軌領先 pathway(TGF-β、角化)的靶點 → **兩個獨立遺傳來源(OT genetic + GWAS)互證**,痤瘡遺傳可歸因於 TGF-β/activin + 角化,不是免疫效應。
+2. **RELA(NF-κB)是唯一橋接**:發炎轉錄樞紐 RELA 有 GWAS 命中(p=3e-11),是痤瘡「遺傳↔免疫軸」少數的連結點 → **whitespace 候選**(遺傳有據的上游發炎開關,Word 未提)。
+
+---
+
+## 四、三來源收斂總表(痤瘡證據結構全貌)
+
+| 軸 | OT overall(藥物) | OT genetic / GWAS(遺傳) | STRING(網路中心) | 承擔者 |
+|---|---|---|---|---|
+| **①皮脂/荷爾蒙** | 🔴 高(ESR1/AR/RAR) | 🟡 中(FST/TGFB2/WNT10A) | 🟡 中(IGF1/ESR1) | **資料庫** |
+| **②角化** | 🟡 中(RAR/MMP) | 🟢 GWAS(OVOL1/WNT10A/CSTA) | 低 | **Reactome+GWAS** |
+| **③微生物** | 低 | ⚪ 0 | 🟡 中(TLR4/TLR2) | **文獻** |
+| **④發炎** | 低 | ⚪ 0(僅 RELA) | 🔴 **最高(IL6/IL1B/TNF/IL17A)** | **文獻+STRING** |
+
+&gt; **這張表是痤瘡 landscape 的核心情報**:沒有任何單一來源能涵蓋四軸。荷爾蒙軸靠資料庫、角化軸靠 Reactome+GWAS、免疫軸靠文獻+網路中心性。**這正是為何 `_p_`(landscape)與 `_r_`(文獻機轉表)必須並存** —— 且 Batch 3 用 STRING 客觀證明了既有機轉表選的免疫軸是網路核心,不是主觀挑的。
+
+---
+
+## 五、更新白地候選(供 Batch 5 gap + 第 6–10 步 whitespace)
+
+| 靶點 | 三來源證據 | 為何白地 |
+|---|---|---|
+| **RELA (NF-κB)** | GWAS p=3e-11 + STRING deg17 | ⭐ 唯一遺傳↔免疫橋接;上游發炎開關,Word 未提 |
+| **OVOL1** | GWAS p=5e-13 + Reactome 角化 | 角化調控,遺傳強,痤瘡機制冷門 |
+| **FST** | GWAS p=2e-15 + OT gen 0.656 | genetic 全庫最強,TGF-β/皮脂橋接 |
+| **STAT3** | STRING deg25(Th17 樞紐) | 網路核心,連 IL-6→Th17,痤瘡 JAK-STAT 白地(呼應既有 TYK2 beyond-scope) |
+| **NLRP3/CASP1** | STRING deg14 + 既有機轉表 C+1 | inflammasome→IL-1β,既有已標為最有價值 beyond-scope |
+
+---
+
+## 六、Batch 3 小結 + 下一步
+
+| 來源 | 產出 | 對維度 |
+|---|---|---|
+| Reactome | 129 角化基因,補②軸盲點 | 補全四軸 |
+| STRING | 253 邊,免疫 cytokine=top hub | **D4 中心性** |
+| GWAS | 224 基因,FST/TGFB2/OVOL1/RELA | **D1 因果** |
+| **收斂結論** | 三來源互證免疫軸「機制核心但遺傳/藥物弱」 | 證明機轉表選對軸 |
+
+**下一步(Batch 4 競品/專利)**:
+1. **ChEMBL**:各靶點已知藥 + max_phase(競品成熟度)。KEGG 官方藥物清單(Batch 2 §5)已備一半。
+2. **專利擁擠度**:The Lens(需 token)或退 Google Patents + ChEMBL 代理。
+3. 產出 D3(可成藥)/ D5(安全,isotretinoin 致畸)/ D6(競品,④發炎軸=白地)三維。
+
+*來源:Reactome ContentService R-HSA-6809371;STRING network API(40 節點/253 邊);GWAS Catalog REST MONDO_0011438(147 assoc)。全存 data/,可重跑。*
+</pre></main>
+<script>(function(){
+  var b=document.body, r=document.getElementById('t-raw'), d=document.getElementById('t-read');
+  if(!r||!d) return;
+  function set(raw){ b.classList.toggle('raw-mode',raw); r.classList.toggle('on',raw); d.classList.toggle('on',!raw); }
+  r.onclick=function(){set(true)}; d.onclick=function(){set(false)};
+})();</script>
+</body>
+</html>

@@ -63,7 +63,11 @@ export function buildBranch(src, chosenIndex, { name } = {}) {
         st.status = cfg && cfg.type === 'docstage' ? 'plan_review' : 'active';
       } else {
         st.status = 'locked';
-        if (cfg && cfg.storeKey) fork.docs[cfg.storeKey] = cloneDocSet(cfg.storeKey); // 之後環節內容重置為模板
+        // 之後環節內容重置為模板 —— 要退回「同一套語料」的模板：乾癬研究的分支還是乾癬
+        if (cfg && cfg.storeKey) {
+          const prev = fork.docs[cfg.storeKey];
+          fork.docs[cfg.storeKey] = cloneDocSet(cfg.storeKey, prev && prev.corpus);
+        }
       }
     }
   });

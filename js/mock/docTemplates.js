@@ -8,6 +8,8 @@
 import { INDICATION_DOC_TEMPLATE } from './indicationDocs.js';
 import { COMPOUND_DOC_TEMPLATE } from './compoundDocs.js';
 import { PATHOGENESIS_DOC_TEMPLATE } from './pathogenesisDocs.js';
+import { PSORIASIS_DOC_TEMPLATE } from './psoriasisDocs.js';
+import { ACNE_DOC_TEMPLATE } from './acneDocs.js';
 import { CHINESE_MOA_DOC_TEMPLATE } from './chineseMoaDocs.js';
 import { WETLAB_PROPOSAL_TEMPLATE, RWD_TEMPLATE, CLINICAL_TEMPLATE } from './proposalDocs.js';
 
@@ -23,19 +25,37 @@ export const DOC_TEMPLATES = {
   clinical: CLINICAL_TEMPLATE,
 };
 
-// 建立一條 Pipeline 的所有可編輯文件（各自獨立副本）
-export function buildDocs() {
-  return {
-    moa: clone(DOC_TEMPLATES.moa),
-    indication: clone(DOC_TEMPLATES.indication),
-    compound: clone(DOC_TEMPLATES.compound),
-    pathogenesis: clone(DOC_TEMPLATES.pathogenesis),
-    wetlabProposal: clone(DOC_TEMPLATES.wetlabProposal),
-    rwd: clone(DOC_TEMPLATES.rwd),
-    clinical: clone(DOC_TEMPLATES.clinical),
-  };
+export const DOC_KEYS = Object.keys(DOC_TEMPLATES);
+
+// ---- 語料變體（corpus）----
+// 同一個 storeKey 可以有多套語料：致病機轉除了預設的異位性皮膚炎，還有乾癬與痤瘡。
+// 刻意與 DOC_TEMPLATES 分開放，否則加一筆變體就會多出一個 DOC_KEY，
+// 連帶讓 store.js 的 migrate 去替一個不存在的 store 補文件。
+//
+// 「這份文件屬於哪套語料」的唯一真相是文件自己的 corpus 欄位（模板烘焙時寫入）。
+// docStage 的檔案清單 / 執行旁白、docLinks 的連結解析都靠它查表，
+// 存在 pipeline 上另立一份反而會與文件本身分歧。
+export const DOC_CORPORA = {
+  psoriasis: { store: 'pathogenesis', tpl: PSORIASIS_DOC_TEMPLATE },
+  acne: { store: 'pathogenesis', tpl: ACNE_DOC_TEMPLATE },
+};
+const CORPORA = DOC_CORPORA;
+
+// store === storeKey 這道守衛不能省：沒有它，一個壞掉的 corpus 值
+// 會把別的環節的文件整份塞進這個 slot。
+export function templateFor(storeKey, corpus) {
+  const v = corpus && CORPORA[corpus];
+  return (v && v.store === storeKey ? v.tpl : DOC_TEMPLATES[storeKey]) || DOC_TEMPLATES.moa;
 }
 
-export function cloneDocSet(storeKey) {
-  return clone(DOC_TEMPLATES[storeKey] || DOC_TEMPLATES.moa);
+export function cloneDocSet(storeKey, corpus = null) {
+  return clone(templateFor(storeKey, corpus));
+}
+
+// 建立一條 Pipeline 的所有可編輯文件（各自獨立副本）
+// corpora：{ pathogenesis: 'psoriasis' } 這種指定；未指定的環節走預設模板。
+export function buildDocs(corpora = null) {
+  const out = {};
+  for (const k of DOC_KEYS) out[k] = cloneDocSet(k, corpora && corpora[k]);
+  return out;
 }

@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>step5_p_gap_analysis.md</title>
+<style>:root{--brand:#d04a02;--bg:#f5f4f2;--surface:#fff;--surface-2:#faf9f8;--border:#e8e6e3;
+  --border-strong:#d1cecb;--neutral-bg:#f0efed;--text:#2d2d2d;--text-2:#545454;--text-3:#8c8c8c;
+  --mono:"SF Mono","JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);line-height:1.6;
+  font-family:"Inter","PingFang TC","Microsoft JhengHei","Noto Sans TC",system-ui,sans-serif}
+header{background:var(--surface);border-bottom:1px solid var(--border);padding:14px 24px;
+  display:flex;align-items:center;gap:16px;flex-wrap:wrap;position:sticky;top:0;z-index:5}
+.tag{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--text-3)}
+h1.fname{margin:2px 0 0;font-size:17px;font-weight:650;word-break:break-all}
+.path{font-size:12px;color:var(--text-3);word-break:break-all;margin-top:3px}
+.spacer{margin-left:auto}
+a.btn,button.btn{display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:7px;
+  background:var(--brand);color:#fff;text-decoration:none;font-size:13px;font-weight:550;
+  white-space:nowrap;border:none;cursor:pointer;font-family:inherit}
+.seg{display:flex;border:1px solid var(--border-strong);border-radius:7px;overflow:hidden}
+.seg button{background:var(--surface);color:var(--text-2);border:none;padding:7px 14px;
+  font-size:13px;font-family:inherit;cursor:pointer}
+.seg button+button{border-left:1px solid var(--border)}
+.seg button.on{background:var(--brand);color:#fff}
+main{padding:28px 24px 64px;max-width:960px;margin:0 auto}
+.note{background:#fdf2e0;border:1px solid #f3d9a8;color:#8a5a00;border-radius:8px;
+  padding:11px 15px;font-size:13px;margin-bottom:18px}
+
+/* 原始碼檢視 */
+pre.raw{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:20px;
+  overflow-x:auto;font-size:12.5px;line-height:1.65;white-space:pre-wrap;word-break:break-word;
+  font-family:var(--mono)}
+
+/* 閱讀檢視（比照 app 的 .md-body） */
+.md-body{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:32px 36px}
+.md-body>:first-child{margin-top:0}
+.md-body h1{font-size:23px;margin:22px 0 10px}
+.md-body h2{font-size:18px;margin:22px 0 8px;padding-bottom:6px;border-bottom:1px solid var(--border)}
+.md-body h3{font-size:15.5px;margin:18px 0 6px}
+.md-body h4,.md-body h5,.md-body h6{font-size:14px;margin:14px 0 4px}
+.md-body p{margin:0 0 11px;color:var(--text-2)}
+.md-body ul,.md-body ol{margin:8px 0 12px;padding-left:24px;color:var(--text-2)}
+.md-body li{margin:4px 0}
+.md-body blockquote{border-left:3px solid var(--border-strong);margin:12px 0;padding:8px 16px;
+  color:var(--text-3);background:var(--surface-2);border-radius:0 8px 8px 0}
+.md-body hr{border:none;border-top:1px solid var(--border);margin:22px 0}
+.md-body a{color:var(--brand);text-decoration:underline}
+.md-body code{font-family:var(--mono);font-size:.88em;background:var(--neutral-bg);
+  padding:1px 5px;border-radius:4px}
+.md-body pre.code-block{background:#0f1729;color:#e6edf7;padding:14px 16px;border-radius:8px;
+  overflow:auto;font-family:var(--mono);font-size:12px;margin:12px 0;line-height:1.6}
+.md-body pre.code-block code{background:none;padding:0;color:inherit}
+.md-body .table-wrap{overflow-x:auto;margin:12px 0}
+.md-body table.tbl{width:100%;border-collapse:collapse;font-size:13px}
+.md-body table.tbl th,.md-body table.tbl td{border:1px solid var(--border);padding:7px 11px;
+  text-align:left;vertical-align:top}
+.md-body table.tbl th{background:var(--surface-2);font-weight:600;white-space:nowrap}
+.md-body table.tbl tr:nth-child(even) td{background:#fcfcfb}
+
+/* 兩種檢視切換 */
+body:not(.raw-mode) #raw{display:none}
+body.raw-mode #read{display:none}
+
+ul.files{list-style:none;padding:0;margin:0;background:var(--surface);
+  border:1px solid var(--border);border-radius:10px;overflow:hidden}
+ul.files li{border-bottom:1px solid var(--border)}
+ul.files li:last-child{border-bottom:none}
+ul.files a{display:flex;gap:12px;padding:11px 18px;text-decoration:none;color:var(--text);font-size:13.5px}
+ul.files a:hover{background:var(--bg)}
+ul.files .sz{margin-left:auto;color:var(--text-3);font-size:12px}</style>
+</head>
+<body>
+<header><div>
+      <div class="tag">來源檔案 · 6.3 KB</div>
+      <h1 class="fname">step5_p_gap_analysis.md</h1>
+      <div class="path">Research/20260709_chinese_medicine_demo/20260708_acne-immunopathology</div>
+    </div><div class="spacer"></div><div class="seg">
+      <button id="t-read" class="on" type="button">閱讀</button>
+      <button id="t-raw" type="button">原始碼</button>
+    </div><a class="btn" href="step5_p_gap_analysis.md" download>下載原始檔</a></header>
+<main>
+<div id="read" class="md-body"><hr><p>session_id: "20260708c"<br>track: "<em>p</em> (pathway/landscape 半)"<br>batch: "Batch 5 — Gap 分析"<br>date: "2026-07-10"<br>step: "5_p (gap analysis)"<br>基礎: "Batch 1-5 整合 + 既有 step6 文獻機轉表"</p><hr><h1>Batch 5 — 痤瘡 Gap 分析(landscape 前半收尾)</h1><blockquote><strong>執行日</strong>: 2026-07-10<br><strong>定位</strong>: 對應 README Step 1 Go/No-Go — 靶點是否與疾病相關、可調控、有合理安全窗 + 競品差異化<br><strong>輸入</strong>: 六維 ranking 三榜(<code>step5_p_pathway_ranking.md</code>)+ 既有文獻機轉表(<code>step6_mechanism_table_and_recall.md</code>)</blockquote><hr><h2>一、最終答覆原始問題</h2>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>問題</th><th>結論</th></tr></thead><tbody><tr><td>痤瘡有哪些 pathway?</td><td>✅ 四軸覆蓋:①皮脂/雄激素+脂質、②角化、③微生物、④發炎。10 條 KEGG 通路 + Reactome 角化 129 基因 + 1593 OT 靶點。</td></tr><tr><td>能搜資料庫?</td><td>✅ 6 個:Open Targets, KEGG, Reactome, STRING, GWAS Catalog, ChEMBL。全部 data/ 可重跑。</td></tr><tr><td>能搜專利?</td><td>🟡 ChEMBL 藥物數作擁擠度代理;真專利數需 The Lens token(未申請)。</td></tr><tr><td>能 ranking?</td><td>✅ 六維 + 三榜。D1 用 genetic 分項(本病關鍵)。</td></tr></tbody></table></div>
+<hr><h2>二、四種 GAP(按可行動性排序)</h2><h3>GAP_001 — 🟢 遺傳白地三冠王:TGFB2 / FST(first-mover)</h3><p>三榜(綜合/驗證/白地)皆 top3,三個獨立來源(OT genetic + GWAS + STRING)反覆指向:</p>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>靶點</th><th>D1因果</th><th>GWAS</th><th>為何是 gap</th><th>風險</th></tr></thead><tbody><tr><td><strong>FST</strong> (follistatin)</td><td>0.86</td><td>p=2e-15(全庫最強)</td><td>遺傳最硬 + 零痤瘡藥 + 調控 TGF-β/activin 連結皮脂↔Th17</td><td>機制間接,需驗證因果方向</td></tr><tr><td><strong>TGFB2</strong></td><td>0.76</td><td>p=1e-11</td><td>遺傳強 + 零藥 + Word 只提 TGF-β 未指亞型</td><td>TGF-β 多效性,調控難</td></tr><tr><td><strong>SEMA4B</strong></td><td>0.92</td><td>p=6e-15</td><td>遺傳最強但機制未描述</td><td>純 whitespace,機制風險最高</td></tr><tr><td><strong>WNT10A / OVOL1</strong></td><td>0.84</td><td>p=2e-12</td><td>角化軸 + GWAS + Reactome 交集</td><td>角化調控,成藥性未知</td></tr></tbody></table></div>
+<blockquote><strong>最強單一機會 = FST</strong>:遺傳全庫最強 + 零藥 + 橋接皮脂/免疫兩軸。建議:先做 target validation(孟德爾隨機化 + 痤瘡病灶皮脂腺單細胞表現),對應既有 <a href="../../20260624_target-validation-efficacy/index.html" target="_blank" rel="noreferrer">target-validation-efficacy session</a>。</blockquote><h3>GAP_002 — 🟠 機制白地:免疫軸網路核心但零藥(需新 modality)</h3>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>靶點</th><th>白地分</th><th>STRING</th><th>判斷</th></tr></thead><tbody><tr><td><strong>RELA (NF-κB)</strong></td><td>0.606</td><td>deg17</td><td>⭐ 唯一 GWAS↔免疫橋接 + 零藥;上游發炎總開關</td></tr><tr><td><strong>STAT3</strong></td><td>0.585</td><td>deg25</td><td>Th17 樞紐 + 零藥;連 IL-6→Th17,呼應既有 TYK2 beyond-scope</td></tr><tr><td><strong>TNF</strong></td><td>0.593</td><td>deg26</td><td>網路核心 + 痤瘡零藥(他病生物製劑可 repurpose)</td></tr><tr><td><strong>NLRP3</strong></td><td>0.422</td><td>deg14</td><td>inflammasome→IL-1β;既有 C+1 最有價值 beyond-scope</td></tr></tbody></table></div>
+<blockquote>這批機制硬(既有機轉表全命中)、競爭少,但 <strong>D3=0.2 難用傳統小分子/抗體打</strong> → 這是下一個 gap 的根源。</blockquote><h3>GAP_003 — ⚪ 免疫軸的「modality 鴻溝」(最根源,對接專案資產)</h3><ul><li><strong>痤瘡未滿足需求不是「找靶」,是「找 modality」</strong>:免疫軸(IL-1β/NLRP3/STAT3/RELA)機制上是網路核心(Batch 3 STRING 證),競品上是白地(Batch 4 證,④發炎軸無標靶藥),但<strong>可成藥性 D3=0.2</strong> —— 傳統 modality 打不動細胞內轉錄因子(STAT3/RELA)或需精準局部抑制(NLRP3/IL-1β)。</li><li><strong>D3↔D6 反相關</strong>(Batch 4 核心發現):可成藥的都擁擠,白地的都難成藥。</li><li>⭐ <strong>與專案外泌體/局部遞送資產最契合</strong>:免疫軸靶點多為<strong>局部發炎、D5 安全佳(OT safety=0)</strong>,特別適合:<ul><li><strong>外泌體遞送 siRNA/ASO</strong> 打細胞內 STAT3/RELA(繞過「不可成藥」)</li><li><strong>局部 NLRP3/IL-1β 抑制</strong> 避開全身免疫抑制風險</li><li>別人卡在「免疫軸無傳統藥」,非傳統 modality 是繞過鴻溝的路(與 AD FLG 屏障軸 gap 同構)。</li></ul></li></ul><h3>GAP_004 — 方法/資料 gap(本次分析限制)</h3>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>缺口</th><th>影響</th><th>補法</th></tr></thead><tbody><tr><td>真專利數未抓</td><td>D6 只有 ChEMBL 代理</td><td>The Lens token</td></tr><tr><td>ChEMBL 藥物數為全適應症</td><td>D6 對痤瘡是保守上界</td><td>交叉 KEGG 官方痤瘡藥清單(已做)</td></tr><tr><td>單細胞表現未納入</td><td>不知靶點在痤瘡病灶哪種細胞</td><td>CELLxGENE / 痤瘡皮脂腺 atlas</td></tr><tr><td>②角化軸成藥性未評</td><td>OVOL1/WNT10A 的 D3 未知</td><td>補 tractability 查詢</td></tr><tr><td>WikiPathways 失效</td><td>pathway 來源少一</td><td>GMP 離線檔補</td></tr></tbody></table></div>
+<hr><h2>三、若繼續做研究,三條路線(對接 pipeline)</h2>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>路線</th><th>起手</th><th>適合</th></tr></thead><tbody><tr><td><strong>A. 驗證遺傳白地 FST/TGFB2</strong></td><td>開 <code>/research</code>:FST in acne pathogenesis</td><td>想找 novel 但有遺傳背書的靶點</td></tr><tr><td><strong>B. 免疫軸 × 外泌體遞送</strong>(最推薦)</td><td>接專案外泌體模組 + STAT3/NLRP3 局部抑制</td><td>發揮專案差異化資產,吃 D6 白地+D5 安全</td></tr><tr><td><strong>C. 免疫軸機制深化</strong>(第 6–10 步)</td><td>深化既有機轉表:抓全文補 GT-C1/C8 + NLRP3 軸</td><td>把 landscape 選出的軸變成 PMID 機轉圖</td></tr></tbody></table></div>
+<blockquote><strong>與整體 10 步驟的接口</strong>:landscape(第 1–5 步)已完成,選出<strong>免疫軸(④)+ 遺傳白地(FST/TGFB2)</strong> 為深挖對象。<strong>第 6–10 步(<em>r</em> 軌)</strong> 即針對此:既有 <code>step6_mechanism_table_and_recall.md</code> 已建免疫軸機轉表(recall 75%),下一步抓全文補足 + 深化 NLRP3。</blockquote><hr><h2>四、landscape 前半交付物清單(<em>p</em> 軌)</h2>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>檔案</th><th>內容</th></tr></thead><tbody><tr><td><code>PLAN.md</code></td><td>執行計畫書(10 步驟對齊)</td></tr><tr><td><code>step1_p_opentargets_skeleton.md</code></td><td>1593 靶點 top40 + 四軸分類 + §2 荷爾蒙軸驗證</td></tr><tr><td><code>step2_p_pathway_layer.md</code></td><td>10 pathway 兩層 + 雙軌排序 + 免疫軸 genetic=0 發現</td></tr><tr><td><code>step3_p_evidence.md</code></td><td>Reactome 角化 + STRING 中心性 + GWAS;三來源收斂</td></tr><tr><td><code>step4_p_competitive.md</code></td><td>D3/D5/D6 + D3↔D6 反相關(modality gap)</td></tr><tr><td><code>step5_p_pathway_ranking.md</code></td><td><strong>六維 ranking 三榜</strong> ⭐</td></tr><tr><td><code>step5_p_knowledge_graph.canvas</code></td><td><strong>Obsidian Canvas 知識圖譜</strong> ⭐</td></tr><tr><td><code>step5_p_gap_analysis.md</code></td><td>本檔</td></tr><tr><td><code>data/*.json</code></td><td>全部原始資料(可重跑)</td></tr></tbody></table></div>
+<blockquote><strong>可複現</strong>:依序 OT GraphQL → KEGG/Reactome REST → STRING/GWAS → ChEMBL → ranking_final.json 權重重算,可完整重建。</blockquote><hr><h2>五、一句話總結</h2><p><strong>痤瘡 landscape 揭露:最佳新藥機會不在可成藥的荷爾蒙紅海,而在兩處 gap —— 遺傳白地(FST/TGFB2,三榜三冠,可直接 target validation)與免疫軸 modality gap(STAT3/RELA/NLRP3 機制核心、零藥、難成藥,正是外泌體/局部遞送的用武之地)。</strong> 這與痤瘡「荷爾蒙驅動疾病、免疫軸靠文獻承擔」的本質完全一致,也是本病與乾癬(免疫驅動、OT 直接吐靶)最大的策略差異。</p></div>
+<pre id="raw" class="raw">---
+session_id: &quot;20260708c&quot;
+track: &quot;_p_ (pathway/landscape 半)&quot;
+batch: &quot;Batch 5 — Gap 分析&quot;
+date: &quot;2026-07-10&quot;
+step: &quot;5_p (gap analysis)&quot;
+基礎: &quot;Batch 1-5 整合 + 既有 step6 文獻機轉表&quot;
+---
+
+# Batch 5 — 痤瘡 Gap 分析(landscape 前半收尾)
+
+&gt; **執行日**: 2026-07-10
+&gt; **定位**: 對應 README Step 1 Go/No-Go — 靶點是否與疾病相關、可調控、有合理安全窗 + 競品差異化
+&gt; **輸入**: 六維 ranking 三榜(`step5_p_pathway_ranking.md`)+ 既有文獻機轉表(`step6_mechanism_table_and_recall.md`)
+
+---
+
+## 一、最終答覆原始問題
+
+| 問題 | 結論 |
+|---|---|
+| 痤瘡有哪些 pathway? | ✅ 四軸覆蓋:①皮脂/雄激素+脂質、②角化、③微生物、④發炎。10 條 KEGG 通路 + Reactome 角化 129 基因 + 1593 OT 靶點。 |
+| 能搜資料庫? | ✅ 6 個:Open Targets, KEGG, Reactome, STRING, GWAS Catalog, ChEMBL。全部 data/ 可重跑。 |
+| 能搜專利? | 🟡 ChEMBL 藥物數作擁擠度代理;真專利數需 The Lens token(未申請)。 |
+| 能 ranking? | ✅ 六維 + 三榜。D1 用 genetic 分項(本病關鍵)。 |
+
+---
+
+## 二、四種 GAP(按可行動性排序)
+
+### GAP_001 — 🟢 遺傳白地三冠王:TGFB2 / FST(first-mover)
+
+三榜(綜合/驗證/白地)皆 top3,三個獨立來源(OT genetic + GWAS + STRING)反覆指向:
+
+| 靶點 | D1因果 | GWAS | 為何是 gap | 風險 |
+|---|---|---|---|---|
+| **FST** (follistatin) | 0.86 | p=2e-15(全庫最強) | 遺傳最硬 + 零痤瘡藥 + 調控 TGF-β/activin 連結皮脂↔Th17 | 機制間接,需驗證因果方向 |
+| **TGFB2** | 0.76 | p=1e-11 | 遺傳強 + 零藥 + Word 只提 TGF-β 未指亞型 | TGF-β 多效性,調控難 |
+| **SEMA4B** | 0.92 | p=6e-15 | 遺傳最強但機制未描述 | 純 whitespace,機制風險最高 |
+| **WNT10A / OVOL1** | 0.84 | p=2e-12 | 角化軸 + GWAS + Reactome 交集 | 角化調控,成藥性未知 |
+
+&gt; **最強單一機會 = FST**:遺傳全庫最強 + 零藥 + 橋接皮脂/免疫兩軸。建議:先做 target validation(孟德爾隨機化 + 痤瘡病灶皮脂腺單細胞表現),對應既有 [target-validation-efficacy session](../../20260624_target-validation-efficacy/)。
+
+### GAP_002 — 🟠 機制白地:免疫軸網路核心但零藥(需新 modality)
+
+| 靶點 | 白地分 | STRING | 判斷 |
+|---|---|---|---|
+| **RELA (NF-κB)** | 0.606 | deg17 | ⭐ 唯一 GWAS↔免疫橋接 + 零藥;上游發炎總開關 |
+| **STAT3** | 0.585 | deg25 | Th17 樞紐 + 零藥;連 IL-6→Th17,呼應既有 TYK2 beyond-scope |
+| **TNF** | 0.593 | deg26 | 網路核心 + 痤瘡零藥(他病生物製劑可 repurpose) |
+| **NLRP3** | 0.422 | deg14 | inflammasome→IL-1β;既有 C+1 最有價值 beyond-scope |
+
+&gt; 這批機制硬(既有機轉表全命中)、競爭少,但 **D3=0.2 難用傳統小分子/抗體打** → 這是下一個 gap 的根源。
+
+### GAP_003 — ⚪ 免疫軸的「modality 鴻溝」(最根源,對接專案資產)
+
+- **痤瘡未滿足需求不是「找靶」,是「找 modality」**:免疫軸(IL-1β/NLRP3/STAT3/RELA)機制上是網路核心(Batch 3 STRING 證),競品上是白地(Batch 4 證,④發炎軸無標靶藥),但**可成藥性 D3=0.2** —— 傳統 modality 打不動細胞內轉錄因子(STAT3/RELA)或需精準局部抑制(NLRP3/IL-1β)。
+- **D3↔D6 反相關**(Batch 4 核心發現):可成藥的都擁擠,白地的都難成藥。
+- ⭐ **與專案外泌體/局部遞送資產最契合**:免疫軸靶點多為**局部發炎、D5 安全佳(OT safety=0)**,特別適合:
+  - **外泌體遞送 siRNA/ASO** 打細胞內 STAT3/RELA(繞過「不可成藥」)
+  - **局部 NLRP3/IL-1β 抑制** 避開全身免疫抑制風險
+  - 別人卡在「免疫軸無傳統藥」,非傳統 modality 是繞過鴻溝的路(與 AD FLG 屏障軸 gap 同構)。
+
+### GAP_004 — 方法/資料 gap(本次分析限制)
+
+| 缺口 | 影響 | 補法 |
+|---|---|---|
+| 真專利數未抓 | D6 只有 ChEMBL 代理 | The Lens token |
+| ChEMBL 藥物數為全適應症 | D6 對痤瘡是保守上界 | 交叉 KEGG 官方痤瘡藥清單(已做) |
+| 單細胞表現未納入 | 不知靶點在痤瘡病灶哪種細胞 | CELLxGENE / 痤瘡皮脂腺 atlas |
+| ②角化軸成藥性未評 | OVOL1/WNT10A 的 D3 未知 | 補 tractability 查詢 |
+| WikiPathways 失效 | pathway 來源少一 | GMP 離線檔補 |
+
+---
+
+## 三、若繼續做研究,三條路線(對接 pipeline)
+
+| 路線 | 起手 | 適合 |
+|---|---|---|
+| **A. 驗證遺傳白地 FST/TGFB2** | 開 `/research`:FST in acne pathogenesis | 想找 novel 但有遺傳背書的靶點 |
+| **B. 免疫軸 × 外泌體遞送**(最推薦) | 接專案外泌體模組 + STAT3/NLRP3 局部抑制 | 發揮專案差異化資產,吃 D6 白地+D5 安全 |
+| **C. 免疫軸機制深化**(第 6–10 步) | 深化既有機轉表:抓全文補 GT-C1/C8 + NLRP3 軸 | 把 landscape 選出的軸變成 PMID 機轉圖 |
+
+&gt; **與整體 10 步驟的接口**:landscape(第 1–5 步)已完成,選出**免疫軸(④)+ 遺傳白地(FST/TGFB2)** 為深挖對象。**第 6–10 步(_r_ 軌)** 即針對此:既有 `step6_mechanism_table_and_recall.md` 已建免疫軸機轉表(recall 75%),下一步抓全文補足 + 深化 NLRP3。
+
+---
+
+## 四、landscape 前半交付物清單(_p_ 軌)
+
+| 檔案 | 內容 |
+|---|---|
+| `PLAN.md` | 執行計畫書(10 步驟對齊) |
+| `step1_p_opentargets_skeleton.md` | 1593 靶點 top40 + 四軸分類 + §2 荷爾蒙軸驗證 |
+| `step2_p_pathway_layer.md` | 10 pathway 兩層 + 雙軌排序 + 免疫軸 genetic=0 發現 |
+| `step3_p_evidence.md` | Reactome 角化 + STRING 中心性 + GWAS;三來源收斂 |
+| `step4_p_competitive.md` | D3/D5/D6 + D3↔D6 反相關(modality gap) |
+| `step5_p_pathway_ranking.md` | **六維 ranking 三榜** ⭐ |
+| `step5_p_knowledge_graph.canvas` | **Obsidian Canvas 知識圖譜** ⭐ |
+| `step5_p_gap_analysis.md` | 本檔 |
+| `data/*.json` | 全部原始資料(可重跑) |
+
+&gt; **可複現**:依序 OT GraphQL → KEGG/Reactome REST → STRING/GWAS → ChEMBL → ranking_final.json 權重重算,可完整重建。
+
+---
+
+## 五、一句話總結
+**痤瘡 landscape 揭露:最佳新藥機會不在可成藥的荷爾蒙紅海,而在兩處 gap —— 遺傳白地(FST/TGFB2,三榜三冠,可直接 target validation)與免疫軸 modality gap(STAT3/RELA/NLRP3 機制核心、零藥、難成藥,正是外泌體/局部遞送的用武之地)。** 這與痤瘡「荷爾蒙驅動疾病、免疫軸靠文獻承擔」的本質完全一致,也是本病與乾癬(免疫驅動、OT 直接吐靶)最大的策略差異。
+</pre></main>
+<script>(function(){
+  var b=document.body, r=document.getElementById('t-raw'), d=document.getElementById('t-read');
+  if(!r||!d) return;
+  function set(raw){ b.classList.toggle('raw-mode',raw); r.classList.toggle('on',raw); d.classList.toggle('on',!raw); }
+  r.onclick=function(){set(true)}; d.onclick=function(){set(false)};
+})();</script>
+</body>
+</html>

@@ -1,0 +1,317 @@
+[
+ {
+  "pmid": "11479771",
+  "year": "2001",
+  "title": "Pathogenesis of acne.",
+  "review": true,
+  "acne": true
+ },
+ {
+  "pmid": "11903228",
+  "year": "2002",
+  "title": "Propionibacterium acnes and inflammation in acne; P. acnes has T-cell mitogenic activity.",
+  "review": false,
+  "acne": true
+ },
+ {
+  "pmid": "18039015",
+  "year": "2007",
+  "title": "Sphingosine-1-phosphate signaling and the skin.",
+  "review": true,
+  "acne": false
+ },
+ {
+  "pmid": "18721907",
+  "year": "2009",
+  "title": "\"SAPHO syndrome and infections\".",
+  "review": true,
+  "acne": false
+ },
+ {
+  "pmid": "21541834",
+  "year": "2011",
+  "title": "[Autoinflammatory syndromes/fever syndromes].",
+  "review": false,
+  "acne": false
+ },
+ {
+  "pmid": "23884315",
+  "year": "2014",
+  "title": "Propionibacterium acnes Induces IL-1β secretion via the NLRP3 inflammasome in human monocytes.",
+  "review": false,
+  "acne": true
+ },
+ {
+  "pmid": "24719066",
+  "year": "2014",
+  "title": "Inflammation and acne: putting the pieces together.",
+  "review": true,
+  "acne": true
+ },
+ {
+  "pmid": "26203267",
+  "year": "2015",
+  "title": "Linking diet to acne metabolomics, inflammation, and comedogenesis: an update.",
+  "review": true,
+  "acne": true
+ },
+ {
+  "pmid": "27828627",
+  "year": "2016",
+  "title": "Inflammasomes and dermatology.",
+  "review": true,
+  "acne": false
+ },
+ {
+  "pmid": "28195079",
+  "year": "2017",
+  "title": "Update on etiopathogenesis and treatment of Acne.",
+  "review": true,
+  "acne": true
+ },
+ {
+  "pmid": "28387826",
+  "year": "2017",
+  "title": "A clinical update on inflammasomopathies.",
+  "review": true,
+  "acne": false
+ },
+ {
+  "pmid": "28805938",
+  "year": "2017",
+  "title": "What is new in the pathophysiology of acne, an overview.",
+  "review": true,
+  "acne": true
+ },
+ {
+  "pmid": "29573406",
+  "year": "2018",
+  "title": "T helper 17 cell/regulatory T-cell imbalance in hidradenitis suppurativa/acne inversa: the link to hair follicle dissection, obesity, smoking and autoimmune comorbidities.",
+  "review": true,
+  "acne": true
+ },
+ {
+  "pmid": "29742056",
+  "year": "2018",
+  "title": "A dermatologic perspective on autoinflammatory diseases.",
+  "review": true,
+  "acne": false
+ },
+ {
+  "pmid": "30859308",
+  "year": "2019",
+  "title": "From pathogenesis of acne vulgaris to anti-acne agents.",
+  "review": true,
+  "acne": true
+ },
+ {
+  "pmid": "31113917",
+  "year": "2019",
+  "title": "[Effect of IL-1β and NLRP3 on the inflammatory response of acne vulgaris].",
+  "review": false,
+  "acne": true
+ },
+ {
+  "pmid": "32413182",
+  "year": "2021",
+  "title": "Tissue expression of IL-17A and FOXP3 in acne vulgaris patients.",
+  "review": false,
+  "acne": true
+ },
+ {
+  "pmid": "32610574",
+  "year": "2020",
+  "title": "Effects of Apigenin on RBL-2H3, RAW264.7, and HaCaT Cells: Anti-Allergic, Anti-Inflammatory, and Skin-Protective Activities.",
+  "review": false,
+  "acne": false
+ },
+ {
+  "pmid": "33151346",
+  "year": "2021",
+  "title": "Oral isotretinoin for the treatment of dermatologic conditions other than acne: a systematic review and discussion of future directions.",
+  "review": false,
+  "acne": true
+ },
+ {
+  "pmid": "33347070",
+  "year": "2021",
+  "title": "Inflammasome Activation in Pollution-Induced Skin Conditions.",
+  "review": true,
+  "acne": false
+ },
+ {
+  "pmid": "33807098",
+  "year": "2021",
+  "title": "Pruritus as a Distinctive Feature of Type 2 Inflammation.",
+  "review": true,
+  "acne": false
+ },
+ {
+  "pmid": "34115308",
+  "year": "2021",
+  "title": "Updated Treatment for Acne: Targeted Therapy Based on Pathogenesis.",
+  "review": true,
+  "acne": true
+ },
+ {
+  "pmid": "34909706",
+  "year": "2021",
+  "title": "Hidradenitis Suppurativa: Host-Microbe and Immune Pathogenesis Underlie Important Future Directions.",
+  "review": true,
+  "acne": false
+ },
+ {
+  "pmid": "35171653",
+  "year": "2022",
+  "title": "Antimicrobial production by perifollicular dermal preadipocytes is essential to the pathophysiology of acne.",
+  "review": false,
+  "acne": true
+ },
+ {
+  "pmid": "35867799",
+  "year": "2022",
+  "title": "TREM2 macrophages induced by human lipids drive inflammation in acne lesions.",
+  "review": false,
+  "acne": true
+ },
+ {
+  "pmid": "36439142",
+  "year": "2022",
+  "title": "Sebaceous immunobiology - skin homeostasis, pathophysiology, coordination of innate immunity and inflammatory response and disease associations.",
+  "review": true,
+  "acne": false
+ },
+ {
+  "pmid": "36481267",
+  "year": "2023",
+  "title": "Neutrophilic granulocyte-derived B-cell activating factor supports B cells in skin lesions in hidradenitis suppurativa.",
+  "review": false,
+  "acne": false
+ },
+ {
+  "pmid": "36729400",
+  "year": "2023",
+  "title": "Recent advances in understanding inflammatory acne: Deciphering the relationship between Cutibacterium acnes and Th17 inflammatory pathway.",
+  "review": true,
+  "acne": true
+ },
+ {
+  "pmid": "36757484",
+  "year": "2023",
+  "title": "Viaminate ameliorates Propionibacterium acnes-induced acne via inhibition of the TLR2/NF-κB and MAPK pathways in rats.",
+  "review": false,
+  "acne": true
+ },
+ {
+  "pmid": "37898903",
+  "year": "2023",
+  "title": "The Mind Body Connection in Dermatologic Conditions: A Literature Review.",
+  "review": true,
+  "acne": false
+ },
+ {
+  "pmid": "38052825",
+  "year": "2023",
+  "title": "Functional divergence of a bacterial enzyme promotes healthy or acneic skin.",
+  "review": false,
+  "acne": true
+ },
+ {
+  "pmid": "38218364",
+  "year": "2024",
+  "title": "Profibrotic Subsets of SPP1(+) Macrophages and POSTN(+) Fibroblasts Contribute to Fibrotic Scarring in Acne Keloidalis.",
+  "review": false,
+  "acne": true
+ },
+ {
+  "pmid": "38336152",
+  "year": "2024",
+  "title": "ALA-PDT promotes IL-1β secretion from human SZ95 sebocytes via activation of the NLRP3 inflammasome.",
+  "review": false,
+  "acne": false
+ },
+ {
+  "pmid": "38453039",
+  "year": "2024",
+  "title": "Oleic acid induces lipogenesis and NLRP3 inflammasome activation in organotypic mouse meibomian gland and human meibomian gland epithelial cells.",
+  "review": false,
+  "acne": false
+ },
+ {
+  "pmid": "38550588",
+  "year": "2024",
+  "title": "Macrophages in acne vulgaris: mediating phagocytosis, inflammation, scar formation, and therapeutic implications.",
+  "review": true,
+  "acne": true
+ },
+ {
+  "pmid": "38648901",
+  "year": "2024",
+  "title": "TRPV3 promotes sebocyte inflammation via transcriptional modulating TLR2 in acne.",
+  "review": false,
+  "acne": true
+ },
+ {
+  "pmid": "38957637",
+  "year": "2024",
+  "title": "A microRNA focus on acne.",
+  "review": false,
+  "acne": true
+ },
+ {
+  "pmid": "38994066",
+  "year": "2024",
+  "title": "Infliximab inhibits TNF-α-dependent activation of the NLRP3/IL-1β pathway in acne inversa.",
+  "review": false,
+  "acne": true
+ },
+ {
+  "pmid": "39858932",
+  "year": "2025",
+  "title": "Skin Microbiota: Mediator of Interactions Between Metabolic Disorders and Cutaneous Health and Disease.",
+  "review": true,
+  "acne": false
+ },
+ {
+  "pmid": "40976272",
+  "year": "2025",
+  "title": "Dihydromyricetin exerts dual anti-acne actions by suppressing propionibacterium acnes proliferation and host inflammatory responses via TLR2/NF-κB/MAPK pathway inhibition.",
+  "review": false,
+  "acne": true
+ },
+ {
+  "pmid": "40981339",
+  "year": "2025",
+  "title": "Immunohistochemical Characterisation of the Interstitial Inflammatory Environment: T-Cell- and B-Cell-Dominant Subtypes of Hidradenitis Suppurativa.",
+  "review": false,
+  "acne": false
+ },
+ {
+  "pmid": "41722764",
+  "year": "2026",
+  "title": "Spatial transcriptomics maps early B-cell and T-cell activation in hidradenitis suppurativa.",
+  "review": false,
+  "acne": false
+ },
+ {
+  "pmid": "41766817",
+  "year": "2025",
+  "title": "Transcriptomic profiling reveals distinct molecular signatures among lesion types in hidradenitis suppurativa.",
+  "review": false,
+  "acne": false
+ },
+ {
+  "pmid": "41814339",
+  "year": "2026",
+  "title": "Dissolvable silk microneedles delivering minocycline-loaded ZIF-8 nanoparticles for targeted modulation of sebocyte metabolism and improved acne therapy.",
+  "review": false,
+  "acne": true
+ },
+ {
+  "pmid": "6236113",
+  "year": "1984",
+  "title": "T-cell subsets in acne rosacea lesions and the possible role of Demodex folliculorum.",
+  "review": false,
+  "acne": true
+ }
+]

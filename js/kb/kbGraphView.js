@@ -7,7 +7,10 @@
 // 它們改 module-level 的 uiState 後直接對活著的 instance 做 class 切換。
 // ============================================================
 import { register, icon, esc } from '../dom.js';
-import { graphAction, DEFAULT_LAYERS, modeOf, expandedOf, focusOf } from './kbGraph.js';
+import {
+  graphAction, DEFAULT_LAYERS, modeOf, railModeOf, RAIL_MODES, expandedOf, focusOf,
+} from './kbGraph.js';
+import { atlasStateOf, LAYOUTS, YAXES } from './kbAtlas.js';
 import { GROUPS, ROOT_GROUPS, isExpandable } from './kbGroups.js';
 import { PLANES, LINES, BODIES, PLANE_COLOR } from './kbRelational.js';
 import { CARDS, DIMS, REL_LABEL, RELATION_TYPE_LABEL, shortLabel } from '../lib/kbQuery.js';
@@ -140,6 +143,72 @@ function relationalRail(key) {
     </div>`;
 }
 
+// ---------- 圖冊模式的側欄 ----------
+// 所有 on 狀態一律讀 atlasStateOf(key) 的即時值，不從預設常數推。
+// 這個 rail 每次 rerender 都會重出，用常數算的話（如 layerChips 的做法）
+// 外觀會被重置回預設，跟實際狀態不符。
+function atlasRail(key) {
+  const st = atlasStateOf(key);
+
+  const layoutBtns = LAYOUTS.map((l) => `
+    <button class="kbg-sub__btn ${st.layout === l.id ? 'on' : ''}"
+      data-action="kbg-atlas-layout" data-key="${key}" data-layout="${l.id}"
+      title="${esc(l.title)}">${esc(l.label)}</button>`).join('');
+
+  const yOpts = YAXES.map((y) => `
+    <option value="${y.id}" ${st.yaxis === y.id ? 'selected' : ''}>y = ${esc(y.label)}</option>`).join('');
+
+  const layerBtn = (k, label, title) => `
+    <button class="kbg-chip ${st.show[k] ? 'on' : ''}"
+      data-action="kbg-atlas-layer" data-key="${key}" data-layer="${k}"
+      title="${esc(title)}">${esc(label)}</button>`;
+
+  const filterBtn = (k, label, title) => `
+    <button class="kbg-chip ${st.f[k] ? 'on' : ''}"
+      data-action="kbg-atlas-filter" data-key="${key}" data-filter="${k}"
+      title="${esc(title)}">${esc(label)}</button>`;
+
+  return `
+    <div class="kbg-leg">
+      <div class="kbg-leg__head">點的排法　<span class="muted">x 軸永遠是面</span></div>
+      <div class="kbg-sub">${layoutBtns}</div>
+      <select class="kbg-atlas-y ${st.layout === 'coord' ? '' : 'is-hidden'}"
+        data-action="kbg-atlas-y" data-key="${key}" data-kba-yaxis
+        title="座標排法的 y 軸綁哪個真實欄位">${yOpts}</select>
+    </div>
+    <div class="kbg-leg">
+      <div class="kbg-leg__head">層</div>
+      <div class="kbg-chips">
+        ${layerBtn('b', '體帶', '上方跨欄的橫桿：一個體涵蓋哪幾個面')}
+        ${layerBtn('l', '線帶', '下方欄間的弧：一條線把哪兩個面縫在一起')}
+        ${layerBtn('e', '點層連線', '聚焦時才畫的點對點關係與跨面引用')}
+      </div>
+    </div>
+    <div class="kbg-leg">
+      <div class="kbg-leg__head">篩選</div>
+      <div class="kbg-chips">
+        ${filterBtn('sf', '安全', '只留下帶 safety 標籤的點')}
+        ${filterBtn('orph', '孤立', '只留下外連度為 0 的點')}
+        ${filterBtn('wip', 'wip', '只留下尚未穩定的點')}
+      </div>
+    </div>
+    <div class="kbg-leg">
+      <div class="kbg-leg__head">筆觸</div>
+      <div class="kbg-leg__row"><span class="kbg-leg__sw kbg-leg__sw--kba-body"></span>
+        <span class="kbg-leg__lbl">體 · 跨欄橫桿</span></div>
+      <div class="kbg-leg__row"><span class="kbg-leg__sw kbg-leg__sw--kba-line"></span>
+        <span class="kbg-leg__lbl">線 · 欄間的弧</span></div>
+      <div class="kbg-leg__row"><span class="kbg-leg__sw kbg-leg__sw--kba-xref"></span>
+        <span class="kbg-leg__lbl">跨面引用</span></div>
+      <div class="kbg-leg__row"><span class="kbg-leg__sw kbg-leg__sw--kba-veto"></span>
+        <span class="kbg-leg__lbl">安全維度 · 否決權</span></div>
+    </div>
+    <div class="kbg-ctrls">
+      <button class="kbg-chip" data-action="kbg-atlas-clear" data-key="${key}"
+        title="取消釘選的焦點">清除聚焦</button>
+    </div>`;
+}
+
 // opts: { key, scope:'all'|'ego'|'plane', root, depth, height, rail }
 export function renderGraphHost(opts = {}) {
   const {
@@ -147,24 +216,34 @@ export function renderGraphHost(opts = {}) {
     height = 560, rail = true, fill = false,
   } = opts;
 
-  const mode = modeOf(key);
+  // 有側欄時模式必須落在看得見的頁籤上（RAIL_MODES）；沒有側欄的卡片頁維持原樣，
+  // 它那張 ego 圖用的就是已經不出現在頁籤列上的總覽。
+  const mode = rail ? railModeOf(key) : modeOf(key);
 
-  // 兩套 rail 都輸出，用 data-kbg-mode 切換顯示哪一套 —— 切模式不必 rerender()。
+  // 圖冊需要側欄（排法 / 篩選 / 詳情都在那）與足夠的高度（上下兩條帶加欄頭就要 238px）。
+  // 卡片頁的 ego 圖是 rail:false + 260px，兩個條件都不成立，所以那顆按鈕根本不長出來。
+  const atlasOk = rail && (fill || height >= 560);
+  const tab = (m) => RAIL_MODES.includes(m) && (m !== 'atlas' || atlasOk);
+
+  // 各套 rail 都輸出，用 data-kbg-mode 切換顯示哪一套 —— 切模式不必 rerender()。
   const railHtml = rail ? `
     <aside class="kbg__rail" data-kbg-rail>
       <div class="kbg-modes" role="tablist">
-        <button class="kbg-mode ${mode === 'overview' ? 'on' : ''}"
+        ${tab('overview') ? `<button class="kbg-mode ${mode === 'overview' ? 'on' : ''}"
           data-action="kbg-mode" data-key="${key}" data-mode="overview"
-          title="全部 27 張卡片都是節點，看它們彼此怎麼連">總覽</button>
-        <button class="kbg-mode ${mode === 'group' ? 'on' : ''}"
+          title="全部 27 張卡片都是節點，看它們彼此怎麼連">總覽</button>` : ''}
+        ${tab('group') ? `<button class="kbg-mode ${mode === 'group' ? 'on' : ''}"
           data-action="kbg-mode" data-key="${key}" data-mode="group"
-          title="只有點是節點，線 / 面 / 體 變成把點圈起來的容器">群組</button>
-        <button class="kbg-mode ${mode === 'relational' ? 'on' : ''}"
+          title="只有點是節點，線 / 面 / 體 變成把點圈起來的容器">群組</button>` : ''}
+        ${tab('relational') ? `<button class="kbg-mode ${mode === 'relational' ? 'on' : ''}"
           data-action="kbg-mode" data-key="${key}" data-mode="relational"
-          title="不畫容器也不加節點：線還原成邊、面變成節點填色、體變成視角">關係</button>
+          title="不畫容器也不加節點：線還原成邊、面變成節點填色、體變成視角">關係</button>` : ''}
+        ${tab('atlas') ? `<button class="kbg-mode ${mode === 'atlas' ? 'on' : ''}"
+          data-action="kbg-mode" data-key="${key}" data-mode="atlas"
+          title="不是力導向圖：版面本身就是語意。面是欄、體是上方橫桿、線是下方的弧，位置可重現">圖冊</button>` : ''}
       </div>
 
-      <div class="kbg-only-overview">
+      ${tab('overview') ? `<div class="kbg-only-overview">
         <div class="kbg-leg">
           <div class="kbg-leg__head">維度</div>
           ${dimLegend()}
@@ -179,7 +258,7 @@ export function renderGraphHost(opts = {}) {
           <button class="kbg-chip" data-action="kbg-labels" data-key="${key}">標籤：自動</button>
           <button class="kbg-chip" data-action="kbg-reset" data-key="${key}" title="清除拖曳位移並重跑佈局">重排</button>
         </div>
-      </div>
+      </div>` : ''}
 
       <div class="kbg-only-group">
         <div class="kbg-leg__head">層級　<span class="muted">體 ⊃ 面 ⊃ 線 ⊃ 點</span></div>
@@ -196,7 +275,9 @@ export function renderGraphHost(opts = {}) {
         </div>
       </div>
 
-      <div class="kbg-only-relational">${relationalRail(key)}</div>
+      ${tab('relational') ? `<div class="kbg-only-relational">${relationalRail(key)}</div>` : ''}
+
+      ${tab('atlas') ? `<div class="kbg-only-atlas">${atlasRail(key)}</div>` : ''}
 
       <div class="kbg-detail" data-kbg-detail></div>
     </aside>` : '';
@@ -232,4 +313,11 @@ register({
   'kbg-body': (ds, e) => graphAction(ds.key, 'body', ds, e),
   'kbg-pick': (ds, e) => graphAction(ds.key, 'pick', ds, e),
   'kbg-cluster': (ds, e) => graphAction(ds.key, 'cluster', ds, e),
+  // 圖冊專屬。全部經由 graphAction 轉給當前 renderer 的 inst.action，
+  // 這樣「哪個 renderer 在場」只有一個判斷點。
+  'kbg-atlas-layout': (ds, e) => graphAction(ds.key, 'atlas-layout', ds, e),
+  'kbg-atlas-y': (ds, e) => graphAction(ds.key, 'atlas-y', ds, e),
+  'kbg-atlas-layer': (ds, e) => graphAction(ds.key, 'atlas-layer', ds, e),
+  'kbg-atlas-filter': (ds, e) => graphAction(ds.key, 'atlas-filter', ds, e),
+  'kbg-atlas-clear': (ds, e) => graphAction(ds.key, 'atlas-clear', ds, e),
 });

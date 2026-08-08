@@ -4,6 +4,267 @@
 // 步驟怎麼切、哪個檔屬於哪一步，見 tools/stepMap.mjs。
 // ============================================================
 export const STEP_FILES = {
+  "psoriasis": {
+    "step-pso-1": [
+      {
+        "path": "20260708_psoriasis-immunopathology/step0_targets_raw.json",
+        "name": "step0_targets_raw.json",
+        "ext": "json",
+        "bytes": 2332,
+        "href": "docs/source/Research/20260709_chinese_medicine_demo/20260708_psoriasis-immunopathology/step0_targets_raw.json",
+        "lines": 1,
+        "records": 40
+      }
+    ],
+    "step-pso-2": [
+      {
+        "path": "20260708_psoriasis-immunopathology/step2_raw_papers.json",
+        "name": "step2_raw_papers.json",
+        "ext": "json",
+        "bytes": 42281,
+        "href": "docs/source/Research/20260709_chinese_medicine_demo/20260708_psoriasis-immunopathology/step2_raw_papers.json",
+        "lines": 347,
+        "records": 5
+      }
+    ],
+    "step-pso-3": [
+      {
+        "path": "20260708_psoriasis-DEEP/step5_full_text/AoEtAl2022_keratinocyte.md",
+        "name": "AoEtAl2022_keratinocyte.md",
+        "ext": "md",
+        "bytes": 1520,
+        "href": "docs/source/Research/20260709_chinese_medicine_demo/20260708_psoriasis-DEEP/step5_full_text/AoEtAl2022_keratinocyte.md",
+        "lines": 33
+      },
+      {
+        "path": "20260708_psoriasis-DEEP/step5_full_text/Immunology2024_CurrentConcepts.md",
+        "name": "Immunology2024_CurrentConcepts.md",
+        "ext": "md",
+        "bytes": 1930,
+        "href": "docs/source/Research/20260709_chinese_medicine_demo/20260708_psoriasis-DEEP/step5_full_text/Immunology2024_CurrentConcepts.md",
+        "lines": 44
+      }
+    ],
+    "step-pso-4": [],
+    "plan": [
+      {
+        "path": "20260708_psoriasis-immunopathology/step0_session_config.json",
+        "name": "step0_session_config.json",
+        "ext": "json",
+        "bytes": 2842,
+        "href": "docs/source/Research/20260709_chinese_medicine_demo/20260708_psoriasis-immunopathology/step0_session_config.json",
+        "lines": 67,
+        "records": 10
+      }
+    ],
+    "summary": []
+  },
+  "acne": {
+    "step-acne-1": [
+      {
+        "path": "step0_session_config.json",
+        "name": "step0_session_config.json",
+        "ext": "json",
+        "bytes": 3108,
+        "href": "docs/source/Research/20260709_chinese_medicine_demo/20260708_acne-immunopathology/step0_session_config.json",
+        "lines": 69,
+        "records": 10
+      },
+      {
+        "path": "step0_targets_raw.json",
+        "name": "step0_targets_raw.json",
+        "ext": "json",
+        "bytes": 1914,
+        "href": "docs/source/Research/20260709_chinese_medicine_demo/20260708_acne-immunopathology/step0_targets_raw.json",
+        "lines": 1,
+        "records": 35
+      }
+    ],
+    "step-acne-2": [
+      {
+        "path": "data/opentargets_batch1_raw.json",
+        "name": "opentargets_batch1_raw.json",
+        "ext": "json",
+        "bytes": 76567,
+        "href": "docs/source/Research/20260709_chinese_medicine_demo/20260708_acne-immunopathology/data/opentargets_batch1_raw.json",
+        "lines": 1,
+        "records": 1
+      },
+      {
+        "path": "data/opentargets_top300.json",
+        "name": "opentargets_top300.json",
+        "ext": "json",
+        "bytes": 45744,
+        "href": "docs/source/Research/20260709_chinese_medicine_demo/20260708_acne-immunopathology/data/opentargets_top300.json",
+        "lines": 1,
+        "records": 1
+      }
+    ],
+    "step-acne-3": [
+      {
+        "path": "data/kegg_pathways.json",
+        "name": "kegg_pathways.json",
+        "ext": "json",
+        "bytes": 15771,
+        "href": "docs/source/Research/20260709_chinese_medicine_demo/20260708_acne-immunopathology/data/kegg_pathways.json",
+        "lines": 1292,
+        "records": 10
+      },
+      {
+        "path": "data/kegg_H01445.txt",
+        "name": "kegg_H01445.txt",
+        "ext": "txt",
+        "bytes": 2973,
+        "href": "docs/source/Research/20260709_chinese_medicine_demo/20260708_acne-immunopathology/data/kegg_H01445.txt",
+        "lines": 56
+      },
+      {
+        "path": "data/reactome_cornified.json",
+        "name": "reactome_cornified.json",
+        "ext": "json",
+        "bytes": 336125,
+        "href": "docs/source/Research/20260709_chinese_medicine_demo/20260708_acne-immunopathology/data/reactome_cornified.json",
+        "lines": 1,
+        "records": 138
+      },
+      {
+        "path": "step2_raw_papers.json",
+        "name": "step2_raw_papers.json",
+        "ext": "json",
+        "bytes": 32955,
+        "href": "docs/source/Research/20260709_chinese_medicine_demo/20260708_acne-immunopathology/step2_raw_papers.json",
+        "lines": 249,
+        "records": 5
+      }
+    ],
+    "step-acne-4": [
+      {
+        "path": "data/gwas_acne_mondo.json",
+        "name": "gwas_acne_mondo.json",
+        "ext": "json",
+        "bytes": 365740,
+        "href": "docs/source/Research/20260709_chinese_medicine_demo/20260708_acne-immunopathology/data/gwas_acne_mondo.json",
+        "lines": 11058,
+        "records": 2
+      },
+      {
+        "path": "data/gwas_acne_trait.json",
+        "name": "gwas_acne_trait.json",
+        "ext": "json",
+        "bytes": 365752,
+        "href": "docs/source/Research/20260709_chinese_medicine_demo/20260708_acne-immunopathology/data/gwas_acne_trait.json",
+        "lines": 11058,
+        "records": 2
+      },
+      {
+        "path": "data/gwas_genes.json",
+        "name": "gwas_genes.json",
+        "ext": "json",
+        "bytes": 4648,
+        "href": "docs/source/Research/20260709_chinese_medicine_demo/20260708_acne-immunopathology/data/gwas_genes.json",
+        "lines": 226,
+        "records": 224
+      },
+      {
+        "path": "data/key_abstracts.json",
+        "name": "key_abstracts.json",
+        "ext": "json",
+        "bytes": 22128,
+        "href": "docs/source/Research/20260709_chinese_medicine_demo/20260708_acne-immunopathology/data/key_abstracts.json",
+        "lines": 10,
+        "records": 8
+      }
+    ],
+    "step-acne-5": [
+      {
+        "path": "data/chembl_targets.json",
+        "name": "chembl_targets.json",
+        "ext": "json",
+        "bytes": 1615,
+        "href": "docs/source/Research/20260709_chinese_medicine_demo/20260708_acne-immunopathology/data/chembl_targets.json",
+        "lines": 86,
+        "records": 21
+      },
+      {
+        "path": "data/ot_competitive.json",
+        "name": "ot_competitive.json",
+        "ext": "json",
+        "bytes": 77132,
+        "href": "docs/source/Research/20260709_chinese_medicine_demo/20260708_acne-immunopathology/data/ot_competitive.json",
+        "lines": 1,
+        "records": 1
+      },
+      {
+        "path": "data/competitive_scores.json",
+        "name": "competitive_scores.json",
+        "ext": "json",
+        "bytes": 3529,
+        "href": "docs/source/Research/20260709_chinese_medicine_demo/20260708_acne-immunopathology/data/competitive_scores.json",
+        "lines": 254,
+        "records": 21
+      }
+    ],
+    "step-acne-6": [
+      {
+        "path": "data/pathway_ranking.json",
+        "name": "pathway_ranking.json",
+        "ext": "json",
+        "bytes": 3701,
+        "href": "docs/source/Research/20260709_chinese_medicine_demo/20260708_acne-immunopathology/data/pathway_ranking.json",
+        "lines": 352,
+        "records": 10
+      },
+      {
+        "path": "data/ranking_final.json",
+        "name": "ranking_final.json",
+        "ext": "json",
+        "bytes": 5846,
+        "href": "docs/source/Research/20260709_chinese_medicine_demo/20260708_acne-immunopathology/data/ranking_final.json",
+        "lines": 407,
+        "records": 27
+      },
+      {
+        "path": "data/string_centrality.json",
+        "name": "string_centrality.json",
+        "ext": "json",
+        "bytes": 1709,
+        "href": "docs/source/Research/20260709_chinese_medicine_demo/20260708_acne-immunopathology/data/string_centrality.json",
+        "lines": 150,
+        "records": 37
+      },
+      {
+        "path": "step5_p_knowledge_graph.canvas",
+        "name": "step5_p_knowledge_graph.canvas",
+        "ext": "canvas",
+        "bytes": 8418,
+        "href": "docs/source/Research/20260709_chinese_medicine_demo/20260708_acne-immunopathology/step5_p_knowledge_graph.canvas",
+        "lines": 483
+      }
+    ],
+    "step-acne-7": [
+      {
+        "path": "data/whitespace_search.json",
+        "name": "whitespace_search.json",
+        "ext": "json",
+        "bytes": 798,
+        "href": "docs/source/Research/20260709_chinese_medicine_demo/20260708_acne-immunopathology/data/whitespace_search.json",
+        "lines": 62,
+        "records": 5
+      },
+      {
+        "path": "data/whitespace_papers.json",
+        "name": "whitespace_papers.json",
+        "ext": "json",
+        "bytes": 8315,
+        "href": "docs/source/Research/20260709_chinese_medicine_demo/20260708_acne-immunopathology/data/whitespace_papers.json",
+        "lines": 317,
+        "records": 45
+      }
+    ],
+    "step-acne-8": [],
+    "plan": [],
+    "summary": []
+  },
   "pathogenesis": {
     "step-patho-1": [
       {
@@ -618,6 +879,77 @@ export const STEP_FILES = {
   "moa": {
     "step-cmoa-1": [
       {
+        "path": "step0_session_config.json",
+        "name": "step0_session_config.json",
+        "ext": "json",
+        "bytes": 3168,
+        "href": "docs/source/Research/20260709_chinese_medicine_demo/20260708_baizhi-phellopterin-moa/step0_session_config.json",
+        "lines": 54,
+        "records": 10
+      }
+    ],
+    "step-cmoa-2": [],
+    "step-cmoa-3": [
+      {
+        "path": "step2_raw_papers.json",
+        "name": "step2_raw_papers.json",
+        "ext": "json",
+        "bytes": 70263,
+        "href": "docs/source/Research/20260709_chinese_medicine_demo/20260708_baizhi-phellopterin-moa/step2_raw_papers.json",
+        "lines": 1052,
+        "records": 5
+      }
+    ],
+    "step-cmoa-4": [
+      {
+        "path": "step3_shortlist.json",
+        "name": "step3_shortlist.json",
+        "ext": "json",
+        "bytes": 37175,
+        "href": "docs/source/Research/20260709_chinese_medicine_demo/20260708_baizhi-phellopterin-moa/step3_shortlist.json",
+        "lines": 586,
+        "records": 6
+      }
+    ],
+    "step-cmoa-5": [
+      {
+        "path": "step4_citation_keys.md",
+        "name": "step4_citation_keys.md",
+        "ext": "md",
+        "bytes": 2140,
+        "href": "docs/source/Research/20260709_chinese_medicine_demo/20260708_baizhi-phellopterin-moa/step4_citation_keys.md",
+        "lines": 30
+      },
+      {
+        "path": "step4_references.bib",
+        "name": "step4_references.bib",
+        "ext": "bib",
+        "bytes": 9101,
+        "href": "docs/source/Research/20260709_chinese_medicine_demo/20260708_baizhi-phellopterin-moa/step4_references.bib",
+        "lines": 187
+      }
+    ],
+    "step-cmoa-6": [
+      {
+        "path": "step5_full_text/ChenEtAl2022.md",
+        "name": "ChenEtAl2022.md",
+        "ext": "md",
+        "bytes": 3394,
+        "href": "docs/source/Research/20260709_chinese_medicine_demo/20260708_baizhi-phellopterin-moa/step5_full_text/ChenEtAl2022.md",
+        "lines": 33
+      },
+      {
+        "path": "step5_full_text/LeeEtAl2012.md",
+        "name": "LeeEtAl2012.md",
+        "ext": "md",
+        "bytes": 2489,
+        "href": "docs/source/Research/20260709_chinese_medicine_demo/20260708_baizhi-phellopterin-moa/step5_full_text/LeeEtAl2012.md",
+        "lines": 29
+      }
+    ],
+    "step-cmoa-7": [],
+    "step-cmoa-8": [
+      {
         "path": "batch0_session_config.json",
         "name": "batch0_session_config.json",
         "ext": "json",
@@ -627,7 +959,7 @@ export const STEP_FILES = {
         "records": 12
       }
     ],
-    "step-cmoa-2": [
+    "step-cmoa-9": [
       {
         "path": "data_lit_baizhu_baiji.json",
         "name": "data_lit_baizhu_baiji.json",
@@ -656,7 +988,7 @@ export const STEP_FILES = {
         "records": 23
       }
     ],
-    "step-cmoa-3": [
+    "step-cmoa-10": [
       {
         "path": "batch2_raw_papers.json",
         "name": "batch2_raw_papers.json",
@@ -667,7 +999,7 @@ export const STEP_FILES = {
         "records": 3
       }
     ],
-    "step-cmoa-4": [
+    "step-cmoa-11": [
       {
         "path": "batch3_shortlist.json",
         "name": "batch3_shortlist.json",
@@ -678,7 +1010,7 @@ export const STEP_FILES = {
         "records": 5
       }
     ],
-    "step-cmoa-5": [
+    "step-cmoa-12": [
       {
         "path": "batch4_citation_keys.md",
         "name": "batch4_citation_keys.md",
@@ -705,7 +1037,7 @@ export const STEP_FILES = {
         "records": 38
       }
     ],
-    "step-cmoa-6": [
+    "step-cmoa-13": [
       {
         "path": "data/fulltext_priority_list.json",
         "name": "fulltext_priority_list.json",
@@ -860,8 +1192,8 @@ export const STEP_FILES = {
         "lines": 273
       }
     ],
-    "step-cmoa-7": [],
-    "step-cmoa-8": [
+    "step-cmoa-14": [],
+    "step-cmoa-15": [
       {
         "path": "batch6_mechanism_map.json",
         "name": "batch6_mechanism_map.json",
@@ -889,7 +1221,7 @@ export const STEP_FILES = {
         "records": 4
       }
     ],
-    "step-cmoa-9": [
+    "step-cmoa-16": [
       {
         "path": "data/_safety_papers.json",
         "name": "_safety_papers.json",

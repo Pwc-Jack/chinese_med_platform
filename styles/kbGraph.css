@@ -292,13 +292,14 @@
    兩套 rail 都在 HTML 裡，靠 data-kbg-mode 決定顯示哪一套，
    所以切模式不需要 rerender() 整頁。
    ============================================================ */
-.kbg .kbg-only-group,
-.kbg .kbg-only-relational { display: none; }
+/* 通則：全部先藏起來，再由 data-kbg-mode 打開對應的那一套。
+   本來是逐模式明列的矩陣（總覽預設顯示、再被其他模式各自藏掉），
+   加第四個模式時很容易漏掉一條，變成兩套 rail 疊著出現。 */
+.kbg [class^="kbg-only-"] { display: none; }
 .kbg[data-kbg-mode="overview"]   .kbg-only-overview,
 .kbg[data-kbg-mode="group"]      .kbg-only-group,
-.kbg[data-kbg-mode="relational"] .kbg-only-relational { display: block; }
-.kbg[data-kbg-mode="group"]      .kbg-only-overview,
-.kbg[data-kbg-mode="relational"] .kbg-only-overview { display: none; }
+.kbg[data-kbg-mode="relational"] .kbg-only-relational,
+.kbg[data-kbg-mode="atlas"]      .kbg-only-atlas { display: block; }
 
 .kbg-modes {
   display: flex; gap: 0; margin-bottom: 14px;

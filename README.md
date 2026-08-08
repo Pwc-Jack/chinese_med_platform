@@ -89,7 +89,8 @@ python3 -m http.server 8080        # 或： npx serve -l 8080
 | **候選假設清單**（初步假設那張表） | `js/mock/candidates.js` |
 | **適應症候選清單**（A/B/C/C−/D 分級，單選） | `js/mock/indicationCandidates.js` |
 | **化合物候選清單**（含配方組合，複選） | `js/mock/compoundCandidates.js` |
-| **文件式步驟的內容**（適應症探索 / 致病機轉 / 作用機轉） | 改 `20260*/` 下的來源 `.md` 後重跑 `node tools/build_research_docs.mjs && node tools/collect_docs.mjs`（順序不可反，見下方「文件內的來源檔案連結」） |
+| **文件式步驟的內容**（適應症探索 / 致病機轉 / 作用機轉） | 改 `20260*/` 下的來源 `.md` 後重跑 `node tools/build_research_docs.mjs && node tools/collect_docs.mjs`（順序不可反，見下方「文件內的來源檔案連結」）。⚠ 產生器目前上鎖，見下方「語料變體」 |
+| **某條研究要用哪套語料**（乾癬 / 痤瘡 / 預設） | `js/seed.js` 該筆的 `corpora`；語料本身在 `js/mock/docTemplates.js` 的 `DOC_CORPORA` |
 | **化合物探索的內容** | 直接改 `js/mock/compoundDocs.js`（**手寫**，非 build 產物，見該檔檔頭說明） |
 | **提案 / 審核文件** | `js/mock/proposalDocs.js`、`js/config/approvalPolicy.js` |
 | **角色權限** | `js/config/permissions.js` |
@@ -100,6 +101,7 @@ python3 -m http.server 8080        # 或： npx serve -l 8080
 index.html
 docs/source/       研究文件引用到的來源檔案（原始檔 + 每檔一個 .html 檢視頁）
 styles/            tokens.css（設計變數）, main.css（元件樣式）
+                   kbGraph.css（知識庫圖譜）, kbAtlas.css（圖冊模式）, login.css
 js/
   app.js           進入點：事件委派 + 渲染
   store.js         狀態 + localStorage + 遷移守衛 + 訂閱
@@ -112,11 +114,75 @@ js/
                    indicationDocs / compoundDocs / pathogenesisDocs / chineseMoaDocs, proposalDocs, clinical
   components/      shell, steps, miniProgress, docStage, docEditor, approvalStage,
                    indicationPicker, compoundPicker, pickerParts, agentConsole, branchModal, modal, toast
-  views/           dashboard, newPipeline, pipelines, pipelineDetail, admin, audit
+  kb/              kbGraph.js（SVG 力導向引擎 + 掛載/領養）, kbGraphView.js（外殼與側欄）,
+                   kbForce.js, kbGroups.js, kbHull.js, kbRelational.js,
+                   kbAtlas.js（★圖冊模式的渲染器）, kbAtlasModel.js（圖冊的資料推導）
+  views/           dashboard, newPipeline, pipelines, pipelineDetail, admin, audit, knowledgeBase
 tools/             build_research_docs.mjs（.md → js/mock/*Docs.js）
                    build_kb.mjs（知識卡 → js/mock/kbIndex.js, kbDocs.js）
                    collect_docs.mjs（文件引用的來源檔 → docs/source/, js/mock/docFiles.js）
 ```
+
+### 知識庫圖譜的模式
+
+`#/kb/graph`（全螢幕）與 `#/kb`（嵌入）右上角可切換。同一份 27 張卡片、四種讀法：
+
+| 模式 | 它主張什麼 | 頁籤 |
+|---|---|---|
+| **總覽** | 四層卡片全部都是節點，看它們彼此怎麼連 | 隱藏 |
+| **群組** | 只有點是節點，線 / 面 / 體 變成把點圈起來的容器 | ✓ |
+| **關係** | 不畫容器也不加節點：線還原成邊、面變成節點填色、體變成視角 | 隱藏 |
+| **圖冊** | **不是力導向圖 —— 版面本身就是語意** | ✓ |
+
+側欄目前只列群組與圖冊，由 `kbGraph.js` 的 `RAIL_MODES` 控制 —— 把名字加回陣列，
+頁籤與對應的側欄區塊就一起回來。總覽與關係兩個 renderer 完整保留：卡片頁那張
+沒有側欄的 ego 圖用的就是總覽。
+
+前三種共用同一套 SVG 力導向引擎（`kbGraph.js`），差別只在節點集合與物理參數。
+**圖冊是另一個 renderer**（`kbAtlas.js`）：沒有力學、沒有相機、不能縮放。
+x 軸永遠是面，所以點站在哪一欄就是它屬於哪個面，不必畫任何一條線；
+上方 sticky 的體帶是跨欄橫桿，下方 sticky 的線帶是欄間的弧。
+它自己還有三種排法（欄 / 矩陣 / 座標），只改「點在欄內怎麼站」，上下兩條帶完全不用重畫。
+
+力導向圖給的是隨機的自由，圖冊給的是**可重現**的自由 —— 同一份資料每次畫出來都一樣。
+矩陣排法的對角線是純粹的分割（只活在一個面裡的卡），對角外就是耦合；
+座標排法的 y 綁一個真實欄位（外連度 / 參與線數 / 狀態 / claim 類型），可以問
+「哪個面的點外連度普遍偏低？」「wip 集中在哪裡？」
+
+兩個 renderer 靠 `build()` 裡的一行分流，並共用 `scan()` 的領養機制與同一個詳情面板；
+instance 只要提供 `{ stage, loop, adopt(), dispose(), action(), setMatch() }` 就能掛上去。
+圖冊的資料由 `kbAtlasModel.js` 從 `KB_INDEX` / `KB_DOCS` 推導，**沒有任何硬編內容** ——
+點的「本籍面」與「跨面引用」都是 member 邊，靠 frontmatter 宣告在 `parent` 還是
+`related_planes` 區分；面的角色與否決權從卡片開頭那句「在系統中的角色」解析。
+
+> 卡片頁（`#/kb/card/*`）的小圖沒有圖冊模式：那裡只有 260px 高又沒有側欄，
+> 光是上下兩條帶加欄頭就要 238px。
+
+圖冊的移植來源留在 `docs/reference/Knowledge_TCM_Atlas.html`（可直接雙擊開啟）。
+它是一份獨立的淺色版原型，只當視覺對照用，**不要**再去改它 —— 真正在跑的是 `js/kb/kbAtlas.js`。
+
+### 語料變體（corpus）
+
+同一個環節可以有多套語料。致病機轉除了預設的異位性皮膚炎，另有**乾癬**與**痤瘡**兩套真實產出
+（`js/mock/psoriasisDocs.js` / `acneDocs.js`，登記在 `docTemplates.js` 的 `DOC_CORPORA`）。
+seed 時用 `corpora: { pathogenesis: 'psoriasis' }` 指定，之後就跟著那條研究走。
+
+要知道的三件事：
+
+- **語料的唯一真相是文件自己的 `corpus` 欄位**，不是 pipeline 上的欄位。步驟產出檔清單
+  （`STEP_FILES`）、Agent 執行旁白（`TRACES`）都以它查表，`store.js` 的 migrate 也靠它
+  決定「整份換掉」時要換成哪一套——否則乾癬的 4 步文件會被換成異位性皮膚炎的 13 步。
+- **沒有手寫旁白的語料會自動走 `fallbackTrace`**。注意 `traceFor()` 查不到 key 時回的是
+  MoA 的旁白而不是空陣列，所以查表前一定要先問 `hasTrace()`。
+- **`tools/build_research_docs.mjs` 目前上鎖**（檔頭有 `throw`）：它的 `SESSIONS` 還沒有
+  乾癬 / 痤瘡，也還不認得 `corpus` / `groups` / `base` 三個欄位，重跑會把兩份語料模板與
+  `stepFiles.js` 的對應區塊一起抹掉。要恢復自動烘焙，照該檔檔頭的三點補齊後刪掉那個 `throw`。
+  `tools/collect_docs.mjs` 不受影響，可以照常重跑。
+
+新增研究時若填了非異位性皮膚炎的適應症，畫面會逐步驟掛一張「本步驟的示範語料以異位性皮膚炎為例」
+的提醒；有自己語料的步驟不會掛。這個判斷在 `js/views/pipelineDetail.js` 的 `corpusNote()`。
+
+---
 
 ### 文件內的來源檔案連結
 

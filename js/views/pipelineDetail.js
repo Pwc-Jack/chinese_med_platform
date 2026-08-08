@@ -64,6 +64,26 @@ function hypFormula(scores, comp) {
   const terms = HYP_WEIGHTS.map((d) => `${d.w.toFixed(2)}×${(scores[d.k] ?? 0).toFixed(2)}`).join(' + ');
   return `<div class="hyp-formula mono">綜合分數 ＝ ${terms} ＝ <b>${comp.toFixed(2)}</b></div>`;
 }
+
+// 假說總表的原始欄位。分數是由這些欄位換算出來的，把它們攤開，
+// 「這個分數怎麼來的」才追得到底 —— 不然拆解表只是另一組看不出出處的數字。
+function hypFieldsTable(c) {
+  const rows = [
+    ['假說編號', c.ref],
+    ['分類 / 優先級', c.tier],
+    ['藥材 · 化合物', c.cargo],
+    ['影響部位 / 細胞 / 組織', c.tissue],
+    ['影響靶蛋白 / 基因', c.target],
+    ['作用方向', c.direction],
+    ['作用機轉（分子鏈）/ 下游效應', c.mechanism],
+    ['對應 AD 致病軸', c.axis],
+    ['證據等級 / 命中強度', c.evidence],
+    ['Reference（PMID）', c.pmid],
+    ['論文標題 / 證據說明', c.title],
+  ];
+  return `<div class="table-wrap"><table class="tbl hyp-fields"><tbody>${rows
+    .map(([k, v]) => `<tr><th>${esc(k)}</th><td>${esc(v || '—')}</td></tr>`).join('')}</tbody></table></div>`;
+}
 function renderHypotheses(pipeline, isCurrent) {
   const rows = CANDIDATES.slice(0, FILTER_VIEW.hypothesis.showRows);
   const saved = pipeline && Array.isArray(pipeline.wetlabSelection) ? pipeline.wetlabSelection : null;
@@ -72,18 +92,25 @@ function renderHypotheses(pipeline, isCurrent) {
     const comp = composite(c.scores);
     const narr = (c.detail || []).map((p) => `<p>${esc(p)}</p>`).join('');
     const check = `<input type="checkbox" class="hyp-check" value="${i}" ${isChecked(c, i) ? 'checked' : ''} ${isCurrent ? '' : 'disabled'} title="納入 Wet Lab 提案" aria-label="選取此假說" />`;
+    const warnTag = c.warn ? '<span class="tag tag--warning" title="總表標記為方向警示 / 毒性">⚠️ 警示</span>' : '';
     return `<div class="hyp-row">${check}<details class="hyp"${i === 0 ? ' open' : ''}>
       <summary class="hyp__sum">
         <span class="hyp__rank">${i + 1}</span>
         <span class="hyp__title">${esc(c.hyp)}</span>
-        <span class="hyp__tags"><span class="tag">致病 · ${esc(c.patho)}</span><span class="tag">作用 · ${esc(c.moa)}</span></span>
+        <span class="hyp__tags">
+          <span class="tag mono">${esc(c.ref)}</span>
+          <span class="tag">${esc(c.tier)}</span>
+          <span class="tag">${esc(c.moa)}</span>
+        </span>
         <span class="hyp__score">${scoreCell(comp)}</span>
+        ${warnTag}
         <span class="tag ${confTag(c.conf)}">${esc(c.conf)}</span>
         <span class="hyp__chev">${icon('chevron')}</span>
       </summary>
       <div class="hyp__body">
-        <section class="hyp__sec"><h4>完整假說說明</h4><div class="hyp__narr">${narr}</div></section>
-        <section class="hyp__sec"><h4>綜合分數計算方式（致病機轉 0.50 ＋ 作用機轉 0.50）</h4>${hypScoreTable(c.scores, comp)}</section>
+        <section class="hyp__sec"><h4>假說詳細描述</h4><div class="hyp__narr">${narr}</div></section>
+        <section class="hyp__sec"><h4>假說總表原始欄位</h4>${hypFieldsTable(c)}</section>
+        <section class="hyp__sec"><h4>綜合分數計算方式（致病機轉 0.50 ＋ 作用機轉 0.50；每維讀總表的某一欄換算）</h4>${hypScoreTable(c.scores, comp)}</section>
         <section class="hyp__sec"><h4>最終分數怎麼得出</h4>${hypFormula(c.scores, comp)}</section>
       </div>
     </details></div>`;
@@ -189,11 +216,16 @@ function renderAnalysis(pipeline, vi, cfg, allowed, uploadAllowed) {
 
 // 下游語料以 AD 為例；若使用者選了其他適應症，誠實標註而不假裝內容會跟著換
 // （不看步驟位置：情境 A 的適應症要到探索步驟跑完才有值，B/C 在第一步就有）
+//
+// 但這張警告要逐步驟判斷：乾癬 / 痤瘡的致病機轉是真的有自己的語料，那一步掛警告就成了假話。
+// 判準是該步驟的文件自己帶的 corpus —— 與環節同名代表是預設語料，不同名代表有專屬語料。
 const AD_LIKE = /異位性皮膚炎|atopic|\bAD\b/i;
-function corpusNote(pipeline) {
+function corpusNote(pipeline, cfg) {
   const name = pipeline.indicationName;
   if (!name || AD_LIKE.test(name)) return '';
-  return `<div class="callout callout--warning mb-2">${icon('warn')}<div>本示範的致病機轉 / 作用機轉語料以<b>異位性皮膚炎</b>為例；本研究專案已選定的適應症為 <b>${esc(name)}</b>。實際執行時 Agent 會以該適應症重跑，此處內容僅供流程演示。</div></div>`;
+  const ds = cfg && cfg.storeKey && pipeline.docs && pipeline.docs[cfg.storeKey];
+  if (ds && ds.corpus && ds.corpus !== cfg.storeKey) return ''; // 這一步有自己的語料
+  return `<div class="callout callout--warning mb-2">${icon('warn')}<div>本步驟的示範語料以<b>異位性皮膚炎</b>為例；本研究專案已選定的適應症為 <b>${esc(name)}</b>。實際執行時 Agent 會以該適應症重跑，此處內容僅供流程演示。</div></div>`;
 }
 
 function renderStagePanel(pipeline, vi, allowed, uploadAllowed) {
@@ -204,11 +236,11 @@ function renderStagePanel(pipeline, vi, allowed, uploadAllowed) {
   }
   switch (cfg.type) {
     case 'scope': return renderScope(pipeline, vi, cfg, allowed); // 研究標的：依情境填 1–2 個欄位
-    case 'discovery': return corpusNote(pipeline) + renderDiscovery(pipeline, vi, cfg, allowed); // 適應症 / 化合物探索
-    case 'docstage': return corpusNote(pipeline) + renderDocStage(pipeline, vi, cfg); // 致病機轉 / 作用機轉：每條 Pipeline 各自可編輯文件
+    case 'discovery': return corpusNote(pipeline, cfg) + renderDiscovery(pipeline, vi, cfg, allowed); // 適應症 / 化合物探索
+    case 'docstage': return corpusNote(pipeline, cfg) + renderDocStage(pipeline, vi, cfg); // 致病機轉 / 作用機轉：每條 Pipeline 各自可編輯文件
     case 'approval': return renderApprovalStage(pipeline, vi, cfg); // Wet Lab 提案（含審核）
     case 'analysis': return renderAnalysis(pipeline, vi, cfg, allowed, uploadAllowed); // 結果上傳 → 分析產出
-    case 'filter': return corpusNote(pipeline) + renderFilter(pipeline, vi, cfg, allowed, uploadAllowed);
+    case 'filter': return corpusNote(pipeline, cfg) + renderFilter(pipeline, vi, cfg, allowed, uploadAllowed);
     default: return '';
   }
 }

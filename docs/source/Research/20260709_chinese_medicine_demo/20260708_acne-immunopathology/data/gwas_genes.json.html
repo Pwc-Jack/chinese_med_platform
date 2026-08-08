@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>gwas_genes.json</title>
+<style>:root{--brand:#d04a02;--bg:#f5f4f2;--surface:#fff;--surface-2:#faf9f8;--border:#e8e6e3;
+  --border-strong:#d1cecb;--neutral-bg:#f0efed;--text:#2d2d2d;--text-2:#545454;--text-3:#8c8c8c;
+  --mono:"SF Mono","JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);line-height:1.6;
+  font-family:"Inter","PingFang TC","Microsoft JhengHei","Noto Sans TC",system-ui,sans-serif}
+header{background:var(--surface);border-bottom:1px solid var(--border);padding:14px 24px;
+  display:flex;align-items:center;gap:16px;flex-wrap:wrap;position:sticky;top:0;z-index:5}
+.tag{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--text-3)}
+h1.fname{margin:2px 0 0;font-size:17px;font-weight:650;word-break:break-all}
+.path{font-size:12px;color:var(--text-3);word-break:break-all;margin-top:3px}
+.spacer{margin-left:auto}
+a.btn,button.btn{display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:7px;
+  background:var(--brand);color:#fff;text-decoration:none;font-size:13px;font-weight:550;
+  white-space:nowrap;border:none;cursor:pointer;font-family:inherit}
+.seg{display:flex;border:1px solid var(--border-strong);border-radius:7px;overflow:hidden}
+.seg button{background:var(--surface);color:var(--text-2);border:none;padding:7px 14px;
+  font-size:13px;font-family:inherit;cursor:pointer}
+.seg button+button{border-left:1px solid var(--border)}
+.seg button.on{background:var(--brand);color:#fff}
+main{padding:28px 24px 64px;max-width:960px;margin:0 auto}
+.note{background:#fdf2e0;border:1px solid #f3d9a8;color:#8a5a00;border-radius:8px;
+  padding:11px 15px;font-size:13px;margin-bottom:18px}
+
+/* 原始碼檢視 */
+pre.raw{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:20px;
+  overflow-x:auto;font-size:12.5px;line-height:1.65;white-space:pre-wrap;word-break:break-word;
+  font-family:var(--mono)}
+
+/* 閱讀檢視（比照 app 的 .md-body） */
+.md-body{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:32px 36px}
+.md-body>:first-child{margin-top:0}
+.md-body h1{font-size:23px;margin:22px 0 10px}
+.md-body h2{font-size:18px;margin:22px 0 8px;padding-bottom:6px;border-bottom:1px solid var(--border)}
+.md-body h3{font-size:15.5px;margin:18px 0 6px}
+.md-body h4,.md-body h5,.md-body h6{font-size:14px;margin:14px 0 4px}
+.md-body p{margin:0 0 11px;color:var(--text-2)}
+.md-body ul,.md-body ol{margin:8px 0 12px;padding-left:24px;color:var(--text-2)}
+.md-body li{margin:4px 0}
+.md-body blockquote{border-left:3px solid var(--border-strong);margin:12px 0;padding:8px 16px;
+  color:var(--text-3);background:var(--surface-2);border-radius:0 8px 8px 0}
+.md-body hr{border:none;border-top:1px solid var(--border);margin:22px 0}
+.md-body a{color:var(--brand);text-decoration:underline}
+.md-body code{font-family:var(--mono);font-size:.88em;background:var(--neutral-bg);
+  padding:1px 5px;border-radius:4px}
+.md-body pre.code-block{background:#0f1729;color:#e6edf7;padding:14px 16px;border-radius:8px;
+  overflow:auto;font-family:var(--mono);font-size:12px;margin:12px 0;line-height:1.6}
+.md-body pre.code-block code{background:none;padding:0;color:inherit}
+.md-body .table-wrap{overflow-x:auto;margin:12px 0}
+.md-body table.tbl{width:100%;border-collapse:collapse;font-size:13px}
+.md-body table.tbl th,.md-body table.tbl td{border:1px solid var(--border);padding:7px 11px;
+  text-align:left;vertical-align:top}
+.md-body table.tbl th{background:var(--surface-2);font-weight:600;white-space:nowrap}
+.md-body table.tbl tr:nth-child(even) td{background:#fcfcfb}
+
+/* 兩種檢視切換 */
+body:not(.raw-mode) #raw{display:none}
+body.raw-mode #read{display:none}
+
+ul.files{list-style:none;padding:0;margin:0;background:var(--surface);
+  border:1px solid var(--border);border-radius:10px;overflow:hidden}
+ul.files li{border-bottom:1px solid var(--border)}
+ul.files li:last-child{border-bottom:none}
+ul.files a{display:flex;gap:12px;padding:11px 18px;text-decoration:none;color:var(--text);font-size:13.5px}
+ul.files a:hover{background:var(--bg)}
+ul.files .sz{margin-left:auto;color:var(--text-3);font-size:12px}</style>
+</head>
+<body>
+<header><div>
+      <div class="tag">來源檔案 · 4.5 KB</div>
+      <h1 class="fname">gwas_genes.json</h1>
+      <div class="path">Research/20260709_chinese_medicine_demo/20260708_acne-immunopathology/data</div>
+    </div><div class="spacer"></div><a class="btn" href="gwas_genes.json" download>下載原始檔</a></header>
+<main><pre class="raw">{
+ &quot;SELL&quot;: 1e-08,
+ &quot;DDB2&quot;: 4e-09,
+ &quot;SGOL1&quot;: 1e-07,
+ &quot;NKIRAS1&quot;: 1e-06,
+ &quot;LINC00691&quot;: 1e-06,
+ &quot;RPL15&quot;: 1e-06,
+ &quot;NR1D2&quot;: 1e-06,
+ &quot;THRB&quot;: 1e-06,
+ &quot;UBE2E2&quot;: 1e-06,
+ &quot;UBE2E1&quot;: 1e-06,
+ &quot;TGFB2&quot;: 1e-11,
+ &quot;RRP15&quot;: 4e-08,
+ &quot;LOC728463&quot;: 4e-08,
+ &quot;LOC643723&quot;: 4e-08,
+ &quot;AK097288&quot;: 5e-09,
+ &quot;PELO&quot;: 5e-09,
+ &quot;LOC257396&quot;: 5e-09,
+ &quot;MOCS2&quot;: 5e-09,
+ &quot;ITGA2&quot;: 5e-09,
+ &quot;FST&quot;: 2e-15,
+ &quot;ITGA1&quot;: 5e-09,
+ &quot;NDUFS4&quot;: 5e-09,
+ &quot;CPNE5&quot;: 2e-06,
+ &quot;MTCH1&quot;: 2e-06,
+ &quot;TMEM217&quot;: 2e-06,
+ &quot;CCDC167&quot;: 2e-06,
+ &quot;ZFAND3&quot;: 2e-06,
+ &quot;TBC1D22B&quot;: 2e-06,
+ &quot;AK096023&quot;: 2e-06,
+ &quot;PPIL1&quot;: 2e-06,
+ &quot;RNF8&quot;: 2e-06,
+ &quot;C6orf89&quot;: 2e-06,
+ &quot;FGD2&quot;: 2e-06,
+ &quot;FTSJD2&quot;: 2e-06,
+ &quot;MDGA1&quot;: 2e-06,
+ &quot;PIM1&quot;: 2e-06,
+ &quot;TRNA_Gln&quot;: 2e-06,
+ &quot;AY927499&quot;: 2e-06,
+ &quot;MIR4462&quot;: 2e-06,
+ &quot;PI16&quot;: 2e-06,
+ &quot;C2orf42&quot;: 4.9999999999999996e-06,
+ &quot;SNRPG&quot;: 4.9999999999999996e-06,
+ &quot;FIGLA&quot;: 4.9999999999999996e-06,
+ &quot;TIA1&quot;: 4.9999999999999996e-06,
+ &quot;VAX2&quot;: 4.9999999999999996e-06,
+ &quot;CD207&quot;: 4.9999999999999996e-06,
+ &quot;ATP6V1B1&quot;: 4.9999999999999996e-06,
+ &quot;Mir_548&quot;: 3e-06,
+ &quot;ASPRV1&quot;: 4.9999999999999996e-06,
+ &quot;CLEC4F&quot;: 4.9999999999999996e-06,
+ &quot;PCYOX1&quot;: 4.9999999999999996e-06,
+ &quot;TRNA&quot;: 4.9999999999999996e-06,
+ &quot;TRNA_Pseudo&quot;: 4.9999999999999996e-06,
+ &quot;ADD2&quot;: 4.9999999999999996e-06,
+ &quot;FAM136A&quot;: 4.9999999999999996e-06,
+ &quot;PCBP1&quot;: 4.9999999999999996e-06,
+ &quot;TRNA_Gly&quot;: 4.9999999999999996e-06,
+ &quot;LOC100133985&quot;: 4.9999999999999996e-06,
+ &quot;PCBP1-AS1&quot;: 4.9999999999999996e-06,
+ &quot;TGFA&quot;: 4.9999999999999996e-06,
+ &quot;FOSL1&quot;: 3e-11,
+ &quot;BC010924&quot;: 3e-11,
+ &quot;MUS81&quot;: 3e-11,
+ &quot;KAT5&quot;: 3e-11,
+ &quot;SLC22A20&quot;: 3e-11,
+ &quot;DRAP1&quot;: 3e-11,
+ &quot;FIBP&quot;: 3e-11,
+ &quot;SF3B2&quot;: 3e-11,
+ &quot;EHBP1L1&quot;: 3e-11,
+ &quot;DQ587981&quot;: 3e-11,
+ &quot;FRMD8&quot;: 3e-11,
+ &quot;RELA&quot;: 3e-11,
+ &quot;CTSW&quot;: 3e-11,
+ &quot;MascRNA_menRNA&quot;: 3e-11,
+ &quot;PACS1&quot;: 3e-11,
+ &quot;CCDC85B&quot;: 3e-11,
+ &quot;MALAT1&quot;: 3e-11,
+ &quot;OVOL1&quot;: 5e-13,
+ &quot;KCNK7&quot;: 3e-11,
+ &quot;EIF1AD&quot;: 3e-11,
+ &quot;PCNXL3&quot;: 3e-11,
+ &quot;POLA2&quot;: 3e-11,
+ &quot;RNASEH2C&quot;: 3e-11,
+ &quot;SCYL1&quot;: 3e-11,
+ &quot;MIR4690&quot;: 3e-11,
+ &quot;NEAT1&quot;: 3e-11,
+ &quot;DPF2&quot;: 3e-11,
+ &quot;BANF1&quot;: 3e-11,
+ &quot;AX746604&quot;: 3e-11,
+ &quot;LTBP3&quot;: 3e-11,
+ &quot;CFL1&quot;: 3e-11,
+ &quot;SSSCA1-AS1&quot;: 3e-11,
+ &quot;FAM89B&quot;: 3e-11,
+ &quot;TSGA10IP&quot;: 3e-11,
+ &quot;AP5B1&quot;: 3e-11,
+ &quot;SART1&quot;: 3e-11,
+ &quot;CST6&quot;: 3e-11,
+ &quot;MAP3K11&quot;: 5e-13,
+ &quot;AX747517&quot;: 3e-11,
+ &quot;C11orf68&quot;: 3e-11,
+ &quot;CDC42EP2&quot;: 3e-11,
+ &quot;SIPA1&quot;: 3e-11,
+ &quot;SSSCA1&quot;: 3e-11,
+ &quot;EFEMP2&quot;: 3e-11,
+ &quot;GAL3ST3&quot;: 3e-11,
+ &quot;MIR548AR&quot;: 3e-11,
+ &quot;SLC25A45&quot;: 3e-11,
+ &quot;U7&quot;: 3e-11,
+ &quot;SNX32&quot;: 3e-11,
+ &quot;CATSPER1&quot;: 3e-11,
+ &quot;MIR4489&quot;: 3e-11,
+ &quot;TIGD3&quot;: 3e-11,
+ &quot;FAM196B&quot;: 3e-06,
+ &quot;C5orf58&quot;: 3e-06,
+ &quot;FOXI1&quot;: 3e-06,
+ &quot;LCP2&quot;: 3e-06,
+ &quot;AK055811&quot;: 3e-06,
+ &quot;MIR378E&quot;: 3e-06,
+ &quot;LOC257358&quot;: 3e-06,
+ &quot;DOCK2&quot;: 3e-06,
+ &quot;DL490294&quot;: 3e-06,
+ &quot;KCNMB1&quot;: 3e-06,
+ &quot;KCNIP1&quot;: 3e-06,
+ &quot;ERI1&quot;: 9e-07,
+ &quot;MIR4660&quot;: 9e-07,
+ &quot;MFHAS1&quot;: 9e-07,
+ &quot;MIR597&quot;: 9e-07,
+ &quot;U6&quot;: 9e-07,
+ &quot;TNKS&quot;: 9e-07,
+ &quot;PPP1R3B&quot;: 9e-07,
+ &quot;LOC157273&quot;: 9e-07,
+ &quot;BC017578&quot;: 9e-07,
+ &quot;Mir_562&quot;: 2e-06,
+ &quot;BCL11A&quot;: 2e-12,
+ &quot;MIR4432&quot;: 2e-06,
+ &quot;JB153659&quot;: 2e-06,
+ &quot;PAPOLG&quot;: 2e-06,
+ &quot;AL833181&quot;: 2e-06,
+ &quot;MIR564&quot;: 3e-06,
+ &quot;ZDHHC3&quot;: 3e-06,
+ &quot;TRNA_Arg&quot;: 3e-06,
+ &quot;LIMD1&quot;: 3e-06,
+ &quot;TMEM42&quot;: 3e-06,
+ &quot;Mir_720&quot;: 3e-06,
+ &quot;CLEC3B&quot;: 3e-06,
+ &quot;KIF15&quot;: 3e-06,
+ &quot;LARS2-AS1&quot;: 3e-06,
+ &quot;TGM4&quot;: 3e-06,
+ &quot;SACM1L&quot;: 3e-06,
+ &quot;SLC6A20&quot;: 3e-06,
+ &quot;TMEM158&quot;: 3e-06,
+ &quot;BC101287&quot;: 3e-06,
+ &quot;LIMD1-AS1&quot;: 3e-06,
+ &quot;CDCP1&quot;: 3e-06,
+ &quot;LARS2&quot;: 3e-06,
+ &quot;EXOSC7&quot;: 3e-06,
+ &quot;LZTFL1&quot;: 3e-06,
+ &quot;WSCD2&quot;: 4.9999999999999996e-06,
+ &quot;FICD&quot;: 4.9999999999999996e-06,
+ &quot;BTBD11&quot;: 4.9999999999999996e-06,
+ &quot;CMKLR1&quot;: 4.9999999999999996e-06,
+ &quot;TMEM119&quot;: 4.9999999999999996e-06,
+ &quot;CORO1C&quot;: 4.9999999999999996e-06,
+ &quot;SELPLG&quot;: 4.9999999999999996e-06,
+ &quot;PRDM4&quot;: 4.9999999999999996e-06,
+ &quot;PWP1&quot;: 4.9999999999999996e-06,
+ &quot;SART3&quot;: 4.9999999999999996e-06,
+ &quot;ISCU&quot;: 4.9999999999999996e-06,
+ &quot;ASCL4&quot;: 4.9999999999999996e-06,
+ &quot;LOC728739&quot;: 4.9999999999999996e-06,
+ &quot;GSTTP2&quot;: 6e-07,
+ &quot;GSTT1&quot;: 6e-07,
+ &quot;UNQ2565&quot;: 6e-07,
+ &quot;POM121L9P&quot;: 6e-07,
+ &quot;GUCD1&quot;: 6e-07,
+ &quot;EU036692&quot;: 6e-07,
+ &quot;GGT1&quot;: 6e-07,
+ &quot;UPB1&quot;: 6e-07,
+ &quot;GGT5&quot;: 6e-07,
+ &quot;TOP1P2&quot;: 6e-07,
+ &quot;TMEM211&quot;: 6e-07,
+ &quot;ADORA2A-AS1&quot;: 6e-07,
+ &quot;PIWIL3&quot;: 6e-07,
+ &quot;LOC391322&quot;: 6e-07,
+ &quot;DKFZp434K191&quot;: 6e-07,
+ &quot;ADORA2A&quot;: 6e-07,
+ &quot;DQ576853&quot;: 6e-07,
+ &quot;CABIN1&quot;: 6e-07,
+ &quot;FAM211B&quot;: 6e-07,
+ &quot;SUSD2&quot;: 6e-07,
+ &quot;DQ570150&quot;: 6e-07,
+ &quot;POM121L10P&quot;: 6e-07,
+ &quot;SPECC1L&quot;: 1e-08,
+ &quot;SNRPD3&quot;: 6e-07,
+ &quot;BCRP3&quot;: 6e-07,
+ &quot;DQ571461&quot;: 6e-07,
+ &quot;SGSM1&quot;: 6e-07,
+ &quot;CRELD2&quot;: 4e-06,
+ &quot;PLXNB2&quot;: 4e-06,
+ &quot;TRABD&quot;: 4e-06,
+ &quot;MAPK11&quot;: 4e-06,
+ &quot;DENND6B&quot;: 4e-06,
+ &quot;HDAC10&quot;: 4e-06,
+ &quot;MOV10L1&quot;: 4e-06,
+ &quot;ALG12&quot;: 4e-06,
+ &quot;TUBGCP6&quot;: 4e-06,
+ &quot;PPP6R2&quot;: 4e-06,
+ &quot;IL17REL&quot;: 4e-06,
+ &quot;PANX2&quot;: 4e-06,
+ &quot;ZBED4&quot;: 4e-06,
+ &quot;SELO&quot;: 4e-06,
+ &quot;C22orf34&quot;: 4e-06,
+ &quot;PIM3&quot;: 4e-06,
+ &quot;MAPK12&quot;: 4e-06,
+ &quot;BRD1&quot;: 4e-06,
+ &quot;MLC1&quot;: 4e-06,
+ &quot;LOC90834&quot;: 4e-06,
+ &quot;LAMC2&quot;: 4e-12,
+ &quot;LGR6&quot;: 9.000000000000001e-09,
+ &quot;GLI2&quot;: 4e-08,
+ &quot;WNT10A&quot;: 2e-12,
+ &quot;FGF2&quot;: 2e-09,
+ &quot;Intergenic&quot;: 2e-13,
+ &quot;SEMA4B&quot;: 6.0000000000000005e-15
+}</pre></main>
+
+</body>
+</html>
