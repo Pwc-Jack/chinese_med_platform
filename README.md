@@ -7,13 +7,25 @@
 
 ---
 
-## 啟動方式
+## 線上 Demo（GitHub Pages）
 
-因使用原生 ES Modules，**請用簡易靜態伺服器開啟**（直接雙擊 `index.html` 會被瀏覽器 CORS 擋住）：
+**<https://pwc-jack.github.io/chinese_med_platform/>**
+
+- 部署方式：Settings → Pages → *Deploy from a branch* → `main` / `(root)`。**push 到 `main` 就會自動重新部署**，約 1–2 分鐘生效；進度看 repo 的 Actions 頁籤（`pages build and deployment`）。
+- 無建置步驟：repo 根目錄就是網站本身，hash 路由（`#/kb` 等）在子路徑 `/chinese_med_platform/` 下可直接運作。
+- 根目錄的 **`.nojekyll` 不可刪**：`docs/source/` 底下有不少 `_` 開頭的檔（如 `_included.json`、`_ot_cache.json`），
+  少了它 GitHub 會先跑 Jekyll，把這些檔整批略過，文件內的來源連結就會 404。
+- ⚠ **網站與 repo 都是公開的**。登入只是前端模擬（密碼就寫在下方），任何拿到網址的人都看得到全部研究內容，
+  包含 `docs/source/` 的來源檔。不要把不能公開的資料 commit 進來。
+- 瀏覽器資料存在 localStorage，以網域為單位：線上版與本機版各自一份，互不影響。
+
+## 本機啟動
+
+因使用原生 ES Modules，**請用簡易靜態伺服器開啟**（直接雙擊 `index.html` 會被瀏覽器 CORS 擋住）。
+在 repo 根目錄（`index.html` 所在處）執行：
 
 ```bash
-cd platform_demo_generic
-python3 -m http.server 8080        # 或： npx serve -l 8080
+python -m http.server 8080        # macOS / Linux 用 python3；或： npx serve -l 8080
 ```
 
 開啟瀏覽器：<http://localhost:8080>
